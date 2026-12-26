@@ -63,7 +63,7 @@ wA 박쥐의 날개와 사람의 팔, 박쥐의 날개와 곤충의 날개를 �
 - 작은 집단에서는 우연의 영향이 커요. // Chance has a larger effect in small populations.
 wT 새 개체를 작은 집단에 넣으면 어떤 일이 생길지 예측하고, 병목 효과의 예를 하나 쓰세요. // Predict the effect of moving new individuals into the small population, and give an example of a bottleneck.
 + 유전자 흐름으로 a가 다시 들어와 다양성이 늘어난다 // Gene flow can bring a back and raise diversity
-+ 병목의 예 (예: 사냥으로 크게 줄어든 치타나 물개) // Bottleneck example (e.g. hunted seals or cheetahs)
++ 병목의 예 (예: 사냥으로 수십 마리까지 줄었던 북방코끼리물범) // Bottleneck example (e.g. northern elephant seals, once hunted down to a few dozen)
 #4
 ~flow 🐿️ [다람쥐 한 종~One squirrel species] > 🏞️ [협곡이 생김~Canyon forms] > 🎲 A > 🚫 B > ✌️ [두 종~Two species]
 ? 두 집단이 다시 만나도 번식할 수 없게 되는 단계 B의 이름은? // At B the two groups can no longer breed even if they meet. What is this called?
@@ -230,7 +230,7 @@ wC 3번에서 10번까지 값이 대체로 커지는 까닭을 설명하세요. 
 + 전자는 같은 껍질에 채워져 가려막기가 비슷하다 // Electrons fill the same shell, so shielding is similar
 + 전자가 더 세게 끌려 떼기 어렵다 // Outer electrons are held more tightly
 #3
-~tab [결합~Bond] | [전기 음성도 차이~Electronegativity difference] ; Na–Cl | 2.1 ; H–O | 1.4 ; C–H | 0.4 ; Cl–Cl | 0
+~tab [결합~Bond] | [전기 음성도 차이~Electronegativity difference] ; Na–Cl | 2.2 ; H–O | 1.2 ; C–H | 0.4 ; Cl–Cl | 0
 ? 극성 공유 결합인 것은? // Which is a polar covalent bond?
 > H–O | Na–Cl | Cl–Cl | [모두~all of them]
 - 차이가 약 0.5에서 1.7 사이면 극성 공유, 그보다 크면 이온 결합으로 봐요. // About 0.5 to 1.7 is polar covalent. Above that is considered ionic.
@@ -654,7 +654,7 @@ wC 전기를 높은 전압으로 보내는 까닭을 전류와 전력 손실로 
 ? 화살표가 나타내는 것은? // What do the arrows show?
 > [관습적인 전류의 방향~conventional current] | [전자가 움직이는 방향~electron flow] | [양성자의 방향~proton flow] | [자기장의 방향~the magnetic field]
 - 관습 전류는 +에서 −로, 전자는 −에서 +로 가요. // Conventional current goes from + to −. Electrons go from − to +.
-wA 금속 토스터에 접지선이 있는 까닭과, 회로 차단기가 하는 일을 쓰세요. // Explain why a metal toaster has a ground wire, and what a circuit breaker does.
+wA 금속으로 된 세탁기에 접지선이 있는 까닭과, 회로 차단기가 하는 일을 쓰세요. // Explain why a metal washing machine has a ground wire, and what a circuit breaker does.
 + 새어 나온 전류를 사람 대신 땅으로 보낸다 // It sends stray current to the earth instead of through a person
 + 전류가 너무 크면 회로를 끊는다 // A breaker opens the circuit when the current is too large
 `);

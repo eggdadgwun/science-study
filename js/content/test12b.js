@@ -406,7 +406,7 @@ wK 쇄설성, 화학적, 유기적 퇴적암이 만들어지는 방법과 예를
 + 유기적: 생물의 유해, 석탄 // Organic: remains of living things, coal
 @ses4u-f
 #1
-~gr [깊이 (km)~depth (km)] ; [지진파 속도 (km/s)~seismic wave speed (km/s)] ; [P파~P wave]= 0,6 1000,11 2900,13.7 2901,8 5100,10.3 6300,11.3 | [S파~S wave]= 0,3.5 1000,6.4 2900,7.3 2901,0
+~gr [깊이 (km)~depth (km)] ; [지진파 속도 (km/s)~seismic wave speed (km/s)] ; [P파~P wave]= 0,6 1000,11.5 2900,13.7 2901,8 5100,10.3 6300,11.3 | [S파~S wave]= 0,3.5 1000,6.4 2900,7.3 2901,0
 ? S파가 2900 km에서 사라지는 것이 보여 주는 것은? // What does the disappearance of S waves at 2900 km show?
 > [외핵은 액체이다~The outer core is liquid] | [외핵은 고체이다~The outer core is solid] | [외핵은 비어 있다~The outer core is empty] | [맨틀은 액체이다~The mantle is liquid]
 - S파는 액체를 지나지 못해요. // S waves cannot travel through liquids.
@@ -433,7 +433,7 @@ wC 진앙의 정확한 위치를 찾는 방법과, 관측소가 적어도 셋 �
 + 두 원은 두 점에서 만난다 // Two circles meet at two points
 + 셋째 원이 한 점을 정한다 // The third circle picks one point
 #4
-~tab [화산~Volcano] | [실리카~Silica] | [점성~Viscosity] | [기체~Gas] ; A | 50% | [작다~low] | [적다~low] ; B | 70% | [크다~high] | [많다~high]
+~tab [화산~Volcano] | [실리카~Silica] | [점성~Viscosity] | [기체~Gas] ; A | 52% | [작다~low] | [적다~low] ; B | 64% | [크다~high] | [많다~high]
 ? 폭발적으로 분출할 화산과 까닭은? // Which volcano erupts explosively, and why?
 > [B, 끈적한 마그마가 기체를 가둔다~B, thick magma traps gas] | [A, 마그마가 묽다~A, its magma is runny] | [A, 기체가 적다~A, it has little gas] | [B, 실리카가 적다~B, it has little silica]
 - 갇힌 기체의 압력이 커져 터져요. // The trapped gas builds up pressure.

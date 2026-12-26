@@ -85,7 +85,7 @@ wC 명반응과 캘빈 회로가 일어나는 곳과, 서로 주고받는 물질
 + 캘빈 회로가 ADP와 NADP⁺를 돌려주고 CO₂로 당을 만든다 // The Calvin cycle returns ADP and NADP⁺ and builds sugar from CO₂
 #5
 ~gr [반응의 진행~reaction progress] ; [자유 에너지~free energy] ; [반응 1~reaction 1]= ~0,8 2,8 4,11 6,3 8,2 10,2 | [반응 2~reaction 2]= ~0,2 2,2 4,8 6,10 8,7 10,7
-? 스스로 일어날 수 있는(발열적) 반응과 ΔG의 부호는? // Which reaction can occur spontaneously, and what is the sign of ΔG?
+? 스스로 일어날 수 있는 반응과 ΔG의 부호는? // Which reaction can occur spontaneously, and what is the sign of ΔG?
 > [반응 1, 음수~reaction 1, negative] | [반응 2, 양수~reaction 2, positive] | [반응 1, 양수~reaction 1, positive] | [반응 2, 음수~reaction 2, negative]
 - 반응 1은 자유 에너지가 줄어드는 에너지 방출(exergonic) 반응이에요. // Reaction 1 loses free energy, so it is exergonic.
 wC 세포는 반응 2 같은 반응을 어떻게 일으키는지, 열역학 제2법칙과 어긋나지 않는 까닭도 쓰세요. // Explain how cells drive a reaction like 2, and why this does not break the second law of thermodynamics.
@@ -396,7 +396,7 @@ wA CH₃COOH의 Ka를 구하세요. (10^(−2.9) = 1.3 × 10^(−3)) // Calculat
 + Ka = (1.3 × 10^(−3))² ÷ 0.10 // Ka = (1.3 × 10^(−3))² ÷ 0.10
 + 약 1.7 × 10^(−5) // About 1.7 × 10^(−5)
 #4
-~gr [넣은 NaOH (mL)~NaOH added (mL)] ; pH ; ~0,2.9 5,4.3 12.5,4.76 20,5.4 24,6.2 25,8.7 26,11 30,11.9 40,12.4 ; A 12.5 4.76, B 25 8.7
+~gr [넣은 NaOH (mL)~NaOH added (mL)] ; pH ; ~0,2.9 5,4.2 12.5,4.76 20,5.4 24,6.1 25,8.7 26,11.3 30,12 40,12.4 ; A 12.5 4.76, B 25 8.7
 ? 약산을 적정했습니다. 완충 작용이 가장 좋은 점과 그곳의 pH가 뜻하는 것은? // A weak acid is titrated. Where is it buffered best, and what does the pH there equal?
 > [A, pKa와 같다~A, equal to pKa] | [B, pKa와 같다~B, equal to pKa] | [A, 7과 같다~A, equal to 7] | [B, 14와 같다~B, equal to 14]
 - 절반만 중화된 A에서는 산과 짝염기의 양이 같아 pH = pKa예요. // At A, half-neutralized, acid and conjugate base are equal, so pH = pKa.

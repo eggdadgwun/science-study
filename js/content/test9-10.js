@@ -37,7 +37,7 @@ wA 해빙이 줄면 북극 생태계의 생물 하나와 지구의 기후에 어
 + 햇빛을 더 흡수해 더 따뜻해진다 // More sunlight is absorbed, causing more warming
 @snc1w-c
 #1
-~tab [알파 입자의 길~Path of alpha particles] | [비율~Fraction] ; [거의 곧게 지나감~almost straight through] | [대부분~most] ; [크게 꺾임~large deflection] | [아주 적음~very few] ; [되돌아옴~bounced back] | [약 8000개에 1개~about 1 in 8000]
+~tab [알파 입자의 길~Path of alpha particles] | [비율~Fraction] ; [거의 곧게 지나감~almost straight through] | [대부분~most] ; [크게 꺾임~large deflection] | [아주 적음~very few] ; [되돌아옴~bounced back] | [수천 개에 1개도 안 됨~fewer than 1 in several thousand]
 ? 금박 실험에서 되돌아온 입자가 보여 주는 것은? // In the gold foil experiment, what do the particles that bounced back show?
 > [원자 가운데에 작고 무거운 양전하가 있다~There is a tiny, dense positive centre] | [원자는 속이 꽉 찬 공이다~The atom is a solid ball] | [전자는 핵 안에 있다~Electrons are inside the nucleus] | [금에는 원자가 없다~Gold has no atoms]
 - 러더퍼드는 이 결과로 원자핵을 제안했어요. // Rutherford used this result to propose the nucleus.
@@ -259,7 +259,7 @@ wC 친구가 “오늘 이렇게 추우니 지구 온난화는 거짓”이라�
 + 기후 변화는 여러 해의 평균이 바뀌는 것으로 판단한다 // Climate change is judged from averages over many years
 #2
 ~tab [표면~Surface] | [햇빛을 반사하는 비율~Sunlight reflected] ; [새 눈~Fresh snow] | 85% ; [사막~Desert sand] | 40% ; [숲~Forest] | 15% ; [바다~Ocean] | 6%
-? 같은 햇빛을 받을 때 가장 많이 데워지는 표면은? // Which surface warms the most in the same sunlight?
+? 같은 햇빛을 받을 때 햇빛을 가장 많이 흡수하는 표면은? // Which surface absorbs the most of the same sunlight?
 > [바다~ocean] | [새 눈~fresh snow] | [사막~desert sand] | [숲~forest]
 - 바다는 94%를 흡수해요. // The ocean absorbs 94%.
 wT 숲을 베어 눈 덮인 들판이 되면 반사율이 어떻게 바뀌고, 숲이 사라져 CO₂에는 어떤 영향이 있는지 쓰세요. // A forest is cleared and becomes a snow-covered field. How does reflection change, and how does losing the forest affect CO₂?
@@ -275,7 +275,7 @@ wC 양의 되먹임에서 “양”이 좋다는 뜻이 아닌 까닭과, 다른
 + 예: 얼음이 녹음 → 어두운 바다 → 햇빛 흡수 → 더 따뜻함 // e.g. ice melts → dark ocean → absorbs sunlight → more warming
 #4
 ~gr [2000년부터 햇수~years since 2000] ; [온실가스 (백만 톤)~emissions (million tonnes)] ; [지금대로~no action]= 0,700 10,720 20,740 30,760 40,780 | [줄이기~cutting]= 0,700 10,710 20,680 30,430 40,200
-? 2030년에 두 계획의 차이는 몇 백만 톤인가? // What is the difference between the two plans in 2030, in million tonnes?
+? 어떤 나라가 세운 두 계획(예시)입니다. 2030년에 차이는 몇 백만 톤인가? // The graph shows two example plans for a country. What is the difference in 2030, in million tonnes?
 > 330 | 60 | 430 | 760
 - 760 − 430 = 330이에요. // 760 − 430 = 330.
 wA 배출을 줄이는 방법을 개인과 정부에서 하나씩 쓰고, 적응(adaptation)의 예도 하나 쓰세요. // Give one way an individual and one way a government can cut emissions, and one example of adaptation.
