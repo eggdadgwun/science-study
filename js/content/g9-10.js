@@ -1,0 +1,378 @@
+/* SNC1W (2022) · SNC2D (2008) */
+(typeof window !== 'undefined' ? window : globalThis).SCI = (globalThis.SCI || []).concat(String.raw`
+@snc1w-b | 🌎 | 지속가능한 생태계와 기후변화 // Sustainable Ecosystems and Climate Change
+# 지구의 네 권역 // Earth's four spheres
+~rows 💨 대기권: 지구를 둘러싼 공기 ; 💧 수권: 바다, 강, 얼음의 모든 물 ; 🪨 암석권: 단단한 바위와 흙 ; 🌿 생물권: 생물이 사는 모든 곳 // 💨 Atmosphere: the air around Earth ; 💧 Hydrosphere: all water in oceans, rivers and ice ; 🪨 Lithosphere: solid rock and soil ; 🌿 Biosphere: everywhere life exists
+네 권역은 끊임없이 물질과 에너지를 주고받아요. 하나가 바뀌면 나머지도 바뀌어요. // The spheres constantly exchange matter and energy. Change one and the others change too.
+* 생물권: 지구에서 생물이 살 수 있는 모든 영역 // biosphere: all the parts of Earth where life can exist
+* 지속가능성: 미래에도 이어 갈 수 있게 자원을 쓰는 것 // sustainability: using resources in a way that can continue into the future
+# 광합성과 세포 호흡 // Photosynthesis and respiration
+~cycle ☀️ 광합성 > 🍬 포도당과 산소 > ⚡ 세포 호흡 > 💨 CO₂와 물 // ☀️ Photosynthesis > 🍬 Glucose and oxygen > ⚡ Cellular respiration > 💨 CO₂ and water
+두 과정은 서로 반대예요. 광합성은 에너지를 저장하고 호흡은 꺼내 써요. 식물은 둘 다 해요. // They are opposites: photosynthesis stores energy and respiration releases it. Plants do both.
+= 6CO₂ + 6H₂O + 빛 → C₆H₁₂O₆ + 6O₂ // 6CO₂ + 6H₂O + light → C₆H₁₂O₆ + 6O₂
+* 광합성: 빛으로 이산화 탄소와 물에서 포도당을 만드는 과정 // photosynthesis: making glucose from carbon dioxide and water using light
+* 세포 호흡: 포도당에서 에너지를 꺼내는 과정 // cellular respiration: releasing energy from glucose
+# 에너지 흐름과 물질 순환 // Energy flow and cycles
+~pyr 🌿 생산자 10 000 kJ ; 🐇 1차 소비자 1000 kJ ; 🦊 2차 100 kJ ; 🦅 3차 10 kJ // 🌿 Producers 10 000 kJ ; 🐇 Primary 1000 kJ ; 🦊 Secondary 100 kJ ; 🦅 Tertiary 10 kJ
+한 영양 단계에서 다음 단계로 약 10%만 전해져요. 탄소와 질소는 순환해요. // Only about 10% passes to the next trophic level. Carbon and nitrogen, however, cycle.
+* 영양 단계: 먹이사슬에서 생물이 차지하는 위치 // trophic level: an organism's position in a food chain
+* 탄소 순환: 탄소가 공기, 생물, 땅, 바다 사이를 도는 것 // carbon cycle: the movement of carbon among air, life, land and oceans
+* 환경 수용력: 한 환경이 오래 먹여 살릴 수 있는 최대 개체 수 // carrying capacity: the largest population an environment can support long-term
+# 기후변화 // Climate change
+~flow 🏭 화석 연료 > 💨 CO₂ 증가 > 🌡️ 기온 상승 > 🧊 북극 얼음 감소 > 🐻‍❄️ 서식지 변화 // 🏭 Fossil fuels > 💨 More CO₂ > 🌡️ Warming > 🧊 Less Arctic ice > 🐻‍❄️ Habitat change
+캐나다는 세계 평균보다 약 2배 빨리, 북부는 더 빨리 더워지고 있어요. 줄이기(완화)와 대비하기(적응)가 모두 필요해요. // Canada is warming about twice as fast as the world average, and the North faster still. We need both mitigation and adaptation.
+* 완화: 온실 기체 배출을 줄여 기후변화를 늦추는 것 // mitigation: slowing climate change by cutting greenhouse gases
+* 생물 다양성: 한 지역에 사는 생물 종류의 풍부함 // biodiversity: the variety of life in an area
+E 풀이 20 000 kJ를 저장했어요. 2차 소비자가 쓸 수 있는 에너지는? // Grass stores 20 000 kJ. How much reaches the secondary consumer?
+> 1차 소비자: 20 000 × 0.1 = 2000 kJ // Primary: 20 000 × 0.1 = 2000 kJ
+> 2차 소비자: 2000 × 0.1 = 200 kJ // Secondary: 2000 × 0.1 = 200 kJ
+! 식물은 호흡하지 않는다고 생각하기 → 식물은 밤낮으로 세포 호흡을 해요 // Thinking plants do not respire → they respire day and night
+! 오존층 구멍이 지구 온난화의 원인이라고 하기 → 주된 원인은 온실 기체 증가예요 // Blaming the ozone hole for warming → the main cause is added greenhouse gases
+o2 식물은 광합성과 세포 호흡을 모두 해요. // Plants carry out both photosynthesis and respiration.
+o3 먹이사슬이 길수록 마지막 단계의 에너지가 적어요. // The longer the food chain, the less energy at the top.
+o4 숲은 탄소를 저장해요. // Forests store carbon.
+x3 에너지의 약 90%가 다음 영양 단계로 전해져요. → 약 10%만 전해져요. // About 90% of energy passes to the next trophic level. → Only about 10% does.
+x4 오늘 눈이 왔으니 기후변화는 거짓이에요. → 날씨는 짧은 기간, 기후는 30년쯤의 평균이에요. // It snowed today, so climate change is false. → Weather is short-term; climate is a roughly 30-year average.
+x1 수권은 바닷물만 뜻해요. → 강, 지하수, 얼음, 수증기도 포함해요. // The hydrosphere means only oceans. → It also includes rivers, groundwater, ice and vapour.
+?3 고기보다 콩을 먹으면 같은 땅으로 더 많은 사람을 먹일 수 있는 까닭은? // Why can the same land feed more people if they eat beans rather than beef?
+> 낮은 영양 단계라 잃는 에너지가 적어서 | 콩이 더 무거워서 | 소가 광합성을 해서 | 콩이 에너지를 만들어 내서 // It is a lower trophic level, so less energy is lost | Beans are heavier | Cows photosynthesize | Beans create energy
+- 단계를 하나 거칠 때마다 약 90%를 잃어요. // Each extra step loses about 90%.
+?4 다음 중 적응(adaptation)에 해당하는 것은? // Which is an example of adaptation to climate change?
+> 홍수에 대비해 둑을 높여요 | 석탄 발전을 멈춰요 | 자전거로 통학해요 | 나무를 심어 CO₂를 줄여요 // Raise dikes to prepare for floods | Close coal plants | Bike to school | Plant trees to absorb CO₂
+- 나머지는 원인을 줄이는 완화예요. // The others reduce the cause, which is mitigation.
+?2 밀폐된 어항에 수초만 있고 빛이 없으면 산소는? // A sealed tank has only water plants and no light. What happens to the oxygen?
+> 호흡 때문에 줄어요 | 광합성으로 늘어요 | 변하지 않아요 | 질소로 바뀌어요 // It falls because of respiration | It rises by photosynthesis | It stays the same | It becomes nitrogen
+- 빛이 없으면 광합성은 멈추고 호흡만 해요. // Without light only respiration continues.
+?3 콩과 식물을 번갈아 심으면 밭에 좋은 까닭은? // Why is it good to rotate crops with legumes?
+> 뿌리의 세균이 질소를 고정해서 | 물이 필요 없어서 | 햇빛을 막아서 | 흙의 탄소를 없애서 // Root bacteria fix nitrogen | They need no water | They block sunlight | They remove soil carbon
+- 공기 중 질소가 식물이 쓸 수 있는 꼴로 바뀌어요. // Nitrogen from the air becomes usable by plants.
+
+@snc1w-c | ⚛️ | 물질의 본질 // The Nature of Matter
+# 원자 모형의 역사 // Models of the atom
+~flow 🎱 돌턴 단단한 공 > 🍪 톰슨 전자가 박힌 공 > ☀️ 러더퍼드 작은 핵 > 🪐 보어 전자 껍질 // 🎱 Dalton solid ball > 🍪 Thomson electrons in a ball > ☀️ Rutherford tiny nucleus > 🪐 Bohr electron shells
+새 실험 결과가 나올 때마다 모형을 고쳤어요. 금박 실험은 원자가 거의 빈 공간임을 보여 주었어요. // Models were revised as new evidence appeared. The gold foil experiment showed atoms are mostly empty space.
+* 원자: 원소의 성질을 지닌 가장 작은 입자 // atom: the smallest particle with the properties of an element
+* 원자핵: 양성자와 중성자가 모인 원자의 중심 // atomic nucleus: the centre of an atom, holding protons and neutrons
+# 원자 속 입자 // Inside the atom
+~rows 양성자: +1, 핵 안, 원자번호를 정함 ; 중성자: 0, 핵 안, 질량을 더함 ; 전자: −1, 핵 바깥 껍질 ; 질량수: 양성자 수 + 중성자 수 // Proton: +1, in the nucleus, sets the atomic number ; Neutron: 0, in the nucleus, adds mass ; Electron: −1, in shells outside ; Mass number: protons + neutrons
+중성 원자는 양성자와 전자의 수가 같아요. // A neutral atom has equal numbers of protons and electrons.
+= 중성자 수 = 질량수 − 원자번호 // neutrons = mass number − atomic number
+* 원자번호: 원자핵 속 양성자의 수 // atomic number: the number of protons in the nucleus
+* 질량수: 양성자와 중성자 수의 합 // mass number: the total of protons and neutrons
+# 보어-러더퍼드 모형 // Bohr–Rutherford diagrams
+~draw bohr 2,8,1 ; Na
+껍질에는 안쪽부터 2, 8, 8개까지 들어가요(1~20번 원소). 가장 바깥 껍질의 전자가 성질을 정해요. // Shells fill 2, 8, 8 from the inside (first 20 elements). The outermost electrons decide how the element behaves.
+* 원자가 전자: 가장 바깥 껍질에 있는 전자 // valence electron: one in the outermost shell
+# 주기율표와 물질 // The periodic table
+~rows 알칼리 금속 (1족): 부드럽고 물과 세게 반응 ; 알칼리 토금속 (2족): 반응성이 큰 금속 ; 할로젠 (17족): 반응성이 큰 비금속 ; 비활성 기체 (18족): 거의 반응하지 않음 // Alkali metals (group 1): soft, react strongly with water ; Alkaline earths (group 2): reactive metals ; Halogens (group 17): reactive non-metals ; Noble gases (group 18): almost never react
+같은 족(세로줄)은 원자가 전자 수가 같아 성질이 비슷해요. 가로줄은 주기라고 해요. // Elements in a group (column) have the same number of valence electrons and behave alike. Rows are periods.
+* 원소: 한 종류의 원자로만 된 순물질 // element: a pure substance made of one kind of atom
+* 화합물: 둘 이상의 원소가 일정한 비율로 결합한 물질 // compound: two or more elements joined in a fixed ratio
+* 족: 주기율표의 세로줄 // group: a column of the periodic table
+E 알루미늄(원자번호 13, 질량수 27)의 입자 수와 전자 배치는? // Aluminum has atomic number 13 and mass number 27. Find its particles and shells.
+> 양성자 13, 전자 13 // 13 protons, 13 electrons
+> 중성자 27 − 13 = 14 // neutrons: 27 − 13 = 14
+> 전자 배치 2 - 8 - 3, 원자가 전자 3개 // shells 2 - 8 - 3, so 3 valence electrons
+! 질량수를 중성자 수로 읽기 → 질량수에서 원자번호를 빼야 해요 // Reading mass number as neutrons → subtract the atomic number
+! 화합물과 혼합물을 같게 보기 → 화합물은 화학 결합이라 거르기로 나눌 수 없어요 // Treating compounds as mixtures → compounds are chemically bonded and cannot be filtered apart
+o2 원자번호가 원소의 종류를 정해요. // The atomic number identifies the element.
+o4 네온과 아르곤은 거의 반응하지 않아요. // Neon and argon hardly react.
+o1 원자의 부피는 대부분 빈 공간이에요. // Most of an atom's volume is empty space.
+x2 전자는 양성자보다 훨씬 무거워요. → 전자는 양성자 질량의 약 1/2000이에요. // Electrons are much heavier than protons. → They have about 1/2000 of a proton's mass.
+x4 같은 주기의 원소는 성질이 모두 비슷해요. → 같은 족의 원소가 비슷해요. // Elements in the same period all behave alike. → Elements in the same group do.
+x3 첫 번째 껍질에는 전자가 8개까지 들어가요. → 2개까지예요. // The first shell holds up to 8 electrons. → It holds up to 2.
+?4 나트륨과 성질이 가장 비슷한 원소는? // Which element behaves most like sodium?
+> 칼륨 | 마그네슘 | 네온 | 염소 // potassium | magnesium | neon | chlorine
+- 둘 다 1족이라 원자가 전자가 1개예요. // Both are in group 1 with one valence electron.
+?1 금박 실험에서 일부 알파 입자가 크게 튕겨 나온 것은 무엇을 뜻하나요? // In the gold foil experiment a few alpha particles bounced back. What did this show?
+> 작고 무거운 양전하 핵이 있다 | 원자는 속이 꽉 찼다 | 전자가 무겁다 | 금은 화합물이다 // There is a tiny, dense, positive nucleus | Atoms are solid | Electrons are heavy | Gold is a compound
+- 대부분은 통과했으니 나머지는 빈 공간이에요. // Most passed through, so the rest is empty space.
+?4 광택이 있고 전기가 통하며 두드리면 펴지는 원소는? // An element is shiny, conducts, and can be hammered flat. It is a
+> 금속 | 비금속 | 비활성 기체 | 할로젠 // metal | non-metal | noble gas | halogen
+- 광택, 전도성, 전성은 금속의 특징이에요. // Lustre, conductivity and malleability are metallic.
+?4 물(H₂O)과 과산화 수소(H₂O₂)의 성질이 다른 까닭은? // Why do water (H₂O) and hydrogen peroxide (H₂O₂) behave differently?
+> 원자의 비율이 달라 다른 화합물이라서 | 원소의 종류가 달라서 | 하나는 혼합물이라서 | 온도가 달라서 // Different ratios make different compounds | They contain different elements | One is a mixture | Their temperatures differ
+- 같은 원소라도 비율이 다르면 다른 물질이에요. // The same elements in another ratio form another substance.
+
+@snc1w-d | ⚡ | 전기의 원리와 응용 // Principles and Applications of Electricity
+# 정전기 // Static electricity
+~rows 🎈 마찰: 문질러서 전자가 옮겨 가요 ; 🤝 접촉: 닿으면 같은 종류의 전하를 띠어요 ; 🧲 유도: 가까이만 가도 전하가 쏠려요 ; ⚡ 방전: 모인 전자가 한꺼번에 이동해요 // 🎈 Friction: rubbing moves electrons ; 🤝 Contact: touching gives the same kind of charge ; 🧲 Induction: being near makes charges shift ; ⚡ Discharge: built-up electrons jump at once
+움직이는 것은 언제나 전자예요. 같은 전하는 밀고 다른 전하는 끌어당겨요. // It is always electrons that move. Like charges repel and opposite charges attract.
+* 도체: 전자가 쉽게 움직이는 물질 // conductor: a material electrons move through easily
+* 절연체: 전자가 잘 움직이지 못하는 물질 // insulator: a material electrons cannot move through easily
+# 전류, 전압, 저항 // Current, voltage, resistance
+~tri V,I,R
+전압은 미는 세기, 전류는 흐르는 양, 저항은 방해하는 정도예요. 구할 것을 손으로 가리면 식이 보여요. // Voltage is the push, current is the flow, resistance is the opposition. Cover the one you want to see its formula.
+= V = I × R (볼트 = 암페어 × 옴) // V = I × R (volts = amperes × ohms)
+* 전류: 1초 동안 흐르는 전하의 양 // current: how much charge flows each second
+* 전위차(전압): 전하 1만큼이 가진 에너지의 차이 // potential difference: the energy difference per unit of charge
+* 저항: 전하의 흐름을 방해하는 정도 // resistance: how strongly a material opposes the flow of charge
+# 직렬과 병렬 // Series and parallel
+~vs 🔗 직렬: 길이 하나, 전류가 같음, 전압이 나뉨, 하나 끊기면 모두 꺼짐 ; 🔀 병렬: 길이 여러 개, 전압이 같음, 전류가 나뉨, 하나 꺼져도 나머지는 켜짐 // 🔗 Series: one path, same current, voltage is shared, one breaks and all go out ; 🔀 Parallel: several paths, same voltage, current is shared, the rest stay on
+집의 콘센트는 병렬이에요. 전류계는 직렬로, 전압계는 병렬로 연결해요. // Home outlets are in parallel. Connect ammeters in series and voltmeters in parallel.
+= 직렬: R = R₁ + R₂,   병렬: {1|R} = {1|R₁} + {1|R₂} // series: R = R₁ + R₂,   parallel: {1|R} = {1|R₁} + {1|R₂}
+* 직렬 회로: 전류가 흐르는 길이 하나뿐인 회로 // series circuit: one with only a single path for current
+* 병렬 회로: 전류가 갈라져 흐르는 길이 둘 이상인 회로 // parallel circuit: one with two or more paths for current
+# 전기 에너지 쓰기 // Using electrical energy
+~rows 💧 수력: 온타리오의 나이아가라, 재생 가능 ; ☢️ 원자력: 온타리오 전기의 약 절반 ; 💨 풍력과 태양광: 날씨에 따라 변함 ; 🏭 천연가스: 필요할 때 켜지만 CO₂ 배출 // 💧 Hydro: Niagara in Ontario, renewable ; ☢️ Nuclear: about half of Ontario's electricity ; 💨 Wind and solar: change with the weather ; 🏭 Natural gas: on demand but emits CO₂
+전기 요금은 쓴 에너지(kWh)로 매겨요. 전력이 큰 기구를 오래 켤수록 많이 나와요. // You pay for energy in kWh: power multiplied by time.
+= 에너지(kWh) = 전력(kW) × 시간(h) // energy (kWh) = power (kW) × time (h)
+* 전력: 1초 동안 쓰는 전기 에너지 // power: electrical energy used each second
+E 12 V 전지에 4 Ω과 2 Ω을 직렬로 연결했어요. 전류와 각 저항의 전압은? // 4 Ω and 2 Ω are in series with a 12 V battery. Find the current and each voltage.
+> 전체 저항 4 + 2 = 6 Ω // total resistance: 4 + 2 = 6 Ω
+> 전류 I = 12 ÷ 6 = 2 A // current: I = 12 ÷ 6 = 2 A
+> 전압 4 × 2 = 8 V, 2 × 2 = 4 V. 합이 12 V라 맞아요. // voltages: 4 × 2 = 8 V and 2 × 2 = 4 V; they add to 12 V ✓
+! 전류가 전구를 지나며 줄어든다고 생각하기 → 직렬에서 전류는 어디나 같고 에너지가 바뀌어요 // Thinking bulbs use up current → in series the current is the same everywhere; energy is transferred
+! 병렬로 저항을 더하면 전체 저항이 커진다고 보기 → 길이 늘어나 오히려 작아져요 // Expecting more resistance in parallel → extra paths make the total smaller
+o1 풍선을 머리에 문지르면 전자가 이동해요. // Rubbing a balloon on hair moves electrons.
+o3 병렬 회로에서는 각 가지의 전압이 같아요. // In a parallel circuit each branch has the same voltage.
+o2 저항이 커지면 같은 전압에서 전류가 줄어요. // At the same voltage, more resistance means less current.
+x1 마찰로 양성자가 옮겨 가 전하를 띠어요. → 옮겨 가는 것은 전자예요. // Rubbing moves protons. → Only electrons move.
+x3 전류계는 병렬로 연결해요. → 전류계는 직렬로 연결해요. // Connect an ammeter in parallel. → Connect it in series.
+x3 직렬로 연결한 전구 하나를 빼도 나머지는 켜져 있어요. → 길이 끊겨 모두 꺼져요. // Remove one bulb in series and the rest stay lit. → The only path breaks and all go out.
+?3 한 콘센트에 기구를 너무 많이 꽂으면 위험한 까닭은? // Why is it dangerous to plug too many devices into one outlet?
+> 전체 전류가 커져 전선이 뜨거워져서 | 전압이 0이 돼서 | 저항이 무한히 커져서 | 전자가 없어져서 // Total current rises and wires overheat | Voltage drops to zero | Resistance becomes infinite | Electrons vanish
+- 병렬 가지가 늘수록 전류의 합이 커져요. // More parallel branches mean more total current.
+?1 건조한 겨울에 정전기가 더 잘 생기는 까닭은? // Why is static worse in dry winter air?
+> 습기가 없어 전하가 빠져나가지 못해서 | 전자가 더 많이 만들어져서 | 추우면 전압이 없어서 | 공기가 금속이 돼서 // Without moisture, charge cannot leak away | More electrons are created | Cold removes voltage | Air turns to metal
+- 습한 공기는 전하를 조금씩 흘려보내요. // Humid air lets charge leak off.
+?2 전선의 저항을 줄이려면? // How can you lower a wire's resistance?
+> 더 짧고 굵게 해요 | 더 길고 가늘게 해요 | 더 뜨겁게 해요 | 고무로 만들어요 // Make it shorter and thicker | Longer and thinner | Hotter | Make it of rubber
+- 길수록, 가늘수록, 뜨거울수록 저항이 커요. // Resistance grows with length, thinness and temperature.
+
+@snc1w-e | 🚀 | 우주 탐사 // Space Exploration
+# 태양계 // The solar system
+~vs 🪨 지구형 행성: 수성 금성 지구 화성, 작고 단단함, 위성이 적음 ; 🪐 목성형 행성: 목성 토성 천왕성 해왕성, 크고 단단한 표면 없음, 고리와 위성이 많음 // 🪨 Terrestrial: Mercury Venus Earth Mars, small and rocky, few moons ; 🪐 Giants: Jupiter Saturn Uranus Neptune, large with no solid surface, rings and many moons
+태양이 태양계 질량의 약 99.8%를 차지해요. 그 중력이 행성을 붙잡아요. // The Sun holds about 99.8% of the solar system's mass, and its gravity keeps the planets in orbit.
+* 천문단위: 지구와 태양 사이의 평균 거리 (약 1.5억 km) // astronomical unit: the average Earth–Sun distance (about 150 million km)
+* 소행성: 주로 화성과 목성 사이에서 태양을 도는 바윗덩이 // asteroid: a rocky body orbiting the Sun, mostly between Mars and Jupiter
+# 지구, 달, 태양의 움직임 // Seasons, phases and eclipses
+~draw seasons
+계절은 지구 축이 23.5° 기울어져 생겨요. 달의 모양은 햇빛 받는 부분이 보이는 정도에 따라 바뀌어요. // Seasons come from Earth's 23.5° tilt. Moon phases depend on how much of the sunlit side we see.
+* 자전: 천체가 자기 축을 중심으로 도는 것 // rotation: a body spinning on its own axis
+* 공전: 천체가 다른 천체 둘레를 도는 것 // revolution: a body travelling around another
+* 일식: 달이 태양을 가리는 현상 // solar eclipse: the Moon blocking our view of the Sun
+# 별의 일생 // Life of a star
+~flow ☁️ 성운 > ✨ 원시별 > ☀️ 주계열성 > 🔴 적색 거성 > ⚪ 백색 왜성 // ☁️ Nebula > ✨ Protostar > ☀️ Main sequence > 🔴 Red giant > ⚪ White dwarf
+별은 수소를 헬륨으로 바꾸는 핵융합으로 빛나요. 아주 무거운 별은 초신성으로 터지고 중성자별이나 블랙홀이 돼요. // Stars shine by fusing hydrogen into helium. Very massive ones explode as supernovae and leave neutron stars or black holes.
+* 핵융합: 가벼운 원자핵이 합쳐져 에너지를 내는 반응 // nuclear fusion: light nuclei joining and releasing energy
+* 성운: 별이 태어나는 가스와 먼지구름 // nebula: a cloud of gas and dust where stars form
+# 우주와 탐사 // The universe and exploration
+~rows 🌌 은하수: 별이 천억 개 넘는 우리은하 ; 💥 대폭발: 약 138억 년 전 우주의 시작 ; 📏 광년: 빛이 1년 동안 가는 거리 ; 🦾 캐나다암: 우주정거장의 캐나다 로봇팔 // 🌌 Milky Way: our galaxy of over 100 billion stars ; 💥 Big Bang: the beginning, about 13.8 billion years ago ; 📏 Light-year: the distance light travels in a year ; 🦾 Canadarm: Canada's robotic arm in space
+먼 은하일수록 빨리 멀어져요. 우주가 팽창한다는 증거예요. // Distant galaxies move away faster: evidence that the universe is expanding.
+* 광년: 빛이 1년 동안 가는 거리 // light-year: the distance light travels in one year
+E 8광년 떨어진 별을 오늘 보면 언제의 모습일까요? // A star is 8 light-years away. When did the light you see tonight leave it?
+> 1광년은 빛이 1년 가는 거리예요. // A light-year is how far light goes in one year.
+> 그러니 8년 전에 떠난 빛이에요. // So it left 8 years ago.
+! 여름에 지구가 태양에 가까워서 덥다고 생각하기 → 북반구 여름에 오히려 가장 멀어요. 축의 기울기 때문이에요 // Thinking summer happens because Earth is closer → in northern summer Earth is farthest; the tilt is the cause
+! 광년을 시간의 단위로 쓰기 → 광년은 거리예요 // Using light-year as time → it is a distance
+o2 달의 위상은 약 29.5일마다 반복돼요. // Moon phases repeat about every 29.5 days.
+o3 무거운 별일수록 수명이 짧아요. // More massive stars live shorter lives.
+o4 우주는 팽창하고 있어요. // The universe is expanding.
+x2 달의 모양이 바뀌는 건 지구 그림자 때문이에요. → 햇빛 받는 면을 보는 각도 때문이에요. 그림자는 월식 때만이에요. // Moon phases are caused by Earth's shadow. → They depend on our view of the lit side; the shadow matters only in a lunar eclipse.
+x1 태양은 행성이에요. → 태양은 스스로 빛나는 별이에요. // The Sun is a planet. → It is a star.
+x3 별은 산소를 태워 빛나요. → 핵융합으로 빛나요. // Stars shine by burning oxygen. → They shine by nuclear fusion.
+?2 오타와의 6월 낮이 12월보다 긴 까닭은? // Why are June days longer than December days in Ottawa?
+> 북반구가 태양 쪽으로 기울어서 | 지구가 태양에 더 가까워서 | 지구가 느리게 돌아서 | 달이 빛을 더해서 // The Northern Hemisphere tilts toward the Sun | Earth is closer to the Sun | Earth spins slower | The Moon adds light
+- 기울기 때문에 해가 더 높고 오래 떠 있어요. // The tilt puts the Sun higher and up longer.
+?2 일식은 달의 위상이 무엇일 때만 일어날 수 있나요? // A solar eclipse can happen only at which Moon phase?
+> 삭(보이지 않는 달) | 보름달 | 상현달 | 하현달 // new moon | full moon | first quarter | last quarter
+- 달이 태양과 지구 사이에 있어야 해요. // The Moon must be between the Sun and Earth.
+?4 우주 기술이 일상에 쓰이는 예는? // Which is an everyday benefit of space technology?
+> 위성으로 하는 길 찾기와 날씨 예보 | 자석 나침반과 종이로 된 지도 | 증기 기관과 석탄을 쓰는 기차 | 나무로 만든 톱과 돌로 만든 도끼 // Satellite navigation and weather forecasts | Magnetic compasses and paper maps | Steam engines and coal trains | Wooden saws and stone axes
+- GPS와 기상 위성은 우주 기술이에요. // GPS and weather satellites come from space technology.
+?4 태양풍과 지구 자기장이 만나 캐나다 북부 하늘에 생기는 것은? // What appears over northern Canada when solar wind meets Earth's magnetic field?
+> 오로라 | 무지개 | 유성우 | 월식 // aurora | rainbow | meteor shower | lunar eclipse
+- 전기를 띤 입자가 대기와 부딪혀 빛나요. // Charged particles hit the atmosphere and make it glow.
+
+@snc2d-b | 🫀 | 생물의 조직, 기관, 기관계 // Tissues, Organs, and Systems of Living Things
+# 세포 주기와 체세포 분열 // The cell cycle and mitosis
+~flow 📖 간기: 자라고 DNA 복제 > 🧬 전기: 염색체가 나타남 > ➖ 중기: 가운데 줄 섬 > ↔️ 후기: 양쪽으로 갈라짐 > 2️⃣ 말기: 핵이 두 개 > ✂️ 세포질 분열 // 📖 Interphase: growth and DNA copying > 🧬 Prophase: chromosomes appear > ➖ Metaphase: line up in the middle > ↔️ Anaphase: pulled apart > 2️⃣ Telophase: two nuclei form > ✂️ Cytokinesis
+체세포 분열로 똑같은 세포 두 개가 생겨요. 자라고 상처를 고치는 데 필요해요. // Mitosis makes two identical cells, for growth and repair.
+* 체세포 분열: 핵이 나뉘어 똑같은 딸핵 두 개가 생기는 과정 // mitosis: division of the nucleus into two identical ones
+* 간기: 분열 사이에 세포가 자라고 DNA를 복제하는 시기 // interphase: the stage when a cell grows and copies its DNA
+* 암: 조절되지 않고 계속 분열하는 세포가 생기는 병 // cancer: disease in which cells divide without control
+# 특수화와 줄기세포 // Specialization and stem cells
+~icons 🩸 적혈구: 산소 운반 ; 💪 근육 세포: 수축 ; 🧠 신경 세포: 신호 전달 ; 🌱 뿌리털 세포: 물 흡수 // 🩸 Red blood cell: carries oxygen ; 💪 Muscle cell: contracts ; 🧠 Nerve cell: sends signals ; 🌱 Root hair cell: absorbs water
+모든 세포의 DNA는 같지만 켜지는 유전자가 달라 모양과 일이 달라져요. // Your cells share the same DNA, but different genes are switched on, giving different shapes and jobs.
+* 줄기세포: 여러 종류의 세포로 바뀔 수 있는 세포 // stem cell: one that can develop into different cell types
+* 세포 특수화: 세포가 특정한 일을 하도록 변하는 과정 // cell specialization: cells developing for a particular job
+# 동물의 기관계 // Animal organ systems
+~rows 🫁 호흡계: 산소를 받고 CO₂를 내보냄 ; ❤️ 순환계: 혈액으로 물질 운반 ; 🍎 소화계: 음식을 양분으로 분해 ; 🧠 신경계: 신호를 받고 명령 ; 🦴 근골격계: 지지하고 움직임 // 🫁 Respiratory: takes in O₂, releases CO₂ ; ❤️ Circulatory: carries materials in blood ; 🍎 Digestive: breaks food into nutrients ; 🧠 Nervous: senses and commands ; 🦴 Musculoskeletal: supports and moves
+기관계는 함께 일해요. 달리면 호흡, 심장, 근육이 동시에 빨라져요. // Systems cooperate: when you run, breathing, heart and muscles all respond together.
+* 폐포: 허파에서 기체 교환이 일어나는 작은 공기주머니 // alveoli: tiny air sacs in the lungs where gases are exchanged
+* 융모: 작은창자에서 양분을 흡수하는 작은 돌기 // villi: tiny projections in the small intestine that absorb nutrients
+# 식물의 기관계 // Plant systems
+~vs 🌿 잎: 광합성, 기공으로 기체 교환 ; 🪵 줄기: 지지, 물관과 체관 ; 🥕 뿌리: 물과 무기양분 흡수, 고정 // 🌿 Leaf: photosynthesis, gas exchange by stomata ; 🪵 Stem: support, xylem and phloem ; 🥕 Root: absorbs water and minerals, anchors
+물관은 물을 위로, 체관은 당분을 필요한 곳으로 옮겨요. // Xylem carries water up; phloem carries sugar where it is needed.
+* 물관부: 뿌리의 물을 위로 나르는 조직 // xylem: tissue that carries water up from the roots
+* 체관부: 잎에서 만든 당분을 나르는 조직 // phloem: tissue that carries sugar made in the leaves
+E 폐포는 왜 작고 수가 많고 벽이 얇을까요? // Why are alveoli tiny, numerous and thin-walled?
+> 작고 많으면 전체 겉넓이가 커져요. // Many small sacs give a huge surface area.
+> 벽이 얇으면 확산 거리가 짧아요. // Thin walls make the diffusion distance short.
+> 그래서 산소와 CO₂가 빨리 바뀌어요. // So oxygen and CO₂ are exchanged quickly.
+! 간기를 쉬는 시기로 생각하기 → 세포가 가장 바쁘게 자라고 DNA를 복제해요 // Calling interphase a resting stage → the cell is busy growing and copying DNA
+! 동맥에는 늘 산소가 많은 피가 흐른다고 하기 → 폐동맥에는 산소가 적은 피가 흘러요 // Saying arteries always carry oxygen-rich blood → the pulmonary artery carries oxygen-poor blood
+o1 체세포 분열로 생긴 두 세포의 DNA는 같아요. // The two cells from mitosis have the same DNA.
+o3 산소는 폐포에서 혈액으로 확산해요. // Oxygen diffuses from alveoli into the blood.
+o4 기공은 잎에서 기체가 드나드는 구멍이에요. // Stomata are openings where gases enter and leave a leaf.
+x1 DNA는 중기에 복제돼요. → 간기에 복제돼요. // DNA is copied in metaphase. → It is copied in interphase.
+x2 신경 세포와 근육 세포는 DNA가 서로 달라요. → DNA는 같고 켜진 유전자가 달라요. // Nerve and muscle cells have different DNA. → They have the same DNA with different genes active.
+x4 체관은 물만 위로 옮겨요. → 체관은 당분을 옮기고 물은 물관이 옮겨요. // Phloem moves only water upward. → Phloem moves sugar; xylem moves water.
+?1 방사선 치료가 암세포를 더 많이 죽이는 까닭은? // Why does radiation therapy kill more cancer cells than normal cells?
+> 빠르게 분열하는 세포의 DNA가 더 쉽게 손상돼서 | 암세포에 DNA가 없어서 | 정상 세포가 분열을 더 많이 해서 | 방사선이 양분이라서 // Fast-dividing cells are hurt more by DNA damage | Cancer cells have no DNA | Normal cells divide more | Radiation is a nutrient
+- 그래서 머리카락 세포처럼 빨리 나뉘는 정상 세포도 영향을 받아요. // That is also why fast-dividing hair cells are affected.
+?3 흡연으로 폐포 벽이 무너지면(폐기종)? // Smoking destroys alveoli walls (emphysema). What is the result?
+> 겉넓이가 줄어 산소를 적게 받아요 | 겉넓이가 늘어 산소를 많이 받아요 | 폐포가 많아져 숨을 깊이 쉬어요 | 혈액에 이산화탄소가 없어져요 // Less surface area, so less oxygen absorbed | More surface area, so more oxygen | More alveoli, so deeper breaths | No carbon dioxide left in the blood
+- 기체 교환 면적이 줄어 숨이 차요. // Less exchange area leaves you short of breath.
+?4 나무껍질을 한 바퀴 벗기면 나무가 죽는 까닭은? // Why does removing a ring of bark kill a tree?
+> 체관이 끊겨 뿌리에 당분이 못 가서 | 물관만 남아 물이 넘쳐서 | 광합성이 너무 많아서 | 뿌리가 햇빛을 받아서 // Phloem is cut, so sugar cannot reach the roots | Xylem floods | Too much photosynthesis | Roots get sunlight
+- 체관은 껍질 바로 안쪽에 있어요. // Phloem lies just under the bark.
+?3 100 m를 달릴 때 함께 일하는 기관계의 설명으로 알맞은 것은? // Which describes systems cooperating during a 100 m sprint?
+> 호흡계의 산소를 순환계가 근육에 날라요 | 소화계가 산소를 만들어요 | 골격이 혈액을 뿜어요 | 신경계는 쉬어요 // Circulation carries oxygen from lungs to muscles | Digestion makes oxygen | Bones pump blood | The nervous system rests
+- 산소를 받고, 나르고, 쓰는 일을 나누어 해요. // Different systems take in, carry and use oxygen.
+
+@snc2d-c | 💥 | 화학 반응 // Chemical Reactions
+# 이온과 화합물 이름 // Ions and naming
+~rows NaCl: 염화 나트륨 (금속 + 비금속) ; CaCl₂: 염화 칼슘 (이온 전하의 합은 0) ; CO₂: 이산화 탄소 (분자: 숫자 접두사) ; Fe₂O₃: 산화 철(III) (전하를 로마 숫자로) // NaCl: sodium chloride (metal + non-metal) ; CaCl₂: calcium chloride (charges add to 0) ; CO₂: carbon dioxide (molecular: prefixes) ; Fe₂O₃: iron(III) oxide (Roman numeral for charge)
+금속은 전자를 잃어 +, 비금속은 얻어 − 이온이 돼요. 이온 화합물은 전하의 합이 0이 되게 개수를 맞춰요. // Metals lose electrons (+); non-metals gain them (−). In an ionic compound the charges must add to zero.
+* 이온: 전자를 잃거나 얻어 전하를 띤 입자 // ion: a particle charged by losing or gaining electrons
+* 이온 화합물: 양이온과 음이온이 끌어당겨 생긴 물질 // ionic compound: one held together by attraction between + and − ions
+* 분자 화합물: 비금속끼리 전자를 함께 써서 생긴 물질 // molecular compound: non-metals sharing electrons
+# 질량 보존과 계수 맞추기 // Balancing equations
+~vs 반응 전: H 4개, O 2개, 2H₂ + O₂ ; 반응 후: H 4개, O 2개, 2H₂O // Before: 4 H, 2 O, 2H₂ + O₂ ; After: 4 H, 2 O, 2H₂O
+원자는 없어지거나 생기지 않아요. 화학식 아래 숫자는 두고 앞의 계수만 바꿔요. // Atoms are neither created nor destroyed. Change only the coefficients in front, never the subscripts.
+= 2H₂ + O₂ → 2H₂O
+* 질량 보존 법칙: 반응 앞뒤의 전체 질량이 같다는 법칙 // law of conservation of mass: total mass is the same before and after a reaction
+* 계수: 화학식 앞에 써서 개수를 나타내는 숫자 // coefficient: the number in front of a formula
+# 반응의 종류 // Types of reactions
+~rows 합성: A + B → AB ; 분해: AB → A + B ; 단일 치환: A + BC → AC + B ; 이중 치환: AB + CD → AD + CB ; 연소: 탄화수소 + O₂ → CO₂ + H₂O // Synthesis: A + B → AB ; Decomposition: AB → A + B ; Single displacement: A + BC → AC + B ; Double displacement: AB + CD → AD + CB ; Combustion: hydrocarbon + O₂ → CO₂ + H₂O
+화학 변화의 증거는 색 변화, 기체, 앙금, 온도 변화, 빛이에요. // Evidence of a chemical change: new colour, gas, precipitate, temperature change or light.
+* 앙금: 두 용액을 섞었을 때 생기는 녹지 않는 고체 // precipitate: an insoluble solid formed when solutions mix
+* 연소: 물질이 산소와 빠르게 반응해 열과 빛을 내는 것 // combustion: rapid reaction with oxygen giving heat and light
+# 산과 염기 // Acids and bases
+~layers 🍋 pH 0~6: 산성, 레몬, 식초 ; 💧 pH 7: 중성, 순수한 물 ; 🧼 pH 8~14: 염기성, 비누, 배수구 세정제 // 🍋 pH 0–6: acidic, lemon, vinegar ; 💧 pH 7: neutral, pure water ; 🧼 pH 8–14: basic, soap, drain cleaner
+pH가 1 줄면 산성이 10배 강해져요. 산과 염기가 만나면 물과 염이 생겨요. // One pH step down is 10 times more acidic. An acid and a base make water and a salt.
+= HCl + NaOH → NaCl + H₂O
+* 중화 반응: 산과 염기가 만나 물과 염이 생기는 반응 // neutralization: an acid and a base forming water and a salt
+E Al + O₂ → Al₂O₃ 의 계수를 맞추세요. // Balance Al + O₂ → Al₂O₃.
+> O: 왼쪽 2, 오른쪽 3 → 최소공배수 6, 그래서 3O₂ 와 2Al₂O₃ // O: 2 on the left, 3 on the right → LCM 6, so 3O₂ and 2Al₂O₃
+> Al: 오른쪽이 4개이므로 4Al // Al: 4 on the right, so 4Al
+> 4Al + 3O₂ → 2Al₂O₃
+! H₂O를 H₂O₂로 고쳐 맞추기 → 아래 숫자를 바꾸면 다른 물질이 돼요 // Balancing by changing H₂O to H₂O₂ → changing a subscript makes a different substance
+! CO₂를 ‘탄소 산화물’이라고만 쓰기 → 분자 화합물은 di, tri 같은 접두사가 필요해요 // Calling CO₂ “carbon oxide” → molecular compounds need prefixes such as di-
+o2 반응 앞뒤에 원자의 종류와 수가 같아요. // The kinds and numbers of atoms are the same before and after.
+o4 pH 3은 pH 4보다 10배 더 산성이에요. // pH 3 is ten times more acidic than pH 4.
+o1 나트륨 이온은 전자 하나를 잃어 생겨요. // A sodium ion forms by losing one electron.
+x2 계수를 맞출 때 화학식의 아래 숫자를 바꿔도 돼요. → 앞의 계수만 바꿔요. // You may change subscripts to balance. → Change only coefficients.
+x4 염기의 pH는 7보다 작아요. → 7보다 커요. // Bases have a pH below 7. → Above 7.
+x3 얼음이 녹는 것은 화학 변화예요. → 같은 물질이라 물리 변화예요. // Melting ice is a chemical change. → It is still water, so the change is physical.
+?1 마그네슘 이온 Mg²⁺ 과 염화 이온 Cl⁻ 이 만든 화합물의 식은? // What is the formula of the compound of Mg²⁺ and Cl⁻?
+> MgCl₂ | MgCl | Mg₂Cl | Mg₂Cl₂
+- +2를 맞추려면 −1이 두 개 필요해요. // Two −1 ions balance +2.
+?3 Zn + CuSO₄ → ZnSO₄ + Cu 는 어떤 반응인가요? // What type of reaction is Zn + CuSO₄ → ZnSO₄ + Cu?
+> 단일 치환 | 이중 치환 | 합성 | 분해 // single displacement | double displacement | synthesis | decomposition
+- 아연이 구리의 자리를 차지해요. // Zinc takes copper's place.
+?2 열린 비커에서 탄산수소 나트륨과 식초를 섞었더니 질량이 줄었어요. 까닭은? // Baking soda and vinegar react in an open beaker and the mass drops. Why?
+> 생긴 CO₂가 빠져나가서 | 원자가 없어져서 | 법칙이 틀려서 | 비커가 가벼워져서 // The CO₂ produced escaped | Atoms were destroyed | The law is wrong | The beaker lost mass
+- 뚜껑을 닫으면 질량은 그대로예요. // In a sealed container the mass stays the same.
+?4 산성화된 호수에 석회석 가루를 뿌리는 까닭은? // Why is powdered limestone added to acidified lakes?
+> 염기성이라 산을 중화해서 | 산을 더 강하게 하려고 | 물을 얼리려고 | 물고기 먹이라서 // It is basic and neutralizes the acid | To make it more acidic | To freeze it | It feeds fish
+- 온타리오 서드베리 지역에서도 쓴 방법이에요. // This was used around Sudbury, Ontario.
+
+@snc2d-d | 🌡️ | 기후변화 // Climate Change
+# 날씨와 기후 // Weather and climate
+~vs 🌦️ 날씨: 몇 시간~며칠, 오늘 비가 와요 ; 🗺️ 기후: 30년쯤의 평균, 오타와의 겨울은 추워요 // 🌦️ Weather: hours to days, it is raining today ; 🗺️ Climate: about 30 years of averages, Ottawa winters are cold
+기후는 위도, 고도, 큰 물, 바람, 해류의 영향을 받아요. // Climate depends on latitude, altitude, large bodies of water, winds and ocean currents.
+* 기후: 한 지역의 오랜 기간 평균 날씨 // climate: the average weather of a region over many years
+* 날씨: 짧은 시간의 대기 상태 // weather: the state of the atmosphere over a short time
+# 지구의 에너지 균형 // Earth's energy balance
+~rows ☀️ 들어오는 햇빛: 주로 가시광선과 자외선 ; 🪞 반사: 약 30%는 바로 우주로 ; ♨️ 나가는 복사: 주로 적외선 ; ☁️ 온실 기체: 나가는 적외선을 흡수 // ☀️ Incoming sunlight: mostly visible and ultraviolet ; 🪞 Reflected: about 30% goes straight back to space ; ♨️ Outgoing radiation: mostly infrared ; ☁️ Greenhouse gases: absorb outgoing infrared
+들어온 에너지와 나간 에너지가 같으면 온도가 일정해요. 온실 기체가 늘면 균형이 깨져 더워져요. // If energy in equals energy out, temperature is steady. More greenhouse gas upsets the balance and warms Earth.
+* 반사율(알베도): 표면이 햇빛을 튕겨 내는 비율 // albedo: the fraction of sunlight a surface reflects
+* 자연적 온실 효과: 사람의 활동 없이도 대기가 열을 붙잡아 두는 현상 // natural greenhouse effect: the atmosphere trapping heat even without human activity
+# 되먹임 // Feedback loops
+~cycle 🌡️ 기온이 오름 > 🧊 얼음이 녹음 > 🌊 어두운 바다가 드러남 > ☀️ 햇빛을 더 흡수함 // 🌡️ Temperature rises > 🧊 Ice melts > 🌊 Dark ocean is exposed > ☀️ More sunlight absorbed
+변화가 스스로를 더 키우면 양의 되먹임이에요. ‘좋다’는 뜻이 아니에요. // Positive feedback makes a change grow. It does not mean the result is good.
+* 양의 되먹임: 처음 변화를 더 키우는 순환 // positive feedback loop: a cycle that strengthens the original change
+* 영구 동토: 2년 넘게 얼어 있는 땅 // permafrost: ground frozen for at least two years
+# 증거와 대응 // Evidence and response
+~rows 🧊 빙하 코어: 옛 공기 방울 속 CO₂ ; 🌲 나이테: 해마다의 기온과 비 ; 🌊 해수면: 1900년 이후 약 20 cm 상승 ; 🤝 국제 협약: 배출 줄이기 약속 // 🧊 Ice cores: CO₂ in ancient air bubbles ; 🌲 Tree rings: yearly temperature and rain ; 🌊 Sea level: up about 20 cm since 1900 ; 🤝 Agreements: promises to cut emissions
+인간 활동으로 는 CO₂, 메테인, 아산화 질소가 최근 온난화의 주된 원인이에요. // CO₂, methane and nitrous oxide from human activity are the main cause of recent warming.
+* 인위적 온실 효과: 사람이 내보낸 기체로 더 강해진 열 가둠 현상 // anthropogenic greenhouse effect: extra trapping of heat caused by human emissions
+* 탄소 흡수원: 내보내는 것보다 많은 CO₂를 빨아들이는 곳 // carbon sink: something that absorbs more CO₂ than it releases
+E 북극 얼음이 줄면 왜 더 빨리 더워질까요? // Why does shrinking Arctic ice speed up warming?
+> 얼음은 알베도가 커서 햇빛을 많이 반사해요. // Ice has a high albedo and reflects most sunlight.
+> 얼음이 녹으면 어두운 바다가 햇빛을 흡수해요. // Once it melts, dark water absorbs sunlight.
+> 더 더워져 얼음이 더 녹는 양의 되먹임이에요. // That warms it and melts more ice: positive feedback.
+! 양의 되먹임을 좋은 일로 읽기 → 변화를 키운다는 뜻이에요 // Reading positive feedback as good → it means the change is amplified
+! 온실 효과는 모두 나쁘다고 하기 → 자연적 온실 효과가 없으면 지구 평균은 약 −18 °C예요 // Saying all greenhouse effect is bad → without it Earth would average about −18 °C
+o2 눈은 숲보다 알베도가 커요. // Snow has a higher albedo than forest.
+o4 빙하 코어로 옛 대기의 CO₂를 알 수 있어요. // Ice cores reveal past atmospheric CO₂.
+o1 기후는 오랜 기간의 평균이에요. // Climate is a long-term average.
+x2 온실 기체는 주로 들어오는 가시광선을 막아요. → 주로 나가는 적외선을 흡수해요. // Greenhouse gases mainly block incoming visible light. → They mainly absorb outgoing infrared.
+x3 영구 동토가 녹으면 메테인이 줄어요. → 갇혀 있던 메테인과 CO₂가 나와요. // Thawing permafrost reduces methane. → It releases stored methane and CO₂.
+x4 최근 온난화의 주된 원인은 화산이에요. → 사람이 내보낸 온실 기체예요. // Volcanoes are the main cause of recent warming. → Human greenhouse gases are.
+?2 도시의 지붕을 흰색으로 칠하면 시원해지는 까닭은? // Why does painting city roofs white cool a city?
+> 알베도가 커져 햇빛을 더 반사해서 | 적외선을 더 흡수해서 | CO₂를 흡수해서 | 지붕이 얇아져서 // Higher albedo reflects more sunlight | It absorbs more infrared | It absorbs CO₂ | The roof gets thinner
+- 밝은 색은 흡수하는 에너지가 적어요. // Light colours absorb less energy.
+?4 같은 양이라면 CO₂보다 열을 훨씬 더 잘 붙잡는 기체는? // Which gas traps far more heat than the same mass of CO₂?
+> 메테인 | 산소 | 질소 | 아르곤 // methane | oxygen | nitrogen | argon
+- 메테인은 100년 기준으로 약 28배예요. 소와 매립지에서 나와요. // Over 100 years it is about 28 times stronger; it comes from cattle and landfills.
+?1 같은 위도인데 바닷가가 내륙보다 연교차가 작은 까닭은? // Why does a coast have a smaller yearly temperature range than inland at the same latitude?
+> 물은 열을 많이 저장해 천천히 변해서 | 바다가 태양에 가까워서 | 내륙에 공기가 없어서 | 바람이 불지 않아서 // Water stores much heat and changes slowly | Oceans are nearer the Sun | There is no air inland | There is no wind
+- 물의 비열이 커요. // Water has a high heat capacity.
+?4 개인의 탄소 발자국을 가장 크게 줄이는 선택은? // Which choice cuts a personal carbon footprint the most?
+> 비행기 여행을 한 번 줄여요 | 이메일을 하나 지워요 | 종이컵을 하나 아껴요 | 휴대폰을 어둡게 써요 // Take one fewer long flight | Delete one email | Save one paper cup | Dim your phone
+- 장거리 왕복 비행 한 번은 CO₂를 1톤 넘게 내보낼 수 있어요. // One long return flight can emit over a tonne of CO₂.
+
+@snc2d-e | 🔦 | 빛과 기하 광학 // Light and Geometric Optics
+# 빛의 성질 // What is light?
+~flow 📻 전파 > 📡 마이크로파 > ♨️ 적외선 > 🌈 가시광선 > 🕶️ 자외선 > 🦴 X선 > ☢️ 감마선 // 📻 Radio > 📡 Microwave > ♨️ Infrared > 🌈 Visible > 🕶️ Ultraviolet > 🦴 X-ray > ☢️ Gamma
+빛은 전자기파의 일부예요. 위 순서대로 파장은 짧아지고 에너지는 커져요. // Light is part of the electromagnetic spectrum. In this order wavelength shrinks and energy grows.
+= c = 3.00 × 10^8 m/s
+* 전자기파 스펙트럼: 전파부터 감마선까지 파장 순서로 늘어놓은 것 // electromagnetic spectrum: all waves from radio to gamma, ordered by wavelength
+# 반사와 거울 // Reflection and mirrors
+~draw mirror
+입사각과 반사각은 법선에서 재며 서로 같아요. 평면거울의 상은 같은 크기, 똑바로, 거울 뒤에 생겨요. // Angles are measured from the normal and are equal. A plane mirror's image is upright, same size and behind the mirror.
+* 법선: 표면에 수직으로 그은 선 // normal: a line drawn perpendicular to a surface
+* 허상: 빛이 실제로 모이지 않아 스크린에 맺히지 않는 상 // virtual image: one where light does not actually meet, so no screen can show it
+* 오목거울: 안쪽으로 휘어 빛을 모으는 거울 // concave mirror: one curved inward that converges light
+# 굴절과 전반사 // Refraction
+~draw refract
+빛이 느려지는 물질로 들어가면 법선 쪽으로 꺾여요. 굴절률이 클수록 빛이 느려요. // Light entering a slower material bends toward the normal. A larger index means slower light.
+= n = {c|v},   n₁ sin θ₁ = n₂ sin θ₂
+* 굴절: 빛이 다른 물질로 들어가며 꺾이는 것 // refraction: the bending of light as it enters another material
+* 굴절률: 진공에서의 빛의 속력을 물질 속 속력으로 나눈 값 // index of refraction: speed of light in vacuum divided by its speed in the material
+* 전반사: 임계각보다 크게 들어온 빛이 모두 되돌아오는 것 // total internal reflection: all light bouncing back when the angle exceeds the critical angle
+# 렌즈 // Lenses
+~draw lens
+볼록렌즈는 빛을 모으고 오목렌즈는 퍼뜨려요. 근시는 오목렌즈, 원시는 볼록렌즈로 고쳐요. // Converging lenses gather light; diverging lenses spread it. Near-sightedness needs a diverging lens, far-sightedness a converging one.
+= {1|f} = {1|d₀} + {1|dᵢ},   M = −{dᵢ|d₀}
+* 초점: 평행한 빛이 렌즈나 거울을 지나 모이는 점 // focus: the point where parallel rays meet
+* 볼록렌즈: 가운데가 두꺼워 빛을 모으는 렌즈 // converging lens: one thicker in the middle that brings rays together
+E 초점거리 10 cm 볼록렌즈 앞 30 cm에 물체가 있어요. 상의 위치는? // An object is 30 cm from a converging lens with f = 10 cm. Where is the image?
+> {1|dᵢ} = {1|10} − {1|30} = {2|30}
+> dᵢ = 15 cm (렌즈 반대쪽, 실상) // dᵢ = 15 cm (other side, real)
+> M = −15 ÷ 30 = −0.5: 거꾸로, 절반 크기 // M = −15 ÷ 30 = −0.5: inverted and half size
+! 각도를 거울 면에서 재기 → 법선에서 재요 // Measuring angles from the mirror surface → measure from the normal
+! 빛이 물에 들어갈 때 법선에서 멀어진다고 하기 → 느려지면 법선 쪽으로 꺾여요 // Bending away from the normal into water → light slows down and bends toward it
+o2 평면거울의 상은 허상이에요. // The image in a plane mirror is virtual.
+o3 다이아몬드는 굴절률이 커서 반짝여요. // Diamond sparkles because of its high index.
+o1 감마선은 전파보다 파장이 짧아요. // Gamma rays have shorter wavelengths than radio waves.
+x3 빛은 유리 속에서 공기보다 빨라요. → 유리 속에서 더 느려요. // Light is faster in glass than in air. → It is slower in glass.
+x4 오목렌즈는 빛을 한 점에 모아요. → 오목렌즈는 빛을 퍼뜨려요. // A diverging lens brings light to a point. → It spreads light out.
+x2 입사각이 30°면 반사각은 60°예요. → 반사각도 30°예요. // If incidence is 30°, reflection is 60°. → It is also 30°.
+?3 물속의 물고기가 실제보다 얕게 보이는 까닭은? // Why does a fish look shallower than it really is?
+> 빛이 물에서 나오며 꺾여서 | 물이 물고기를 키워서 | 빛이 반사만 해서 | 물이 빛을 만들어서 // Light bends as it leaves the water | Water enlarges fish | Light only reflects | Water makes light
+- 눈은 빛이 곧게 온 것으로 여겨요. // Your brain assumes light travelled straight.
+?3 광섬유가 빛을 먼 곳까지 보내는 원리는? // How do optical fibres carry light so far?
+> 전반사 | 확산 | 분산 | 흡수 // total internal reflection | diffusion | dispersion | absorption
+- 빛이 벽에 부딪힐 때마다 모두 되돌아와요. // Light reflects completely at every wall.
+?2 자동차 옆거울을 볼록거울로 만드는 까닭은? // Why are passenger-side car mirrors convex?
+> 더 넓은 곳을 볼 수 있어서 | 물체가 크게 보여서 | 실상이 생겨서 | 빛을 모아서 // They show a wider view | Objects look larger | They form real images | They focus light
+- 대신 작게, 멀리 있는 것처럼 보여요. // The trade-off is that objects look smaller and farther.
+?4 돋보기로 글자를 크게 보려면 글자를 어디에 두나요? // To magnify print, where should it be relative to a converging lens?
+> 초점보다 가까이 | 초점 위 | 초점거리의 두 배 | 아주 멀리 // Closer than the focus | At the focus | At twice the focal length | Very far away
+- 그러면 크고 똑바른 허상이 생겨요. // This gives an enlarged upright virtual image.
+`);

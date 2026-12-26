@@ -1,0 +1,43 @@
+# 과학 스터디 · Science Study
+
+바로 쓰기: https://eggdadgwun.github.io/science-study/
+
+온타리오(OCDSB) 교육과정 순서로 만든 Grade 7~12 과학 학습 앱입니다. 설치나 서버 없이 `index.html`을 열면 됩니다. 화면은 한국어와 영어로 바꿀 수 있습니다.
+
+| 학년 | 과목 |
+|---|---|
+| 7, 8 | Science and Technology (2022) |
+| 9 | SNC1W (2022) |
+| 10 | SNC2D (2008) |
+| 11 | SBI3U 생물, SCH3U 화학, SPH3U 물리 (2008) |
+| 12 | SBI4U 생물, SCH4U 화학, SPH4U 물리, SES4U 지구과학 (2008) |
+
+과목 11개, 단원 51개입니다. College·Workplace·Applied 과목은 들어 있지 않습니다.
+
+## 단원 구성
+
+- **개념**: 그림 → 용어 카드(영어 발음) → 예제 → 자주 하는 실수와 OX
+- **유형**: 용어 · 이해 · 적용 연습과 문제은행
+- **서술형**: 답을 쓴 뒤 모범 답안과 견주어 스스로 채점
+- **마무리**: 단원 시험
+- **실전 시험**: 과목마다 고정 4회와 랜덤, 20문항 30분
+
+기록은 이 기기의 브라우저에만 저장됩니다.
+
+## 파일
+
+- `js/content/*.js` 단원 글과 문제. 쓰는 형식은 `js/parse.js` 맨 위에 있습니다.
+- `js/gens.js` 숫자가 바뀌는 계산 문제
+- `js/pics.js` 개념 그림
+- `js/app.js` 화면
+- `tests/test.mjs` 검사: `node tests/test.mjs`
+
+새 버전을 낼 때는 `js/version.js`와 `CHANGELOG.md`의 숫자를 함께 올립니다.
+
+## 교육과정 근거
+
+단원 이름과 범위는 온타리오 교육부 문서를 따랐습니다. 설명과 문제는 새로 쓴 것이며, 교육부나 OCDSB의 공식 자료가 아닙니다.
+
+- Grade 7·8, SNC1W: https://www.dcp.edu.gov.on.ca
+- Grade 10: https://www.edu.gov.on.ca/eng/curriculum/secondary/science910_2008.pdf
+- Grade 11·12: https://www.edu.gov.on.ca/eng/curriculum/secondary/2009science11_12.pdf
