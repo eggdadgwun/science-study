@@ -82,6 +82,7 @@ details.good{background:var(--good)}details.bad{background:var(--bad)}summary{cu
 .comic b{position:absolute;left:8px;top:6px;background:var(--ink);color:#fff;border-radius:50%;width:24px;height:24px;display:grid;place-items:center;font-size:.8em}
 .comic figure>span{display:block;font-size:2.6em;line-height:1.4}.comic figure>div{font-weight:800;font-size:1.05em;min-height:2.4em;display:grid;place-content:center}.comic figcaption{font-size:.92em;line-height:1.4}
 .under{margin-top:-6px}.under button{flex:1;font-weight:700}.warn{background:#ff914d;border-color:#ff914d;color:#fff;font-weight:700}
+.exam{margin-top:14px}.exam h5{margin:0;font-size:1rem}.exam+.exam{border-top:1px dashed #c9d3e6;padding-top:14px}.exam p{margin:4px 0 0;font-size:.85rem}
 .sets{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:12px}.sets button{display:flex;justify-content:space-between}.sets button:last-child:nth-child(odd){grid-column:1/-1}.sets .full{background:#fff1c2;border-color:#ffc83d}
 
 .comic{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.comic figure{min-width:0;overflow:hidden;overflow-wrap:anywhere}.comic figure>div{display:block}.comic .mat{font-size:.9em}

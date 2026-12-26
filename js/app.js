@@ -253,7 +253,7 @@
     const pct = Math.round(100 * sums(score)[0] / total), lv = LEVEL(pct);
     const banner = w ? '' : s.state === 'mark' ? '<section class="card explain"><b>✍️ ' + T('이제 서술형을 스스로 채점해요', 'Now mark your written answers') + '</b><p>' + T('객관식과 짝짓기는 벌써 채점했어요. 아래 서술형 문제마다 채점 기준에 표시한 뒤 맨 아래 “채점 끝내기”를 누르세요.', 'Multiple choice and matching are already marked. Tick the marking guide under each written question, then press “Finish marking” at the bottom.') + '</p></section>' :
       '<section class="card center">' + A.trophy(pct >= 90 ? 3 : pct >= 70 ? 2 : pct >= 40 ? 1 : 0) + '<p class="score">' + pct + '%</p><p>' + (lv ? T('온타리오 성취 수준 ', 'Ontario achievement level ') + '<b>' + lv + '</b>' + (lv === 3 ? T(' (교육과정의 기준)', ' (the provincial standard)') : '') : T('아직 수준 1(50%)에 닿지 못했어요. 개념을 다시 보고 도전해 봐요.', 'Below Level 1 (50%) for now. Review the ideas and try again.')) + '</p><div class="actions mid"><button class="primary" id="pagain">' + (s.exam ? T('같은 시험 다시 풀기', 'Retake this exam') : T('새 문제로 다시', 'New questions')) + '</button><a class="btn" href="' + s.back + '">' + T('돌아가기', 'Back') + '</a></div></section>';
-    const sheet = PL(() => '<div class="ph"><div><h2>' + esc(P(s.title)) + '</h2><p>' + T('시간', 'Time') + ': ' + (s.minutes ? s.minutes + T('분', ' minutes') : T('제한 없음', 'no limit')) + ' · ' + T('전체 ', 'Total: ') + total + T('점', ' marks') + '</p></div><div class="nm"><p>' + T('이름', 'Name') + ': <u>' + esc(db.users[db.cur].name) + '</u></p><p>' + T('날짜', 'Date') + ': <u>' + today() + '</u></p></div></div>') + table + PL(() => formulas() +
+    const sheet = PL(() => '<div class="ph"><div><h2>' + esc(P(s.title)) + '</h2><p>' + T('시간', 'Time') + ': ' + (s.minutes ? s.minutes + T('분', ' minutes') : T('제한 없음', 'no limit')) + ' · ' + T('전체 ', 'Total: ') + total + T('점', ' marks') + '</p>' + (s.scope ? '<p>' + T('범위', 'Units') + ': ' + s.scope.map(f => esc(P(f))).join(' · ') + '</p>' : '') + '</div><div class="nm"><p>' + T('이름', 'Name') + ': <u>' + esc(db.users[db.cur].name) + '</u></p><p>' + T('날짜', 'Date') + ': <u>' + today() + '</u></p></div></div>') + table + PL(() => formulas() +
       (p.mc.length ? head(T('객관식', 'Multiple Choice'), T('가장 알맞은 답을 하나 고르세요.', 'Choose the letter of the best answer.'), p.mc.length) + mcHtml() : '') +
       (p.match ? head(T('짝짓기', 'Matching'), T('용어마다 알맞은 뜻의 글자를 고르세요.', 'Write the letter of the correct definition beside each term.'), p.match.terms.length) + matchHtml() : '') +
       (p.short.length ? head(T('서술형', 'Short Answer'), T('그림과 자료를 근거로 완전한 문장으로 답하세요.', 'Answer in full sentences. Refer to the figure or data.'), p.short.reduce((a, q) => a + q.pts.length, 0)) + shortHtml() : '') +
@@ -337,18 +337,18 @@
     if (a) a.onclick = () => start(s.again(), { title: s.title, back: s.back, again: s.again });
   }
 
-  /* 실전 시험: 과목마다 고정 4회 + 랜덤 */
+  /* 실전 시험: 과목마다 중간고사 2회, 기말고사 4회 + 랜덤. 기말고사 기록의 열쇠는 예전 그대로 */
   function mock() {
-    const list = groups(gradeTab).map(x => x.c), key = (c, n) => c.id + '|' + n;
-    app.innerHTML = '<section class="hero">' + A.owl('think') + '<div><div class="bubble">' + T('학교 시험지처럼! 객관식 16 · 짝짓기 6 · 서술형 4 · 계산 문제 · 60분', 'Like a school exam: 16 multiple choice, 6 matching, 4 short answer, problems · 60 minutes') + '</div></div></section>' + gradeTabs() +
-      list.map((c, i) => '<section class="card center"><h4>' + ['🧪', '🔭', '🧬', '🧲'][i % 4] + ' ' + esc(P(c.name)) + '</h4><div class="sets">' +
-        Array.from({ length: MS.EXAMS }, (_, n) => { const best = me().exams[key(c, n)]; return '<button data-c="' + i + '" data-n="' + n + '" class="' + (best >= 90 ? 'full' : '') + '"><b>' + T((n + 1) + '회', 'Exam ' + (n + 1)) + '</b><small>' + (best === undefined ? T('도전!', 'Try it!') : (best >= 90 ? '⭐ ' : '') + T('최고 ' + best + '점', 'Best ' + best)) + '</small></button>'; }).join('') +
-        '<button data-c="' + i + '"><b>🎲</b><small>' + T('랜덤 시험', 'Random') + '</small></button></div></section>').join('');
+    const list = groups(gradeTab).map(x => x.c), K = MS.KIND, key = (c, k, n) => c.id + '|' + (k === 'mid' ? 'm' : '') + n;
+    const btn = (c, i, k, n) => { const best = me().exams[key(c, k, n)]; return '<button data-c="' + i + '" data-kind="' + k + '" data-n="' + n + '" class="' + (best >= 90 ? 'full' : '') + '"><b>' + T((n + 1) + '회', 'Exam ' + (n + 1)) + '</b><small>' + (best === undefined ? T('도전!', 'Try it!') : (best >= 90 ? '⭐ ' : '') + T('최고 ' + best + '점', 'Best ' + best)) + '</small></button>'; };
+    const part = (c, i, k) => '<div class="exam"><h5>' + (k === 'mid' ? '📘 ' : '🎓 ') + esc(P(K[k].name)) + ' <small>' + T(K[k].minutes + '분', K[k].minutes + ' min') + '</small></h5><p class="muted">' + (k === 'mid' ? T('범위: ', 'Covers: ') + MS.examUnits(c.id, k).map(u => esc(P(u.title))).join(' · ') : T('범위: 모든 단원', 'Covers: all units')) + '</p><div class="sets">' + Array.from({ length: K[k].n }, (_, n) => btn(c, i, k, n)).join('') + '<button data-c="' + i + '" data-kind="' + k + '"><b>🎲</b><small>' + T('랜덤 시험', 'Random') + '</small></button></div></div>';
+    app.innerHTML = '<section class="hero">' + A.owl('think') + '<div><div class="bubble">' + T('학교 시험지처럼! 중간고사는 앞쪽 단원, 기말고사는 과목 전체에서 나와요.', 'Like a school exam! The midterm covers the first units, the final covers the whole course.') + '</div></div></section>' + gradeTabs() +
+      list.map((c, i) => '<section class="card center"><h4>' + ['🧪', '🔭', '🧬', '🧲'][i % 4] + ' ' + esc(P(c.name)) + '</h4>' + part(c, i, 'mid') + part(c, i, 'fin') + '</section>').join('');
     onGrade(mock);
     app.querySelectorAll('[data-c]').forEach(b => b.onclick = () => {
-      const c = list[+b.dataset.c], fixed = b.dataset.n !== undefined, n = +b.dataset.n, get = () => (fixed ? MS.examPaper(c.id, n) : MS.randomPaper(c.id));
-      const name = MS.L(c.name.ko + ' ' + (fixed ? (n + 1) + '회' : '랜덤'), c.name.en + (fixed ? ' ' + (n + 1) : ' random'));
-      startPaper(get, { title: MS.L('실전 시험 · ' + name.ko, 'Final Exam: ' + name.en), back: '#/mock', minutes: 60, name, exam: fixed ? key(c, n) : undefined });
+      const c = list[+b.dataset.c], k = b.dataset.kind, fixed = b.dataset.n !== undefined, n = +b.dataset.n, get = () => (fixed ? MS.examPaper(c.id, k, n) : MS.randomPaper(c.id, k));
+      const name = MS.L(K[k].name.ko + ' · ' + c.name.ko + ' ' + (fixed ? (n + 1) + '회' : '랜덤'), K[k].name.en + ': ' + c.name.en + (fixed ? ' ' + (n + 1) : ' random'));
+      startPaper(get, { title: name, back: '#/mock', minutes: K[k].minutes, name, scope: k === 'mid' ? MS.examUnits(c.id, k).map(u => u.title) : null, exam: fixed ? key(c, k, n) : undefined });
     });
   }
 

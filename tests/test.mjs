@@ -58,9 +58,13 @@ for (const u of MS.units) {
 }
 for (const id of Object.keys(MS.gen)) if (!MS.unit(id)) bad('생성기', '없는 단원 ' + id);
 for (const c of MS.courses) {
-  const used = new Set(); let shorts = 0;
-  for (let n = 0; n < MS.EXAMS; n++) { const a = MS.examPaper(c.id, n), W = c.id + ' ' + (n + 1) + '회'; if (JSON.stringify(a) !== JSON.stringify(MS.examPaper(c.id, n))) bad(W, '매번 다름'); if (a.mc.length !== 16) bad(W, '객관식 ' + a.mc.length); if (a.mc.filter(q => q.fig).length < 10) bad(W, '그림 부족 ' + a.mc.filter(q => q.fig).length); if (a.short.length !== 4 || a.match.terms.length !== 6) bad(W, '구성'); a.mc.concat(a.calc).forEach(q => item(q, W)); a.mc.concat(a.short, a.calc).forEach(q => { if (used.has(q.id)) bad(W, '회차 간 중복 ' + q.id); used.add(q.id); }); }
-  const r = MS.randomPaper(c.id); if (r.mc.length !== 16) bad(c.id, '랜덤 시험');
+  for (const k of ['mid', 'fin']) {
+    const K = MS.KIND[k], us = MS.examUnits(c.id, k).map(u => u.id), all = MS.units.filter(u => u.course === c.id).map(u => u.id), used = new Set();
+    if (k === 'mid' && (us.length < 2 || us.length > all.length / 2 || us.some((id, i) => id !== all[i]))) bad(c.id, '중간고사 범위 ' + us);
+    const check = (a, W) => { if (a.mc.length !== K.size) bad(W, '객관식 ' + a.mc.length); if (a.mc.filter(q => q.fig).length < K.size * 0.6) bad(W, '그림 부족 ' + a.mc.filter(q => q.fig).length); if (a.short.length !== K.short || a.match.terms.length !== K.terms || a.minutes !== K.minutes) bad(W, '구성'); a.mc.concat(a.calc).forEach(q => item(q, W)); const ids = a.mc.concat(a.short, a.calc, a.match.terms); if (ids.some(q => !us.includes(q.unit))) bad(W, '범위 밖 문제'); if (us.some(id => !ids.some(q => q.unit === id))) bad(W, '빠진 단원'); if (new Set(a.mc.map(q => q.id)).size !== a.mc.length) bad(W, '객관식 중복'); };
+    for (let n = 0; n < K.n; n++) { const a = MS.examPaper(c.id, k, n), W = c.id + ' ' + k + ' ' + (n + 1) + '회'; if (JSON.stringify(a) !== JSON.stringify(MS.examPaper(c.id, k, n))) bad(W, '매번 다름'); check(a, W); a.mc.concat(a.short, a.calc).map(q => q.id).concat(a.match.terms.map(t => '용어 ' + t.id)).forEach(id => { if (used.has(id)) bad(W, '회차 간 중복 ' + id); used.add(id); }); const pool = MS.units.filter(u => us.includes(u.id)).flatMap(u => u.tasks); if (k === 'mid' && 'TCA'.split('').some(c => pool.filter(q => q.cat === c).length >= K.n && !a.short.some(q => q.cat === c))) bad(W, '서술형 영역 ' + a.short.map(q => q.cat)); }
+    for (let r = 0; r < 20; r++) check(MS.randomPaper(c.id, k), c.id + ' ' + k + ' 랜덤');
+  }
 }
 const v = globalThis.APP_VERSION || (globalThis.window && window.APP_VERSION), top = (read('CHANGELOG.md').match(/v(\d+\.\d+\.\d+)/) || [])[1];
 if (v !== top) bad('버전', v + ' ≠ ' + top);

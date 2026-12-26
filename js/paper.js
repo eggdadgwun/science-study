@@ -103,14 +103,23 @@
     /* 서술형에 안 쓴 주제의 그림을 먼저 쓰고, 그림 문항이 일곱보다 적으면 나머지 주제에서 채움 */
     const all = shuffle(u.figs.filter(f => !f.grp)), free = all.filter(f => !used.includes(f.topic)), labels = groups([u]).slice(0, 2), num = N.slice(0, 2), more = Math.max(0, 7 - free.length - labels.length * 2 - num.length);
     return build({ pics: free.concat(all.filter(f => used.includes(f.topic)).slice(0, more)), labels, nums: num, calc, text: texts([u]), size: 10, terms: take(terms([u]), 5), short, minutes: 40 }, new Set()); };
-  /* 고정 시험 4회: 서술형·그림·용어는 회차끼리 겹치지 않음 */
-  const sets = (course, count) => { const us = MS.units.filter(u => u.course === course), W = shuffle(us.flatMap(u => u.tasks)), P = us.flatMap(u => u.figs.filter(f => !f.grp)), B = groups(us), T = terms(us), X = texts(us), A = nums(us), C = nums(us, 2), seen = new Set(), roll = (a, n) => Array.from({ length: Math.min(n, a.length) }, () => { const v = a.shift(); a.push(v); return v; });
-    const S = Array.from({ length: 4 }, () => take(W, 4)), at = s => s.map(w => P.find(p => p.unit === w.unit && p.topic === w.topic)).filter(Boolean);
-    return Array.from({ length: count }, (_, e) => build({ pics: at(S[(e + 1) % 4]), labels: roll(B, 3), nums: roll(A, 3), calc: roll(C, 2), text: X, size: 16, terms: take(T, 6), short: S[e], minutes: 60 }, seen)); };
+  /* 기말고사는 과목 전체(고정 4회), 중간고사는 앞쪽 절반 단원(고정 2회, 서술형은 T·C·A 하나씩). 다섯 단원이면 앞의 둘: 아직 안 배운 단원이 나오지 않게.
+     서술형·그림·용어는 회차끼리 겹치지 않음. sets = 서술형 묶음 수 */
+  const KIND = MS.KIND = {
+    mid: { n: 2, sets: 3, size: 12, short: 3, terms: 5, labels: 3, nums: 2, cats: 'TCA', minutes: 45, name: L('중간고사', 'Midterm Exam') },
+    fin: { n: 4, sets: 4, size: 16, short: 4, terms: 6, labels: 3, nums: 3, minutes: 60, name: L('기말고사', 'Final Exam') }
+  };
+  MS.examUnits = (course, kind) => { const us = MS.units.filter(u => u.course === course); return kind === 'mid' ? us.slice(0, Math.floor(us.length / 2)) : us; };
+  /* 서술형을 영역마다 하나씩 나눠 담고, 모자라면 남은 것으로 채움 */
+  const byCat = (W, K) => { const S = Array.from({ length: K.sets }, () => []); K.cats.split('').forEach(c => S.forEach(s => { const i = W.findIndex(w => w.cat === c); if (i >= 0) s.push(W.splice(i, 1)[0]); })); S.forEach(s => s.push(...take(W, K.short - s.length))); return S; };
+  /* 한 문항도 안 나온 단원이 있으면 글 문항 하나를 그 단원 것으로 바꿈 */
+  const cover = (p, us, X, seen) => { us.forEach(u => { if (p.mc.concat(p.short, p.calc, p.match.terms).some(q => q.unit === u.id)) return; const f = X.find(x => x.unit === u.id && !seen.has(x.id)), i = p.mc.findIndex(q => !q.fig && p.mc.filter(z => z.unit === q.unit).length > 1); if (f && i >= 0) { seen.add(f.id); p.mc[i] = Object.assign(MS.deal(f), { cat: 'K' }); } }); return p; };
+  const sets = (course, kind, count) => { const K = KIND[kind], us = MS.examUnits(course, kind), W = shuffle(us.flatMap(u => u.tasks)), P = us.flatMap(u => u.figs.filter(f => !f.grp)), B = groups(us), T = terms(us), X = texts(us), A = nums(us), C = nums(us, 2), seen = new Set(), roll = (a, n) => Array.from({ length: Math.min(n, a.length) }, () => { const v = a.shift(); a.push(v); return v; });
+    const S = K.cats ? byCat(W, K) : Array.from({ length: K.sets }, () => take(W, K.short)), at = s => s.map(w => P.find(p => p.unit === w.unit && p.topic === w.topic)).filter(Boolean);
+    return Array.from({ length: count }, (_, e) => cover(build({ pics: at(S[(e + 1) % K.sets]), labels: roll(B, K.labels), nums: roll(A, K.nums), calc: roll(C, 2), text: X, size: K.size, terms: take(T, K.terms), short: S[e], minutes: K.minutes }, seen), us, X, seen)); };
   const cache = {};
-  MS.EXAMS = 4;
-  MS.examPaper = (course, n) => { const c = cache[course] || (cache[course] = MS.seeded('paper' + course, () => sets(course, 4))); return JSON.parse(JSON.stringify(c[n])); };
-  MS.randomPaper = course => sets(course, 1)[0];
+  MS.examPaper = (course, kind, n) => { const k = (kind === 'fin' ? '' : kind) + course, c = cache[k] || (cache[k] = MS.seeded('paper' + k, () => sets(course, kind, KIND[kind].n))); return JSON.parse(JSON.stringify(c[n])); };
+  MS.randomPaper = (course, kind) => sets(course, kind, 1)[0];
   /* 서술형 연습: 그림 서술형 3 + 계산 1 */
   MS.writtenPaper = id => { const u = unit(id), g = nums([u], 2).slice(0, 1); return { mc: [], match: null, short: shuffle(u.tasks).slice(0, 3), calc: g.map(v => draw(v, new Set())).filter(Boolean) }; };
   /* 배점: 객관식·짝 1점, 서술형은 기준 수, 계산 3점 */
