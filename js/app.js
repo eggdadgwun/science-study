@@ -21,7 +21,7 @@
   const fmt = v => {
     let s = esc(P(v));
     s = s.replace(/√\(([^()]*)\)/g, '√<span class="ov">$1</span>');
-    s = s.replace(/\^\(([^()]*)\)/g, '<sup>$1</sup>').replace(/\^(-?\d+|[a-z])/g, '<sup>$1</sup>').replace(/([A-Za-z])_([A-Za-z0-9])/g, '$1<sub>$2</sub>');
+    s = s.replace(/\^\(([^()]*)\)/g, '<sup>$1</sup>').replace(/\^(-?\d+|[A-Za-z])/g, '<sup>$1</sup>').replace(/([A-Za-z])_([A-Za-z0-9])/g, '$1<sub>$2</sub>');
     s = s.replace(/\{([^{}|]+)\|([^{}|]+)\}/g, '<span class="fr"><span>$1</span><span>$2</span></span>');
     return s.replace(/(^|[\s(=,|>±])-(?=[\d√(<])/g, '$1−').replace(/<sup>-/g, '<sup>−').replace(/ - /g, ' − ').replace(/\n/g, '<br>');
   };
@@ -107,11 +107,11 @@
   const gradeTabs = () => '<div class="tabs grades">' + GRADES.map(g => '<button data-grade="' + g + '" class="' + (g === gradeTab ? 'on' : '') + '">' + gname(g) + '</button>').join('') + '</div>';
   const onGrade = f => app.querySelectorAll('[data-grade]').forEach(b => b.onclick = () => { gradeTab = +b.dataset.grade; db.users[db.cur].grade = gradeTab; save(); f(); });
 
-  /* 개념 화면: 주제 → 용어 카드 → 예제 → 실수·OX */
+  /* 개념 화면: 주제(설명 + 예제) → 용어 카드 → 실수·OX */
   const topicView = (u, i) => '<section class="card concept"><h4><span class="num">' + (i + 1) + '</span>' + fmt(u.topics[i].h) + '</h4>' + picOf(u, i) + body(u.topics[i]) + u.terms.filter(t => t.topic === i).map(t => '<p>🔤 <b>' + fmt(t.w) + (db.lang === 'ko' && t.w.ko !== t.w.en ? ' <span lang="en">(' + esc(t.w.en) + ')</span>' : '') + '</b> — ' + fmt(t.d) + '</p>').join('') + '</section>';
   const canSay = 'speechSynthesis' in window;
   const wordView = u => '<section class="card concept"><h4>🔤 ' + T('용어 카드', 'Word cards') + '</h4><p class="muted">' + T('뜻을 먼저 떠올린 뒤 카드를 눌러 확인해요. 🔊 를 누르면 영어 발음이 나와요.', 'Recall the meaning, then tap to check.') + '</p><div class="words">' + u.terms.map((t, i) => '<details class="word"><summary><span>' + fmt(t.w) + (db.lang === 'ko' && t.w.ko !== t.w.en ? '<small lang="en">' + esc(t.w.en) + '</small>' : '') + '</span>' + (canSay ? '<button data-say="' + i + '" aria-label="' + T('영어 발음 듣기', 'Hear it') + '">🔊</button>' : '') + '</summary><p>' + fmt(t.d) + '</p>' + (db.lang === 'ko' ? '<p class="muted small" lang="en">' + esc(t.d.en) + '</p>' : '') + '</details>').join('') + '</div></section>';
-  const exView = u => '<section class="card concept"><h4>✏️ ' + T('예제 풀이', 'Worked example') + '</h4>' + u.examples.map(e => '<p class="ask">' + fmt(e.q) + '</p><details class="sol"><summary>👀 ' + T('풀이 보기', 'Show solution') + '</summary><ol>' + e.steps.map(s => '<li>' + fmt(s) + '</li>').join('') + '</ol></details>').join('') + '</section>';
+  const exView = (u, i) => { const list = u.examples.filter(e => e.topic === i); return '<section class="card concept"><h4>✏️ ' + T('이 개념의 예제', 'Examples for this idea') + ' <small class="muted">' + list.length + T('개', '') + '</small></h4><p class="muted">' + T('먼저 스스로 생각해 본 뒤 풀이를 열어 보세요.', 'Think first, then open the solution.') + '</p>' + list.map((e, k) => '<div class="exam1"><p class="ask"><span class="num">' + (k + 1) + '</span> ' + fmt(e.q) + '</p><details class="sol"><summary>👀 ' + T('풀이 보기', 'Show solution') + '</summary><ol>' + e.steps.map(s => '<li>' + fmt(s) + '</li>').join('') + '</ol></details></div>').join('') + '</section>'; };
   const checkView = u => '<section class="card concept"><h4>⚠️ ' + T('자주 하는 실수', 'Common mistakes') + '</h4>' + u.traps.map(t => '<div class="duo"><p class="no">❌ ' + fmt(t.bad) + '</p><p class="yes">⭕ ' + fmt(t.good) + '</p></div>').join('') + '</section><section class="card concept"><h4>⭕❌ ' + T('맞을까, 틀릴까?', 'True or false?') + '</h4>' + MS.shuffle(u.ox).map(q => '<div class="ox" data-ok="' + (q.ok ? 1 : 0) + '"><p>' + fmt(q.t) + '</p><button data-ox="1" aria-label="' + T('맞아요', 'True') + '">⭕</button><button data-ox="0" aria-label="' + T('틀려요', 'False') + '">❌</button><div class="why" hidden><p>' + (q.ok ? '⭕ ' + T('맞는 말이에요.', 'True.') : '❌ ' + T('틀린 말이에요.', 'False.') + ' ' + fmt(q.why)) + '</p></div></div>').join('') + '</section>';
 
   /* 문제집 흐름: 개념 → 유형 → 서술형 → 단원 마무리 */
@@ -123,11 +123,11 @@
     const tabs = [['concept', '📖', T('개념', 'Concepts')], ['types', '🎯', T('유형', 'Types')], ['essay', '✍️', T('서술형', 'Written')], ['final', '🏁', T('마무리', 'Unit test')]];
     let html = '';
     if (unitTab === 'concept') {
-      const n = u.topics.length, total = n + 3, last = slide === total - 1;
-      const parts = [[0, '🖼️', T('핵심 개념', 'Key ideas')], [n, '🔤', T('용어', 'Words')], [n + 1, '✏️', T('예제', 'Example')], [n + 2, '⚠️', T('실수·OX', 'Mistakes')]];
+      const n = u.topics.length, total = n + 2, last = slide === total - 1;
+      const parts = [[0, '🖼️', T('개념·예제', 'Ideas')], [n, '🔤', T('용어', 'Words')], [n + 1, '⚠️', T('실수·OX', 'Mistakes')]];
       const at = parts.filter(p => p[0] <= slide).length - 1;
       html = '<div class="tabs parts">' + parts.map(([s, i, t], k) => '<button data-slide="' + s + '" class="' + (k === at ? 'on' : '') + '">' + i + ' ' + t + '</button>').join('') + '</div><div class="dots">' + Array.from({ length: total }, (_, i) => '<i class="' + (i <= slide ? 'sel' : '') + '"></i>').join('') + '</div>' +
-        (slide < n ? topicView(u, slide) : slide === n ? wordView(u) : slide === n + 1 ? exView(u) : checkView(u)) +
+        (slide < n ? topicView(u, slide) + exView(u, slide) : slide === n ? wordView(u) : checkView(u)) +
         '<div class="actions">' + (slide ? '<button id="cprev">← ' + T('이전', 'Back') + '</button>' : '') + (last ? '<button class="primary grow" id="check">✅ ' + T('알겠어요! 확인 문제 3개', 'Got it! 3 quick questions') + '</button>' : '<button class="primary grow" id="cnext">' + T('다음', 'Next') + ' →</button>') + '</div>';
     }
     if (unitTab === 'types' && bankLv !== null) {

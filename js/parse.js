@@ -1,6 +1,7 @@
 /* 콘텐츠 글(js/content/*.js)을 단원·문제로 바꿈.
    @단원id | 이모지 | 제목        # 주제   ~그림   설명   = 공식   * 용어: 뜻
    E 예제  > 풀이                ! 실수 → 바른 것      o 맞는 말   x 틀린 말 → 고친 것
+   예제 파일(ex*.js): @단원id N = 처음 예제는 주제 N 의 것   #N = 주제 고르기   + 자세한 설명   풀이 단계는 " ;; " 로 나눔
    ? 문제  > 정답 | 오답 | 오답 | 오답   - 해설         o x ? 뒤의 숫자는 관련 주제 번호. 언어는 " // " 로 나눔 */
 (function (G) {
   const MS = G.MS, L = MS.L, { list, item, pair } = MS.picItems;
@@ -13,25 +14,30 @@
   const two = s => { const i = s.indexOf(' // '); return i < 0 ? L(s.trim(), s.trim()) : L(s.slice(0, i).trim(), s.slice(i + 4).trim()); };
   const both = (v, f) => { const a = f(v.ko), b = f(v.en); return a.map((x, i) => L(x, b[i])); };
   const arrow = v => both(v, s => { const i = s.indexOf(' → '); return i < 0 ? [s, ''] : [s.slice(0, i), s.slice(i + 3)]; });
-  MS.units = []; let u;
+  MS.units = []; let u, cur = null;
   (G.SCI || []).join('\n').split('\n').forEach(line => {
     line = line.trim(); if (!line) return;
+    const ex = /^@(\S+) (\d)$/.exec(line), pickT = /^#(\d)$/.exec(line);
+    if (ex) { u = MS.units.find(x => x.id === ex[1]); if (!u) throw new Error('no unit ' + line); u.examples.forEach(e => { e.topic = ex[2] - 1; }); cur = null; return; }
+    if (pickT) { cur = u.topics[pickT[1] - 1]; if (!cur) throw new Error('no topic ' + u.id + line); return; }
+    if (line[0] === '@') cur = null;
     if (line[0] === '@' && !line.includes(' | ')) { u = MS.units.find(x => x.id === line.slice(1).trim()); if (!u) throw new Error('no unit ' + line); return; }
     if (line[0] === '@') { const [id, icon, title] = line.slice(1).split(' | '); MS.units.push({ id: id.trim(), icon: icon.trim(), title: two(title), course: id.split('-')[0], topics: [], terms: [], examples: [], traps: [], ox: [], mcq: [], gens: [] }); u = MS.units[MS.units.length - 1]; return; }
-    const T = u.topics[u.topics.length - 1], m = /^([#=*E!ox?>-])(\d?) (.*)$/.exec(line);
+    const T = cur || u.topics[u.topics.length - 1], m = /^([#=*E!ox?>+-])(\d?) (.*)$/.exec(line);
     if (line[0] === '~') { const s = line.indexOf(' '), v = two(line.slice(s + 1)); T.pic = { kind: line.slice(1, s), ko: v.ko, en: v.en }; return; }
     if (!m) { T.body.push({ t: two(line) }); return; }
     const v = two(m[3]), topic = m[2] ? +m[2] - 1 : undefined;
     switch (m[1]) {
       case '#': u.topics.push({ h: v, body: [] }); break;
+      case '+': T.body.push({ t: v }); break;
       case '=': T.body.push({ f: 1, t: v }); break;
       case '*': { const [w, d] = both(v, pair); u.terms.push({ w, d, topic: u.topics.length - 1 }); break; }
-      case 'E': u.examples.push({ q: v, steps: [] }); u.last = 'E'; break;
+      case 'E': u.examples.push({ q: v, steps: [], topic: u.topics.indexOf(T) }); u.last = 'E'; break;
       case '!': { const [bad, good] = arrow(v); u.traps.push({ bad, good }); break; }
       case 'o': u.ox.push({ ok: true, t: v, topic }); break;
       case 'x': { const [t, why] = arrow(v); u.ox.push({ ok: false, t, why, topic }); break; }
       case '?': u.mcq.push({ q: v, topic }); u.last = '?'; break;
-      case '>': if (u.last === 'E') u.examples[u.examples.length - 1].steps.push(v); else u.mcq[u.mcq.length - 1].choices = both(v, s => list(s, ' | ')); break;
+      case '>': if (u.last === 'E') u.examples[u.examples.length - 1].steps.push(...both(v, s => s.split(' ;; '))); else u.mcq[u.mcq.length - 1].choices = both(v, s => list(s, ' | ')); break;
       case '-': u.mcq[u.mcq.length - 1].explain = v; break;
     }
   });

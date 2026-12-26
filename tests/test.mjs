@@ -39,7 +39,7 @@ for (const u of MS.units) {
   u.topics.forEach((t, i) => { both(t.h, w); if (!t.body.length) bad(w, '설명 없는 주제 ' + t.h.ko); t.body.forEach(b => both(b.t, w)); if (!t.pic) bad(w, '그림 없음 ' + t.h.ko); else pics(t.pic, w + ' #' + (i + 1)); });
   if (new Set(u.terms.map(t => t.w.en.toLowerCase())).size !== u.terms.length) bad(w, '용어 중복');
   if (u.terms.length < 6) bad(w, '용어 ' + u.terms.length); u.terms.forEach(t => { both(t.w, w); both(t.d, w); });
-  if (!u.examples.length) bad(w, '예제 없음'); u.examples.forEach(e => { both(e.q, w); if (e.steps.length < 2) bad(w, '풀이 짧음'); e.steps.forEach(s => both(s, w)); });
+  u.topics.forEach((t, i) => { const n = u.examples.filter(e => e.topic === i).length; if (n < 3) bad(w, '예제 ' + n + '개: ' + t.h.ko); if (t.body.filter(b => !b.f).length < 3) bad(w, '설명 부족: ' + t.h.ko); }); if (new Set(u.examples.map(e => e.q.ko)).size !== u.examples.length) bad(w, '예제 중복'); u.examples.forEach(e => { both(e.q, w); if (e.steps.length < 2) bad(w, '풀이 짧음'); e.steps.forEach(s => both(s, w)); });
   if (!u.traps.length) bad(w, '실수 없음'); u.traps.forEach(t => { both(t.bad, w); both(t.good, w); });
   if (u.ox.filter(o => o.ok).length < 3 || u.ox.filter(o => !o.ok).length < 3) bad(w, 'OX 부족'); u.ox.forEach(o => { both(o.t, w); if (!o.ok) both(o.why, w); });
   const n = [0, 1, 2].map(l => { const b = MS.bankOf(u.id, l); if (b.length < 10) bad(w, '은행 ' + l + ' ' + b.length); if (new Set(b.map(q => q.id)).size !== b.length) bad(w, '은행 중복'); b.forEach(q => item(q, w + ' L' + l)); return b.length; });

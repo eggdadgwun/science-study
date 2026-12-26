@@ -118,3 +118,5 @@ sub{font-size:.7em}.key{border-style:solid;background:#fff}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}.duo p{margin:0;border-radius:14px;padding:8px 12px}.duo .no{background:var(--bad)}.duo .yes{background:var(--good)}
 .unit small{color:var(--muted);font-weight:700}
 @media(max-width:480px){.duo{grid-template-columns:1fr}}
+.exam1+.exam1{margin-top:18px;padding-top:14px;border-top:2px dashed #e3e6f5}
+.tabs.parts{display:grid;grid-template-columns:repeat(3,1fr)}.tabs.parts button{min-width:0}
