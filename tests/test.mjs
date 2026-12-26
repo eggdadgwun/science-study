@@ -50,6 +50,9 @@ for (const u of MS.units) {
   u.topics.forEach((t, i) => { if (!u.figs.some(f => f.topic === i && !f.grp)) bad(w, '그림 문제 없음: ' + t.h.ko); if (!u.tasks.some(f => f.topic === i)) bad(w, '그림 서술형 없음: ' + t.h.ko); });
   u.figs.forEach(f => { if (!f.fig || !f.pool || !f.explain) return bad(w, '그림 문제 빠진 것 ' + f.id); pics(f.fig, w + ' ' + f.id); both(f.explain, w + ' ' + f.id); if (f.pool.length < 4) bad(w, '보기 부족 ' + f.id); });
   u.tasks.forEach(f => { both(f.q, f.id); if (!/^[KTCA]$/.test(f.cat) || f.pts.length < 2 || !f.fig) bad(w, '서술형 기준 ' + f.id); f.pts.forEach(p => both(p, f.id)); });
+  const F = MS.formulas([u.id]); F.forEach(f => both(f, w + ' 공식표')); if (new Set(F.map(f => f.en)).size !== F.length) bad(w, '공식 중복');
+  /* 계산 문제가 있으면 공식표도 있어야 함. sbi4u-d는 외울 규칙뿐이라 뺌 */
+  if (u.gens.length && !F.length && u.id !== 'sbi4u-d') bad(w, '계산 문제는 있는데 공식표가 빔');
   let leak = 0; const sheet = (p, W, n) => { p.mc.forEach(q => { item(q, W); if (!q.cat) bad(W, '영역 없음 ' + q.id); }); if (p.mc.length !== n) bad(W, '객관식 ' + p.mc.length); if (new Set(p.mc.map(q => q.id)).size !== n) bad(W, '객관식 중복'); const f = p.mc.filter(q => q.fig).length, L = new Set(p.mc.filter(q => /:[lp]/.test(q.id)).map(q => q.unit + q.topic)); if (p.mc.some(q => !q.fig && /:r/.test(q.id) && L.has(q.unit + q.topic))) leak++; if (f < n * 0.6) bad(W, '그림 문항 ' + f + '/' + n); };
   for (let k = 0; k < 6; k++) { const p = MS.unitPaper(u.id); sheet(p, w + ' 단원 시험', 10); if (p.match.terms.length !== 5 || p.short.length !== 2) bad(w, '단원 시험 구성'); }
   if (leak) bad(w, '빈칸 그림에 다른 문항의 답이 보임 ' + leak + '/6');

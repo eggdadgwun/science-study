@@ -32,6 +32,7 @@
 - `js/gens.js` 숫자가 바뀌는 계산 문제
 - `js/content/pic*.js` 만화, 역사 장면, 예제 그림
 - `js/content/test*.js` 그림 시험 문제와 채점 기준, `js/paper.js` 시험지 만들기
+- `js/content/formula.js` 시험지 공식표 (계산 문제를 넣으면 필요한 공식도 여기에)
 - `js/pics3.js` 시험 그림(그래프, 표, 번호 붙은 그림), `js/pics.js` 개념 그림, `js/pics2.js` 풀이 그림, `js/scene.js` 만화와 장면
 - `js/app.js` 화면
 - `tests/test.mjs` 검사: `node tests/test.mjs`

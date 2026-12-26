@@ -79,6 +79,11 @@
   };
   MS.gfig = (id, g, q) => { const f = FIG[id] && FIG[id][g]; if (!f) return undefined; const n = (q.q.en.match(/\d[\d,]*(\.\d+)?/g) || []).map(v => v.replace(/,/g, '')), m = r => { const x = r.exec(q.q.en); if (!x) throw new Error('gfig ' + id + g + ' ' + r + ' ' + q.q.en); return x[1] || x[2]; }; return figOf(f(n, m, q.q.en)); };
 
+  /* 공식표: 단원마다 formula.js의 목록, 없으면 개념 설명의 공식. 여러 단원을 묶을 때 같은 공식은 한 번만 */
+  const FM = {};
+  (G.FORM || []).join('\n').split('\n').forEach(line => { line = line.trim(); if (!line) return; if (line[0] === '@') { u = unit(line.slice(1)); if (!u || FM[u.id]) throw new Error('formula: ' + line); FM[u.id] = []; } else if (line.startsWith('= ')) FM[u.id].push(two(line.slice(2))); else throw new Error('formula: ' + line); });
+  MS.formulas = ids => { const seen = new Set(); return MS.units.map(v => v.id).filter(id => ids.includes(id)).flatMap(id => FM[id] || unit(id).topics.flatMap(t => t.body.filter(b => b.f).map(b => b.t))).filter(f => !seen.has(f.en) && seen.add(f.en)); };
+
   /* ---------- 시험지 ---------- */
   const { shuffle } = MS, take = (a, n) => a.splice(0, n);
   const terms = us => shuffle(us.flatMap(u => u.terms.map((t, i) => ({ unit: u.id, topic: t.topic, id: u.id + ':w' + i, w: t.w, d: t.d }))));
