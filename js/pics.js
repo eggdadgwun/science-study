@@ -72,7 +72,7 @@
     rows: s => rows(list(s, ' ; ').map(pair)), vs: s => vs(list(s, ' ; ').map(pair)), layers: s => layers(list(s, ' ; ').map(pair)), pyr: s => pyr(list(s, ' ; ').map(item)), tri: s => tri(list(s, ',')),
     draw: s => { const [n, ...r] = s.trim().split(' '); if (!D[n]) throw new Error('no drawing ' + n); return D[n](list(r.join(' '), ' ; ')); }
   };
-  MS.picItems = { list, item, pair };
+  MS.picItems = { list, item, pair }; MS.picKinds = { KIND, para, tall, emo };
   /* pic = {kind, ko, en} */
-  MS.picFig = (p, lang) => MS.keyRun(() => KIND[p.kind](p[lang]), lang);
+  MS.picFig = (p, lang) => MS.keyRun(() => { if (!KIND[p.kind]) throw new Error('no kind ' + p.kind); return KIND[p.kind](p[lang]); }, lang);
 })(typeof window !== 'undefined' ? window : globalThis);

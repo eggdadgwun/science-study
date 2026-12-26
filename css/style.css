@@ -123,3 +123,13 @@ sub{font-size:.7em}.key{border-style:solid;background:#fff}
 .steps-why{list-style:none;margin:10px 0;padding:0}.steps-why li{position:relative;padding:0 0 22px;text-align:center}.steps-why li:not(:last-child)::after{content:'↓';position:absolute;left:0;right:0;bottom:0;line-height:20px;color:#8d99b8;font-weight:700}.steps-why li:last-child{padding-bottom:4px}
 .steps-why small{display:block;color:#b34700;font-size:.92em;line-height:1.5;margin-bottom:4px}.steps-why div{background:#fff;border:2px solid #d5def2;border-radius:14px;padding:8px 10px;font-weight:700;line-height:1.9;overflow-x:auto}.steps-why .say{font-weight:600;line-height:1.7}
 .from{background:#fff7e0;border-radius:14px;padding:10px 14px}.from p{margin:4px 0 0}
+/* 만화·장면 */
+.toon{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:10px 0}.toon figure{margin:0;position:relative;border:3px solid var(--ink);border-radius:16px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.toon figure>b{position:absolute;left:6px;top:6px;z-index:1;background:var(--ink);color:#fff;border-radius:50%;width:24px;height:24px;display:grid;place-items:center;font-size:.8em}
+.panel,.strip{display:block;width:100%;height:auto}.strip{border-radius:14px;margin:8px 0}.panel{border-bottom:3px solid var(--ink)}
+.toon figcaption{display:flex;gap:8px;align-items:center;padding:8px;flex:1}.toon figcaption.r{flex-direction:row-reverse;background:#f4f0ff}.toon .face{width:44px;height:48px;flex:none}.toon figcaption p{margin:0;flex:1;min-width:0;line-height:1.5;font-size:.95em;font-weight:600;overflow-wrap:anywhere}
+.more{margin:8px 0;border:2px dashed #d5def2;border-radius:14px;padding:8px 12px}
+.stagebox{position:relative;margin:8px 0}.stagebox .strip{margin:0;border:3px solid #a8743f}.plate{position:absolute;right:12px;bottom:7px;max-width:calc(100% - 24px);background:#fff7e0;border:2px solid #a8743f;border-radius:8px;padding:0 10px;font-size:.88em;line-height:1.5}.plate b{color:#b3261e}
+.sol .key{margin:8px auto}
+@media(max-width:480px){.toon figcaption{flex-direction:column;align-items:flex-start;gap:4px}.toon figcaption.r{flex-direction:column;align-items:flex-end}.toon figcaption p{flex:none;width:100%}.toon .face{width:36px;height:40px;margin-top:-26px;position:relative;z-index:1}}
+.bob{animation:bob2 2.6s ease-in-out infinite}@keyframes bob2{50%{transform:translateY(-3px)}}@media(prefers-reduced-motion:reduce){.bob{animation:none}}
