@@ -272,12 +272,12 @@
 % 수정란 하나가 온몸이 돼요. → 모든 세포의 DNA는 같아요. // One fertilized egg becomes the whole body, so all cells share its DNA.
 % 그런데 모양은 달라요. → 켜진 유전자가 달라요. // Yet they look different, so different genes must be on.
 % 아직 정해지지 않은 세포가 줄기세포예요. // Cells not yet committed are stem cells.
-& 1961년 토론토의 틸과 매컬러가 골수에서 혈액 줄기세포가 있다는 것을 처음 증명했어요. 캐나다의 큰 발견이에요. // In 1961 Till and McCulloch in Toronto first proved that blood stem cells exist, a major Canadian discovery.
+& 1961~63년 토론토의 틸과 매컬러가 골수에 혈액 줄기세포가 있다는 것을 처음 실험으로 보였어요. 캐나다의 큰 발견이에요. // From 1961 to 1963 Till and McCulloch in Toronto gave the first experimental evidence of blood stem cells in bone marrow, a major Canadian discovery.
 #3
 % 몸이 크면 안쪽 세포는 바깥에서 산소를 못 받아요. // In a large body, inner cells cannot get oxygen from outside.
 % 넓은 겉넓이(폐)에서 받아 나르는 길(혈관)과 펌프(심장)가 필요해요. // It needs a large surface (lungs), roads (vessels) and a pump (heart).
 % 이것을 때맞춰 조절하는 것이 신경계예요. // The nervous system times it all.
-& 1628년 하비가 심장이 한 시간에 내보내는 피가 몸무게보다 많음을 계산해, 피가 새로 만들어지는 게 아니라 돈다고 밝혔어요. // In 1628 William Harvey calculated the heart pumps more than a body's weight of blood in an hour, so blood must circulate.
+& 1628년 하비는 심장이 내보내는 피의 양을 계산했어요. 몸이 음식으로 새로 만들기에는 너무 많아서, 같은 피가 돈다고 밝혔어요. // In 1628 William Harvey calculated how much blood the heart pumps. It was far too much for the body to keep making from food, so the same blood must circulate.
 #4
 % 물은 뿌리에 있고 빛은 잎에 있어요. // Water is at the roots; light is at the leaves.
 % 둘을 잇는 관이 필요해요: 위로 가는 물관 // A pipe must join them: xylem going up.
@@ -308,7 +308,7 @@
 % 산성의 세기는 H⁺의 농도인데 1에서 0.00000000000001까지 너무 넓어요. // Acidity is the concentration of H⁺, which ranges hugely, from 1 to 0.00000000000001.
 % 0.001 = 10^-3 → pH 3 :: 10의 거듭제곱의 숫자만 써요 // 0.001 = 10^-3, so pH 3 :: just use the power of 10
 % 10^-3 ÷ 10^-4 = 10 :: 그래서 pH 1 차이가 10배예요 // so one pH step is 10 times
-& 1909년 덴마크 맥주 회사 칼스버그의 연구소에서 쇠렌센이 맥주 만들기를 연구하다 pH를 만들었어요. // Søren Sørensen invented pH in 1909 at the Carlsberg brewery's laboratory in Denmark.
+& 1909년 덴마크 맥주 회사 칼스버그의 연구소에서 쇠렌센이 단백질을 연구하다 pH를 만들었어요. // Søren Sørensen introduced pH in 1909 while studying proteins at the Carlsberg brewery's laboratory in Denmark.
 #5
 % 병만 봐서는 위험을 알 수 없어요. // You cannot see danger just by looking at a bottle.
 % 말이 달라도 알 수 있게 그림으로 표시해요. // Pictures work in every language.
@@ -319,7 +319,7 @@
 % 날씨는 날마다 크게 오르내려요. // Weather jumps up and down each day.
 % 30년쯤 평균하면 들쭉날쭉함이 사라지고 특징이 보여요. // Averaging about 30 years smooths this and shows the pattern.
 % 그 평균을 정하는 것은 햇빛의 각도, 바다, 높이예요. // Sun angle, oceans and height decide that average.
-& 1900년쯤 독일의 쾨펜은 식물이 어디까지 자라는지를 보고 세계의 기후를 나눴어요. 지금도 고쳐 쓰고 있어요. // Around 1900 Wladimir Köppen divided the world's climates by where plants grow; a revised version is still used.
+& 1884년부터 쾨펜은 식물이 어디까지 자라는지를 보고 세계의 기후를 나누고 여러 번 고쳤어요. 고친 것을 지금도 써요. // From 1884 Wladimir Köppen divided the world's climates by where plants grow and revised it many times; a revised version is still used.
 #2
 % 들어오는 햇빛보다 나가는 열이 적으면 지구가 더워져요. // If less heat leaves than arrives, Earth warms.
 % 더운 물체는 더 많은 열을 내보내요. // Hotter objects give off more heat.

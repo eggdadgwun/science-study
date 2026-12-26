@@ -140,7 +140,7 @@
 % 같은 금속이 다른 전하를 가질 수 있어요: Fe²⁺, Fe³⁺ // One metal can have different charges: Fe²⁺ and Fe³⁺.
 % x + 3 × (−1) = 0 → x = +3 :: FeCl₃의 전체 전하는 0 // the total charge of FeCl₃ is 0
 % 그래서 전하를 로마 숫자로 이름에 써요: 염화 철(III) // So the charge goes in the name: iron(III) chloride.
-& 로마 숫자는 1919년 독일의 슈토크가 제안했어요. 그 전에는 ferrous, ferric처럼 이름을 따로 외웠어요. // Alfred Stock of Germany suggested the numerals in 1919. Before that people memorized names such as ferrous and ferric.
+& 1919년 독일의 슈토크가 이름에 전하의 숫자를 쓰자고 했고, 곧 로마 숫자로 쓰는 방식이 자리 잡았어요. 그 전에는 ferrous, ferric처럼 이름을 따로 외웠어요. // In 1919 Alfred Stock of Germany proposed putting the charge number in the name, and Roman numerals soon became the standard. Before that people memorized names such as ferrous and ferric.
 #5
 % 양성자끼리는 밀어내고, 중성자가 있어야 핵이 붙어 있어요. // Protons repel; neutrons help hold the nucleus together.
 % 둘의 균형이 안 맞으면 알갱이를 내보내며 안정해져요: 방사성 // If out of balance, it throws out particles to settle: radioactive.
@@ -255,7 +255,7 @@
 % 5초 동안 속도가 0에서 20 m/s가 됐어요. // Velocity goes from 0 to 20 m/s in 5 s.
 % {20 − 0|5} = 4 :: 1초마다 4 m/s씩 // 4 m/s every second
 % a = {v₂ − v₁|Δt} :: 단위 (m/s) ÷ s = m/s² // units: (m/s) ÷ s = m/s²
-& 1604년쯤 갈릴레이가 비탈에 공을 굴리고 물시계로 재어, 시간이 갈수록 속도가 고르게 붙는 것을 알아냈어요. // Around 1604 Galileo rolled balls down ramps, timed them with a water clock, and found speed grows evenly with time.
+& 갈릴레이는 1604년 편지에 떨어지는 물체의 규칙을 썼고, 1638년 책에서 비탈에 공을 굴려 물시계로 잰 실험을 설명했어요. // Galileo wrote down the rule of falling bodies in a 1604 letter, and his 1638 book describes rolling balls down a ramp and timing them with a water clock.
 #3
 % v₂ = v₁ + aΔt :: a = {v₂ − v₁|Δt}를 옮긴 것 // rearrange a = {v₂ − v₁|Δt}
 % Δd = {v₁ + v₂|2}Δt :: 속도-시간 그래프 아래 사다리꼴 넓이 // area of the trapezoid under the v–t graph
@@ -282,7 +282,7 @@
 % 뉴턴의 법칙은 한 물체가 '받는' 힘만 더해요. // Newton's law adds only the forces acting on one object.
 % 그러니 그 물체만 떼어 그리고, 받는 힘만 화살표로 그려요. // So draw that object alone with arrows for forces on it.
 % ΣF = ma :: 방향마다 더해서 한 식씩 세워요 // add in each direction, one equation each
-& 18세기 오일러가 물체를 '잘라 떼어' 힘을 적는 방법을 다듬어 지금의 공학에 이르렀어요. // In the 1700s Euler developed cutting a body free and writing its forces, still central to engineering.
+& 1750년 오일러가 "역학의 새 원리"라는 논문에서, 방향마다 F = ma를 따로 세워 푸는 방법을 널리 쓸 수 있게 했어요. // In 1750 Leonhard Euler presented "Discovery of a new principle of mechanics", which put F = ma in a general form, one equation for each direction.
 #3
 % 공기가 없으면 모든 물체가 9.8 m/s²로 떨어져요. // Without air, everything falls at 9.8 m/s².
 % F = ma → F_g = mg :: a 자리에 g를 넣어요 // put g in for a
@@ -335,7 +335,7 @@
 % 줄을 옆으로 흔들면 이웃을 옆으로 끌어요: 횡파 // Shake a rope sideways and it drags its neighbour sideways: transverse.
 % 스프링을 앞뒤로 밀면 이웃을 앞으로 밀어요: 종파 // Push a spring back and forth and it pushes its neighbour along: longitudinal.
 % 액체는 옆으로 끌어 주지 못해 속으로 횡파가 못 가요. // Liquids cannot drag sideways, so transverse waves cannot pass through them.
-& 1906~14년 올덤과 구텐베르크 등이 지진파를 보고 지구 속에 다른 핵이 있음을, 1926년 제프리스가 그 핵이 액체임을 밝혔어요. // Seismic waves revealed Earth's core (Oldham 1906, Gutenberg 1914), and Jeffreys showed in 1926 that it is liquid.
+& 1906년 올덤이 지진파로 지구 속에 핵이 있음을 알아냈고, 1913년쯤 구텐베르크가 깊이를 구했어요. 1926년 제프리스는 그 핵이 액체임을 밝혔어요. // Oldham found Earth's core from seismic waves in 1906, Gutenberg worked out its depth around 1913, and Jeffreys showed in 1926 that it is liquid.
 #3
 % 300 Hz와 304 Hz를 함께 울려요. // Sound 300 Hz and 304 Hz together.
 % 304 − 300 = 4 :: 1초 뒤 한쪽이 4번 더 떨려요. 그 사이 4번 맞았다 어긋나요 // in 1 s one makes 4 extra vibrations, so they match and cancel 4 times
@@ -361,7 +361,7 @@
 % 전류가 흐르는 전선 옆에서 나침반이 돌아가요. // A compass turns beside a current-carrying wire.
 % 전선 둘레로 옮기면 바늘이 원을 그려요. → 자기장은 둥근 고리 // Move it around and the needle traces a circle: the field forms rings.
 % 전선을 감으면 고리가 안쪽에서 겹쳐 세져요: 전자석 // Coil the wire and the rings add up inside: an electromagnet.
-& 1820년 덴마크의 외르스테드가 강의 중에 나침반이 움직이는 것을 알아챘고, 앙페르가 몇 주 만에 법칙을 찾기 시작했어요. // In 1820 Ørsted of Denmark noticed a compass move during a lecture; within weeks Ampère began working out the laws.
+& 덴마크의 외르스테드는 전기와 자기의 관계를 여러 해 찾다가 1820년 강의에서 한 실험으로 바늘이 움직이는 것을 보았어요. 앙페르는 그 소식을 듣고 곧바로 법칙을 찾기 시작했어요. // Ørsted of Denmark had looked for a link between electricity and magnetism for years; in 1820, in an experiment during a lecture, he saw the needle move. Ampère heard the news and soon began working out the laws.
 #3
 % 자석이 가만히 있으면 전류가 없고, 움직이면 있어요. // A still magnet gives no current; a moving one does.
 % 빠를수록, 많이 감을수록 커요. → V ∝ N{ΔΦ|Δt} // Faster motion and more turns give more: V ∝ N{ΔΦ|Δt}.

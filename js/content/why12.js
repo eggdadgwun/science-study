@@ -10,7 +10,7 @@
 % 아미노산의 순서(1차)가 먼저 정해져요. // The order of amino acids (primary) comes first.
 % 뼈대끼리 수소 결합해 나선과 병풍(2차)이 돼요. // Backbone hydrogen bonds make helices and sheets (secondary).
 % 곁사슬끼리 당기고 밀어 접혀요(3차). 물을 싫어하는 것은 안으로 숨어요. // Side chains attract and repel to fold it (tertiary); water-fearing ones hide inside.
-& 1951년 폴링이 감기로 누워 종이에 사슬을 그리고 접어 보다 알파 나선을 알아냈다고 해요. // Linus Pauling said he found the alpha helix by drawing a chain on paper and folding it while sick in bed; he published it in 1951.
+& 1948년 폴링은 감기로 누워 종이에 사슬을 그리고 접어 보다 알파 나선을 떠올렸고, 1951년에 발표했어요. // In 1948, in bed with a cold, Linus Pauling drew a chain on paper, folded it and found the alpha helix; he published it in 1951.
 #3
 % 효소가 적으면 자리마다 기질이 줄을 서요. // With limited enzyme, substrates queue for active sites.
 % 기질이 조금일 때는 늘리는 만큼 빨라져요. // At low substrate, adding more speeds it up in proportion.
@@ -41,7 +41,7 @@
 % 해당 과정이 계속되려면 NAD⁺가 필요해요. // Glycolysis needs NAD⁺ to keep going.
 % 산소가 없으면 NADH가 전자를 줄 곳이 없어 쌓여요. // Without oxygen, NADH has nowhere to give its electrons.
 % 피루브산에게 주면 NAD⁺로 돌아와요. 그 결과가 젖산이나 에탄올이에요. // Giving them to pyruvate restores NAD⁺, leaving lactate or ethanol.
-& 1857년 파스퇴르가 발효는 살아 있는 효모의 일이라고 했고, 1897년 부흐너가 효모를 갈아 낸 즙으로도 된다는 것을 우연히 찾았어요. // In 1857 Pasteur tied fermentation to living yeast; in 1897 Buchner found by accident that cell-free yeast juice works too.
+& 1857년 파스퇴르가 발효는 살아 있는 생물의 일이라고 했지만, 1897년 부흐너는 효모를 갈아 짠 즙만으로도 된다는 것을 보였어요. 썩지 말라고 넣은 설탕에서 거품이 났거든요. // In 1857 Pasteur tied fermentation to living organisms, but in 1897 Buchner showed that juice pressed from ground yeast works too: the sugar he added as a preservative began to bubble.
 #4
 % 빛이 물을 쪼개 전자, H⁺, O₂가 나와요. // Light splits water into electrons, H⁺ and O₂.
 % 전자와 H⁺로 ATP와 NADPH를 만들어요. // These make ATP and NADPH.
@@ -145,7 +145,7 @@
 % 이중 결합은 전자가 많아 하나를 열어 손님을 받아요: 첨가 // A double bond is electron-rich and can open to add atoms: addition.
 % 단일 결합뿐이면 자리가 없어 하나를 바꿔야 해요: 치환 // With only single bonds there is no room, so swap one: substitution.
 % -COOH + HO- → -COO- + H₂O :: 물이 빠지며 이어져요: 에스터화 // water leaves and they join: esterification
-& 1869년쯤 마르코브니코프가 HBr의 H는 H가 많은 탄소에 붙는다는 규칙을 찾았어요. // Around 1869 Markovnikov found that the H of HBr adds to the carbon that already has more H.
+& 1869~70년 마르코브니코프가 HBr 같은 분자가 붙을 때 H는 H가 많은 탄소에 붙는다는 규칙을 내놓았어요. // In 1869–70 Markovnikov stated that when a molecule such as HBr adds, the H goes to the carbon that already has more H.
 #4
 % n CH₂=CH₂ → (CH₂-CH₂)_(n) :: 이중 결합이 열려 옆과 손잡아요: 첨가 중합 // double bonds open and join hands: addition polymer
 % 양 끝에 작용기가 있으면 물이 빠지며 계속 이어져요: 축합 중합 // With groups at both ends, they keep joining and lose water: condensation polymer.
@@ -244,7 +244,7 @@
 % Zn → Zn²⁺ + 2e⁻, Cu²⁺ + 2e⁻ → Cu :: 한 그릇에 두면 전자가 바로 넘어가요 // in one beaker electrons jump straight across
 % 두 그릇으로 나누면 전자가 전선으로 돌아가요: 전류 // Separate them and electrons must go through the wire: current.
 % E°전지 = 0.34 − (−0.76) = 1.10 V :: 당기는 힘의 차이가 전압 // E°(cell) = 0.34 − (−0.76) = 1.10 V :: voltage is the difference in pull
-& 1780년대 갈바니가 개구리 다리가 꿈틀하는 것을 보고 동물 전기라 했지만, 볼타는 두 금속 때문이라며 1800년 첫 전지를 만들었어요. // In the 1780s Galvani saw frog legs twitch and credited animal electricity; Volta said it was the two metals and built the first battery in 1800.
+& 1780년대 갈바니가 개구리 다리가 꿈틀하는 것을 보고 동물 전기라 했지만, 볼타는 두 금속 때문이라며 1800년 첫 전지를 발표했어요. // In the 1780s Galvani saw frog legs twitch and credited animal electricity; Volta said it was the two metals and announced the first battery in 1800.
 #3
 % Q = It :: 1초마다 I 쿨롱씩 // I coulombs every second
 % n(e⁻) = {It|F} :: 전자 1몰의 전하가 F이니 나눠요 // divide by F, the charge of one mole of electrons
@@ -398,7 +398,7 @@
 % v = H₀d :: 은하마다 속력과 거리를 찍으면 원점을 지나는 직선 // plot speed against distance: a line through the origin
 % t = {d|v} = {d|H₀d} = {1|H₀} :: 거꾸로 돌리면 모두 같은 때 한곳에서 만나요 // run backward: all meet at the same time
 % {3.09 × 10^19 km|70 km/s} = 4.4 × 10^17 s ≈ 140억 년 :: 1 Mpc = 3.09 × 10^19 km // {3.09 × 10^19 km|70 km/s} = 4.4 × 10^17 s ≈ 14 billion years :: 1 Mpc = 3.09 × 10^19 km
-& 1965년 펜지어스와 윌슨은 안테나의 잡음이 비둘기 똥 때문인 줄 알고 닦았지만 사라지지 않았어요. 대폭발의 남은 빛이었어요. // In 1965 Penzias and Wilson blamed pigeon droppings for antenna noise. Cleaning did not help: it was the Big Bang's leftover light.
+& 1964년 펜지어스와 윌슨은 안테나의 잡음이 비둘기 똥 때문인가 싶어 닦았지만 사라지지 않았어요. 대폭발의 남은 빛이었어요. // In 1964 Penzias and Wilson suspected pigeon droppings of causing antenna noise. Cleaning did not help: it was the Big Bang's leftover light.
 #2
 % 쇠를 달구면 빨강, 노랑, 흰색이 돼요. → 색이 온도예요. // Heated iron glows red, yellow, then white, so colour tells temperature.
 % L ∝ R^2T^4 :: 같은 온도인데 훨씬 밝으면 큰 별이에요 // much brighter at the same temperature means bigger
