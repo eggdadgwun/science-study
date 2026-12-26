@@ -11,13 +11,15 @@
   const para = (x, y, s, z, w, col, al) => { const L = wrap(s, z, w), h = z * 1.3; return L.map((v, i) => { const g = X.wide(v, z); return t(x, y - (L.length - 1) * h / 2 + i * h + z * 0.36, v, g > w ? z * w / g : z, col, al); }).join(''); };
   const tall = (s, z, w) => wrap(s, z, w).length * z * 1.3;
 
+  /* 빈칸 번호(①)나 X 같은 짧은 기호는 차례 번호와 헷갈리지 않게 동그라미 안에 바로 씀 */
+  const mark = it => !it.e && /^([①-④]|[A-Z?])$/.test(it.s.trim());
   const grid = (items, arrows) => {
     const n = items.length, cols = n <= 4 ? n : n <= 6 ? 3 : 4, cw = 352 / cols, z = cols > 3 ? 13 : 14, w = cw - (cols > 3 ? 12 : 16);
     const any = items.some(i => i.e), h = (any ? 56 : 40) + Math.max(...items.map(i => tall(i.s, z, w))) + 14 + (arrows && n > cols ? 14 : 0), rows = Math.ceil(n / cols); let s = '';
     items.forEach((it, i) => {
       const r = Math.floor(i / cols), back = arrows && r % 2, c = back ? cols - 1 - i % cols : i % cols, inRow = Math.min(cols, n - r * cols), off = arrows ? 0 : (cols - inRow) * cw / 2;
       const x = 4 + off + cw * (c + 0.5), y = 8 + r * h, R0 = any ? 24 : 15;
-      s += o(x, y + R0 + 2, R0, FILL[i % 6], I, 2) + (it.e ? emo(x, y + R0 + 11, it.e, 26) : t(x, y + R0 + 8, String(i + 1), 16)) + para(x, y + R0 * 2 + 10 + tall(it.s, z, w) / 2, it.s, z, w);
+      s += o(x, y + R0 + 2, R0, FILL[i % 6], I, 2) + (it.e ? emo(x, y + R0 + 11, it.e, 26) : t(x, y + R0 + 8, mark(it) ? it.s : String(i + 1), 16)) + (mark(it) ? '' : para(x, y + R0 * 2 + 10 + tall(it.s, z, w) / 2, it.s, z, w));
       if (arrows && i < n - 1) {
         if (i % cols === cols - 1) s += a(x, y + h - 21, x, y + h - 1, C.orange, 3);
         else { const d = back ? -1 : 1, m = x + d * cw / 2, q = Math.min(16, cw / 2 - R0 - 3); s += a(m - d * q, y + R0 + 2, m + d * q, y + R0 + 2, C.orange, 3); }

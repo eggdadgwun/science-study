@@ -91,13 +91,16 @@
   };
   MS.units.forEach(u => { u.fixed = build(u); });
   /* 보기 네 개를 골라 섞음 */
-  const deal = f => { const c = [f.pool[0]].concat(MS.shuffle(f.pool.slice(1)).slice(0, 3)), m = MS.shuffle(c); return { id: f.id, unit: f.unit, level: f.level, topic: f.topic, q: f.q, choices: m, answer: m.indexOf(c[0]), explain: f.explain }; };
-  const make = (u, g) => { const [level, f, topic] = u.gens[g], q = f(); return Object.assign(q, { id: u.id + ':g' + g + ':' + q.q.en, unit: u.id, level, topic, gen: g }); };
+  const deal = f => { const c = [f.pool[0]].concat(MS.shuffle(f.pool.slice(1)).slice(0, 3)), m = MS.shuffle(c); return { id: f.id, unit: f.unit, level: f.level, topic: f.topic, q: f.q, choices: m, answer: m.indexOf(c[0]), explain: f.explain, fig: f.fig, cat: f.cat }; };
+  const make = (u, g) => { const [level, f, topic] = u.gens[g], q = f(); return Object.assign(q, { id: u.id + ':g' + g + ':' + q.q.en, unit: u.id, level, topic, gen: g, fig: MS.gfig && MS.gfig(u.id, g, q) }); };
+  MS.deal = deal; MS.makeGen = make;
   /* 연습 문제 n개: 고정 문제와 숫자 문제를 섞음 */
   MS.practice = (id, lv, n, avoid = new Set()) => {
     const u = unit(id), gs = u.gens.map((g, i) => i).filter(i => u.gens[i][0] === lv), out = [], seen = new Set(avoid);
     const put = q => { if (seen.has(q.id)) return false; seen.add(q.id); out.push(q); return true; };
     for (let k = 0, guard = 0; gs.length && k < Math.ceil(n / 2) && guard < 60; guard++) if (put(make(u, gs[k % gs.length]))) k++;
+    /* 다섯 문제 가운데 넷은 그림 문제 */
+    MS.shuffle((u.figs || []).filter(f => f.level === lv && !seen.has(f.id))).slice(0, Math.max(0, Math.ceil(n * 0.8) - out.length)).forEach(f => put(deal(f)));
     MS.shuffle(u.fixed.filter(f => f.level === lv && !seen.has(f.id))).slice(0, n - out.length).forEach(f => put(deal(f)));
     for (let guard = 0; gs.length && out.length < n && guard < 200; guard++) put(make(u, MS.pick(gs)));
     return MS.shuffle(out);
@@ -105,38 +108,23 @@
   const hash = s => { let h = 7; for (const c of s) h = (h * 31 + c.charCodeAt(0)) % 2147483629; return h + 1; };
   const seeded = (s, f) => { MS.setSeed(hash(s)); for (let i = 0; i < 5; i++) MS.rnd(); try { return f(); } finally { MS.setSeed(null); } };
   /* 문제은행: 늘 같은 문제. 고정 문제 전부 + 숫자 문제 종류마다 per 개 */
+  MS.seeded = seeded;
   const cache = {};
   MS.bankOf = (id, lv, per = 10) => cache[id + lv + '.' + per] || (cache[id + lv + '.' + per] = seeded('bank' + id + lv, () => {
     const u = unit(id), out = u.fixed.filter(f => f.level === lv).map(deal), seen = new Set();
     u.gens.forEach((g, i) => { if (g[0] === lv) for (let n = 0, guard = 0; n < per && guard < per * 20; guard++) { const q = make(u, i); if (!seen.has(q.id)) { seen.add(q.id); out.push(q); n++; } } });
-    return MS.shuffle(out).map((q, i) => Object.assign(q, { b: i }));
+    /* 그림 문제는 번호 b 를 뒤에 이어 붙여, 이미 푼 기록이 그대로 맞게 함. 화면에는 그림 문제가 먼저 */
+    const old = MS.shuffle(out).map((q, i) => Object.assign(q, { b: i })), pics = (u.figs || []).filter(f => f.level === lv).map((f, i) => Object.assign(deal(f), { b: old.length + i }));
+    return pics.concat(old.filter(q => q.fig), old.filter(q => !q.fig));
   }));
   /* 비슷한 문제: 같은 생성기 → 같은 주제 → 같은 단원·수준 */
   MS.similar = (it, avoid = new Set()) => {
     const u = unit(it.unit), src = it.src || it.id; let q;
     if (it.gen !== undefined) for (let n = 0; n < 60; n++) { q = make(u, it.gen); if (q.id !== it.id && !avoid.has(q.id)) break; }
     else {
-      const all = u.fixed.filter(f => f.level === it.level && f.id !== it.id), free = all.filter(f => !avoid.has(f.id)), pool = free.length ? free : all, close = pool.filter(f => f.topic !== undefined && f.topic === it.topic);
+      const all = (it.fig ? u.figs : u.fixed).filter(f => f.level === it.level && f.id !== it.id), free = all.filter(f => !avoid.has(f.id)), pool = free.length ? free : all, close = pool.filter(f => f.topic !== undefined && f.topic === it.topic);
       q = deal(MS.pick(close.length ? close : pool));
     }
     return Object.assign(q, { src });
-  };
-  /* 실전 시험: 과목마다 고정 4회, 회차끼리 겹치지 않음. 용어 6 · 이해 8 · 적용 6 */
-  MS.EXAMS = 4; MS.EXAM_PLAN = [0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2];
-  const exams = {};
-  MS.examOf = (course, n) => {
-    if (!exams[course]) exams[course] = seeded('exam' + course, () => {
-      const us = MS.units.filter(u => u.course === course), left = us.map(u => [0, 1, 2].map(l => MS.shuffle(MS.bankOf(u.id, l, 6)))), sets = []; let turn = 0;
-      for (let e = 0; e < MS.EXAMS; e++) sets.push(MS.EXAM_PLAN.map(lv => { for (const l of [lv, 1, 0, 2]) for (let k = 0; k < us.length; k++) { const p = left[(turn + k) % us.length][l]; if (p.length) { turn += k + 1; return Object.assign({}, p.pop(), { b: undefined }); } } }));
-      return sets;
-    });
-    return exams[course][n].map(q => Object.assign({}, q));
-  };
-  MS.randomExam = course => { const us = MS.shuffle(MS.units.filter(u => u.course === course)), seen = new Set(); return MS.EXAM_PLAN.map((lv, i) => { for (let k = 0; k < us.length * 3; k++) { const q = MS.practice(us[(i + k) % us.length].id, (lv + Math.floor(k / us.length)) % 3, 1, seen)[0]; if (q) { seen.add(q.id); return q; } } }).filter(Boolean); };
-  /* 서술형: 용어를 자기 말로 설명 + 틀린 문장 고치기 + 숫자 문제 */
-  MS.written = id => {
-    const u = unit(id), t = MS.pick(u.terms), x = MS.pick(u.ox.filter(q => !q.ok)), g = u.gens.findIndex(v => v[0] === 2), one = (id2, level, topic, q, a, explain) => ({ id: u.id + ':e' + id2, unit: u.id, level, topic, q, choices: [a], answer: 0, explain });
-    const out = [one('t' + u.terms.indexOf(t), 0, t.topic, L('‘' + FULL(t).ko + '’을(를) 자기 말로 설명하고, 예를 하나 들어 보세요.', 'Explain “' + t.w.en + '” in your own words and give one example.'), t.d, u.topics[t.topic].body[0].t), one('x' + u.ox.indexOf(x), 1, x.topic, L('다음 문장에서 틀린 곳을 찾아 바르게 고치고 까닭을 쓰세요.\n“' + x.t.ko + '”', 'Find the error in this sentence, correct it and explain why.\n“' + x.t.en + '”'), x.why, x.topic === undefined ? x.why : u.topics[x.topic].body[0].t)];
-    return g < 0 ? out : out.concat(make(u, g));
   };
 })(typeof window !== 'undefined' ? window : globalThis);

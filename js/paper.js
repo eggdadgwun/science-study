@@ -1,0 +1,119 @@
+/* 그림 문제와 시험지. js/content/test*.js 의 글을 읽어 만듦.
+   @단원  #주제   ~그림 내용([한국어~English] 로 두 말을 함께)   ? 문제   > 정답 | 오답 | 오답 | 오답   - 해설
+   wK 서술형 문제 (K 지식 T 사고 C 의사소통 A 적용)   + 채점 기준 한 줄에 1점.   그 밖의 글은 " // " 로 두 말을 나눔 */
+(function (G) {
+  const MS = G.MS, L = MS.L, { list, item, pair } = MS.picItems, unit = MS.unit;
+  const side = (s, i) => s.replace(/\[([^\[\]~]*)~([^\[\]]*)\]/g, (_, a, b) => (i ? b : a));
+  const two = s => { const p = s.split(' // '); return p.length > 1 ? L(side(p[0], 0).trim(), side(p[1], 1).trim()) : L(side(s, 0).trim(), side(s, 1).trim()); };
+  const figOf = s => { const i = s.indexOf(' '), v = two(s.slice(i + 1)); return { kind: s.slice(0, i), ko: v.ko, en: v.en }; };
+  MS.units.forEach(u => { u.figs = []; u.tasks = []; });
+
+  /* 손으로 쓴 그림 문제 */
+  let u, k, fig, q;
+  (G.TST || []).join('\n').split('\n').forEach(line => {
+    line = line.trim(); if (!line) return;
+    const c = line[0], r = line.slice(1).trim();
+    if (c === '@') { u = unit(r); if (!u) throw new Error('test: no unit ' + r); return; }
+    if (c === '#') { k = +r - 1; fig = null; if (!u.topics[k]) throw new Error('test: no topic ' + u.id + r); return; }
+    if (c === '~') { fig = figOf(r); return; }
+    if (c === '?') { q = { id: u.id + ':t' + k + (u.figs.some(f => f.id === u.id + ':t' + k) ? 'b' : ''), unit: u.id, level: k % 2 ? 2 : 1, topic: k, q: two(r), fig, cat: 'T' }; u.figs.push(q); return; }
+    if (c === '>') { q.pool = list(r, ' | ').map(two); return; }
+    if (c === '-') { q.explain = two(r); return; }
+    if (c === 'w') { q = { id: u.id + ':w' + k, unit: u.id, topic: k, cat: line[1], q: two(line.slice(2)), fig, pts: [] }; u.tasks.push(q); return; }
+    if (c === '+') { q.pts.push(two(r)); return; }
+    throw new Error('test: ' + line);
+  });
+
+  /* 번호 붙은 그림: 이름 맞히기 */
+  Object.keys(MS.LAB_AT).forEach(id => MS.LAB_AT[id].forEach(([t, n]) => { const u = unit(id), A = MS.labels(n), f = { kind: 'lab', ko: n, en: n }; A.forEach((a, i) => u.figs.push({ id: id + ':l' + n + i, unit: id, level: 0, topic: t - 1, cat: 'K', grp: 'l' + n, fig: f, q: L('그림에서 ' + (i + 1) + '번이 가리키는 것은?', 'What does number ' + (i + 1) + ' point to?'), pool: [a, ...A.filter(b => b !== a)], explain: L(A.map((b, j) => (j + 1) + ' ' + b.ko).join(', '), A.map((b, j) => (j + 1) + ' ' + b.en).join(', ')) })); }));
+  /* 개념 그림에서 네 칸을 번호로 가리기 */
+  const CUT = { rows: ' ; ', layers: ' ; ', flow: ' > ', cycle: ' > ', pyr: ' ; ' }, N4 = ['①', '②', '③', '④'];
+  MS.units.forEach(u => u.topics.forEach((T, t) => {
+    const p = T.pic, sep = p && CUT[p.kind]; if (!sep) return;
+    const def = p.kind === 'rows' || p.kind === 'layers', C = ['ko', 'en'].map(g => list(p[g], sep)), n = C[0].length; if (C[1].length !== n || n < 4 || (def && !C[1].every(s => s.includes(': ')))) return;
+    const at = def ? [0, 1, 2, 3] : [n - 4, n - 3, n - 2, n - 1].filter(i => i > 0), nm = C.map(a => a.map(s => item(def ? pair(s)[0] : s).s));
+    if (def && C[1].some((s, i) => nm[1][i].toLowerCase().split(/[\s,(–]+/).some(w => w.length > 4 && pair(s)[1].toLowerCase().includes(w.replace(/s$/, ''))))) return;
+    const f = { kind: p.kind }; ['ko', 'en'].forEach((g, j) => { f[g] = C[j].map((s, i) => { const z = at.indexOf(i); return z < 0 ? s : N4[z] + (def ? ': ' + pair(s)[1] : ''); }).join(sep); });
+    at.forEach((i, z) => u.figs.push({ id: u.id + ':p' + t + '.' + z, unit: u.id, level: def ? 0 : 1, topic: t, cat: 'K', grp: 'p' + t, fig: f, q: L('그림의 ' + N4[z] + '에 들어갈 알맞은 말은?', 'Which label belongs at ' + N4[z] + '?'), pool: [i, ...(at.length < 4 ? [...at, 0] : at).filter(m => m !== i)].map(m => L(nm[0][m], nm[1][m])), explain: L(at.map((m, y) => N4[y] + ' ' + nm[0][m]).join(', '), at.map((m, y) => N4[y] + ' ' + nm[1][m]).join(', ')) }));
+  }));
+
+  /* 숫자 문제에 붙는 그림. n = 문제에 나온 수, m(식) = 영어 문제에서 찾은 글 */
+  const D = s => s.replace(/[₀-₉]/g, c => '₀₁₂₃₄₅₆₇₈₉'.indexOf(c)), W = '[물~water]';
+  const CENSUS = (n, m, q) => (/marked/.test(q) ? `flow 🏷️ [표시~Marked] ${n[0]} > 🎣 [다시 잡음~Caught later] ${n[1]} > 🔎 [표시 있음~With marks] ${n[2]}` : `tab [출생~Births] | [유입~Immigrants] | [사망~Deaths] | [유출~Emigrants] ; ${n[0]} | ${n[1]} | ${n[2]} | ${n[3]}`);
+  const FIG = {
+    'g7-c': [n => `beak 🧂 ${n[0]} g | [소금~salt] > ${n[1]} mL | [소금물~salt solution]`],
+    'g8-b': [n => `tab [접안렌즈~Eyepiece] | [대물렌즈~Objective] | [전체 배율~Total magnification] ; ${n[0]}× | ${n[1]}× | ?`],
+    'g8-c': [n => `card 🧱 ; [질량~mass] = ${n[0]} g ; [부피~volume] = ${n[1]} cm³`, n => `card 📦 ; [누르는 힘~force] = ${n[0]} N ; [닿는 넓이~contact area] = ${n[1]} m²`],
+    'g8-d': [n => `obj 📦 ; F ${n[0]} N ; d ${n[1]} m`, n => `flow 🔋 [넣은 에너지~Energy in] ${n[0]} J > ⚙️ [기계~Machine] > ✅ [쓸모 있는 일~Useful work] ${n[1]} J`, n => `flow 💪 [넣은 힘~Input] ${n[0]} N > ⚙️ [기계~Machine] > 📦 [나온 힘~Output] ${n[1]} N`],
+    'snc1w-b': [n => `pyr 🌿 [생산자~Producers] ${n[0]} kJ ; 🐇 [1차 소비자~Primary] ? ; 🦊 [2차 소비자~Secondary] ? ; 🦅 [3차 소비자~Tertiary] ?`],
+    'snc1w-c': [(n, m) => `tab [원소~Element] | [원자번호~Atomic number] | [질량수~Mass number] ; ${m(/neutral (\S+) atom/)} | ${n[0]} | ${n[1]}`, (n, m) => `card ⚛️ ; ${m(/of (\S+) \(/)} ; [원자번호~atomic number] = ${n[0]}`],
+    'snc1w-d': [(n, m, q) => (/flows/.test(q) ? `ohm series ; ? V ; ${n[1]} Ω ; = I = ${n[0]} A` : `ohm series ; ${n[0]} V ; ${n[1]} Ω`), (n, m, q) => `ohm ${/parallel/.test(q) ? 'parallel' : 'series'} ; [전지~battery] ; ${n[0]} Ω ; ${n[1]} Ω`, n => `card 🔌 ; [전력~power] = ${n[0]} W ; [시간~time] = ${n[1]} h`],
+    'snc1w-e': [n => `card ☀️ ; [태양까지 거리~distance from the Sun] = ${n[0]} AU ; 1 AU = 1.5 × 10^8 km`],
+    'snc2d-c': [(n, m) => `react ${D(m(/Balance (.*?)\. The/)).replace('→', '>')} ; [계수는 아직 안 맞춘 그림~Not balanced yet]`, n => `scale 🧪 A ${n[0]} g + B ${n[1]} g ; 📦 ? g ; =`],
+    'snc2d-e': [(n, m, q) => `card 💡 ; [진공에서~in a vacuum] c = 3.00 × 10^8 m/s ; ` + (/How fast/.test(q) ? `n = ${m(/n = ([\d.]+)/)}` : `[이 물질에서~in this material] v = ${m(/at (\S+) ×/)} × 10^8 m/s`), n => `lens0 ${n[1]} ${n[0]} cm`, (n, m, q) => (/surface/.test(q) ? `mir0 ${n[0]}` : `card 🪞 ; [입사각~angle of incidence] = ${n[0]}°`)],
+    'sbi3u-d': [(n, m) => { const a = m(/In (\S\S) ×/), b = m(/× (\S\S),/); return `tab × | ${a[0]} | ${a[1]} ; ${b[0]} | ? | ? ; ${b[1]} | ? | ?`; }, n => `flow 🧍 [체세포~Body cell] ${n[0]} > ✂️ [감수분열~Meiosis] > 🥚 [생식세포~Gamete] ?`],
+    'sbi3u-e': [n => `card 🫀 ; [심박수~heart rate] = ${n[0]} [회/분~beats/min] ; [1회 박출량~stroke volume] = ${n[1]} mL`],
+    'sch3u-b': [n => `tab [동위원소~Isotope] | [질량 (u)~Mass (u)] | [존재 비율~Abundance] ; 1 | ${n[1]} | ${n[0]}% ; 2 | ${n[3]} | ${n[2]}%`],
+    'sch3u-d': [(n, m) => `scale 🧪 ${m(/of (\S+) \(M/)} ; ⚖️ ${m(/([\d.]+ (?:g|mol)) of/)} ; = ; M = ${m(/M = ([\d.]+)/)} g/mol`, (n, m) => `react ${D(m(/In (.*?), how/)).replace('→', '>')} ; [주어진 양~Given]: ${m(/from (.*?)\?/).replace(' of ', ' ')}`, n => `bars [이론값~Theoretical]=${n[0]} g ; [실제값~Actual]=${n[1]} g`],
+    'sch3u-e': [n => `beak ${n[0]} mol | ${n[1]} mL`, n => `beak ${n[1]} mol/L | ${n[0]} mL > ? mol/L | ${n[2]} mL`],
+    'sch3u-f': [n => `jars few ${n[0]} kPa, ${n[1]} L ; many ${n[2]} kPa, ? L`, n => `jars gas ${n[1]} °C, ${n[0]} L ; hot ${n[2]} °C, ? L`, n => `card 🛢️ ; n = ${n[0]} mol ; V = ${n[1]} L ; T = ${n[2]} K ; P = ?`],
+    'sph3u-b': [n => `obj 🚗 ; v ${n[0]} → ${n[1]} m/s ; m Δt = ${n[2]} s`, n => `obj 🚗 ; v v_1 = ${n[0]} m/s ; m a = ${n[1]} m/s² ; d Δd = ? (Δt = ${n[2]} s)`, n => `cliff Δy = ? ; ${n[0]} m/s ; Δt = ${n[1]} s`],
+    'sph3u-c': [n => `obj 📦 ; F ${n[1]} N ; f ${n[2]} N ; m ${n[0]} kg`, n => `force 📦 ; D F_g = ? (${n[0]} kg)`, n => `obj 📦 ; f F_f = ? ; m ${n[0]} kg ; v [미끄러지는 방향~sliding], μ = ${n[1]}`],
+    'sph3u-d': [n => `obj 🛒 ; m ${n[0]} kg ; v ${n[1]} m/s`, n => `card 🫖 ; ${W} ${n[0]} kg ; ΔT = ${n[1]} °C ; c = 4180 J/(kg·°C)`, n => `gr [시간 (일)~time (days)] ; [남은 비율 (%)~remaining (%)] ; ~0,100 ${n[1]},50 ${n[1] * 2},25 ${n[1] * 3},12.5 ${n[1] * 4},6.25`],
+    'sph3u-e': [n => `waves 1 ; λ = ${n[1]} m ; f = ${n[0]} Hz`, n => `card 🎵 ; f_1 = ${n[0]} Hz ; f_2 = ${n[1]} Hz`, (n, m) => `card 🌡️ ; [공기 온도~air temperature] = ${m(/at (\S+) °C/).replace('-', '−')} °C ; [소리의 빠르기~speed of sound] = ?`],
+    'sph3u-f': [n => `tab ⚡ | [1차 코일~Primary] | [2차 코일~Secondary] ; [감은 수~Turns] | ${n[0]} | ${n[1]} ; [전압~Voltage] | ${n[2]} V | ?`, n => `card 🔌 ; V = ${n[0]} V ; I = ${n[1]} A ; P = ?`],
+    'sbi4u-d': [n => `tab A | T | G | C ; ${n[0]}% | ? | ? | ?`, (n, m) => `rows [주형 DNA~Template DNA]: ${m(/DNA (.*?)\?/)} ; mRNA: 5′-?-3′`, n => `card 📜 ; mRNA [염기 수~bases] = ${n[0]} ; [코돈 하나~one codon] = 3 [염기~bases]`],
+    'sbi4u-f': [CENSUS, CENSUS],
+    'sch4u-d': [n => `card 🌡️ ; ${W} m = ${n[0]} g ; ΔT = ${n[1]} °C ; c = 4.18 J/(g·°C)`, (n, m) => `tab  | [반응~Reaction] | ΔH ; ① | ${m(/① (.*?),/)} | ${m(/① .*?ΔH = (.*?)\s+②/)} ; ② | ${m(/② (.*?),/)} | ${m(/② .*?ΔH = (.*?)\. /)} ; [목표~Target] | ${m(/ΔH for (.*?)\?|ΔH for (.*?)\.$/)} | ?`.replace('tab  |', 'tab # |'), (n, m) => `tab [실험~Trial] | [A] (mol/L) | [처음 속도~Initial rate] ; 1 | 1 | r ; 2 | ${m(/multiplied by ([\d.]+)/)} | ? × r`],
+    'sch4u-e': [(n, m, q) => `card 🧪 ; 25 °C ; ${/\[OH/.test(q) ? '[OH⁻]' : '[H⁺]'} = ${m(/\] = (.*?) mol/)} mol/L ; pH = ?`, (n, m) => `tab [물질~Substance] | A | B | C ; [평형 농도 (mol/L)~Equilibrium (mol/L)] | ${m(/\[A\] = ([\d.]+)/)} | ${m(/\[B\] = ([\d.]+)/)} | ${m(/\[C\] = ([\d.]+)/)}`],
+    'sch4u-f': [(n, m) => `tab [반쪽 전지~Half-cell] | E° (V) ; ${m(/of (\S+) \(/)} | ${m(/of \S+ \((.*?) V/)} ; ${m(/and (\S+) \(/)} | ${m(/and \S+ \((.*?) V/)}`, n => `card 🔋 ; I = ${n[0]} A ; t = ${n[1]} s ; F = 96 500 C/mol`],
+    'sph4u-b': [(n, m) => `card 🎠 ; m = ${n[0]} kg ; r = ${m(/(?:in a|radius) ([\d.]+) m/)} m ; v = ${m(/([\d.]+) m\/s/)} m/s`, n => { const u = n[1] * Math.PI / 180; return `vec ${Math.cos(u).toFixed(2)} 0 v_x ; 0 ${Math.sin(u).toFixed(2)} v_y ; = v = ${n[0]} m/s, ${n[1]}°`; }],
+    'sph4u-c': [n => `carts ${n[0]} kg | ${n[1]} m/s ; ${n[2]} kg | 0 m/s`, n => `card 🪀 ; k = ${n[0]} N/m ; x = ${n[1]} m ; E_e = ?`, n => `obj ⚾ ; v ${n[1]} m/s → 0 ; m ${n[0]} kg ; f F = ? (${n[2]} s)`],
+    'sph4u-d': [(n, m) => `tab  | [거리~Distance] | [힘~Force] ; [처음~Before] | r | F ; [나중~After] | ${m(/multiplied by (\S+)\. /).replace(/[{}]/g, '').replace('|', '/')} r | ? F`.replace('tab  |', 'tab # |'), n => `carts q_1 = ${n[0]} μC | r = ${n[2]} m ; q_2 = ${n[1]} μC | 0 `, n => `card 🔋 ; ΔV = ${n[1]} V ; d = ${n[0]} cm ; E = ?`],
+    'sph4u-e': [n => `card 🔦 ; λ = ${n[0]} nm ; [슬릿 간격~slit spacing] d = ${n[1]} mm ; [스크린까지~to the screen] L = ${n[2]} m`],
+    'sph4u-f': [(n, m) => `card 🚀 ; v = ${m(/at ([\d.]+)c/)} c ; Δt_0 = ${m(/shows ([\d.]+)/)} [년~years] ; Δt = ?`, n => `card 💡 ; λ = ${n[0]} nm ; hc = 1240 eV·nm`],
+    'ses4u-b': [n => `card 🌟 ; [연주 시차~parallax] = ${n[0]}″ ; [거리~distance] = ? pc`, n => `card 🌌 ; d = ${n[0]} Mpc ; H_0 = 70 km/s/Mpc`],
+    'ses4u-c': [(n, m, q) => (/period of/.test(q) ? `card 🪐 ; T = ${n[0]} [년~years] ; a = ? AU` : `card 🪐 ; a = ${n[0]} AU ; T = ? [년~years]`)],
+    'ses4u-d': [(n, m) => `gr [반감기 수~number of half-lives] ; [남은 모원소 (%)~parent left (%)] ; ~0,100 1,50 2,25 3,12.5 4,6.25`],
+    'ses4u-f': [n => `card 📈 ; [P파와 S파의 도착 시간 차이~gap between P and S] = ${n[0]} s ; [1초마다 약 8 km~about 8 km per second of gap]`, n => `card 🌍 ; [빠르기~speed] = ${n[0]} [cm/년~cm/year] ; [거리~distance] = ${n[1]} km`]
+  };
+  MS.gfig = (id, g, q) => { const f = FIG[id] && FIG[id][g]; if (!f) return undefined; const n = (q.q.en.match(/\d[\d,]*(\.\d+)?/g) || []).map(v => v.replace(/,/g, '')), m = r => { const x = r.exec(q.q.en); if (!x) throw new Error('gfig ' + id + g + ' ' + r + ' ' + q.q.en); return x[1] || x[2]; }; return figOf(f(n, m, q.q.en)); };
+
+  /* ---------- 시험지 ---------- */
+  const { shuffle } = MS, take = (a, n) => a.splice(0, n);
+  const terms = us => shuffle(us.flatMap(u => u.terms.map((t, i) => ({ unit: u.id, topic: t.topic, id: u.id + ':w' + i, w: t.w, d: t.d }))));
+  const match = T => ({ terms: T, order: shuffle(T.map((_, i) => i)) });
+  const groups = us => shuffle(us.flatMap(u => { const m = {}; u.figs.forEach(f => { if (f.grp) (m[f.grp] = m[f.grp] || []).push(f); }); return Object.values(m); }));
+  const nums = (us, lv) => shuffle(us.flatMap(u => u.gens.map((g, i) => [u, i, g[0]])).filter(g => lv === undefined || g[2] === lv));
+  const draw = (g, seen) => { for (let i = 0; i < 40; i++) { const q = MS.makeGen(g[0], g[1]); if (!seen.has(q.id)) { seen.add(q.id); return q; } } };
+  /* 문항 묶음 → 차례로 놓기: 같은 그림을 쓰는 문항은 붙여 둠 */
+  const build = (o, seen) => {
+    const mc = [], add = f => { if (f && !seen.has(f.id)) { seen.add(f.id); mc.push([MS.deal(f)]); } };
+    o.pics.forEach(add);
+    o.labels.forEach(a => { const p = shuffle(a).filter(f => !seen.has(f.id)).slice(0, 2); p.forEach(f => seen.add(f.id)); if (p.length) mc.push(p.sort((x, y) => (x.id < y.id ? -1 : 1)).map(MS.deal)); });
+    const num = o.nums.map(g => draw(g, seen)).filter(Boolean).map(q => [q]);
+    const calc = o.calc.map(g => draw(g, seen)).filter(Boolean);
+    /* 글 문항은 주제마다 하나. 빈칸 그림을 쓴 주제의 짝 문항은 그림에 답이 보이므로 뺌 */
+    const at = f => f.unit + ':' + f.topic, shown = new Set(mc.filter(g => g[0].grp || /:[lp]\d*/.test(g[0].id)).map(g => at(g[0]))), busy = new Set(shown);
+    while (mc.flat().length + num.length < o.size && o.text.length) { const free = f => !seen.has(f.id), j = o.text.findIndex(f => free(f) && !busy.has(at(f))), i = j >= 0 ? j : o.text.findIndex(f => free(f) && !(/:r/.test(f.id) && shown.has(at(f)))), f = o.text.splice(Math.max(0, i), 1)[0]; busy.add(at(f)); add(f); }
+    return { mc: shuffle(mc).concat(num).flat().map(q => Object.assign(q, { q: L(q.q.ko.replace(/ \([^()]* \d+\)$/, ''), q.q.en.replace(/ \([^()]* \d+\)$/, '')) }, { cat: q.cat || (q.gen !== undefined ? 'A' : 'K') })), match: match(o.terms), short: o.short, calc, minutes: o.minutes };
+  };
+  const texts = us => shuffle(us.flatMap(u => u.fixed.filter(f => f.level > 0)));
+  MS.unitPaper = id => { const u = unit(id), T = shuffle(u.tasks), short = take(T, 2), used = short.map(t => t.topic), N = nums([u]), c = N.findIndex(g => g[2] === 2), calc = c < 0 ? [] : N.splice(c, 1);
+    /* 서술형에 안 쓴 주제의 그림을 먼저 쓰고, 그림 문항이 일곱보다 적으면 나머지 주제에서 채움 */
+    const all = shuffle(u.figs.filter(f => !f.grp)), free = all.filter(f => !used.includes(f.topic)), labels = groups([u]).slice(0, 2), num = N.slice(0, 2), more = Math.max(0, 7 - free.length - labels.length * 2 - num.length);
+    return build({ pics: free.concat(all.filter(f => used.includes(f.topic)).slice(0, more)), labels, nums: num, calc, text: texts([u]), size: 10, terms: take(terms([u]), 5), short, minutes: 40 }, new Set()); };
+  /* 고정 시험 4회: 서술형·그림·용어는 회차끼리 겹치지 않음 */
+  const sets = (course, count) => { const us = MS.units.filter(u => u.course === course), W = shuffle(us.flatMap(u => u.tasks)), P = us.flatMap(u => u.figs.filter(f => !f.grp)), B = groups(us), T = terms(us), X = texts(us), A = nums(us), C = nums(us, 2), seen = new Set(), roll = (a, n) => Array.from({ length: Math.min(n, a.length) }, () => { const v = a.shift(); a.push(v); return v; });
+    const S = Array.from({ length: 4 }, () => take(W, 4)), at = s => s.map(w => P.find(p => p.unit === w.unit && p.topic === w.topic)).filter(Boolean);
+    return Array.from({ length: count }, (_, e) => build({ pics: at(S[(e + 1) % 4]), labels: roll(B, 3), nums: roll(A, 3), calc: roll(C, 2), text: X, size: 16, terms: take(T, 6), short: S[e], minutes: 60 }, seen)); };
+  const cache = {};
+  MS.EXAMS = 4;
+  MS.examPaper = (course, n) => { const c = cache[course] || (cache[course] = MS.seeded('paper' + course, () => sets(course, 4))); return JSON.parse(JSON.stringify(c[n])); };
+  MS.randomPaper = course => sets(course, 1)[0];
+  /* 서술형 연습: 그림 서술형 3 + 계산 1 */
+  MS.writtenPaper = id => { const u = unit(id), g = nums([u], 2).slice(0, 1); return { mc: [], match: null, short: shuffle(u.tasks).slice(0, 3), calc: g.map(v => draw(v, new Set())).filter(Boolean) }; };
+  /* 배점: 객관식·짝 1점, 서술형은 기준 수, 계산 3점 */
+  MS.CATS = { K: L('지식과 이해', 'Knowledge / Understanding'), T: L('사고와 탐구', 'Thinking / Investigation'), C: L('의사소통', 'Communication'), A: L('적용', 'Application') };
+  MS.paperMarks = p => { const o = { K: 0, T: 0, C: 0, A: 0 }; p.mc.forEach(q => { o[q.cat]++; }); if (p.match) o.K += p.match.terms.length; p.short.forEach(q => { o[q.cat] += q.pts.length; }); o.A += p.calc.length * 3; return o; };
+})(typeof window !== 'undefined' ? window : globalThis);

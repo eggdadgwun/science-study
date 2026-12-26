@@ -46,18 +46,26 @@ for (const u of MS.units) {
   const n = [0, 1, 2].map(l => { const b = MS.bankOf(u.id, l); if (b.length < 10) bad(w, '은행 ' + l + ' ' + b.length); if (new Set(b.map(q => q.id)).size !== b.length) bad(w, '은행 중복'); b.forEach(q => item(q, w + ' L' + l)); return b.length; });
   counts.push(w + ' ' + n.join('/'));
   for (let l = 0; l < 3; l++) for (let k = 0; k < 15; k++) { const p = MS.practice(u.id, l, 10); if (p.length !== 10 || new Set(p.map(q => q.id)).size !== 10) bad(w, '연습 L' + l + ' ' + p.length); p.forEach(q => { item(q, w + ' 연습'); const s = MS.similar(q, new Set([q.id])); item(s, w + ' 비슷한'); if (s.id === q.id) bad(w, '비슷한 문제가 같음'); }); }
-  const e = MS.written(u.id); if (e.length < 1) bad(w, '서술형 없음'); e.forEach(q => { both(q.q, w); both(q.explain, w); });
-  for (const [, f] of MS.gen[u.id] || []) for (let k = 0; k < 400; k++) { const q = f(); q.unit = u.id; item(q, w + ' 생성'); }
+  /* 그림 문제와 시험지 */
+  u.topics.forEach((t, i) => { if (!u.figs.some(f => f.topic === i && !f.grp)) bad(w, '그림 문제 없음: ' + t.h.ko); if (!u.tasks.some(f => f.topic === i)) bad(w, '그림 서술형 없음: ' + t.h.ko); });
+  u.figs.forEach(f => { if (!f.fig || !f.pool || !f.explain) return bad(w, '그림 문제 빠진 것 ' + f.id); pics(f.fig, w + ' ' + f.id); both(f.explain, w + ' ' + f.id); if (f.pool.length < 4) bad(w, '보기 부족 ' + f.id); });
+  u.tasks.forEach(f => { both(f.q, f.id); if (!/^[KTCA]$/.test(f.cat) || f.pts.length < 2 || !f.fig) bad(w, '서술형 기준 ' + f.id); f.pts.forEach(p => both(p, f.id)); });
+  let leak = 0; const sheet = (p, W, n) => { p.mc.forEach(q => { item(q, W); if (!q.cat) bad(W, '영역 없음 ' + q.id); }); if (p.mc.length !== n) bad(W, '객관식 ' + p.mc.length); if (new Set(p.mc.map(q => q.id)).size !== n) bad(W, '객관식 중복'); const f = p.mc.filter(q => q.fig).length, L = new Set(p.mc.filter(q => /:[lp]/.test(q.id)).map(q => q.unit + q.topic)); if (p.mc.some(q => !q.fig && /:r/.test(q.id) && L.has(q.unit + q.topic))) leak++; if (f < n * 0.6) bad(W, '그림 문항 ' + f + '/' + n); };
+  for (let k = 0; k < 6; k++) { const p = MS.unitPaper(u.id); sheet(p, w + ' 단원 시험', 10); if (p.match.terms.length !== 5 || p.short.length !== 2) bad(w, '단원 시험 구성'); }
+  if (leak) bad(w, '빈칸 그림에 다른 문항의 답이 보임 ' + leak + '/6');
+  const e = MS.writtenPaper(u.id); if (e.short.length !== 3) bad(w, '서술형 ' + e.short.length);
+  for (const [, f] of MS.gen[u.id] || []) for (let k = 0; k < 400; k++) { const q = f(); q.unit = u.id; item(q, w + ' 생성'); if (k < 40) { const g = MS.gfig(u.id, MS.gen[u.id].findIndex(v => v[1] === f), q); if (!g) bad(w, '숫자 문제 그림 없음'); else pics(g, w + ' ' + q.q.en.slice(0, 30)); } }
 }
 for (const id of Object.keys(MS.gen)) if (!MS.unit(id)) bad('생성기', '없는 단원 ' + id);
 for (const c of MS.courses) {
-  const used = new Set();
-  for (let n = 0; n < MS.EXAMS; n++) { const a = MS.examOf(c.id, n), b = MS.examOf(c.id, n); if (JSON.stringify(a) !== JSON.stringify(b)) bad(c.id, n + 1 + '회 매번 다름'); if (a.length !== 20) bad(c.id, n + 1 + '회 ' + a.length + '문항'); a.forEach(q => { item(q, c.id + ' 시험'); if (used.has(q.id)) bad(c.id, '회차 간 중복 ' + q.id); used.add(q.id); }); }
-  const r = MS.randomExam(c.id); if (r.length !== 20 || new Set(r.map(q => q.id)).size !== 20) bad(c.id, '랜덤 시험');
+  const used = new Set(); let shorts = 0;
+  for (let n = 0; n < MS.EXAMS; n++) { const a = MS.examPaper(c.id, n), W = c.id + ' ' + (n + 1) + '회'; if (JSON.stringify(a) !== JSON.stringify(MS.examPaper(c.id, n))) bad(W, '매번 다름'); if (a.mc.length !== 16) bad(W, '객관식 ' + a.mc.length); if (a.mc.filter(q => q.fig).length < 10) bad(W, '그림 부족 ' + a.mc.filter(q => q.fig).length); if (a.short.length !== 4 || a.match.terms.length !== 6) bad(W, '구성'); a.mc.concat(a.calc).forEach(q => item(q, W)); a.mc.concat(a.short, a.calc).forEach(q => { if (used.has(q.id)) bad(W, '회차 간 중복 ' + q.id); used.add(q.id); }); }
+  const r = MS.randomPaper(c.id); if (r.mc.length !== 16) bad(c.id, '랜덤 시험');
 }
 const v = globalThis.APP_VERSION || (globalThis.window && window.APP_VERSION), top = (read('CHANGELOG.md').match(/v(\d+\.\d+\.\d+)/) || [])[1];
 if (v !== top) bad('버전', v + ' ≠ ' + top);
 const list = [...errs.keys()];
+if (process.argv.includes('-v')) console.log('그림 문제 ' + MS.units.reduce((s, u) => s + u.figs.length, 0) + '개, 그림 서술형 ' + MS.units.reduce((s, u) => s + u.tasks.length, 0) + '개');
 if (process.argv.includes('-v')) console.log(counts.join('\n'));
 if (list.length) { console.log(list.slice(0, 120).join('\n')); console.log('문제 ' + list.length + '건'); process.exit(1); }
 console.log('통과: 과목 ' + MS.courses.length + '개, 단원 ' + MS.units.length + '개, 문제 ' + MS.units.reduce((s, u) => s + [0, 1, 2].reduce((t, l) => t + MS.bankOf(u.id, l).length, 0), 0) + '개');

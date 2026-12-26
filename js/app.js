@@ -12,8 +12,11 @@
   const me = () => { const d = db.users[db.cur].data; d.unit = d.unit || {}; d.solved = d.solved || {}; d.exams = d.exams || {}; return d; };
   const ava = i => db.users[i].avatar === undefined ? i : db.users[i].avatar;
   const mark = (id, key, v) => { const u = me().unit[id] || (me().unit[id] = {}); u[key] = v; save(); };
-  const T = (ko, en) => (db.lang === 'ko' ? ko : en);
-  const P = v => (v && typeof v === 'object') ? (v[db.lang] || v.ko || v.en || '') : String(v);
+  /* 시험지는 학교처럼 영어로 볼 수 있게, 그리는 동안만 말을 바꿈 */
+  let over = null;
+  const lang = () => over || db.lang, within = (l, f) => { const old = over; over = l; try { return f(); } finally { over = old; } };
+  const T = (ko, en) => (lang() === 'ko' ? ko : en);
+  const P = v => (v && typeof v === 'object') ? (v[lang()] || v.ko || v.en || '') : String(v);
   const today = () => { const d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); };
 
   /* ---------- 수식 표시 / math formatting (입력은 항상 escape) ---------- */
@@ -44,6 +47,7 @@
       '<ol class="steps"><li><b>✏️ ' + T('이 문제의 풀이', 'This question') + '</b><p>' + fmt(it.explain) + '</p></li>' +
       (t ? '<li><b>💡 ' + T('관련 개념', 'The idea behind it') + ' · ' + fmt(t.h) + '</b>' + picOf(u, it.topic) + body(t) + '</li>' : '<li><a href="#/unit/' + u.id + '">📖 ' + T('개념 다시 보기', 'Review the concepts') + '</a></li>') + '</ol></details>';
   };
+  const ABCD = 'ABCDEFGH', figBox = f => (f ? '<div class="figbox">' + MS.picFig(f, lang()) + '</div>' : '');
   const makeSet = (id, lv, n) => MS.practice(id, lv, n);
   const TYPES = [[MS.L('과학 용어', 'Science vocabulary'), MS.L('영어 용어까지 함께 외우면 수업이 쉬워져요.', 'Learn the exact words your teacher uses.')], [MS.L('개념 이해', 'Understanding ideas'), MS.L('맞는 말과 틀린 말을 가르는 까닭을 찾아요.', 'Look for the reason a statement is true or false.')], [MS.L('적용과 계산', 'Applying and calculating'), MS.L('아는 것과 구할 것을 먼저 적어요.', 'Write down what you know and what you need.')]];
 
@@ -145,8 +149,8 @@
       return '<button class="card type l' + l + '" data-level="' + l + '"><span class="num">' + T('유형 0', 'Type 0') + (l + 1) + '</span><span class="diff">' + T(...LEVELS[l]) + ' ' + '●'.repeat(l + 1) + '○'.repeat(2 - l) + '</span><strong>' + esc(P(ty[0])) + (mastered(id + ':' + l) ? ' ⭐' : '') + '</strong><span class="tip">💡 ' + fmt(ty[1]) + '</span><small>' +
         (s ? T('정답률 ', 'Accuracy ') + Math.round(100 * s.right / s.total) + '%' : T('아직 안 풀었어요', 'Not started')) + ' · 📚 ' + (me().solved[id + ':' + l] || []).length + '/' + MS.bankOf(id, l).length + '</small></button><div class="actions under"><button data-bank="' + l + '">📚 ' + T('문제은행 ' + MS.bankOf(id, l).length + '문제', MS.bankOf(id, l).length + '-question bank') + '</button></div>';
     }).join('');
-    if (unitTab === 'essay') html = '<section class="card center">' + A.owl('think') + '<h4>' + T('풀이 과정을 직접 써 보세요', 'Write out your solution') + '</h4><p>' + T('연습장에 풀이를 쓴 뒤, 모범 답안과 비교해 스스로 채점해요.', 'Solve on paper, then compare with the model answer and grade yourself.') + '</p><button class="primary" id="essay">' + T('서술형 시작', 'Start written questions') + '</button></section>';
-    if (unitTab === 'final') html = '<section class="card center">' + A.trophy(info.best >= 90 ? 3 : info.best >= 75 ? 2 : info.best >= 60 ? 1 : 0) + '<h4>' + T('단원 마무리 평가', 'Unit test') + '</h4><p>' + T('10문제 · 100점 만점 · 제출 후 채점', '10 questions · 100 points · graded on submit') + '</p>' + (info.best !== undefined ? '<p>' + T('최고 점수', 'Best score') + ': <b>' + info.best + '</b></p>' : '') + '<button class="primary" id="final">' + T('시험 시작', 'Start test') + '</button></section>';
+    if (unitTab === 'essay') html = '<section class="card center">' + A.owl('think') + '<h4>' + T('풀이 과정을 직접 써 보세요', 'Write out your solution') + '</h4><p>' + T('그림과 자료를 보고 문장으로 답해요. 다 쓰면 채점 기준을 보고 스스로 점수를 매겨요.', 'Answer from figures and data in sentences, then mark yourself with the marking guide.') + '</p><button class="primary" id="essay">' + T('서술형 시작', 'Start written questions') + '</button></section>';
+    if (unitTab === 'final') html = '<section class="card center">' + A.trophy(info.best >= 90 ? 3 : info.best >= 75 ? 2 : info.best >= 60 ? 1 : 0) + '<h4>' + T('단원 마무리 평가', 'Unit test') + '</h4><p>' + T('학교 시험지처럼: 객관식 10 · 짝짓기 5 · 서술형 2 · 계산 (있는 단원만) · 40분. 종이로 인쇄해서 풀어도 돼요.', 'Like a school test: 10 multiple choice, 5 matching, 2 short answer, plus a problem where the unit has one. 40 minutes. You can print it too.') + '</p>' + (info.best !== undefined ? '<p>' + T('최고 점수', 'Best score') + ': <b>' + info.best + '</b></p>' : '') + '<button class="primary" id="final">' + T('시험 시작', 'Start test') + '</button></section>';
 
     app.innerHTML = '<a href="#/" class="back">← ' + T('단원 목록', 'All units') + '</a><div class="unithead">' + emoji(id) + '<div><small>' + esc(P(course(u.course).name)) + '</small><h2>' + esc(P(u.title)) + '</h2>' + (db.lang === 'ko' ? '<p class="muted small">' + esc(u.title.en) + '</p>' : '') + '<span class="stars">' + stars(id) + '</span></div></div>' +
       '<div class="tabs">' + tabs.map(([k, i, n]) => '<button data-tab="' + k + '" class="' + (k === unitTab ? 'on' : '') + '">' + i + ' ' + n + '</button>').join('') + '</div>' + html;
@@ -170,24 +174,103 @@
     });
     app.querySelectorAll('[data-say]').forEach(b => b.onclick = e => { e.preventDefault(); const x = new SpeechSynthesisUtterance(u.terms[+b.dataset.say].w.en); x.lang = 'en-CA'; x.rate = 0.85; speechSynthesis.cancel(); speechSynthesis.speak(x); });
     on('check', () => { mark(id, 'c', 1); start(makeSet(id, 0, 3), { title: MS.L('개념 확인', 'Quick check'), back, again: () => makeSet(id, 0, 3) }); });
-    const essay = () => MS.written(id);
-    on('essay', () => start(essay(), { title: MS.L('서술형', 'Written answers'), back, again: essay, essay: true }));
-    const final = () => MS.shuffle([].concat(...[3, 4, 3].map((n, l) => MS.practice(id, l, n))));
-    on('final', () => start(final(), { title: MS.L('단원 마무리', 'Unit test'), back, again: final, minutes: 20, unitId: id }));
+    on('essay', () => startPaper(() => MS.writtenPaper(id), { title: MS.L('서술형 연습 · ' + u.title.ko, 'Written Practice: ' + u.title.en), back, essay: id }));
+    on('final', () => startPaper(() => MS.unitPaper(id), { title: MS.L('단원 시험 · ' + u.title.ko, 'Unit Test: ' + u.title.en), back, minutes: 40, unitId: id }));
   }
 
   function start(items, opt) {
     stop();
     session = Object.assign({ items, i: 0, picks: items.map(() => null), done: false }, opt);
-    if (session.minutes) {
-      session.end = Date.now() + session.minutes * 60000;
+    go('#/play');
+  }
+
+  /* ---------- 시험지 / test paper ---------- */
+  /* get: 새 시험지를 만드는 함수. minutes 가 있으면 시간을 재고, 없으면 연습(서술형) */
+  const clock = s => { const left = Math.max(0, Math.round((s.end - Date.now()) / 1000)); return Math.floor(left / 60) + ':' + String(left % 60).padStart(2, '0'); };
+  function startPaper(get, opt) {
+    stop();
+    const p = get();
+    session = Object.assign({ paper: p, get, state: 'write', mc: p.mc.map(() => null), pair: p.match ? p.match.terms.map(() => '') : [], text: {}, pts: p.short.map(q => q.pts.map(() => false)).concat(p.calc.map(() => [false, false, false])), lang: db.paper || 'en' }, opt);
+    if (opt.minutes) {
+      session.end = Date.now() + opt.minutes * 60000;
       timer = setInterval(() => {
-        const left = Math.max(0, Math.round((session.end - Date.now()) / 1000)), el = document.getElementById('clock');
-        if (el) el.textContent = Math.floor(left / 60) + ':' + String(left % 60).padStart(2, '0');
-        if (!left) finish();
+        const el = document.getElementById('clock');
+        if (el) el.textContent = clock(session);
+        if (Date.now() >= session.end) handIn();
       }, 500);
     }
     go('#/play');
+  }
+  const CALC = [MS.L('쓸 식을 바르게 골라 썼다', 'Correct formula or method'), MS.L('값을 넣고 계산하는 과정을 보였다', 'Substitution and working shown'), MS.L('답과 단위가 맞다', 'Correct answer with units')];
+  const GRASS = [MS.L('주어진 것', 'Given'), MS.L('구할 것', 'Required'), MS.L('쓸 식', 'Analysis'), MS.L('풀이', 'Solution'), MS.L('답 (단위까지)', 'Statement')];
+  const LEVEL = v => (v >= 80 ? 4 : v >= 70 ? 3 : v >= 60 ? 2 : v >= 50 ? 1 : 0);
+  /* 영역마다 [얻은 점수, 전체] */
+  const tally = s => {
+    const p = s.paper, o = {}, all = MS.paperMarks(p); 'KTCA'.split('').forEach(c => { o[c] = [0, all[c]]; });
+    p.mc.forEach((q, i) => { if (s.mc[i] === q.answer) o[q.cat][0]++; });
+    if (p.match) p.match.terms.forEach((t, i) => { if (s.pair[i] !== '' && p.match.order[+s.pair[i]] === i) o.K[0]++; });
+    s.pts.forEach((a, i) => { o[i < p.short.length ? p.short[i].cat : 'A'][0] += a.filter(Boolean).length; });
+    return o;
+  };
+  const sums = o => Object.values(o).reduce((a, v) => [a[0] + v[0], a[1] + v[1]], [0, 0]);
+  function handIn() {
+    const s = session; if (!s || !s.paper || s.state !== 'write') return;
+    stop(); s.state = 'mark';
+    s.paper.mc.forEach((q, i) => record(q, s.mc[i] === q.answer));
+    if (!s.pts.length) return closePaper();
+    paperView(); window.scrollTo(0, 0);
+  }
+  function closePaper() {
+    const s = session, [got, all] = sums(tally(s)), pct = Math.round(100 * got / all); s.state = 'done';
+    if (s.unitId) mark(s.unitId, 'best', Math.max(pct, (me().unit[s.unitId] || {}).best || 0));
+    if (s.essay) mark(s.essay, 'e', 1);
+    if (s.name) me().tests.unshift({ date: today(), right: got, total: all, name: s.name });
+    if (s.exam) me().exams[s.exam] = Math.max(pct, me().exams[s.exam] || 0);
+    me().days[today()] = (me().days[today()] || 0) + s.pts.length;
+    save(); paperView(); window.scrollTo(0, 0); if (pct >= 80) confetti();
+  }
+
+  function paperView() {
+    const s = session, p = s.paper, w = s.state === 'write', PL = f => within(s.lang, f), all = MS.paperMarks(p), total = Object.values(all).reduce((a, b) => a + b, 0), score = tally(s);
+    let no = 0, part = 0;
+    const marks = n => '<span class="mk">[' + n + T('점', n === 1 ? ' mark' : ' marks') + ']</span>';
+    const head = (t, d, n) => '<h3 class="part">' + T('제' + (++part) + '부', 'Part ' + ABCD[part - 1]) + ': ' + t + ' ' + marks(n) + '</h3><p class="dir">' + d + '</p>';
+    const word = f => (/^(tab|rows)$/.test(f.kind) ? T('표를', 'table') : f.kind === 'gr' ? T('그래프를', 'graph') : T('그림을', 'diagram'));
+    const use = (f, a, b) => '<p class="use">' + (a === b ? T('다음 ' + word(f) + ' 보고 ' + a + '번에 답하세요.', 'Use the following ' + word(f) + ' to answer question ' + a + '.') : T('다음 ' + word(f) + ' 보고 ' + a + '번과 ' + b + '번에 답하세요.', 'Use the following ' + word(f) + ' to answer questions ' + a + ' and ' + b + '.')) + '</p>' + figBox(f);
+    const area = (k, n, ph) => '<textarea data-text="' + k + '" rows="' + n + '" placeholder="' + esc(ph || '') + '"' + (w ? '' : ' readonly') + '>' + esc(s.text[k] || '') + '</textarea>';
+    /* 채점할 때 해설은 보는 사람의 말로 */
+    const own = f => within(null, f);
+    const mcHtml = () => p.mc.map((q, i) => {
+      no++; const same = j => p.mc[j] && q.fig && p.mc[j].fig && JSON.stringify(p.mc[j].fig) === JSON.stringify(q.fig), ok = s.mc[i] === q.answer;
+      return '<div class="pq' + (w ? '' : ok ? ' ok' : ' ng') + '">' + (q.fig && !same(i - 1) ? use(q.fig, no, same(i + 1) ? no + 1 : no) : '') + '<p class="stem"><b>' + no + '.</b> ' + fmt(q.q) + '</p><div class="opts">' + q.choices.map((c, k) => '<button data-mc="' + i + '.' + k + '" class="' + (s.mc[i] === k ? 'sel' : '') + (!w && k === q.answer ? ' right' : '') + '"' + (w ? '' : ' disabled') + '><em>' + ABCD[k] + '</em><span>' + fmt(c) + '</span></button>').join('') + '</div>' + (w ? '' : own(() => '<div class="ans">' + (ok ? '⭕ ' : '❌ ') + T('정답 ', 'Answer ') + '<b>' + ABCD[q.answer] + '</b> · ' + fmt(q.explain) + '</div>' + (ok ? '' : detail(q, s.mc[i])))) + '</div>';
+    }).join('');
+    const matchHtml = () => { const m = p.match, n0 = no; no += m.terms.length; return '<div class="match"><ol class="tl">' + m.terms.map((t, i) => { const at = m.order.indexOf(i), ok = +s.pair[i] === at && s.pair[i] !== ''; return '<li class="' + (w ? '' : ok ? 'ok' : 'ng') + '"><select data-pair="' + i + '" aria-label="' + (n0 + i + 1) + '"' + (w ? '' : ' disabled') + '><option value="">__</option>' + m.order.map((_, k) => '<option value="' + k + '"' + (s.pair[i] !== '' && +s.pair[i] === k ? ' selected' : '') + '>' + ABCD[k] + '</option>').join('') + '</select> <b>' + (n0 + i + 1) + '.</b> ' + fmt(t.w) + (w || ok ? '' : ' <mark>' + ABCD[at] + '</mark>') + '</li>'; }).join('') + '</ol><ol class="dl">' + m.order.map((i, k) => '<li><b>' + ABCD[k] + '.</b> ' + fmt(m.terms[i].d) + '</li>').join('') + '</ol></div>'; };
+    const rubric = (k, list, model) => own(() => '<div class="ans"><b>' + T('채점 기준', 'Marking guide') + '</b> · ' + T('내 답에 들어 있으면 눌러서 1점씩 주세요.', 'Tick each point your answer includes (1 mark each).') + list.map((t, j) => '<label class="pt"><input type="checkbox" data-pt="' + k + '.' + j + '"' + (s.pts[k][j] ? ' checked' : '') + (s.state === 'done' ? ' disabled' : '') + '> ' + fmt(t) + '</label>').join('') + (model || '') + '</div>');
+    const shortHtml = () => p.short.map((q, i) => { no++; return '<div class="pq">' + use(q.fig, no, no) + '<p class="stem"><b>' + no + '.</b> ' + fmt(q.q) + ' ' + marks(q.pts.length) + ' <i class="cat">' + q.cat + '</i></p>' + area('s' + i, q.pts.length + 2) + (w ? '' : rubric(i, q.pts)) + '</div>'; }).join('');
+    const calcHtml = () => p.calc.map((q, i) => { no++; return '<div class="pq">' + (q.fig ? use(q.fig, no, no) : '') + '<p class="stem"><b>' + no + '.</b> ' + fmt(q.q) + ' ' + marks(3) + ' <i class="cat">A</i></p><div class="grass">' + GRASS.map((g, j) => '<label><span>' + fmt(g) + '</span>' + area('c' + i + j, j === 3 ? 3 : 1) + '</label>').join('') + '</div>' + (w ? '' : rubric(p.short.length + i, CALC, own(() => '<p>' + T('답', 'Answer') + ' <mark>' + fmt(q.choices[q.answer]) + '</mark><br>' + fmt(q.explain) + '</p>'))) + '</div>'; }).join('');
+    const formulas = () => { const ids = [...new Set(p.mc.concat(p.short, p.calc).map(q => q.unit))], F = ids.flatMap(id => unit(id).topics.flatMap(t => t.body.filter(b => b.f).map(b => b.t))); return F.length ? '<details class="sheetf"><summary>📐 ' + T('공식표 (시험 때 함께 주는 종이)', 'Formula sheet') + '</summary><ul>' + F.map(f => '<li>' + fmt(f) + '</li>').join('') + '</ul></details>' : ''; };
+    const table = '<table class="ktca"><tr>' + PL(() => 'KTCA'.split('').map(c => '<th><b>' + c + '</b> <span>' + esc(P(MS.CATS[c])) + '</span></th>').join('') + '<th>' + T('합계', 'Total') + '</th>') + '</tr><tr>' + 'KTCA'.split('').map(c => '<td>' + (!all[c] ? '–<b id="k' + c + '" hidden></b>' : (w ? '&nbsp;&nbsp;&nbsp;' : '<b id="k' + c + '">' + score[c][0] + '</b>') + ' / ' + all[c]) + '</td>').join('') + '<td>' + (w ? '&nbsp;&nbsp;&nbsp;' : '<b id="ksum">' + sums(score)[0] + '</b>') + ' / ' + total + '</td></tr></table>';
+    const pct = Math.round(100 * sums(score)[0] / total), lv = LEVEL(pct);
+    const banner = w ? '' : s.state === 'mark' ? '<section class="card explain"><b>✍️ ' + T('이제 서술형을 스스로 채점해요', 'Now mark your written answers') + '</b><p>' + T('객관식과 짝짓기는 벌써 채점했어요. 아래 서술형 문제마다 채점 기준에 표시한 뒤 맨 아래 “채점 끝내기”를 누르세요.', 'Multiple choice and matching are already marked. Tick the marking guide under each written question, then press “Finish marking” at the bottom.') + '</p></section>' :
+      '<section class="card center">' + A.trophy(pct >= 90 ? 3 : pct >= 70 ? 2 : pct >= 40 ? 1 : 0) + '<p class="score">' + pct + '%</p><p>' + (lv ? T('온타리오 성취 수준 ', 'Ontario achievement level ') + '<b>' + lv + '</b>' + (lv === 3 ? T(' (교육과정의 기준)', ' (the provincial standard)') : '') : T('아직 수준 1(50%)에 닿지 못했어요. 개념을 다시 보고 도전해 봐요.', 'Below Level 1 (50%) for now. Review the ideas and try again.')) + '</p><div class="actions mid"><button class="primary" id="pagain">' + (s.exam ? T('같은 시험 다시 풀기', 'Retake this exam') : T('새 문제로 다시', 'New questions')) + '</button><a class="btn" href="' + s.back + '">' + T('돌아가기', 'Back') + '</a></div></section>';
+    const sheet = PL(() => '<div class="ph"><div><h2>' + esc(P(s.title)) + '</h2><p>' + T('시간', 'Time') + ': ' + (s.minutes ? s.minutes + T('분', ' minutes') : T('제한 없음', 'no limit')) + ' · ' + T('전체 ', 'Total: ') + total + T('점', ' marks') + '</p></div><div class="nm"><p>' + T('이름', 'Name') + ': <u>' + esc(db.users[db.cur].name) + '</u></p><p>' + T('날짜', 'Date') + ': <u>' + today() + '</u></p></div></div>') + table + PL(() => formulas() +
+      (p.mc.length ? head(T('객관식', 'Multiple Choice'), T('가장 알맞은 답을 하나 고르세요.', 'Choose the letter of the best answer.'), p.mc.length) + mcHtml() : '') +
+      (p.match ? head(T('짝짓기', 'Matching'), T('용어마다 알맞은 뜻의 글자를 고르세요.', 'Write the letter of the correct definition beside each term.'), p.match.terms.length) + matchHtml() : '') +
+      (p.short.length ? head(T('서술형', 'Short Answer'), T('그림과 자료를 근거로 완전한 문장으로 답하세요.', 'Answer in full sentences. Refer to the figure or data.'), p.short.reduce((a, q) => a + q.pts.length, 0)) + shortHtml() : '') +
+      (p.calc.length ? head(T('계산 문제', 'Problem Solving'), T('풀이 과정을 모두 쓰세요. 답에는 단위를 붙이세요.', 'Show all your work. Include units in your answer.'), p.calc.length * 3) + calcHtml() : ''));
+    app.innerHTML = '<div class="top ptop"><button id="pquit" aria-label="' + T('나가기', 'Quit') + '">✕</button><button id="plang">🌐 ' + (s.lang === 'en' ? '한국어' : 'English') + '</button><button id="pprint">🖨️ ' + T('인쇄', 'Print') + '</button>' + (w && s.minutes ? '<b id="clock">' + clock(s) + '</b>' : '<span></span>') + '</div>' + banner + '<article class="paper' + (w ? '' : ' marked') + '" lang="' + s.lang + '">' + sheet + '<p class="end">— ' + PL(() => T('수고했어요', 'End of test')) + ' —</p></article><div class="actions">' + (w ? '<button class="primary grow" id="phand">' + T('제출하기', 'Submit') + '</button>' : s.state === 'mark' ? '<button class="primary grow" id="pdone">' + T('채점 끝내기', 'Finish marking') + '</button>' : '') + '</div>';
+    const on = (id, f) => { const e = document.getElementById(id); if (e) e.onclick = f; };
+    /* 답을 고를 때 화면을 새로 그리지 않아 쓰던 글이 그대로 남음 */
+    app.querySelectorAll('[data-mc]').forEach(b => b.onclick = () => { const [i, k] = b.dataset.mc.split('.').map(Number); s.mc[i] = s.mc[i] === k ? null : k; b.parentNode.querySelectorAll('button').forEach((x, j) => x.classList.toggle('sel', s.mc[i] === j)); });
+    app.querySelectorAll('[data-pair]').forEach(b => b.onchange = () => { s.pair[+b.dataset.pair] = b.value; });
+    app.querySelectorAll('[data-text]').forEach(b => { const fit = () => { if (b.scrollHeight > b.clientHeight + 4) b.style.height = Math.ceil(b.scrollHeight / 32) * 32 + 'px'; }; b.oninput = () => { s.text[b.dataset.text] = b.value; fit(); }; if (b.value) fit(); });
+    app.querySelectorAll('[data-pt]').forEach(b => b.onchange = () => { const [i, j] = b.dataset.pt.split('.').map(Number); s.pts[i][j] = b.checked; const o = tally(s); 'KTCA'.split('').forEach(c => { document.getElementById('k' + c).textContent = o[c][0]; }); document.getElementById('ksum').textContent = sums(o)[0]; });
+    on('plang', () => { const y = window.scrollY; s.lang = s.lang === 'en' ? 'ko' : 'en'; db.paper = s.lang; save(); paperView(); window.scrollTo(0, y); });
+    on('pprint', () => window.print());
+    on('pquit', () => { const used = s.mc.some(v => v !== null) || Object.values(s.text).some(Boolean); if (w && used && !confirm(T('나가면 쓴 답이 지워져요. 나갈까요?', 'Your answers will be lost. Leave?'))) return; go(s.back); });
+    on('phand', () => { const blank = s.mc.filter(v => v === null).length + s.pair.filter(v => v === '').length; if (blank && !confirm(T('안 푼 문제가 ' + blank + '개 있어요. 제출할까요?', blank + ' unanswered. Submit anyway?'))) return; handIn(); });
+    on('pdone', closePaper);
+    on('pagain', () => startPaper(s.get, { title: s.title, back: s.back, minutes: s.minutes, unitId: s.unitId, essay: s.essay, exam: s.exam, name: s.name }));
   }
 
   function confetti() {
@@ -198,70 +281,46 @@
 
   function play() {
     const s = session; if (!s) return go('#/');
+    if (s.paper) return paperView();
     if (s.done) return result();
-    const it = s.items[s.i], pickd = s.picks[s.i], test = !!s.minutes, shown = !test && pickd !== null, last = s.i === s.items.length - 1;
-    const good = s.essay ? pickd === it.answer : pickd === it.answer;
-    const dots = '<div class="dots">' + s.items.map((q, i) => '<i class="' + (i === s.i ? 'now ' : '') + (s.picks[i] === null ? '' : test ? 'sel' : s.picks[i] === q.answer ? 'good' : 'bad') + '"></i>').join('') + '</div>';
+    const it = s.items[s.i], pickd = s.picks[s.i], shown = pickd !== null, last = s.i === s.items.length - 1;
+    const good = pickd === it.answer;
+    const dots = '<div class="dots">' + s.items.map((q, i) => '<i class="' + (i === s.i ? 'now ' : '') + (s.picks[i] === null ? '' : s.picks[i] === q.answer ? 'good' : 'bad') + '"></i>').join('') + '</div>';
     let combo = 0; for (let i = s.i; i >= 0 && s.picks[i] === s.items[i].answer; i--) combo++;
     const tip = TYPES[it.level][1];
     let mid;
-    if (s.essay) {
-      mid = !s.revealed ? '<p class="muted">📝 ' + T('연습장에 풀이 과정과 답을 쓰세요.', 'Write your working and answer on paper.') + '</p><button class="primary wide" id="reveal">' + T('모범 답안 보기', 'Show model answer') + '</button>' :
-        '<div class="card explain"><b>' + T('모범 답안', 'Model answer') + '</b><ol><li>' + T('답', 'Answer') + ': <mark>' + fmt(it.choices[it.answer]) + '</mark></li><li>' + T('덧붙이면', 'More') + ': ' + fmt(it.explain) + '</li></ol>' +
-        (pickd === null ? '<div class="actions"><button id="yes">⭕ ' + T('풀이와 답이 맞았어요', 'I got it right') + '</button><button id="no">❌ ' + T('틀렸거나 부족해요', 'Not quite') + '</button></div>' : '<p>' + (good ? '⭕ ' + T('잘했어요!', 'Well done!') : '❌ ' + T('개념을 다시 보고 한 번 더 써 봐요.', 'Review the idea and try writing it again.')) + '</p>') + '</div>';
-    } else {
-      mid = '<div class="choices">' + it.choices.map((c, k) => {
-        let cls = pickd === k ? 'sel' : '';
-        if (shown) cls = k === it.answer ? 'good' : pickd === k ? 'bad' : '';
-        return '<button class="' + cls + '" data-k="' + k + '"' + (shown ? ' disabled' : '') + '><em>' + (k + 1) + '</em><span>' + fmt(c) + '</span></button>';
-      }).join('') + '</div>' + (shown ? '<div class="feedback ' + (good ? 'good' : 'bad') + '">' + A.owl(good ? 'cheer' : 'sad') + '<div><b>' + (good ? T('정답! +10 XP', 'Correct! +10 XP') + (combo > 1 ? ' 🔥' + combo + T('연속', ' in a row') : '') : T('아쉬워요. 다시 볼까요?', 'So close. Let’s look.')) + '</b><p>' + fmt(it.explain) + '</p>' + (good ? '' : '<p class="muted">💡 ' + fmt(tip) + '</p>') + '</div></div>' + (good ? '' : detail(it, pickd)) : '');
-    }
-    const ready = test || (s.essay ? pickd !== null : shown);
-    app.innerHTML = '<div class="top"><a href="' + s.back + '">✕</a><span>' + esc(P(s.title)) + ' · ' + (s.i + 1) + '/' + s.items.length + '</span>' + (test ? '<b id="clock"></b>' : '<span></span>') + '</div>' + dots +
-      '<section class="card q"><span class="tag">' + T(...LEVELS[it.level]) + '</span>' + '<p>' + fmt(it.q) + '</p>' + '</section>' + mid +
-      '<div class="actions">' + (test && s.i ? '<button id="prev">' + T('이전', 'Back') + '</button>' : '') +
-      (shown && !s.essay ? '<button id="twin"' + (good ? '' : ' class="warn"') + '>👯 ' + (good ? T('쌍둥이 문제', 'Twin question') : T('비슷한 문제로 다시!', 'Try a similar one!')) + '</button>' : '') +
+    mid = '<div class="choices">' + it.choices.map((c, k) => {
+      let cls = pickd === k ? 'sel' : '';
+      if (shown) cls = k === it.answer ? 'good' : pickd === k ? 'bad' : '';
+      return '<button class="' + cls + '" data-k="' + k + '"' + (shown ? ' disabled' : '') + '><em>' + ABCD[k] + '</em><span>' + fmt(c) + '</span></button>';
+    }).join('') + '</div>' + (shown ? '<div class="feedback ' + (good ? 'good' : 'bad') + '">' + A.owl(good ? 'cheer' : 'sad') + '<div><b>' + (good ? T('정답! +10 XP', 'Correct! +10 XP') + (combo > 1 ? ' 🔥' + combo + T('연속', ' in a row') : '') : T('아쉬워요. 다시 볼까요?', 'So close. Let’s look.')) + '</b><p>' + fmt(it.explain) + '</p>' + (good ? '' : '<p class="muted">💡 ' + fmt(tip) + '</p>') + '</div></div>' + (good ? '' : detail(it, pickd)) : '');
+    const ready = shown;
+    app.innerHTML = '<div class="top"><a href="' + s.back + '">✕</a><span>' + esc(P(s.title)) + ' · ' + (s.i + 1) + '/' + s.items.length + '</span>' + '<span></span></div>' + dots +
+      '<section class="card q"><span class="tag">' + T(...LEVELS[it.level]) + '</span>' + figBox(it.fig) + '<p>' + fmt(it.q) + '</p></section>' + mid +
+      '<div class="actions">' + (shown ? '<button id="twin"' + (good ? '' : ' class="warn"') + '>👯 ' + (good ? T('쌍둥이 문제', 'Twin question') : T('비슷한 문제로 다시!', 'Try a similar one!')) + '</button>' : '') +
       (!last ? '<button id="next" class="primary grow"' + (ready ? '' : ' disabled') + '>' + T('다음', 'Next') + ' →</button>' : '') +
-      (last || test ? '<button id="fin" class="' + (last ? 'primary grow' : '') + '"' + (ready ? '' : ' disabled') + '>' + T(test ? '제출하기' : '결과 보기', test ? 'Submit' : 'See results') + '</button>' : '') + '</div>';
+      (last ? '<button id="fin" class="primary grow"' + (ready ? '' : ' disabled') + '>' + T('결과 보기', 'See results') + '</button>' : '') + '</div>';
     app.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
       s.picks[s.i] = +b.dataset.k;
-      if (!test) { record(it, s.picks[s.i] === it.answer); if (s.picks[s.i] === it.answer) confetti(); }
+      record(it, s.picks[s.i] === it.answer); if (s.picks[s.i] === it.answer) confetti();
       play();
     });
     const on = (id, f) => { const e = document.getElementById(id); if (e) e.onclick = f; };
-    const grade = ok => { s.picks[s.i] = ok ? it.answer : -1; if (!it.id.includes(':e')) record(it, ok); else { const d = me(); d.days[today()] = (d.days[today()] || 0) + 1; save(); } if (ok) confetti(); play(); };
-    on('reveal', () => { s.revealed = true; play(); });
-    on('yes', () => grade(true));
-    on('no', () => grade(false));
     on('twin', () => {
       const q = MS.similar(it, new Set(s.items.map(x => x.id)));
       if (s.picks[s.i] === it.answer) delete q.src;
       s.items.splice(s.i + 1, 0, q); s.picks.splice(s.i + 1, 0, null); s.i++; play();
     });
-    on('next', () => { s.i++; s.revealed = false; play(); window.scrollTo(0, 0); });
-    on('prev', () => { s.i--; play(); });
-    on('fin', () => {
-      const blank = s.picks.filter(p => p === null).length;
-      if (test && blank && !confirm(T('안 푼 문제가 ' + blank + '개 있어요. 제출할까요?', blank + ' unanswered. Submit anyway?'))) return;
-      finish();
-    });
+    on('next', () => { s.i++; play(); window.scrollTo(0, 0); });
+    on('fin', finish);
   }
 
   const similarSet = list => { const seen = new Set(list.map(q => q.id)); return list.map(q => { const n = MS.similar(q, seen); seen.add(n.id); return n; }); };
   const score = s => s.items.filter((q, i) => s.picks[i] === q.answer).length;
   const points = s => Math.round(100 * score(s) / s.items.length);
   function finish() {
-    stop();
     const s = session; if (!s || s.done) return;
     s.done = true;
-    if (s.minutes) {
-      s.items.forEach((q, i) => record(q, s.picks[i] === q.answer));
-      if (s.unitId) mark(s.unitId, 'best', Math.max(points(s), (me().unit[s.unitId] || {}).best || 0));
-      else me().tests.unshift({ date: today(), grade: s.grade, right: score(s), total: s.items.length, name: s.name });
-      if (s.exam) me().exams[s.exam] = Math.max(points(s), me().exams[s.exam] || 0);
-      save();
-    }
-    if (s.essay) mark(s.items[0].unit, 'e', 1);
     result();
     if (points(s) >= 80) confetti();
   }
@@ -270,33 +329,33 @@
     const s = session, r = score(s), pct = points(s);
     app.innerHTML = '<section class="card center">' + A.trophy(pct >= 90 ? 3 : pct >= 70 ? 2 : pct >= 40 ? 1 : 0) + '<p class="score">' + pct + T('점', ' pts') + '</p><p>' + r + ' / ' + s.items.length + '</p>' + A.owl(pct >= 80 ? 'cheer' : pct >= 50 ? 'happy' : 'think') + '<p>' +
       (pct >= 80 ? T('아주 잘했어요. 다음 단계에 도전!', 'Great work. Try the next step!') : pct >= 50 ? T('좋아요. 틀린 문제를 복습해 봅시다.', 'Good. Review the ones you missed.') : T('개념 그림을 다시 보고 도전해 봐요.', 'Look at the concept pictures and try again.')) +
-      '</p><div class="actions mid">' + (r < s.items.length && !s.essay ? '<button class="warn" id="sim">👯 ' + T('틀린 ' + (s.items.length - r) + '문제와 비슷한 문제 풀기', 'Practise ' + (s.items.length - r) + ' similar questions') + '</button>' : '') + (s.again ? '<button class="primary" id="again">' + (s.exam ? T('같은 시험 다시 풀기', 'Retake this exam') : T('새 문제로 다시', 'New questions')) + '</button>' : '') + '<a class="btn" href="' + s.back + '">' + T('돌아가기', 'Back') + '</a></div></section>' +
-      s.items.map((q, i) => '<details class="card ' + (s.picks[i] === q.answer ? 'good' : 'bad') + '"' + (s.picks[i] === q.answer ? '' : ' open') + '><summary>' + (s.picks[i] === q.answer ? '⭕' : '❌') + ' ' + (i + 1) + '. ' + fmt(q.q) + '</summary>' + (s.essay ? '' : '<p>' + T('내 답', 'Your answer') + ': ' + (s.picks[i] === null ? '—' : fmt(q.choices[s.picks[i]])) + '</p>') + '<p>' + T('정답', 'Answer') + ': <mark>' + fmt(q.choices[q.answer]) + '</mark></p><p class="muted">' + fmt(q.explain) + '</p>' + (s.picks[i] === q.answer ? '' : detail(q, s.essay ? null : s.picks[i])) + '</details>').join('');
+      '</p><div class="actions mid">' + (r < s.items.length ? '<button class="warn" id="sim">👯 ' + T('틀린 ' + (s.items.length - r) + '문제와 비슷한 문제 풀기', 'Practise ' + (s.items.length - r) + ' similar questions') + '</button>' : '') + (s.again ? '<button class="primary" id="again">' + T('새 문제로 다시', 'New questions') + '</button>' : '') + '<a class="btn" href="' + s.back + '">' + T('돌아가기', 'Back') + '</a></div></section>' +
+      s.items.map((q, i) => '<details class="card ' + (s.picks[i] === q.answer ? 'good' : 'bad') + '"' + (s.picks[i] === q.answer ? '' : ' open') + '><summary>' + (s.picks[i] === q.answer ? '⭕' : '❌') + ' ' + (i + 1) + '. ' + fmt(q.q) + '</summary>' + figBox(q.fig) + ('<p>' + T('내 답', 'Your answer') + ': ' + (s.picks[i] === null ? '—' : fmt(q.choices[s.picks[i]])) + '</p>') + '<p>' + T('정답', 'Answer') + ': <mark>' + fmt(q.choices[q.answer]) + '</mark></p><p class="muted">' + fmt(q.explain) + '</p>' + (s.picks[i] === q.answer ? '' : detail(q, s.picks[i])) + '</details>').join('');
     const sim = document.getElementById('sim');
     if (sim) sim.onclick = () => { const miss = s.items.filter((q, i) => s.picks[i] !== q.answer); start(similarSet(miss), { title: MS.L('비슷한 문제 복습', 'Similar questions'), back: s.back }); };
     const a = document.getElementById('again');
-    if (a) a.onclick = () => start(s.again(), { title: s.title, back: s.back, again: s.again, minutes: s.minutes, grade: s.grade, unitId: s.unitId, essay: s.essay, exam: s.exam, name: s.name });
+    if (a) a.onclick = () => start(s.again(), { title: s.title, back: s.back, again: s.again });
   }
 
   /* 실전 시험: 과목마다 고정 4회 + 랜덤 */
   function mock() {
     const list = groups(gradeTab).map(x => x.c), key = (c, n) => c.id + '|' + n;
-    app.innerHTML = '<section class="hero">' + A.owl('think') + '<div><div class="bubble">' + T('실전처럼! 20문항 · 30분 · 제출 후 채점', 'Real exam: 20 questions · 30 minutes · graded on submit') + '</div></div></section>' + gradeTabs() +
+    app.innerHTML = '<section class="hero">' + A.owl('think') + '<div><div class="bubble">' + T('학교 시험지처럼! 객관식 16 · 짝짓기 6 · 서술형 4 · 계산 문제 · 60분', 'Like a school exam: 16 multiple choice, 6 matching, 4 short answer, problems · 60 minutes') + '</div></div></section>' + gradeTabs() +
       list.map((c, i) => '<section class="card center"><h4>' + ['🧪', '🔭', '🧬', '🧲'][i % 4] + ' ' + esc(P(c.name)) + '</h4><div class="sets">' +
         Array.from({ length: MS.EXAMS }, (_, n) => { const best = me().exams[key(c, n)]; return '<button data-c="' + i + '" data-n="' + n + '" class="' + (best >= 90 ? 'full' : '') + '"><b>' + T((n + 1) + '회', 'Exam ' + (n + 1)) + '</b><small>' + (best === undefined ? T('도전!', 'Try it!') : (best >= 90 ? '⭐ ' : '') + T('최고 ' + best + '점', 'Best ' + best)) + '</small></button>'; }).join('') +
         '<button data-c="' + i + '"><b>🎲</b><small>' + T('랜덤 시험', 'Random') + '</small></button></div></section>').join('');
     onGrade(mock);
     app.querySelectorAll('[data-c]').forEach(b => b.onclick = () => {
-      const c = list[+b.dataset.c], fixed = b.dataset.n !== undefined, n = +b.dataset.n, get = () => (fixed ? MS.examOf(c.id, n) : MS.randomExam(c.id));
+      const c = list[+b.dataset.c], fixed = b.dataset.n !== undefined, n = +b.dataset.n, get = () => (fixed ? MS.examPaper(c.id, n) : MS.randomPaper(c.id));
       const name = MS.L(c.name.ko + ' ' + (fixed ? (n + 1) + '회' : '랜덤'), c.name.en + (fixed ? ' ' + (n + 1) : ' random'));
-      start(get(), { title: MS.L('실전 시험 · ' + name.ko, 'Exam · ' + name.en), back: '#/mock', again: get, minutes: 30, grade: null, name, exam: fixed ? key(c, n) : undefined });
+      startPaper(get, { title: MS.L('실전 시험 · ' + name.ko, 'Final Exam: ' + name.en), back: '#/mock', minutes: 60, name, exam: fixed ? key(c, n) : undefined });
     });
   }
 
   function wrong() {
     const w = me().wrong;
     app.innerHTML = '<section class="hero">' + A.owl(w.length ? 'think' : 'cheer') + '<div><div class="bubble">' + (w.length ? T('틀린 문제 ' + w.length + '개! 비슷한 문제를 맞히면 사라져요.', w.length + ' to review. Solve a similar one to clear it.') : T('틀린 문제가 없어요. 최고!', 'Nothing to review. Amazing!')) + '</div>' + (w.length ? '<div class="actions"><button class="primary" id="like">👯 ' + T('비슷한 문제로 복습', 'Practise similar ones') + '</button><button id="retry">' + T('틀린 문제 그대로', 'Same questions') + '</button></div>' : '') + '</div></section>' +
-      w.map(q => '<section class="card row">' + emoji(q.unit, true) + '<div><small>' + esc(P(unit(q.unit).title)) + ' · ' + T(...LEVELS[q.level]) + '</small><p>' + fmt(q.q) + '</p></div></section>').join('');
+      w.map(q => '<section class="card row">' + emoji(q.unit, true) + '<div><small>' + esc(P(unit(q.unit).title)) + ' · ' + T(...LEVELS[q.level]) + '</small>' + figBox(q.fig) + '<p>' + fmt(q.q) + '</p></div></section>').join('');
     const like = document.getElementById('like');
     if (like) like.onclick = () => { const get = () => similarSet(MS.shuffle(me().wrong).slice(0, 10)); start(get(), { title: MS.L('비슷한 문제 복습', 'Similar questions'), back: '#/wrong' }); };
     const b = document.getElementById('retry');
