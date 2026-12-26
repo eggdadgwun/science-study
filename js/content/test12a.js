@@ -190,7 +190,7 @@ wC 21일에 프로게스테론이 높은 까닭과, 28일에 줄면 일어나는
 ? 방형구 하나는 1 m²입니다. 200 m² 잔디밭의 민들레는 약 몇 포기인가? // Each quadrat is 1 m². About how many dandelions are in the 200 m² lawn?
 > 1400 | 28 | 700 | 5600
 - 평균 7포기 × 200 = 1400이에요. // The mean is 7 per m², and 7 × 200 = 1400.
-wT 이 추정을 더 믿을 수 있게 하는 방법 두 가지와, 민들레에는 방형구가 알맞고 물고기에는 표시-재포획이 알맞은 까닭을 쓰세요. // Give two ways to improve this estimate, and explain why quadrats suit dandelions but mark–recapture suits fish.
+wT 1 m² 방형구 4개로 넓은 잔디밭의 민들레 수를 추정했습니다. 이 추정을 더 믿을 수 있게 하는 방법 두 가지와, 민들레에는 방형구가 알맞고 물고기에는 표시-재포획이 알맞은 까닭을 쓰세요. // Four 1 m² quadrats were used to estimate the dandelions in a large lawn. Give two ways to improve this estimate, and explain why quadrats suit dandelions but mark–recapture suits fish.
 + 방형구 수를 늘린다 // Use more quadrats
 + 무작위로 놓는다 // Place them at random
 + 민들레는 움직이지 않고 물고기는 움직인다 // Dandelions stay in place, fish move
@@ -336,7 +336,7 @@ wA 용액이 100 g이고 온도가 14.0 °C 올랐을 때 나온 열을 구하�
 ? 물음표의 값은? // What is the missing value?
 > −110.5 | −676.5 | +110.5 | +676.5
 - 둘째 식을 뒤집어 더해요: −393.5 + 283.0 = −110.5 kJ. // Reverse the second equation and add: −393.5 + 283.0 = −110.5 kJ.
-wC 이 방법을 쓸 수 있는 까닭과, C를 태워 CO만 만드는 열을 바로 재기 어려운 까닭을 쓰세요. // Explain why this method works, and why the heat of forming only CO is hard to measure directly.
+wC 표의 위 두 식을 뒤집거나 더해 물음표의 값을 구할 수 있습니다. 이 방법을 쓸 수 있는 까닭과, C를 태워 CO만 만드는 열을 바로 재기 어려운 까닭을 쓰세요. // The missing value can be found by reversing and adding the other two equations. Explain why this method works, and why the heat of forming only CO is hard to measure directly.
 + 엔탈피는 길과 상관없이 처음과 끝으로만 정해진다 // Enthalpy change depends only on the initial and final states
 + 식을 뒤집으면 부호가 바뀐다 // Reversing an equation changes the sign
 + 태우면 CO₂도 함께 생긴다 // Burning carbon also produces some CO₂

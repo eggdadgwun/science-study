@@ -60,7 +60,7 @@ wA 집에 있는 물질을 순물질, 균일 혼합물, 불균일 혼합물로 �
 ? 40 °C의 물 100 g에 A를 60 g 넣고 충분히 저었습니다. 녹지 않고 남는 양은? // 60 g of A is stirred into 100 g of water at 40 °C. How much stays undissolved?
 > 15 g | 45 g | 60 g | 0 g
 - 40 °C에서는 45 g까지만 녹아요. 60 − 45 = 15 g. // At 40 °C only 45 g can dissolve. 60 − 45 = 15 g.
-wT 남은 A를 모두 녹이는 방법을 두 가지 쓰고, 그래프로 하나를 뒷받침하세요. // Give two ways to dissolve the rest of A, and support one with the graph.
+wT 40 °C의 물 100 g에 A 60 g을 넣었더니 일부가 녹지 않고 남았습니다. 남은 A를 모두 녹이는 방법을 두 가지 쓰고, 그래프로 하나를 뒷받침하세요. // 60 g of A is stirred into 100 g of water at 40 °C and some stays undissolved. Give two ways to dissolve the rest of A, and support one with the graph.
 + 온도를 높인다 // Raise the temperature
 + 물을 더 넣는다 // Add more water
 + 그래프에서 60 °C이면 70 g까지 녹는다는 자료를 썼다 // Uses the graph: at 60 °C up to 70 g dissolves

@@ -43,7 +43,7 @@ wT B, C, D를 알맞은 계나 영역으로 분류하고, 다세포인지 알려
 ? 가뭄 동안 크고 단단한 씨앗만 남았습니다. 그래프가 보여 주는 선택은? // During the drought only large, hard seeds were left. What type of selection does the graph show?
 > [방향성 선택~directional selection] | [안정화 선택~stabilizing selection] | [분단성 선택~disruptive selection] | [인위 선택~artificial selection]
 - 평균이 한쪽(깊은 부리)으로 옮겨 갔어요. // The average shifted one way, toward deeper beaks.
-wC 이 변화를 자연 선택의 단계로 설명하세요. // Explain this change using the steps of natural selection.
+wC 가뭄 동안 크고 단단한 씨앗만 남았습니다. 그래프의 변화를 자연 선택의 단계로 설명하세요. // During the drought only large, hard seeds were left. Explain the change in the graph using the steps of natural selection.
 + 부리 깊이에 유전되는 변이가 있었다 // There was inherited variation in beak depth
 + 깊은 부리의 새가 단단한 씨앗을 깨 더 많이 살아남았다 // Birds with deep beaks cracked hard seeds and survived more
 + 그 새들이 번식해 형질을 물려주었다 // They reproduced and passed on the trait
