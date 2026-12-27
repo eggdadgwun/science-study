@@ -3,18 +3,18 @@
 @snc1w-b | 🌎 | 지속가능한 생태계와 기후변화 // Sustainable Ecosystems and Climate Change
 # 지구의 네 권역 // Earth's four spheres
 ~rows 💨 대기권: 지구를 둘러싼 공기 ; 💧 수권: 바다, 강, 얼음의 모든 물 ; 🪨 암석권: 단단한 바위와 흙 ; 🌿 생물권: 생물이 사는 모든 곳 // 💨 Atmosphere: the air around Earth ; 💧 Hydrosphere: all water in oceans, rivers and ice ; 🪨 Lithosphere: solid rock and soil ; 🌿 Biosphere: everywhere life exists
-네 권역은 끊임없이 물질과 에너지를 주고받아요. 하나가 바뀌면 나머지도 바뀌어요. // The spheres constantly exchange matter and energy. Change one and the others change too.
+지구를 땅(암석권), 물(수권), 공기(대기권), 생물(생물권)로 나눠 봐요. 넷은 끊임없이 물질과 에너지를 주고받으므로 하나가 바뀌면 나머지도 바뀌어요. // We divide Earth into land (lithosphere), water (hydrosphere), air (atmosphere) and life (biosphere). They constantly trade matter and energy, so a change in one changes the others.
 * 생물권: 지구에서 생물이 살 수 있는 모든 영역 // biosphere: all the parts of Earth where life can exist
 * 지속가능성: 미래에도 이어 갈 수 있게 자원을 쓰는 것 // sustainability: using resources in a way that can continue into the future
 # 광합성과 세포 호흡 // Photosynthesis and respiration
 ~cycle ☀️ 광합성 > 🍬 포도당과 산소 > ⚡ 세포 호흡 > 💨 CO₂와 물 // ☀️ Photosynthesis > 🍬 Glucose and oxygen > ⚡ Cellular respiration > 💨 CO₂ and water
-두 과정은 서로 반대예요. 광합성은 에너지를 저장하고 호흡은 꺼내 써요. 식물은 둘 다 해요. // They are opposites: photosynthesis stores energy and respiration releases it. Plants do both.
+광합성은 빛 에너지를 포도당 속에 저장하고, 세포 호흡은 그 포도당을 풀어 에너지를 꺼내 써요. 들어가는 물질과 나오는 물질이 서로 반대예요. 식물은 둘 다 해요. // Photosynthesis stores light energy in glucose, and cellular respiration breaks that glucose down to use the energy. What goes into one comes out of the other. Plants do both.
 = 6CO₂ + 6H₂O + 빛 → C₆H₁₂O₆ + 6O₂ // 6CO₂ + 6H₂O + light → C₆H₁₂O₆ + 6O₂
 * 광합성: 빛으로 이산화 탄소와 물에서 포도당을 만드는 과정 // photosynthesis: making glucose from carbon dioxide and water using light
 * 세포 호흡: 포도당에서 에너지를 꺼내는 과정 // cellular respiration: releasing energy from glucose
 # 에너지 흐름과 물질 순환 // Energy flow and cycles
 ~pyr 🌿 생산자 10 000 kJ ; 🐇 1차 소비자 1000 kJ ; 🦊 2차 100 kJ ; 🦅 3차 10 kJ // 🌿 Producers 10 000 kJ ; 🐇 Primary 1000 kJ ; 🦊 Secondary 100 kJ ; 🦅 Tertiary 10 kJ
-한 영양 단계에서 다음 단계로 약 10%만 전해져요. 탄소와 질소는 순환해요. // Only about 10% passes to the next trophic level. Carbon and nitrogen, however, cycle.
+먹이사슬의 한 칸을 영양 단계라고 해요. 한 단계의 에너지 가운데 약 10%만 다음 단계의 몸에 남아요. 에너지는 이렇게 줄지만 탄소와 질소는 돌며 다시 쓰여요. // Each step of a food chain is a trophic level. Only about 10% of a level's energy ends up in the next. Energy shrinks this way, but carbon and nitrogen go around and are reused.
 * 영양 단계: 먹이사슬에서 생물이 차지하는 위치 // trophic level: an organism's position in a food chain
 * 탄소 순환: 탄소가 공기, 생물, 땅, 바다 사이를 도는 것 // carbon cycle: the movement of carbon among air, life, land and oceans
 * 환경 수용력: 한 환경이 오래 먹여 살릴 수 있는 최대 개체 수 // carrying capacity: the largest population an environment can support long-term
@@ -24,8 +24,8 @@
 * 완화: 온실 기체 배출을 줄여 기후변화를 늦추는 것 // mitigation: slowing climate change by cutting greenhouse gases
 * 생물 다양성: 한 지역에 사는 생물 종류의 풍부함 // biodiversity: the variety of life in an area
 E 풀이 20 000 kJ를 저장했어요. 2차 소비자가 쓸 수 있는 에너지는? // Grass stores 20 000 kJ. How much reaches the secondary consumer?
-> 1차 소비자: 20 000 × 0.1 = 2000 kJ // Primary: 20 000 × 0.1 = 2000 kJ
-> 2차 소비자: 2000 × 0.1 = 200 kJ // Secondary: 2000 × 0.1 = 200 kJ
+> 10%만 전해지므로 0.1을 곱해요. 1차 소비자: 20 000 × 0.1 = 2000 kJ // Only 10% is passed on, so multiply by 0.1. Primary consumer: 20 000 × 0.1 = 2000 kJ
+> 한 단계 더 가니 한 번 더 곱해요. 2차 소비자: 2000 × 0.1 = 200 kJ // One more level, so multiply once more. Secondary consumer: 2000 × 0.1 = 200 kJ
 ! 식물은 호흡하지 않는다고 생각하기 → 식물은 밤낮으로 세포 호흡을 해요 // Thinking plants do not respire → they respire day and night
 ! 오존층 구멍이 지구 온난화의 원인이라고 하기 → 주된 원인은 온실 기체 증가예요 // Blaming the ozone hole for warming → the main cause is added greenhouse gases
 o2 식물은 광합성과 세포 호흡을 모두 해요. // Plants carry out both photosynthesis and respiration.
@@ -50,18 +50,18 @@ x1 수권은 바닷물만 뜻해요. → 강, 지하수, 얼음, 수증기도 �
 @snc1w-c | ⚛️ | 물질의 본질 // The Nature of Matter
 # 원자 모형의 역사 // Models of the atom
 ~flow 🎱 돌턴 단단한 공 > 🍪 톰슨 전자가 박힌 공 > ☀️ 러더퍼드 작은 핵 > 🪐 보어 전자 껍질 // 🎱 Dalton solid ball > 🍪 Thomson electrons in a ball > ☀️ Rutherford tiny nucleus > 🪐 Bohr electron shells
-새 실험 결과가 나올 때마다 모형을 고쳤어요. 금박 실험은 원자가 거의 빈 공간임을 보여 주었어요. // Models were revised as new evidence appeared. The gold foil experiment showed atoms are mostly empty space.
+원자는 너무 작아 볼 수 없어서, 실험 결과에 맞는 그림(모형)을 만들어요. 얇은 금박에 알파 입자를 쏘았더니 대부분 그냥 지나가서, 원자가 거의 빈 공간임을 알게 됐어요. // Atoms are too small to see, so scientists build a picture (a model) that fits the experiments. When alpha particles were shot at thin gold foil, most went straight through, showing that an atom is mostly empty space.
 * 원자: 원소의 성질을 지닌 가장 작은 입자 // atom: the smallest particle with the properties of an element
 * 원자핵: 양성자와 중성자가 모인 원자의 중심 // atomic nucleus: the centre of an atom, holding protons and neutrons
 # 원자 속 입자 // Inside the atom
 ~rows 양성자: +1, 핵 안, 원자번호를 정함 ; 중성자: 0, 핵 안, 질량을 더함 ; 전자: −1, 핵 바깥 껍질 ; 질량수: 양성자 수 + 중성자 수 // Proton: +1, in the nucleus, sets the atomic number ; Neutron: 0, in the nucleus, adds mass ; Electron: −1, in shells outside ; Mass number: protons + neutrons
-중성 원자는 양성자와 전자의 수가 같아요. // A neutral atom has equal numbers of protons and electrons.
+양성자는 +1, 전자는 −1 전하예요. 둘의 수가 같으면 전하가 서로 지워져 0이 되고, 이런 원자를 중성이라고 해요. // A proton has charge +1 and an electron −1. When their numbers are equal the charges cancel to 0, and the atom is called neutral.
 = 중성자 수 = 질량수 − 원자번호 // neutrons = mass number − atomic number
 * 원자번호: 원자핵 속 양성자의 수 // atomic number: the number of protons in the nucleus
 * 질량수: 양성자와 중성자 수의 합 // mass number: the total of protons and neutrons
 # 보어-러더퍼드 모형 // Bohr–Rutherford diagrams
 ~draw bohr 2,8,1 ; Na
-껍질에는 안쪽부터 2, 8, 8개까지 들어가요(1~20번 원소). 가장 바깥 껍질의 전자가 성질을 정해요. // Shells fill 2, 8, 8 from the inside (first 20 elements). The outermost electrons decide how the element behaves.
+전자는 핵 둘레의 껍질에 있어요. 껍질마다 자리가 정해져 있어 안쪽부터 2, 8, 8개까지 들어가요(1~20번 원소). 다른 원자와 만나는 것은 가장 바깥 전자이므로, 이 전자가 성질을 정해요. // Electrons sit in shells around the nucleus. Each shell has limited places: 2, 8, 8 from the inside (elements 1 to 20). The outermost electrons are the ones that meet other atoms, so they decide the properties.
 * 원자가 전자: 가장 바깥 껍질에 있는 전자 // valence electron: one in the outermost shell
 # 주기율표와 물질 // The periodic table
 ~rows 알칼리 금속 (1족): 부드럽고 물과 세게 반응 ; 알칼리 토금속 (2족): 반응성이 큰 금속 ; 할로젠 (17족): 반응성이 큰 비금속 ; 비활성 기체 (18족): 거의 반응하지 않음 // Alkali metals (group 1): soft, react strongly with water ; Alkaline earths (group 2): reactive metals ; Halogens (group 17): reactive non-metals ; Noble gases (group 18): almost never react
@@ -97,19 +97,19 @@ x3 첫 번째 껍질에는 전자가 8개까지 들어가요. → 2개까지예�
 @snc1w-d | ⚡ | 전기의 원리와 응용 // Principles and Applications of Electricity
 # 정전기 // Static electricity
 ~rows 🎈 마찰: 문질러서 전자가 옮겨 가요 ; 🤝 접촉: 닿으면 같은 종류의 전하를 띠어요 ; 🧲 유도: 가까이만 가도 전하가 쏠려요 ; ⚡ 방전: 모인 전자가 한꺼번에 이동해요 // 🎈 Friction: rubbing moves electrons ; 🤝 Contact: touching gives the same kind of charge ; 🧲 Induction: being near makes charges shift ; ⚡ Discharge: built-up electrons jump at once
-움직이는 것은 언제나 전자예요. 같은 전하는 밀고 다른 전하는 끌어당겨요. // It is always electrons that move. Like charges repel and opposite charges attract.
+마찰로 옮겨 가는 것은 언제나 전자예요. 양성자는 핵에 묶여 있어요. 같은 전하끼리는 밀고, 다른 전하끼리는 끌어당겨요. // What moves when you rub things is always electrons; protons are locked in the nucleus. Like charges repel and unlike charges attract.
 * 도체: 전자가 쉽게 움직이는 물질 // conductor: a material electrons move through easily
 * 절연체: 전자가 잘 움직이지 못하는 물질 // insulator: a material electrons cannot move through easily
 # 전류, 전압, 저항 // Current, voltage, resistance
 ~tri V,I,R
-전압은 미는 세기, 전류는 흐르는 양, 저항은 방해하는 정도예요. 구할 것을 손으로 가리면 식이 보여요. // Voltage is the push, current is the flow, resistance is the opposition. Cover the one you want to see its formula.
+전압은 전하를 미는 세기, 전류는 1초에 지나가는 전하의 양, 저항은 흐름을 막는 정도예요. 세게 밀수록, 덜 막을수록 전류가 많이 흘러요. // Voltage is how hard charge is pushed, current is how much charge passes each second, and resistance is how much the flow is blocked. A stronger push or less blocking gives more current.
 = V = I × R (볼트 = 암페어 × 옴) // V = I × R (volts = amperes × ohms)
 * 전류: 1초 동안 흐르는 전하의 양 // current: how much charge flows each second
 * 전위차(전압): 전하 1만큼이 가진 에너지의 차이 // potential difference: the energy difference per unit of charge
 * 저항: 전하의 흐름을 방해하는 정도 // resistance: how strongly a material opposes the flow of charge
 # 직렬과 병렬 // Series and parallel
 ~vs 🔗 직렬: 길이 하나, 전류가 같음, 전압이 나뉨, 하나 끊기면 모두 꺼짐 ; 🔀 병렬: 길이 여러 개, 전압이 같음, 전류가 나뉨, 하나 꺼져도 나머지는 켜짐 // 🔗 Series: one path, same current, voltage is shared, one breaks and all go out ; 🔀 Parallel: several paths, same voltage, current is shared, the rest stay on
-집의 콘센트는 병렬이에요. 전류계는 직렬로, 전압계는 병렬로 연결해요. // Home outlets are in parallel. Connect ammeters in series and voltmeters in parallel.
+직렬은 길이 하나, 병렬은 길이 여러 개예요. 집의 콘센트는 병렬이라 하나를 꺼도 다른 것이 켜져 있어요. 전류계는 지나가는 전류를 세야 하니 길 가운데에(직렬), 전압계는 양 끝을 견주니 나란히(병렬) 연결해요. // A series circuit has one path; a parallel circuit has several. Home outlets are parallel, so switching one thing off leaves the rest on. An ammeter must count the current passing, so it goes in the path (series). A voltmeter compares two ends, so it goes alongside (parallel).
 = 직렬: R = R₁ + R₂,   병렬: {1|R} = {1|R₁} + {1|R₂} // series: R = R₁ + R₂,   parallel: {1|R} = {1|R₁} + {1|R₂}
 * 직렬 회로: 전류가 흐르는 길이 하나뿐인 회로 // series circuit: one with only a single path for current
 * 병렬 회로: 전류가 갈라져 흐르는 길이 둘 이상인 회로 // parallel circuit: one with two or more paths for current
@@ -119,9 +119,9 @@ x3 첫 번째 껍질에는 전자가 8개까지 들어가요. → 2개까지예�
 = 에너지(kWh) = 전력(kW) × 시간(h) // energy (kWh) = power (kW) × time (h)
 * 전력: 1초 동안 쓰는 전기 에너지 // power: electrical energy used each second
 E 12 V 전지에 4 Ω과 2 Ω을 직렬로 연결했어요. 전류와 각 저항의 전압은? // 4 Ω and 2 Ω are in series with a 12 V battery. Find the current and each voltage.
-> 전체 저항 4 + 2 = 6 Ω // total resistance: 4 + 2 = 6 Ω
+> 길이 하나라 두 저항을 차례로 지나요. 그래서 더해요: 4 + 2 = 6 Ω // There is one path through both resistors in turn, so add them: 4 + 2 = 6 Ω
 > 전류 I = 12 ÷ 6 = 2 A // current: I = 12 ÷ 6 = 2 A
-> 전압 4 × 2 = 8 V, 2 × 2 = 4 V. 합이 12 V라 맞아요. // voltages: 4 × 2 = 8 V and 2 × 2 = 4 V; they add to 12 V ✓
+> 전류는 두 곳에서 같아요. 전압 = 2 A × 4 Ω = 8 V, 2 A × 2 Ω = 4 V. 더하면 전지의 12 V와 같아요. // The current is the same in both. Voltages: 2 A × 4 Ω = 8 V and 2 A × 2 Ω = 4 V. They add up to the battery's 12 V.
 ! 전류가 전구를 지나며 줄어든다고 생각하기 → 직렬에서 전류는 어디나 같고 에너지가 바뀌어요 // Thinking bulbs use up current → in series the current is the same everywhere; energy is transferred
 ! 병렬로 저항을 더하면 전체 저항이 커진다고 보기 → 길이 늘어나 오히려 작아져요 // Expecting more resistance in parallel → extra paths make the total smaller
 o1 풍선을 머리에 문지르면 전자가 이동해요. // Rubbing a balloon on hair moves electrons.
@@ -148,18 +148,18 @@ x3 직렬로 연결한 전구 하나를 빼도 나머지는 켜져 있어요. �
 * 소행성: 주로 화성과 목성 사이에서 태양을 도는 바윗덩이 // asteroid: a rocky body orbiting the Sun, mostly between Mars and Jupiter
 # 지구, 달, 태양의 움직임 // Seasons, phases and eclipses
 ~draw seasons
-계절은 지구 축이 23.5° 기울어져 생겨요. 달의 모양은 햇빛 받는 부분이 보이는 정도에 따라 바뀌어요. // Seasons come from Earth's 23.5° tilt. Moon phases depend on how much of the sunlit side we see.
+지구의 축은 23.5° 기운 채 태양을 돌아요. 그래서 햇빛을 높은 각도로 받는 쪽이 여섯 달마다 바뀌고 계절이 생겨요. 달은 늘 절반만 햇빛을 받는데, 그 밝은 절반이 우리에게 보이는 만큼이 달의 모양이에요. // Earth's axis stays tilted at 23.5° as it goes around the Sun, so the half getting high, direct sunlight switches every six months. That makes the seasons. Half the Moon is always lit, and its phase is how much of that lit half we can see.
 * 자전: 천체가 자기 축을 중심으로 도는 것 // rotation: a body spinning on its own axis
 * 공전: 천체가 다른 천체 둘레를 도는 것 // revolution: a body travelling around another
 * 일식: 달이 태양을 가리는 현상 // solar eclipse: the Moon blocking our view of the Sun
 # 별의 일생 // Life of a star
 ~flow ☁️ 성운 > ✨ 원시별 > ☀️ 주계열성 > 🔴 적색 거성 > ⚪ 백색 왜성 // ☁️ Nebula > ✨ Protostar > ☀️ Main sequence > 🔴 Red giant > ⚪ White dwarf
-별은 수소를 헬륨으로 바꾸는 핵융합으로 빛나요. 아주 무거운 별은 초신성으로 터지고 중성자별이나 블랙홀이 돼요. // Stars shine by fusing hydrogen into helium. Very massive ones explode as supernovae and leave neutron stars or black holes.
+별의 중심은 아주 뜨겁고 눌려 있어서 수소가 헬륨으로 합쳐져요(핵융합). 이때 나오는 에너지로 빛나요. 아주 무거운 별은 끝에 초신성으로 터지고 중성자별이나 블랙홀을 남겨요. // The centre of a star is so hot and squeezed that hydrogen joins into helium (nuclear fusion), and the energy released makes it shine. Very massive stars end by exploding as supernovas, leaving a neutron star or black hole.
 * 핵융합: 가벼운 원자핵이 합쳐져 에너지를 내는 반응 // nuclear fusion: light nuclei joining and releasing energy
 * 성운: 별이 태어나는 가스와 먼지구름 // nebula: a cloud of gas and dust where stars form
 # 우주와 탐사 // The universe and exploration
 ~rows 🌌 은하수: 별이 천억 개 넘는 우리은하 ; 💥 대폭발: 약 138억 년 전 우주의 시작 ; 📏 광년: 빛이 1년 동안 가는 거리 ; 🦾 캐나다암: 우주정거장의 캐나다 로봇팔 // 🌌 Milky Way: our galaxy of over 100 billion stars ; 💥 Big Bang: the beginning, about 13.8 billion years ago ; 📏 Light-year: the distance light travels in a year ; 🦾 Canadarm: Canada's robotic arm in space
-먼 은하일수록 빨리 멀어져요. 우주가 팽창한다는 증거예요. // Distant galaxies move away faster: evidence that the universe is expanding.
+멀리 있는 은하를 재 보면 먼 것일수록 빨리 멀어져요. 부푸는 풍선 위의 점들처럼, 사이의 공간이 늘어나면 먼 점일수록 더 많이 멀어지기 때문이에요. // Measurements show that the further away a galaxy is, the faster it recedes. It is like dots on an inflating balloon: as the space between them stretches, dots further apart separate more.
 * 광년: 빛이 1년 동안 가는 거리 // light-year: the distance light travels in one year
 E 8광년 떨어진 별을 오늘 보면 언제의 모습일까요? // A star is 8 light-years away. When did the light you see tonight leave it?
 > 1광년은 빛이 1년 가는 거리예요. // A light-year is how far light goes in one year.
@@ -188,13 +188,13 @@ x3 별은 산소를 태워 빛나요. → 핵융합으로 빛나요. // Stars sh
 @snc2d-b | 🫀 | 생물의 조직, 기관, 기관계 // Tissues, Organs, and Systems of Living Things
 # 세포 주기와 체세포 분열 // The cell cycle and mitosis
 ~flow 📖 간기: 자라고 DNA 복제 > 🧬 전기: 염색체가 나타남 > ➖ 중기: 가운데 줄 섬 > ↔️ 후기: 양쪽으로 갈라짐 > 2️⃣ 말기: 핵이 두 개 > ✂️ 세포질 분열 // 📖 Interphase: growth and DNA copying > 🧬 Prophase: chromosomes appear > ➖ Metaphase: line up in the middle > ↔️ Anaphase: pulled apart > 2️⃣ Telophase: two nuclei form > ✂️ Cytokinesis
-체세포 분열로 똑같은 세포 두 개가 생겨요. 자라고 상처를 고치는 데 필요해요. // Mitosis makes two identical cells, for growth and repair.
+체세포 분열은 세포 하나가 염색체 수가 같은 세포 두 개로 나뉘는 일이에요. 몸이 자라고 상처를 고칠 때 똑같은 세포가 더 필요해서 일어나요. // In mitosis one cell divides into two with the same chromosomes. It happens because growing and healing need more of the same cells.
 * 체세포 분열: 핵이 나뉘어 똑같은 딸핵 두 개가 생기는 과정 // mitosis: division of the nucleus into two identical ones
 * 간기: 분열 사이에 세포가 자라고 DNA를 복제하는 시기 // interphase: the stage when a cell grows and copies its DNA
 * 암: 조절되지 않고 계속 분열하는 세포가 생기는 병 // cancer: disease in which cells divide without control
 # 특수화와 줄기세포 // Specialization and stem cells
 ~icons 🩸 적혈구: 산소 운반 ; 💪 근육 세포: 수축 ; 🧠 신경 세포: 신호 전달 ; 🌱 뿌리털 세포: 물 흡수 // 🩸 Red blood cell: carries oxygen ; 💪 Muscle cell: contracts ; 🧠 Nerve cell: sends signals ; 🌱 Root hair cell: absorbs water
-모든 세포의 DNA는 같지만 켜지는 유전자가 달라 모양과 일이 달라져요. // Your cells share the same DNA, but different genes are switched on, giving different shapes and jobs.
+몸의 세포는 거의 모두 같은 DNA를 가졌지만 켜 놓은 유전자가 달라요. 같은 요리책에서 다른 쪽을 펴 요리하는 것과 같아서 모양과 일이 달라져요. // Nearly all your body cells carry the same DNA, but different genes are switched on. It is like cooking from different pages of the same book, so the cells look and work differently.
 * 줄기세포: 여러 종류의 세포로 바뀔 수 있는 세포 // stem cell: one that can develop into different cell types
 * 세포 특수화: 세포가 특정한 일을 하도록 변하는 과정 // cell specialization: cells developing for a particular job
 # 동물의 기관계 // Animal organ systems
@@ -235,13 +235,13 @@ x4 체관은 물만 위로 옮겨요. → 체관은 당분을 옮기고 물은 �
 @snc2d-c | 💥 | 화학 반응 // Chemical Reactions
 # 이온과 화합물 이름 // Ions and naming
 ~rows NaCl: 염화 나트륨 (금속 + 비금속) ; CaCl₂: 염화 칼슘 (이온 전하의 합은 0) ; CO₂: 이산화 탄소 (분자: 숫자 접두사) ; Fe₂O₃: 산화 철(III) (전하를 로마 숫자로) // NaCl: sodium chloride (metal + non-metal) ; CaCl₂: calcium chloride (charges add to 0) ; CO₂: carbon dioxide (molecular: prefixes) ; Fe₂O₃: iron(III) oxide (Roman numeral for charge)
-금속은 전자를 잃어 +, 비금속은 얻어 − 이온이 돼요. 이온 화합물은 전하의 합이 0이 되게 개수를 맞춰요. // Metals lose electrons (+); non-metals gain them (−). In an ionic compound the charges must add to zero.
+금속은 전자를 내놓아 +, 비금속은 받아 − 이온이 돼요. +와 −가 끌려 붙은 것이 이온 화합물이에요. 전체는 중성이어야 하므로 전하의 합이 0이 되게 개수를 맞춰요. // Metals give away electrons and become + ions; non-metals take them and become − ions. The + and − attract to make an ionic compound. The whole must be neutral, so choose the numbers that make the charges add to 0.
 * 이온: 전자를 잃거나 얻어 전하를 띤 입자 // ion: a particle charged by losing or gaining electrons
 * 이온 화합물: 양이온과 음이온이 끌어당겨 생긴 물질 // ionic compound: one held together by attraction between + and − ions
 * 분자 화합물: 비금속끼리 전자를 함께 써서 생긴 물질 // molecular compound: non-metals sharing electrons
 # 질량 보존과 계수 맞추기 // Balancing equations
 ~vs 반응 전: H 4개, O 2개, 2H₂ + O₂ ; 반응 후: H 4개, O 2개, 2H₂O // Before: 4 H, 2 O, 2H₂ + O₂ ; After: 4 H, 2 O, 2H₂O
-원자는 없어지거나 생기지 않아요. 화학식 아래 숫자는 두고 앞의 계수만 바꿔요. // Atoms are neither created nor destroyed. Change only the coefficients in front, never the subscripts.
+반응은 원자들의 짝이 바뀌는 일이라, 원자가 없어지거나 생기지 않아요. 그래서 양쪽의 원자 수가 같아야 해요. 아래 작은 숫자를 바꾸면 다른 물질이 되므로 앞의 계수만 바꿔요. // A reaction only rearranges which atoms are joined; none vanish or appear. So both sides need the same count of each atom. Changing the small numbers would make a different substance, so change only the coefficients in front.
 = 2H₂ + O₂ → 2H₂O
 * 질량 보존 법칙: 반응 앞뒤의 전체 질량이 같다는 법칙 // law of conservation of mass: total mass is the same before and after a reaction
 * 계수: 화학식 앞에 써서 개수를 나타내는 숫자 // coefficient: the number in front of a formula
@@ -252,11 +252,11 @@ x4 체관은 물만 위로 옮겨요. → 체관은 당분을 옮기고 물은 �
 * 연소: 물질이 산소와 빠르게 반응해 열과 빛을 내는 것 // combustion: rapid reaction with oxygen giving heat and light
 # 산과 염기 // Acids and bases
 ~layers 🍋 pH 0~6: 산성, 레몬, 식초 ; 💧 pH 7: 중성, 순수한 물 ; 🧼 pH 8~14: 염기성, 비누, 배수구 세정제 // 🍋 pH 0–6: acidic, lemon, vinegar ; 💧 pH 7: neutral, pure water ; 🧼 pH 8–14: basic, soap, drain cleaner
-pH가 1 줄면 산성이 10배 강해져요. 산과 염기가 만나면 물과 염이 생겨요. // One pH step down is 10 times more acidic. An acid and a base make water and a salt.
+pH는 산성의 정도를 0~14로 나타낸 수예요. 7이 중성, 작을수록 산성이고, 한 칸 줄 때마다 산성이 10배 강해져요. 산과 염기가 만나면 서로를 없애며 물과 염이 생겨요. // pH shows how acidic something is, from 0 to 14. 7 is neutral, lower is more acidic, and each step down is 10 times more acidic. When an acid meets a base they cancel, making water and a salt.
 = HCl + NaOH → NaCl + H₂O
 * 중화 반응: 산과 염기가 만나 물과 염이 생기는 반응 // neutralization: an acid and a base forming water and a salt
 E Al + O₂ → Al₂O₃ 의 계수를 맞추세요. // Balance Al + O₂ → Al₂O₃.
-> O: 왼쪽 2, 오른쪽 3 → 최소공배수 6, 그래서 3O₂ 와 2Al₂O₃ // O: 2 on the left, 3 on the right → LCM 6, so 3O₂ and 2Al₂O₃
+> 산소가 왼쪽은 2개씩, 오른쪽은 3개씩이에요. 둘 다 6이 되게 해요: 3O₂ 와 2Al₂O₃ // Oxygen comes in 2s on the left and 3s on the right. Make both 6: 3O₂ and 2Al₂O₃
 > Al: 오른쪽이 4개이므로 4Al // Al: 4 on the right, so 4Al
 > 4Al + 3O₂ → 2Al₂O₃
 ! H₂O를 H₂O₂로 고쳐 맞추기 → 아래 숫자를 바꾸면 다른 물질이 돼요 // Balancing by changing H₂O to H₂O₂ → changing a subscript makes a different substance
@@ -288,12 +288,12 @@ x3 얼음이 녹는 것은 화학 변화예요. → 같은 물질이라 물리 �
 * 날씨: 짧은 시간의 대기 상태 // weather: the state of the atmosphere over a short time
 # 지구의 에너지 균형 // Earth's energy balance
 ~rows ☀️ 들어오는 햇빛: 주로 가시광선과 자외선 ; 🪞 반사: 약 30%는 바로 우주로 ; ♨️ 나가는 복사: 주로 적외선 ; ☁️ 온실 기체: 나가는 적외선을 흡수 // ☀️ Incoming sunlight: mostly visible and ultraviolet ; 🪞 Reflected: about 30% goes straight back to space ; ♨️ Outgoing radiation: mostly infrared ; ☁️ Greenhouse gases: absorb outgoing infrared
-들어온 에너지와 나간 에너지가 같으면 온도가 일정해요. 온실 기체가 늘면 균형이 깨져 더워져요. // If energy in equals energy out, temperature is steady. More greenhouse gas upsets the balance and warms Earth.
+지구는 햇빛으로 에너지를 받고 적외선으로 내보내요. 둘이 같으면 온도가 일정해요. 온실 기체가 늘면 빠져나가는 양이 줄어, 다시 같아질 때까지 더워져요. // Earth gains energy as sunlight and loses it as infrared. When the two are equal, temperature is steady. More greenhouse gas reduces what escapes, so Earth warms until they balance again.
 * 반사율(알베도): 표면이 햇빛을 튕겨 내는 비율 // albedo: the fraction of sunlight a surface reflects
 * 자연적 온실 효과: 사람의 활동 없이도 대기가 열을 붙잡아 두는 현상 // natural greenhouse effect: the atmosphere trapping heat even without human activity
 # 되먹임 // Feedback loops
 ~cycle 🌡️ 기온이 오름 > 🧊 얼음이 녹음 > 🌊 어두운 바다가 드러남 > ☀️ 햇빛을 더 흡수함 // 🌡️ Temperature rises > 🧊 Ice melts > 🌊 Dark ocean is exposed > ☀️ More sunlight absorbed
-변화가 스스로를 더 키우면 양의 되먹임이에요. ‘좋다’는 뜻이 아니에요. // Positive feedback makes a change grow. It does not mean the result is good.
+되먹임은 결과가 다시 원인에 영향을 주는 일이에요. 처음 변화를 더 키우면 양의 되먹임이라고 해요. 양(+)은 '더한다'는 뜻이지 '좋다'는 뜻이 아니에요. // Feedback is when a result acts back on its cause. If it makes the first change bigger, it is positive feedback. Positive means "adds to it", not "good".
 * 양의 되먹임: 처음 변화를 더 키우는 순환 // positive feedback loop: a cycle that strengthens the original change
 * 영구 동토: 2년 넘게 얼어 있는 땅 // permafrost: ground frozen for at least two years
 # 증거와 대응 // Evidence and response
@@ -334,26 +334,26 @@ x4 최근 온난화의 주된 원인은 화산이에요. → 사람이 내보낸
 * 전자기파 스펙트럼: 전파부터 감마선까지 파장 순서로 늘어놓은 것 // electromagnetic spectrum: all waves from radio to gamma, ordered by wavelength
 # 반사와 거울 // Reflection and mirrors
 ~draw mirror
-입사각과 반사각은 법선에서 재며 서로 같아요. 평면거울의 상은 같은 크기, 똑바로, 거울 뒤에 생겨요. // Angles are measured from the normal and are equal. A plane mirror's image is upright, same size and behind the mirror.
+법선은 거울 면에 수직으로 세운 선이에요. 들어온 빛과 나간 빛이 이 선과 이루는 각이 서로 같아요. 평면거울의 상은 거울 뒤 같은 거리에, 같은 크기로, 똑바로 보여요. // The normal is a line drawn straight up from the mirror. The incoming and outgoing rays make equal angles with it. The image in a plane mirror appears the same distance behind it, the same size and upright.
 * 법선: 표면에 수직으로 그은 선 // normal: a line drawn perpendicular to a surface
 * 허상: 빛이 실제로 모이지 않아 스크린에 맺히지 않는 상 // virtual image: one where light does not actually meet, so no screen can show it
 * 오목거울: 안쪽으로 휘어 빛을 모으는 거울 // concave mirror: one curved inward that converges light
 # 굴절과 전반사 // Refraction
 ~draw refract
-빛이 느려지는 물질로 들어가면 법선 쪽으로 꺾여요. 굴절률이 클수록 빛이 느려요. // Light entering a slower material bends toward the normal. A larger index means slower light.
+유모차의 한쪽 바퀴가 먼저 모래에 들어가면 그쪽이 느려져 방향이 틀어져요. 빛도 느려지는 물질에 비스듬히 들어가면 법선 쪽으로 꺾여요. 굴절률은 빛이 몇 배 느려지는지예요. // When one wheel of a stroller hits sand first, that side slows and the stroller turns. Light entering a slower material at a slant also bends, toward the normal. The refractive index tells how many times slower light becomes.
 = n = {c|v},   n₁ sin θ₁ = n₂ sin θ₂
 * 굴절: 빛이 다른 물질로 들어가며 꺾이는 것 // refraction: the bending of light as it enters another material
 * 굴절률: 진공에서의 빛의 속력을 물질 속 속력으로 나눈 값 // index of refraction: speed of light in vacuum divided by its speed in the material
 * 전반사: 임계각보다 크게 들어온 빛이 모두 되돌아오는 것 // total internal reflection: all light bouncing back when the angle exceeds the critical angle
 # 렌즈 // Lenses
 ~draw lens
-볼록렌즈는 빛을 모으고 오목렌즈는 퍼뜨려요. 근시는 오목렌즈, 원시는 볼록렌즈로 고쳐요. // Converging lenses gather light; diverging lenses spread it. Near-sightedness needs a diverging lens, far-sightedness a converging one.
+볼록렌즈는 가운데가 두꺼워 빛을 모으고, 오목렌즈는 가운데가 얇아 퍼뜨려요. 근시는 상이 망막 앞에 맺히니 오목렌즈로 뒤로 밀고, 원시는 뒤에 맺히려 하니 볼록렌즈로 당겨요. // A converging lens is thick in the middle and brings light together; a diverging lens is thin in the middle and spreads it. In near-sightedness the image falls in front of the retina, so a diverging lens moves it back. In far-sightedness it would fall behind, so a converging lens brings it forward.
 = {1|f} = {1|d₀} + {1|dᵢ},   M = −{dᵢ|d₀}
 * 초점: 평행한 빛이 렌즈나 거울을 지나 모이는 점 // focus: the point where parallel rays meet
 * 볼록렌즈: 가운데가 두꺼워 빛을 모으는 렌즈 // converging lens: one thicker in the middle that brings rays together
 E 초점거리 10 cm 볼록렌즈 앞 30 cm에 물체가 있어요. 상의 위치는? // An object is 30 cm from a converging lens with f = 10 cm. Where is the image?
-> {1|dᵢ} = {1|10} − {1|30} = {2|30}
-> dᵢ = 15 cm (렌즈 반대쪽, 실상) // dᵢ = 15 cm (other side, real)
+> 구할 {1|dᵢ}만 남기고 분모를 30으로 맞춰요: {1|dᵢ} = {1|10} − {1|30} = {3|30} − {1|30} = {2|30} // Leave {1|dᵢ} alone and use 30 as the denominator: {1|dᵢ} = {1|10} − {1|30} = {3|30} − {1|30} = {2|30}
+> 뒤집으면 dᵢ = 30 ÷ 2 = 15 cm. 양수라 렌즈 반대쪽의 실상이에요. // Flip it: dᵢ = 30 ÷ 2 = 15 cm. It is positive, so a real image on the far side of the lens.
 > M = −15 ÷ 30 = −0.5: 거꾸로, 절반 크기 // M = −15 ÷ 30 = −0.5: inverted and half size
 ! 각도를 거울 면에서 재기 → 법선에서 재요 // Measuring angles from the mirror surface → measure from the normal
 ! 빛이 물에 들어갈 때 법선에서 멀어진다고 하기 → 느려지면 법선 쪽으로 꺾여요 // Bending away from the normal into water → light slows down and bends toward it

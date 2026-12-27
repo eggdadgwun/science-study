@@ -3,15 +3,15 @@
 @sbi4u-b 3
 #1
 + 탄수화물은 글리코사이드 결합, 지질은 에스터 결합, 단백질은 펩타이드 결합, 핵산은 인산다이에스터 결합으로 이어져요. // Carbohydrates join by glycosidic, lipids by ester, proteins by peptide and nucleic acids by phosphodiester bonds.
-+ 포화 지방산은 곧아 빽빽이 쌓여 상온에서 고체, 불포화 지방산은 이중 결합에서 꺾여 액체예요. // Straight saturated fats pack tightly and are solid at room temperature; unsaturated fats bend at double bonds and are liquid.
++ 포화 지방산은 단일 결합뿐이라 곧고, 차곡차곡 쌓여 상온에서 고체예요(버터). 불포화 지방산은 이중 결합에서 꺾여 빽빽이 쌓이지 못해 액체예요(식용유). // Saturated fatty acids have only single bonds, so they are straight, stack neatly and are solid at room temperature (butter). Unsaturated ones bend at a double bond, cannot pack closely and are liquid (cooking oil).
 E 아미노산 50개가 사슬 하나로 이어지면 물은 몇 분자 나올까요? // How many water molecules form when 50 amino acids join in one chain?
-> 결합 하나마다 물 1분자가 나와요. ;; 결합은 50 − 1 = 49개 ;; 물 49분자 // Each bond releases one water. ;; There are 50 − 1 = 49 bonds. ;; 49 water molecules
+> 결합 하나마다 물 1분자가 나와요. ;; 구슬 50개를 잇는 데 매듭이 49개 드는 것과 같아요: 50 − 1 = 49개 ;; 물 49분자 // Each bond releases one water. ;; Like tying 50 beads together with 49 knots: 50 − 1 = 49 bonds ;; 49 water molecules
 E 사람은 녹말은 소화하는데 셀룰로스는 못 해요. 둘 다 포도당인데 왜일까요? // Both are glucose, so why can humans digest starch but not cellulose?
 > 녹말은 α 결합, 셀룰로스는 β 결합이에요. ;; 효소는 모양이 맞는 결합만 잘라요. ;; 사람에게는 β 결합을 자르는 효소가 없어요. // Starch has α linkages, cellulose β. ;; Enzymes cut only linkages that fit. ;; Humans lack an enzyme for the β linkage.
 E 지방 1 g은 탄수화물 1 g보다 왜 에너지를 두 배 넘게 낼까요? // Why does 1 g of fat give more than twice the energy of 1 g of carbohydrate?
 > 지방에는 C–H 결합이 많고 산소가 적어요. ;; 덜 산화된 상태라 산화하며 내놓을 전자가 많아요. ;; 약 37 kJ/g 대 17 kJ/g이에요. // Fat has many C–H bonds and little oxygen. ;; It is less oxidized, so it has more electrons to give. ;; About 37 kJ/g versus 17 kJ/g.
 #2
-+ 2차 구조는 뼈대의 수소 결합, 3차 구조는 R기 사이의 수소 결합·이온 결합·이황화 결합·소수성 작용으로 유지돼요. // Secondary structure uses hydrogen bonds in the backbone; tertiary uses R-group hydrogen, ionic and disulfide bonds and hydrophobic effects.
++ 1차 구조는 아미노산의 순서예요. 사슬의 뼈대끼리 수소 결합을 해 나선이나 병풍 모양이 되면 2차, 아미노산마다 다른 곁가지(R기)끼리 당기고 밀어 전체가 접히면 3차, 사슬이 여럿 모이면 4차예요. // Primary structure is the order of amino acids. Hydrogen bonds along the backbone make coils or pleats: secondary. Side groups (R groups) attract and repel to fold the whole chain: tertiary. Several chains together: quaternary.
 + 변성은 접힌 모양이 풀리는 것이에요. 펩타이드 결합은 남아 1차 구조는 그대로예요. // Denaturation unfolds the shape; peptide bonds remain, so primary structure is unchanged.
 E 낫 모양 적혈구 빈혈은 아미노산 하나가 바뀐 병이에요. 어떻게 큰 영향이 생길까요? // Sickle cell disease changes one amino acid. How can that matter so much?
 > 6번째 글루탐산(전하 있음)이 발린(소수성)으로 바뀌어요. ;; 헤모글로빈끼리 붙어 긴 섬유가 돼요. ;; 적혈구가 낫 모양이 되어 혈관을 막아요. // The sixth amino acid changes from glutamic acid (charged) to valine (hydrophobic). ;; Hemoglobins stick into long fibres. ;; Cells become sickle-shaped and block vessels.
@@ -20,7 +20,7 @@ E 달걀 흰자는 삶으면 하얗게 굳고, 식혀도 안 돌아와요. 까�
 E 물에 녹는 단백질에서 소수성 R기는 어디에 있을까요? // Where are hydrophobic R groups in a protein dissolved in water?
 > 물을 피해 안쪽으로 모여요. ;; 바깥에는 극성이나 전하가 있는 R기가 있어요. ;; 막 단백질은 반대로 막에 닿는 바깥쪽이 소수성이에요. // They cluster inside, away from water. ;; Polar or charged groups face outward. ;; In membrane proteins, the part touching the membrane is hydrophobic instead.
 #3
-+ 경쟁적 저해제는 활성 부위를 두고 다투고, 비경쟁적 저해제는 다른 곳에 붙어 효소의 모양을 바꿔요. // A competitive inhibitor fights for the active site; a non-competitive one binds elsewhere and changes the shape.
++ 경쟁적 저해제는 기질과 모양이 비슷해 기질의 자리(활성 부위)를 차지해요. 비경쟁적 저해제는 다른 곳에 붙어 효소 모양을 바꿔서, 기질이 와도 일을 못 하게 해요. // A competitive inhibitor looks like the substrate and takes its place in the active site. A non-competitive one binds elsewhere and changes the enzyme's shape, so it cannot work even when the substrate arrives.
 + 온도가 오르면 빨라지다가 최적 온도를 넘으면 변성되어 갑자기 느려져요. // Rate rises with temperature, then drops sharply past the optimum as the enzyme denatures.
 E 기질을 아무리 넣어도 최대 속도가 절반이에요. 어떤 저해제일까요? // However much substrate is added, the maximum rate stays at half. Which inhibitor is this?
 > 경쟁적이라면 기질이 많을 때 이겨 최대 속도가 회복돼요. ;; 회복되지 않으니 비경쟁적 저해제예요. // With a competitive one, plenty of substrate would restore the maximum. ;; It does not, so it is non-competitive.
@@ -28,7 +28,7 @@ E 세포가 아미노산 X를 너무 많이 만들면 X가 첫 효소를 막아�
 > 되먹임 저해예요. ;; X가 다른 자리에 붙어 효소를 끄는 알로스테릭 조절이에요. ;; 재료와 에너지를 아껴요. // It is feedback inhibition. ;; X binds another site: allosteric control. ;; It saves materials and energy.
 #4
 + 콜레스테롤은 막이 더울 때 너무 흐르지 않고 추울 때 굳지 않게 해요. // Cholesterol keeps a membrane from being too fluid when warm or too stiff when cold.
-+ Na⁺/K⁺ 펌프는 ATP 1개로 Na⁺ 3개를 내보내고 K⁺ 2개를 들여와요. // The Na⁺/K⁺ pump moves 3 Na⁺ out and 2 K⁺ in for each ATP.
++ 물질은 저절로는 많은 쪽에서 적은 쪽으로 가요. 거꾸로 보내려면 에너지가 들어요(능동 수송). Na⁺/K⁺ 펌프는 ATP 1개로 Na⁺ 3개를 내보내고 K⁺ 2개를 들여와요. // Things move by themselves from more to less. Sending them the other way costs energy (active transport). The Na⁺/K⁺ pump uses 1 ATP to push out 3 Na⁺ and bring in 2 K⁺.
 E 어떻게 막을 지날까요: O₂, 포도당, 농도를 거스르는 K⁺, 세균 전체. // How does each cross a membrane: O₂, glucose, K⁺ against its gradient, a whole bacterium?
 > O₂: 단순 확산 ;; 포도당: 운반 단백질로 촉진 확산 ;; K⁺: 능동 수송 ;; 세균: 식세포 작용(내포 작용) // O₂: simple diffusion ;; Glucose: facilitated diffusion by a carrier ;; K⁺: active transport ;; Bacterium: phagocytosis (endocytosis)
 E 적혈구를 증류수에 넣으면 어떻게 되고, 병원 수액은 왜 0.9% 식염수일까요? // What happens to red blood cells in distilled water, and why is hospital saline 0.9%?
@@ -37,7 +37,7 @@ E 물질의 이동 속도가 농도에 따라 늘다가 일정해져요. 단순 
 > 단순 확산은 농도에 비례해 계속 늘어요. ;; 일정해진 것은 운반 단백질이 모두 쓰인다는 뜻이에요. ;; 촉진 확산이에요. // Simple diffusion keeps rising. ;; Levelling off means all carriers are busy. ;; Facilitated diffusion.
 #5
 + 단백질이 나가는 길: 거친 소포체의 리보솜 → 소포 → 골지체 → 분비 소포 → 세포 밖. // Route of exported protein: ribosome on rough ER, vesicle, Golgi, secretory vesicle, outside.
-+ 산화는 전자를 잃는 것, 환원은 얻는 것이에요. 세포에서는 수소의 이동으로 자주 나타나요. // Oxidation loses electrons and reduction gains them; in cells this often appears as hydrogen transfer.
++ 산화는 전자를 잃는 것, 환원은 얻는 것이에요. 세포에서는 전자가 수소에 실려 옮겨 가는 때가 많아서, 수소를 잃으면 산화, 얻으면 환원으로 봐도 돼요. // Oxidation is losing electrons and reduction is gaining them. In cells electrons often travel with hydrogen, so losing hydrogen usually means oxidation and gaining it means reduction.
 E 이자 세포에 거친 소포체와 골지체가 많은 까닭은? // Why do pancreas cells have much rough ER and many Golgi bodies?
 > 소화 효소와 인슐린은 밖으로 나가는 단백질이에요. ;; 거친 소포체에서 만들고 골지체에서 포장해요. // Digestive enzymes and insulin are exported proteins. ;; Rough ER makes them and the Golgi packages them.
 E 어떤 반응일까요: 맥아당 + 물 → 포도당 2개, NAD⁺ → NADH. // Name each reaction: maltose + water → 2 glucose; NAD⁺ → NADH.
@@ -46,7 +46,7 @@ E 리소좀의 효소는 pH 5에서 일하고 세포질은 pH 7.2예요. 이것�
 > 리소좀이 새면 효소가 세포질로 나와요. ;; pH가 안 맞아 거의 일하지 못해요. ;; 세포가 자신을 소화하는 것을 줄여요. // If a lysosome leaks, enzymes enter the cytoplasm. ;; At the wrong pH they barely work. ;; This limits self-digestion.
 @sbi4u-c 2
 #1
-+ ATP를 ADP로 바꾸면 약 30.5 kJ/mol이 나와요. 이것을 에너지가 필요한 반응과 짝지어요(공액). // Turning ATP into ADP releases about 30.5 kJ/mol, which is coupled to reactions needing energy.
++ 저절로 일어나지 않는 반응도, 에너지가 더 많이 나오는 ATP 분해(약 30.5 kJ/mol)와 묶으면 일어나요. 무거운 추가 내려가며 가벼운 추를 끌어 올리는 것과 같아요. 이것이 공액이에요. // A reaction that will not go by itself can go when tied to ATP breakdown, which releases more (about 30.5 kJ/mol). It is like a heavy weight going down and pulling a light one up. This is coupling.
 + ATP는 저장용이 아니에요. 몸의 ATP는 몇 분이면 다 쓰일 만큼이라 계속 다시 만들어요. // ATP is not long-term storage; the body's supply lasts minutes at most, so it is constantly remade.
 E 어떤 반응에 +14 kJ/mol이 필요해요. ATP 분해(−30.5)와 짝지으면 저절로 일어날까요? // A reaction needs +14 kJ/mol. Coupled with ATP hydrolysis (−30.5), is it spontaneous?
 > 더해요: 14 + (−30.5) = −16.5 kJ/mol ;; 전체 ΔG가 음수이므로 일어나요. // Add: 14 + (−30.5) = −16.5 kJ/mol ;; Overall ΔG is negative, so yes.
@@ -55,12 +55,12 @@ E 세포는 왜 지방에서 나온 에너지를 바로 쓰지 않고 ATP로 바
 E 기질 수준 인산화와 산화적 인산화는 어떻게 다를까요? // How do substrate-level and oxidative phosphorylation differ?
 > 기질 수준: 효소가 기질의 인산을 ADP에 바로 옮겨요(해당 과정, 크렙스). ;; 산화적: 전자 전달로 만든 H⁺ 기울기로 ATP 합성 효소가 만들어요. ;; 뒤의 것이 훨씬 많아요. // Substrate-level: an enzyme moves phosphate straight to ADP (glycolysis, Krebs). ;; Oxidative: ATP synthase uses the H⁺ gradient from electron transport. ;; The second makes far more.
 #2
-+ 해당 과정은 포도당(탄소 6개)을 피루브산(탄소 3개) 두 개로 나누고 알짜로 ATP 2개와 NADH 2개를 만들어요. // Glycolysis splits glucose (6C) into 2 pyruvate (3C) with a net 2 ATP and 2 NADH.
++ 해당 과정은 '당을 쪼갠다'는 뜻이에요. 탄소 6개인 포도당을 탄소 3개인 피루브산 둘로 나눠요. ATP 2개를 먼저 쓰고 4개를 만들어 남는 것은 2개이고, NADH도 2개 생겨요. // Glycolysis means splitting sugar. Glucose with 6 carbons becomes two pyruvates with 3 each. It spends 2 ATP and makes 4, leaving a net 2, plus 2 NADH.
 + 산소는 맨 끝에서 전자와 H⁺를 받아 물이 돼요. 이것이 우리가 숨을 쉬는 까닭이에요. // Oxygen accepts electrons and H⁺ at the end and becomes water: this is why we breathe.
 E 포도당 1분자에서 CO₂ 6개는 각각 어디서 나올까요? // From one glucose, where do the 6 CO₂ come from?
 > 해당 과정: 0개 ;; 피루브산 산화: 피루브산마다 1개 → 2개 ;; 크렙스 회로: 바퀴마다 2개 × 2바퀴 → 4개 // Glycolysis: 0 ;; Pyruvate oxidation: 1 each, 2 in all ;; Krebs cycle: 2 per turn × 2 turns, 4 in all
 E NADH 하나가 ATP 2.5개, FADH₂가 1.5개를 만든다면 NADH 10개와 FADH₂ 2개에서는? // If each NADH gives 2.5 ATP and FADH₂ 1.5, how many come from 10 NADH and 2 FADH₂?
-> 10 × 2.5 = 25 ;; 2 × 1.5 = 3 ;; 28개, 기질 수준의 4개를 더하면 최대 약 32개예요. // 10 × 2.5 = 25 ;; 2 × 1.5 = 3 ;; 28; adding 4 from substrate-level gives at most about 32.
+> 10 × 2.5 = 25 ;; 2 × 1.5 = 3 ;; 25 + 3 = 28개. 효소가 직접 만든(기질 수준) 4개를 더하면 최대 약 32개예요. // 10 × 2.5 = 25 ;; 2 × 1.5 = 3 ;; 25 + 3 = 28. Add the 4 made directly by enzymes (substrate level) for a maximum of about 32.
 #3
 + 발효에서는 산소 대신 유기물(피루브산, 아세트알데하이드)이 전자를 받아요. // In fermentation an organic molecule (pyruvate or acetaldehyde) accepts electrons instead of oxygen.
 + 젖산은 나중에 간으로 가서 다시 포도당이 돼요. // Lactate later goes to the liver and is turned back into glucose.
@@ -72,7 +72,7 @@ E NAD⁺가 다시 만들어지지 않으면 산소가 없는 세포는 왜 죽�
 > 해당 과정의 한 단계에 NAD⁺가 꼭 필요해요. ;; 모두 NADH가 되면 그 단계가 멈춰요. ;; ATP가 하나도 안 만들어져요. // One step of glycolysis needs NAD⁺. ;; If all becomes NADH, that step stops. ;; No ATP is made at all.
 #4
 + 명반응은 비순환 경로에서 ATP와 NADPH를, 순환 경로에서 ATP만 더 만들어요. // The light reactions make ATP and NADPH by the non-cyclic path and extra ATP by the cyclic path.
-+ C₄ 식물(옥수수)과 CAM 식물(선인장)은 더운 곳에서 루비스코가 산소를 잡는 광호흡을 줄여요. // C₄ plants (corn) and CAM plants (cacti) reduce photorespiration, where rubisco grabs oxygen in heat.
++ 루비스코는 CO₂를 붙잡는 효소인데, 덥고 건조해 기공이 닫히면 CO₂가 모자라 산소를 잘못 붙잡아요(광호흡). C₄ 식물(옥수수)은 CO₂를 따로 모아 주고, CAM 식물(선인장)은 밤에 기공을 열어 모아 두어 이 낭비를 줄여요. // Rubisco is the enzyme that grabs CO₂. When it is hot and dry, stomata close, CO₂ runs low and rubisco grabs oxygen by mistake (photorespiration). C₄ plants (corn) concentrate CO₂ for it, and CAM plants (cacti) collect CO₂ at night, which cuts this waste.
 E 산소-18이 든 물을 식물에 주었어요. ¹⁸O는 어디에서 나올까요? // Plants are given water containing oxygen-18. Where does the ¹⁸O appear?
 > 명반응이 물을 쪼개요. ;; 물의 산소가 O₂로 나와요. ;; 나온 산소 기체에서 ¹⁸O가 발견돼요. // The light reactions split water. ;; Its oxygen leaves as O₂. ;; ¹⁸O is found in the oxygen gas.
 E 갑자기 불을 끄면 캘빈 회로의 PGA와 RuBP 양은 어떻게 바뀔까요? // The light is suddenly switched off. How do PGA and RuBP change in the Calvin cycle?
@@ -81,7 +81,7 @@ E 초록 잎에 초록빛만 비추면 광합성이 느린 까닭은? // Why is 
 > 엽록소는 주로 파랑과 빨강을 흡수해요. ;; 초록은 많이 반사하거나 통과시켜요. ;; 흡수한 에너지가 적어요. // Chlorophyll absorbs mainly blue and red. ;; Much green is reflected or passes through. ;; Little energy is absorbed.
 #5
 + 생물은 질서를 만들지만 열을 내보내 둘레의 무질서도를 더 크게 하므로 제2법칙에 맞아요. // Living things build order but release heat that disorders the surroundings more, obeying the second law.
-+ ΔG = ΔH − TΔS예요. 음수면 저절로 일어날 수 있지만 빠르다는 뜻은 아니에요. // ΔG = ΔH − TΔS. Negative means it can happen on its own, not that it is fast.
++ ΔG는 반응이 저절로 갈 수 있는지를 알려 줘요: ΔG = ΔH − TΔS. 열을 내보낼수록(ΔH가 음수), 흩어질수록(ΔS가 양수) 음수가 되기 쉬워요. 음수면 저절로 갈 수 있지만 빠르다는 뜻은 아니에요. // ΔG tells whether a reaction can go by itself: ΔG = ΔH − TΔS. Giving off heat (negative ΔH) and spreading out (positive ΔS) both help make it negative. Negative means it can go, not that it is fast.
 E 호흡의 ΔG는 −2870 kJ/mol, ATP 32몰에 저장된 에너지는 몰당 30.5 kJ예요. 효율은? // Respiration releases 2870 kJ/mol; 32 mol ATP store 30.5 kJ each. Find the efficiency.
 > 저장: 32 × 30.5 = 976 kJ ;; {976|2870} × 100% = 34% // stored: 32 × 30.5 = 976 kJ ;; {976|2870} × 100% = 34%
 E 포도당은 산소와 반응하면 에너지를 내는데 왜 식탁에서 저절로 타지 않을까요? // Glucose releases energy with oxygen. Why doesn't sugar burn on the table?
@@ -91,22 +91,22 @@ E 운동하면 몸이 더워지는 까닭을 열역학 법칙으로 설명하세
 @sbi4u-d 2
 #1
 + 두 가닥은 서로 반대 방향(5′→3′와 3′→5′)이에요. DNA 중합 효소는 5′→3′으로만 만들어요. // The strands run in opposite directions, and DNA polymerase builds only 5′→3′.
-+ 그래서 선도 가닥은 이어서, 지연 가닥은 오카자키 조각으로 만든 뒤 리가아제가 이어요. // So the leading strand is continuous, while the lagging strand is made as Okazaki fragments joined by ligase.
++ 두 가닥의 방향이 반대인데 효소는 한 방향으로만 만들어요. 그래서 한쪽은 쭉 이어 만들고(선도 가닥), 다른 쪽은 풀릴 때마다 거꾸로 짧게 만들어요(지연 가닥의 오카자키 조각). 조각은 리가아제가 이어요. // The strands run in opposite directions, but the enzyme builds only one way. So one side is made in one run (leading strand) and the other in short backward pieces as it opens (Okazaki fragments of the lagging strand). Ligase joins the pieces.
 E DNA의 A가 30%라면 G는 몇 %일까요? // A DNA sample is 30% A. What percent is G?
-> T도 30% → A + T = 60% ;; 남은 40%를 G와 C가 나눠요. ;; G는 20% // T is also 30%, so A + T = 60% ;; G and C share the other 40%. ;; G is 20%.
+> T도 30% → A + T = 60% ;; 100 − 60 = 40%가 남고, G와 C는 짝이라 양이 같아요. ;; G는 20% // T is also 30%, so A + T = 60% ;; 100 − 60 = 40% is left, and G and C are partners, so their amounts are equal. ;; G is 20%.
 E 5′-ATGCCT-3′의 상보 가닥을 5′부터 쓰세요. // Write the strand complementary to 5′-ATGCCT-3′, starting from 5′.
 > 짝짓기: 3′-TACGGA-5′ ;; 거꾸로 읽으면 5′-AGGCAT-3′ // Pair: 3′-TACGGA-5′ ;; Read in reverse: 5′-AGGCAT-3′
 E 헬리케이스가 없으면 복제는 어디서 멈출까요? // Where does replication stop without helicase?
 > 헬리케이스는 두 가닥을 풀어요. ;; 풀리지 않으면 염기가 드러나지 않아요. ;; 주형을 읽을 수 없어 시작부터 못 해요. // Helicase unwinds the strands. ;; Without it, the bases are not exposed. ;; No template can be read, so it cannot begin.
 #2
-+ 진핵세포의 mRNA는 핵을 나가기 전에 인트론을 잘라 내고 모자와 폴리A 꼬리를 붙여요. // Eukaryotic mRNA is processed before leaving the nucleus: introns removed, cap and poly-A tail added.
++ 방금 만든 mRNA에는 단백질 정보가 없는 인트론이 끼어 있어요. 핵을 나가기 전에 이것을 잘라 내고, 부서지지 않게 앞에는 모자, 뒤에는 폴리A 꼬리를 붙여요. // Fresh mRNA contains introns, stretches that do not code for the protein. Before leaving the nucleus these are cut out, and a cap in front and a poly-A tail behind protect it.
 + tRNA의 안티코돈이 코돈과 짝을 맞춰 알맞은 아미노산을 가져와요. // A tRNA's anticodon pairs with the codon and brings the right amino acid.
 E mRNA 5′-AUG UUU GGC UAA-3′는 아미노산 몇 개로 번역될까요? (UUU = Phe, GGC = Gly) // How many amino acids does 5′-AUG UUU GGC UAA-3′ code for? (UUU = Phe, GGC = Gly)
 > AUG에서 시작: Met ;; Phe, Gly ;; UAA는 멈춤이라 아미노산이 없어요: 모두 3개 // Start at AUG: Met ;; Then Phe and Gly ;; UAA is stop and adds none: 3 in all
 E 아미노산 120개인 단백질을 만드는 mRNA의 암호 부분은 염기 몇 개일까요? (멈춤 코돈 포함) // How many bases code for a 120-amino-acid protein, including the stop codon?
 > 코돈: 120 + 1 = 121개 ;; 121 × 3 = 363개 // codons: 120 + 1 = 121 ;; 121 × 3 = 363 bases
 #3
-+ lac 오페론: 젖당이 없으면 억제 단백질이 작동 부위를 막고, 젖당이 오면 떨어져 나가요. // In the lac operon a repressor blocks the operator without lactose; lactose removes it.
++ lac 오페론은 젖당 분해 유전자를 한꺼번에 켜고 끄는 스위치예요. 젖당이 없으면 억제 단백질이 길을 막아 읽지 못해요. 젖당이 오면 억제 단백질에 붙어 떼어 내므로 읽기가 시작돼요. // The lac operon is one switch for the lactose-digesting genes. Without lactose a repressor blocks the way and they cannot be read. When lactose arrives, it binds the repressor and pulls it off, so reading begins.
 + 진핵세포는 전사 인자, DNA 메틸화, 인트론 자르기의 차이로 유전자를 조절해요. // Eukaryotes regulate genes with transcription factors, DNA methylation and alternative splicing.
 E 어떤 돌연변이일까요: UAU(Tyr) → UAA(멈춤), UAU → UAC(Tyr). // Name each mutation: UAU (Tyr) → UAA (stop); UAU → UAC (Tyr).
 > 멈춤이 생김: 넌센스 ;; 아미노산이 같음: 침묵 // A stop appears: nonsense ;; Same amino acid: silent
@@ -116,7 +116,7 @@ E 젖당과 포도당이 모두 많으면 대장균은 lac 유전자를 많이 �
 > 젖당이 있어 억제 단백질은 떨어져요. ;; 하지만 포도당이 많으면 활성 단백질(CAP)이 붙지 않아요. ;; 쓰기 쉬운 포도당을 먼저 써서 조금만 켜져요. // Lactose removes the repressor. ;; But with plenty of glucose the activator CAP does not bind. ;; The cell uses glucose first, so expression is low.
 #4
 + 점착 말단은 짝이 되는 한 가닥 꼬리라 같은 효소로 자른 DNA끼리 잘 붙어요. // Sticky ends are matching single-stranded tails, so DNA cut by the same enzyme joins easily.
-+ PCR 한 번은 가열(95 °C) → 프라이머 붙이기(약 55 °C) → 늘리기(72 °C)예요. // One PCR cycle is heating (95 °C), primer binding (about 55 °C) and extension (72 °C).
++ PCR은 DNA를 복사하는 기계예요. 데워서(95 °C) 두 가닥을 떼고, 식혀서(약 55 °C) 시작점인 프라이머를 붙이고, 72 °C에서 효소가 나머지를 채워요. 한 번에 2배가 돼요. // PCR copies DNA. Heating (95 °C) separates the strands, cooling (about 55 °C) lets primers mark the starting points, and at 72 °C an enzyme fills in the rest. Each round doubles the DNA.
 E DNA 1개로 PCR을 20번 되풀이하면 몇 개? // How many copies does 20 cycles of PCR make from one DNA?
 > 한 번에 2배 ;; 2^20 = 약 105만 개 // It doubles each cycle. ;; 2^20 = about 1.05 million
 E 길이 9000 염기쌍인 고리 플라스미드를 효소가 두 곳에서 잘랐어요. 한 조각이 3500이면 다른 조각은? 겔에서 더 멀리 간 것은? // An enzyme cuts a 9000 bp circular plasmid at two sites. One piece is 3500 bp. What is the other, and which travels farther?
@@ -127,7 +127,7 @@ E 사람 유전자를 세균에 넣을 때 인트론을 뺀 cDNA를 쓰는 까�
 + 그리피스 → 에이버리 → 허시와 체이스의 실험이 유전 물질이 단백질이 아니라 DNA임을 밝혔어요. // Experiments by Griffith, Avery, and Hershey and Chase showed that DNA, not protein, is the genetic material.
 + 샤가프는 A = T, G = C임을 재어 염기 짝짓기의 단서를 줬어요. // Chargaff measured A = T and G = C, a clue to base pairing.
 E 무거운 ¹⁵N DNA를 ¹⁴N 배지에서 두 번 복제하면 띠는 어떻게 나올까요? // Heavy ¹⁵N DNA replicates twice in ¹⁴N medium. What bands appear?
-> 한 번 뒤: 모두 중간 무게 ;; 두 번 뒤: 절반은 중간, 절반은 가벼움 ;; 메셀슨과 스탈의 결과예요: 반보존적 복제 // After one: all intermediate ;; After two: half intermediate, half light ;; This is Meselson and Stahl's result: semiconservative
+> 새 가닥은 모두 가벼운 ¹⁴N으로 만들어져요. 한 번 뒤에는 무거운 가닥과 가벼운 가닥이 하나씩: 모두 중간 무게 ;; 두 번 뒤: 절반은 중간, 절반은 가벼움 ;; 메셀슨과 스탈의 결과예요: 반보존적 복제 // New strands are all made with light ¹⁴N. After one round each DNA has one heavy and one light strand: all medium ;; After two: half intermediate, half light ;; This is Meselson and Stahl's result: semiconservative
 E 색소성 건피증 환자는 왜 햇빛을 피해야 할까요? // Why must people with xeroderma pigmentosum avoid sunlight?
 > 자외선은 타이민끼리 붙여요. ;; 보통은 절제 수선 효소가 잘라 내고 고쳐요. ;; 이 환자는 그 효소가 고장 나 돌연변이가 쌓이고 피부암이 잘 생겨요. // UV joins neighbouring thymines. ;; Normally excision repair enzymes fix this. ;; Theirs are faulty, so mutations build up and skin cancer is common.
 E 허시와 체이스는 왜 ³²P와 ³⁵S로 표시했을까요? // Why did Hershey and Chase use ³²P and ³⁵S?
@@ -152,7 +152,7 @@ E 아세틸콜린을 분해하는 효소를 막는 신경 가스는 왜 위험�
 E 길이 1.2 m 신경을 60 m/s로 신호가 지나가면 몇 초? // A signal travels a 1.2 m nerve at 60 m/s. How long does it take?
 > t = 1.2 ÷ 60 ;; 0.020초 // t = 1.2 ÷ 60 ;; 0.020 s
 #3
-+ 스테로이드 호르몬은 막을 지나 세포 안 수용체에, 단백질 호르몬은 막의 수용체에 붙어요. // Steroid hormones pass the membrane and bind inside; protein hormones bind receptors on the membrane.
++ 스테로이드 호르몬은 기름 성질이라 막을 지나 세포 안의 수용체에 붙어요. 단백질 호르몬은 크고 물에 녹는 성질이라 막을 못 지나, 겉의 수용체에 붙어 신호만 안으로 보내요. // Steroid hormones are oily, so they cross the membrane and bind receptors inside. Protein hormones are large and water-soluble, so they cannot cross; they bind receptors on the surface and send only a signal in.
 + 1형 당뇨는 인슐린을 못 만들고, 2형은 세포가 인슐린에 잘 반응하지 않아요. // In type 1 diabetes no insulin is made; in type 2 cells respond poorly to it.
 E 인슐린을 알약으로 먹지 않고 주사하는 까닭은? // Why is insulin injected rather than swallowed?
 > 인슐린은 단백질이에요. ;; 위와 작은창자의 효소가 아미노산으로 잘라요. ;; 주사하면 그대로 피에 들어가요. // Insulin is a protein. ;; Digestive enzymes would cut it into amino acids. ;; Injection delivers it whole.
@@ -160,7 +160,7 @@ E 아이오딘이 부족하면 갑상샘이 부어요. 되먹임으로 설명하
 > 아이오딘이 없으면 티록신을 못 만들어요. ;; 음성 되먹임이 없어 TSH가 계속 나와요. ;; TSH가 갑상샘을 계속 자극해 커져요. // Without iodine, no thyroxine is made. ;; Without negative feedback TSH keeps rising. ;; TSH keeps stimulating the gland and it grows.
 #4
 + 사구체는 크기로 거르므로 단백질과 혈구는 남아요. 오줌에 단백질이 나오면 콩팥 이상을 의심해요. // The glomerulus filters by size, so proteins and cells stay in blood; protein in urine suggests kidney trouble.
-+ 헨레 고리는 속질을 짜게 만들어 집합관에서 물을 되찾을 수 있게 해요. // The loop of Henle makes the medulla salty so the collecting duct can recover water.
++ 헨레 고리는 콩팥 안쪽(속질)을 아주 짜게 만들어요. 집합관이 이 짠 곳을 지날 때 삼투로 물이 빠져나와 피로 돌아가요. // The loop of Henle makes the inner kidney (medulla) very salty. As the collecting duct passes through, osmosis draws water out and back to the blood.
 E 하루에 180 L를 거르고 오줌이 1.5 L예요. 재흡수되는 비율은? // The kidneys filter 180 L a day and make 1.5 L of urine. What percent is reabsorbed?
 > 재흡수: 180 − 1.5 = 178.5 L ;; {178.5|180} × 100% = 99.2% // reabsorbed: 180 − 1.5 = 178.5 L ;; {178.5|180} × 100% = 99.2%
 E 당뇨 환자의 오줌에 포도당이 나오고 오줌양이 많은 까닭은? // Why do people with untreated diabetes have glucose in urine and pass a lot?
@@ -169,7 +169,7 @@ E 술을 마시면 소변이 자주 마려운 까닭은? // Why does alcohol inc
 > 알코올은 ADH 분비를 막아요. ;; 집합관이 물을 덜 되찾아요. ;; 묽은 오줌이 많이 나와 탈수돼요. // Alcohol blocks ADH release. ;; The collecting duct recovers less water. ;; Lots of dilute urine leads to dehydration.
 #5
 + 여성 주기 28일을 기준으로 배란은 대개 14일쯤, LH가 치솟은 뒤에 일어나요. // In a 28-day cycle ovulation is usually near day 14, after the LH surge.
-+ CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻. 숨을 빨리 쉬면 CO₂가 줄어 pH가 올라가요. // CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻. Fast breathing removes CO₂ and raises pH.
++ CO₂는 피에 녹아 산이 돼요: CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻. 숨을 빨리 쉬어 CO₂를 많이 내보내면 H⁺도 줄어 pH가 올라가고, 숨을 참으면 반대예요. // CO₂ dissolves in blood and makes acid: CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻. Breathing fast removes CO₂, so H⁺ falls and pH rises. Holding your breath does the opposite.
 E 피임약(에스트로젠과 프로게스테론)은 어떻게 배란을 막을까요? // How do birth control pills (estrogen and progesterone) prevent ovulation?
 > 두 호르몬이 계속 높으면 뇌하수체에 음성 되먹임을 줘요. ;; FSH와 LH가 낮게 유지돼요. ;; LH가 치솟지 않아 배란이 없어요. // Steady levels give negative feedback to the pituitary. ;; FSH and LH stay low. ;; Without an LH surge there is no ovulation.
 E 놀라서 너무 빨리 숨을 쉬면 왜 어지러울까요? // Why does hyperventilating make you dizzy?
@@ -185,7 +185,7 @@ E 1 m² 방형구 5개에 민들레가 4, 7, 5, 6, 8포기예요. 200 m² 풀밭
 E 표시한 물고기가 겁이 많아져 덜 잡히면 추정값은 어떻게 틀릴까요? // Marked fish become harder to catch. How does this affect the estimate?
 > N = {M × n|m}에서 m이 작아져요. ;; 분모가 작아 N이 실제보다 크게 나와요. // In N = {M × n|m}, m becomes too small. ;; A smaller denominator makes N too large.
 #2
-+ 지수 생장: 개체당 증가율 r이 일정해요(dN/dt = rN). 로지스트: K에 가까울수록 느려져요(rN(K − N)/K). // Exponential: constant per-person rate, dN/dt = rN. Logistic: slows near K, rN(K − N)/K.
++ 지수 생장은 dN/dt = rN이에요. dN/dt는 '수가 늘어나는 속도', r은 한 마리당 늘어나는 비율이에요. 로지스트는 여기에 남은 자리의 비율 {K − N|K}를 곱해요. 꽉 차면 이 값이 0이라 멈춰요. // Exponential growth is dN/dt = rN. dN/dt means how fast the number grows, and r is the rate per individual. Logistic growth multiplies by the fraction of room left, {K − N|K}. When full, that is 0 and growth stops.
 + 로지스트 생장은 N = K ÷ 2일 때 가장 빨라요. 어업에서 이 수를 지키면 많이 잡고도 유지할 수 있어요. // Logistic growth is fastest at N = K ÷ 2, a level that supports the largest sustained harvest.
 E 사슴 500마리, 1년 동안 출생 80, 사망 50, 이입 10, 이출 15. 1년 뒤 수는? // A herd of 500 deer has 80 births, 50 deaths, 10 arrivals and 15 departures in a year. How many now?
 > (80 + 10) − (50 + 15) = +25 ;; 525마리 // (80 + 10) − (50 + 15) = +25 ;; 525 deer
@@ -195,7 +195,7 @@ E 세균이 3시간마다 2배가 돼요. 100마리는 하루 뒤 몇 마리? //
 > 24 ÷ 3 = 8번 ;; 100 × 2^8 = 25 600마리 // 24 ÷ 3 = 8 doublings ;; 100 × 2^8 = 25 600
 #3
 + 생존 곡선: I형(사람, 늦게 많이 죽음), II형(새, 고르게), III형(굴, 어릴 때 많이 죽음). // Survivorship curves: type I (humans, late deaths), II (birds, steady), III (oysters, early deaths).
-+ r과 K는 양 끝이고 많은 생물이 그 사이에 있어요. // r and K are extremes; many species lie between.
++ r 전략은 작고 많은 새끼를 빨리 낳는 쪽(잡초, 곤충), K 전략은 적게 낳아 오래 돌보는 쪽(코끼리, 사람)이에요. 이 둘은 양 끝이고 많은 생물이 그 사이에 있어요. // r-strategists quickly have many small young (weeds, insects); K-strategists have few and care for them long (elephants, humans). These are two ends, and many species lie between.
 E 밀도 의존인가요, 독립인가요: 독감, 이른 서리, 둥지 자리 다툼, 허리케인. // Density-dependent or independent: flu, early frost, competition for nests, a hurricane?
 > 붐빌수록 심해지는지 물어요. ;; 의존: 독감, 둥지 다툼 ;; 독립: 서리, 허리케인 // Ask if crowding makes it worse. ;; Dependent: flu, nest competition ;; Independent: frost, hurricane
 E 대구 어장이 무너진 뒤 회복이 더딘 까닭을 생활사로 설명하세요. // Use life history to explain why Atlantic cod recovers slowly.
@@ -203,7 +203,7 @@ E 대구 어장이 무너진 뒤 회복이 더딘 까닭을 생활사로 설명�
 E 갓 버려진 밭에는 r 전략과 K 전략 중 어떤 생물이 먼저 많아질까요? // Which arrive first in a newly abandoned field: r- or K-selected species?
 > 빈자리가 많고 환경이 자주 바뀌어요. ;; 씨를 많이 퍼뜨리고 빨리 자라는 쪽이 유리해요. ;; r 전략 생물(잡초)이에요. // There is lots of space and conditions change. ;; Many seeds and fast growth win. ;; r-selected species such as weeds.
 #4
-+ 경쟁 배타 원리: 똑같은 지위를 가진 두 종은 오래 함께 살 수 없어요. 자원을 나눠 쓰면 함께 살 수 있어요. // Competitive exclusion: two species with the same niche cannot coexist for long unless they divide resources.
++ 똑같은 먹이와 자리를 똑같이 쓰는 두 종이 있으면, 조금이라도 더 잘하는 쪽이 결국 다 차지해요(경쟁 배타). 먹는 곳이나 때를 달리하면 함께 살 수 있어요. // If two species use exactly the same food and space, whichever is even slightly better ends up with it all (competitive exclusion). Feeding in different places or at different times lets both live on.
 + 포식자와 먹이의 수는 조금 늦게 따라가며 함께 오르내려요. // Predator numbers rise and fall slightly after their prey.
 E 눈덧신토끼가 늘면 스라소니의 수는 언제 어떻게 될까요? // Snowshoe hare numbers rise. What happens to lynx, and when?
 > 먹이가 많아 새끼가 더 살아남아요. ;; 1~2년 뒤 스라소니가 늘어요. ;; 토끼가 줄면 스라소니도 뒤따라 줄어요. // More food lets more kittens survive. ;; Lynx rise 1 to 2 years later. ;; When hares fall, lynx follow.
@@ -222,7 +222,7 @@ E 작은 보호 구역 여러 개를 숲길로 이으면 왜 좋을까요? // Wh
 > 동물이 오가며 유전자가 섞여요. ;; 사실상 큰 개체군이 되어 최소 생존 개체군을 넘기 쉬워요. ;; 한 곳에 재난이 나도 다시 채워져요. // Animals move and genes mix. ;; Together they act as one larger population, above the minimum. ;; If one area is struck, others refill it.
 @sch4u-b 3
 #1
-+ 알켄의 시스와 트랜스는 이중 결합이 돌지 못해 생기는 이성질체예요. // Cis and trans alkenes exist because a double bond cannot rotate.
++ 단일 결합은 돌아가지만 이중 결합은 못 돌아요. 그래서 큰 무리 둘이 같은 쪽에 있는 것(시스)과 반대쪽에 있는 것(트랜스)이 서로 다른 물질이에요. // Single bonds can turn, but double bonds cannot. So having the two large groups on the same side (cis) or opposite sides (trans) makes two different substances.
 + 이름의 순서: 가장 긴 사슬 → 이중 결합이나 가지에 작은 번호 → 가지를 알파벳순으로. // Naming: find the longest chain, give double bonds or branches low numbers, then list branches alphabetically.
 E 화학식을 쓰세요: 헥세인, 프로펜, 뷰타인. // Write formulas for hexane, propene and butyne.
 > 헥세인 CₙH₂ₙ₊₂, n = 6: C₆H₁₄ ;; 프로펜 CₙH₂ₙ, n = 3: C₃H₆ ;; 뷰타인 CₙH₂ₙ₋₂, n = 4: C₄H₆ // Hexane CₙH₂ₙ₊₂, n = 6: C₆H₁₄ ;; Propene CₙH₂ₙ, n = 3: C₃H₆ ;; Butyne CₙH₂ₙ₋₂, n = 4: C₄H₆
@@ -232,7 +232,7 @@ E 펜테인(C₅H₁₂)의 구조 이성질체는 몇 개일까요? // How many
 > 가지 없음: 펜테인 ;; 가지 하나: 2-메틸뷰테인 ;; 가지 둘: 2,2-다이메틸프로페인 → 3개 // No branch: pentane ;; One branch: 2-methylbutane ;; Two branches: 2,2-dimethylpropane, so 3
 #2
 + 끓는점은 대개 카복실산 > 알코올 > 알데하이드·케톤 > 에테르·알케인 순이에요(탄소 수가 비슷할 때). // Boiling points for similar sizes: carboxylic acids > alcohols > aldehydes and ketones > ethers and alkanes.
-+ 탄소 사슬이 길어질수록 알코올도 물에 덜 녹아요. // Alcohols become less soluble in water as the carbon chain grows.
++ −OH는 물과 잘 어울리지만 탄소 사슬은 기름 성질이에요. 사슬이 길어질수록 기름 쪽이 이겨 물에 덜 녹아요. // The −OH gets along with water but the carbon chain is oily. As the chain grows, the oily part wins and the alcohol dissolves less.
 E 작용기를 찾으세요: CH₃CH₂COOH, CH₃COCH₃, CH₃CH₂NH₂. // Name the functional group: CH₃CH₂COOH, CH₃COCH₃, CH₃CH₂NH₂.
 > −COOH: 카복실산(프로판산) ;; 가운데 C=O: 케톤(아세톤) ;; −NH₂: 아민(에탄아민) // −COOH: carboxylic acid (propanoic acid) ;; C=O in the middle: ketone (acetone) ;; −NH₂: amine (ethanamine)
 E 에탄올은 78 °C, 프로페인은 −42 °C에서 끓어요. 몰 질량이 비슷한데 왜 다를까요? // Ethanol boils at 78 °C and propane at −42 °C. Why, with similar molar masses?
@@ -247,7 +247,7 @@ E 프로펜에 HBr을 더하면 주로 무엇이 생길까요? // What is the ma
 E 두 액체는 헥세인과 헥센이에요. 어떻게 구별할까요? // Two liquids are hexane and hexene. How can you tell them apart?
 > 브로민수를 몇 방울 넣어요. ;; 색이 바로 사라지면 이중 결합이 있는 헥센이에요. ;; 헥세인은 빛이 없으면 색이 남아요. // Add a few drops of bromine water. ;; If the colour vanishes at once, it is hexene. ;; Hexane keeps the colour without light.
 #4
-+ 축합 중합에는 양쪽 끝에 작용기가 있는 단위체가 필요해요. // Condensation polymerization needs monomers with a functional group at each end.
++ 축합 중합에서는 단위체가 이어질 때마다 물 같은 작은 분자가 빠져요. 양쪽으로 계속 이어지려면 단위체의 두 끝에 모두 작용기가 있어야 해요. // In condensation polymerization a small molecule such as water leaves at each join. To keep growing both ways, each monomer needs a functional group on both ends.
 + 사슬이 곧으면 빽빽해 단단하고(HDPE), 가지가 많으면 부드러워요(LDPE). // Straight chains pack into rigid HDPE; branched chains make flexible LDPE.
 E 프로펜으로 만든 고분자의 반복 단위는? // What is the repeating unit of the polymer made from propene?
 > C=C가 열려 양쪽으로 이어져요. ;; –[CH₂–CH(CH₃)]– ;; 폴리프로필렌, 용기와 밧줄에 써요. // The C=C opens and links both ways. ;; –[CH₂–CH(CH₃)]– ;; Polypropylene, used for containers and rope
@@ -266,7 +266,7 @@ E 오래된 아스피린에서 식초 냄새가 나는 까닭은? // Why does ol
 > 아스피린에는 에스터 결합이 있어요. ;; 공기 중 물로 천천히 가수 분해돼요. ;; 살리실산과 에탄산(식초)이 생겨요. 마른 곳에 두어야 해요. // Aspirin contains an ester. ;; Moisture slowly hydrolyses it. ;; Salicylic acid and ethanoic acid (vinegar) form, so keep it dry.
 @sch4u-c 2
 #1
-+ 네 양자수 n, l, m, s가 전자를 나타내요. 한 오비탈에는 스핀이 반대인 전자 2개까지 들어가요. // Four quantum numbers n, l, m, s describe an electron. An orbital holds at most 2 with opposite spins.
++ 양자수 네 개는 전자의 주소 같아요. n은 껍질, l은 오비탈의 모양(s, p, d, f), m은 놓인 방향, s는 스핀이에요. 똑같은 주소는 없으므로 한 오비탈에는 스핀이 반대인 2개까지만 들어가요. // Four quantum numbers work like an electron's address: n is the shell, l the orbital shape (s, p, d, f), m its direction and s the spin. No two electrons share an address, so an orbital holds at most 2, with opposite spins.
 + 훈트 규칙: 같은 에너지의 오비탈에는 먼저 하나씩 들어가요. // Hund's rule: electrons fill orbitals of equal energy singly first.
 E 철(원자번호 26)의 전자 배치는? // Write the electron configuration of iron (atomic number 26).
 > 아르곤까지 18개: [Ar] ;; 남은 8개: 4s² 3d⁶ ;; [Ar] 4s² 3d⁶ // 18 as in argon: [Ar] ;; 8 left: 4s² 3d⁶ ;; [Ar] 4s² 3d⁶
@@ -301,7 +301,7 @@ E 드라이아이스와 석영은 둘 다 14족 산화물(CO₂, SiO₂)인데 �
 > CO₂는 따로 떨어진 작은 분자예요. 약한 분산력만 끊으면 돼요. ;; SiO₂는 온 결정이 공유 결합으로 이어져요. ;; 녹이려면 공유 결합을 끊어야 해요. // CO₂ is separate small molecules held by weak dispersion forces. ;; SiO₂ is one network of covalent bonds. ;; Melting it means breaking covalent bonds.
 #5
 + 보어 모형은 수소는 잘 맞지만 전자가 많은 원자는 설명하지 못했어요. 슈뢰딩거의 확률 모형이 이어졌어요. // Bohr's model worked for hydrogen but not larger atoms; Schrödinger's probability model followed.
-+ 전자가 높은 준위에서 낮은 준위로 떨어지며 차이만큼의 빛을 내요. // Electrons dropping to a lower level emit light equal to the energy difference.
++ 전자는 계단처럼 정해진 에너지에만 있을 수 있어요. 높은 계단에서 낮은 계단으로 떨어질 때 그 차이만큼의 빛을 내요. 계단의 간격이 정해져 있어 정해진 색만 나와요. // Electrons can have only certain energies, like steps. Dropping from a higher step to a lower one releases light with exactly that difference. The steps are fixed, so only certain colours appear.
 E 네온사인과 나트륨 가로등은 왜 색이 다를까요? // Why do neon signs and sodium lamps differ in colour?
 > 원소마다 에너지 준위의 간격이 달라요. ;; 떨어질 때 내는 빛의 에너지(색)가 달라요. ;; 선 스펙트럼은 원소의 지문이에요. // Each element has different gaps between levels. ;; So the emitted light has different energy (colour). ;; Line spectra are fingerprints of elements.
 E 원자가 배치가 4s² 3d¹⁰ 4p⁵인 원소는 어느 구역, 몇 족일까요? // An element ends in 4s² 3d¹⁰ 4p⁵. Which block and group is it in?
@@ -310,10 +310,10 @@ E 전이 금속이 여러 전하의 이온이 되는 까닭은? // Why do transi
 > 4s와 3d의 에너지가 비슷해요. ;; 4s만 잃거나 3d도 몇 개 잃을 수 있어요. ;; 철은 Fe²⁺와 Fe³⁺가 돼요. // 4s and 3d have similar energies. ;; They may lose only 4s or some 3d as well. ;; Iron forms Fe²⁺ and Fe³⁺.
 @sch4u-d 4
 #1
-+ 열량계에서 물이 얻은 열 = 반응이 내보낸 열이에요. 부호는 반대로 붙여요. // In a calorimeter, heat gained by water equals heat released by the reaction, with opposite sign.
++ 열량계는 반응이 낸 열을 물이 받게 한 그릇이에요. 물의 온도가 얼마나 올랐는지로 열을 구해요. 물이 얻은 만큼 반응은 잃었으므로 ΔH에는 반대 부호를 붙여요. // A calorimeter lets water catch the heat of a reaction, and the water's temperature rise tells how much. What the water gained, the reaction lost, so ΔH gets the opposite sign.
 + 결합 에너지로 구한 ΔH는 평균값을 쓰므로 어림값이에요. // ΔH from bond energies is an estimate because averages are used.
 E 반응으로 물 200 g이 20.0 °C에서 25.0 °C가 됐어요. 반응 물질 0.050몰의 ΔH는? (c = 4.18 J/(g·°C)) // A reaction of 0.050 mol warms 200 g of water from 20.0 to 25.0 °C. Find ΔH. (c = 4.18 J/(g·°C))
-> q = 200 × 4.18 × 5.0 = 4180 J = 4.18 kJ ;; 4.18 ÷ 0.050 = 83.6 kJ/mol ;; 발열이므로 ΔH = −83.6 kJ/mol (약 −84) // q = 200 × 4.18 × 5.0 = 4180 J = 4.18 kJ ;; 4.18 ÷ 0.050 = 83.6 kJ/mol ;; Exothermic: ΔH = −83.6 kJ/mol (about −84)
+> q = 200 × 4.18 × 5.0 = 4180 J = 4.18 kJ ;; 0.050몰에서 나온 열이니 1몰당으로 바꿔요: 4.18 ÷ 0.050 = 83.6 kJ/mol ;; 발열이므로 ΔH = −83.6 kJ/mol (약 −84) // q = 200 × 4.18 × 5.0 = 4180 J = 4.18 kJ ;; That heat came from 0.050 mol, so find it per mole: 4.18 ÷ 0.050 = 83.6 kJ/mol ;; Exothermic: ΔH = −83.6 kJ/mol (about −84)
 E H₂ + Cl₂ → 2HCl의 ΔH는? (H–H 436, Cl–Cl 243, H–Cl 432 kJ/mol) // Estimate ΔH for H₂ + Cl₂ → 2HCl. (H–H 436, Cl–Cl 243, H–Cl 432 kJ/mol)
 > 끊기: 436 + 243 = 679 ;; 만들기: 2 × 432 = 864 ;; 679 − 864 = −185 kJ (발열) // break: 436 + 243 = 679 ;; form: 2 × 432 = 864 ;; 679 − 864 = −185 kJ (exothermic)
 E 냉찜질 팩을 터뜨리면 왜 차가워질까요? // Why does an instant cold pack get cold?
@@ -322,7 +322,7 @@ E 냉찜질 팩을 터뜨리면 왜 차가워질까요? // Why does an instant c
 + 표준 생성 엔탈피는 원소에서 물질 1몰이 생길 때의 ΔH예요. 원소 자체는 0이에요. // Standard enthalpy of formation is ΔH for making 1 mol from its elements; elements themselves are 0.
 + 목표 식에 있는 물질부터 하나씩 자리와 개수를 맞춰요. // Match each substance in the target for side and amount, one at a time.
 E ① C + O₂ → CO₂ (−394) ② CO + ½O₂ → CO₂ (−283 kJ). C + ½O₂ → CO의 ΔH는? // (1) C + O₂ → CO₂ (−394) (2) CO + ½O₂ → CO₂ (−283 kJ). Find ΔH for C + ½O₂ → CO.
-> CO가 오른쪽에 와야 하니 ②를 뒤집어요: +283 ;; ①과 더해요. ;; −394 + 283 = −111 kJ // CO must be on the right, so reverse (2): +283 ;; Add it to (1). ;; −394 + 283 = −111 kJ
+> CO가 ②에서는 왼쪽인데 구할 식에서는 오른쪽이에요. ②를 뒤집으면 부호도 바뀌어요: +283 ;; ①과 더해요. ;; −394 + 283 = −111 kJ // CO is on the left in ② but on the right in the target. Reverse ② and its sign flips: +283 ;; Add it to (1). ;; −394 + 283 = −111 kJ
 E CH₄ + 2O₂ → CO₂ + 2H₂O(l)의 ΔH°는? (ΔH°f: CH₄ −75, CO₂ −394, H₂O −286) // Find ΔH° for CH₄ + 2O₂ → CO₂ + 2H₂O(l). (ΔH°f: CH₄ −75, CO₂ −394, H₂O −286)
 > 생성물: −394 + 2 × (−286) = −966 ;; 반응물: −75 + 0 = −75 ;; −966 − (−75) = −891 kJ // products: −394 + 2 × (−286) = −966 ;; reactants: −75 + 0 = −75 ;; −966 − (−75) = −891 kJ
 E 2A → B의 ΔH가 −60 kJ이면 B → 2A와 A → ½B는? // If 2A → B has ΔH = −60 kJ, find ΔH for B → 2A and for A → ½B.
@@ -344,7 +344,7 @@ E 속도 = k[A]²이고 [A] = 0.10 mol/L일 때 속도가 0.0020 mol/(L·s)예�
 E 느린 1단계 NO₂ + NO₂ → NO₃ + NO, 빠른 2단계 NO₃ + CO → NO₂ + CO₂. 속도식과 중간체는? // Slow: NO₂ + NO₂ → NO₃ + NO. Fast: NO₃ + CO → NO₂ + CO₂. Give the rate law and intermediate.
 > 느린 단계가 속도를 정해요: 속도 = k[NO₂]² ;; 만들어졌다 바로 쓰이는 NO₃가 중간체예요. ;; CO는 느린 단계에 없어 속도식에 안 나와요. // The slow step decides: rate = k[NO₂]² ;; NO₃ is made then used, so it is the intermediate. ;; CO is not in the slow step, so it is not in the law.
 #5
-+ 핵변화가 큰 것은 질량 일부가 E = mc²에 따라 에너지로 바뀌기 때문이에요. // Nuclear changes are huge because some mass becomes energy by E = mc².
++ 화학 변화는 바깥 전자의 짝만 바꾸지만, 핵변화는 핵 자체를 바꿔요. 핵을 묶는 힘은 훨씬 세고, 줄어든 질량이 E = mc²에 따라 에너지가 되므로 백만 배쯤 커요. // Chemical change only rearranges outer electrons; nuclear change alters the nucleus itself. The forces there are far stronger, and lost mass becomes energy by E = mc², so it is about a million times larger.
 + 같은 양의 물이라도 끓이는 데(40.7 kJ/mol)는 녹이는 데(6.0 kJ/mol)보다 훨씬 많이 들어요. // Boiling water (40.7 kJ/mol) takes far more than melting it (6.0 kJ/mol).
 E 물 36 g을 100 °C에서 모두 기체로 바꾸는 에너지는? (40.7 kJ/mol) // How much energy vaporizes 36 g of water at 100 °C (40.7 kJ/mol)?
 > n = 36 ÷ 18.0 = 2.0 mol ;; 2.0 × 40.7 = 81.4 kJ // n = 36 ÷ 18.0 = 2.0 mol ;; 2.0 × 40.7 = 81.4 kJ
@@ -355,16 +355,16 @@ E 천연가스 1몰(890 kJ)의 열로 20 °C 물 몇 kg을 100 °C로 데울 수
 @sch4u-e 2
 #1
 + K가 1보다 훨씬 크면 생성물이, 훨씬 작으면 반응물이 많아요. 고체와 순수한 액체는 식에 넣지 않아요. // K much greater than 1 favours products; much less favours reactants. Leave out solids and pure liquids.
-+ 반응 지수 Q를 K와 비교해요: Q < K면 오른쪽, Q > K면 왼쪽으로 가요. // Compare Q with K: if Q < K the reaction goes right; if Q > K it goes left.
++ Q는 지금의 농도를 K의 식에 넣은 값이에요. Q가 K보다 작으면 생성물이 모자란 것이니 오른쪽으로, 크면 너무 많은 것이니 왼쪽으로 가서 K에 맞춰요. // Q is what you get by putting the present concentrations into the K formula. If Q is less than K there is too little product, so it shifts right; if more, too much, so left, until it matches K.
 E H₂ + I₂ ⇌ 2HI에서 [H₂] = 0.10, [I₂] = 0.10, [HI] = 0.70 mol/L예요. K는? // For H₂ + I₂ ⇌ 2HI at equilibrium, [H₂] = 0.10, [I₂] = 0.10, [HI] = 0.70 mol/L. Find K.
 > K = {[HI]²|[H₂][I₂]} ;; 0.49 ÷ 0.010 = 49 // K = {[HI]²|[H₂][I₂]} ;; 0.49 ÷ 0.010 = 49
 E 같은 반응(K = 49)에 세 물질을 모두 0.20 mol/L 넣었어요. 어느 쪽으로 갈까요? // For the same reaction (K = 49), all three start at 0.20 mol/L. Which way does it go?
 > Q = 0.20² ÷ (0.20 × 0.20) = 1 ;; 1 < 49이므로 오른쪽, HI가 늘어요. // Q = 0.20² ÷ (0.20 × 0.20) = 1 ;; 1 < 49, so it goes right and HI increases.
 E H₂와 I₂를 1.00 mol/L씩 넣으면(K = 49) 평형에서 [HI]는? // Starting with 1.00 mol/L each of H₂ and I₂ (K = 49), find [HI] at equilibrium.
-> 변화 x: [H₂] = [I₂] = 1.00 − x, [HI] = 2x ;; 양변의 제곱근: {2x|1.00 − x} = 7.0 ;; 9.0x = 7.0 → x = 0.78, [HI] = 1.56 mol/L // Change x: [H₂] = [I₂] = 1.00 − x, [HI] = 2x ;; Square root of both sides: {2x|1.00 − x} = 7.0 ;; 9.0x = 7.0, so x = 0.78 and [HI] = 1.56 mol/L
+> 변화 x: [H₂] = [I₂] = 1.00 − x, [HI] = 2x ;; K = {(2x)²|(1.00 − x)²} = 49예요. 양변이 모두 제곱이라 제곱근을 구해요: {2x|1.00 − x} = 7.0 ;; 9.0x = 7.0 → x = 0.78, [HI] = 1.56 mol/L // Change x: [H₂] = [I₂] = 1.00 − x, [HI] = 2x ;; K = {(2x)²|(1.00 − x)²} = 49. Both sides are squares, so take the square root: {2x|1.00 − x} = 7.0 ;; 9.0x = 7.0, so x = 0.78 and [HI] = 1.56 mol/L
 #2
 + 부피를 그대로 두고 반응하지 않는 기체(아르곤)를 넣으면 평형은 이동하지 않아요. // Adding an unreactive gas such as argon at constant volume does not shift equilibrium.
-+ 온도는 열을 반응물이나 생성물처럼 생각하면 쉬워요. // For temperature, treat heat as a reactant or product.
++ 발열 반응은 열을 생성물처럼, 흡열 반응은 열을 반응물처럼 적어 봐요. 온도를 올리는 것은 열을 넣는 것이니 그 열을 쓰는 쪽으로 가요. // Write heat as a product for an exothermic reaction and as a reactant for an endothermic one. Raising the temperature adds heat, so the equilibrium shifts to the side that uses it.
 E N₂O₄(무색) ⇌ 2NO₂(갈색), 흡열이에요. 뜨거운 물에 담그면 색은? // N₂O₄ (colourless) ⇌ 2NO₂ (brown) is endothermic. What happens to the colour in hot water?
 > 열이 반응물 쪽에 있어요. ;; 온도를 올리면 오른쪽으로 가요. ;; 갈색이 진해지고 K도 커져요. // Heat is on the reactant side. ;; Heating shifts it right. ;; It turns darker brown and K increases.
 E 뚜껑을 딴 탄산음료의 김이 빠지는 것을 평형으로 설명하세요. // Use equilibrium to explain pop going flat.
@@ -373,14 +373,14 @@ E 뚜껑을 딴 탄산음료의 김이 빠지는 것을 평형으로 설명하�
 + 강산은 [H⁺] = 산의 농도로, 약산은 Ka로 계산해요. // For strong acids [H⁺] equals the acid concentration; for weak acids use Ka.
 + 적정의 당량점 pH: 강산+강염기 7, 약산+강염기 7보다 큼, 강산+약염기 7보다 작음. // Equivalence point pH: strong acid–strong base 7; weak acid–strong base above 7; strong acid–weak base below 7.
 E 0.010 mol/L HCl과 0.010 mol/L NaOH의 pH는? // Find the pH of 0.010 mol/L HCl and of 0.010 mol/L NaOH.
-> HCl: −log 0.010 = 2.00 ;; NaOH: pOH = 2.00 → pH = 14.00 − 2.00 = 12.00 // HCl: −log 0.010 = 2.00 ;; NaOH: pOH = 2.00, so pH = 14.00 − 2.00 = 12.00
+> [H⁺] = 0.010 = 10^-2이고, pH는 그 지수의 부호를 바꾼 값이에요: HCl의 pH = −log 0.010 = 2.00 ;; NaOH: pOH = 2.00 → pH = 14.00 − 2.00 = 12.00 // [H⁺] = 0.010 = 10^-2, and pH is that exponent with its sign changed: pH of HCl = −log 0.010 = 2.00 ;; NaOH: pOH = 2.00, so pH = 14.00 − 2.00 = 12.00
 E 0.10 mol/L 아세트산(Ka = 1.8 × 10^-5)의 pH는? // Find the pH of 0.10 mol/L acetic acid (Ka = 1.8 × 10^-5).
-> x² ÷ 0.10 = 1.8 × 10^-5 (x가 작다고 가정) ;; x = √(1.8 × 10^-6) = 1.3 × 10^-3 ;; pH = 2.87 // x² ÷ 0.10 = 1.8 × 10^-5, assuming x is small ;; x = √(1.8 × 10^-6) = 1.3 × 10^-3 ;; pH = 2.87
+> 이온이 된 양을 x라 하면 Ka = {x × x|0.10 − x}예요. x는 아주 작아 0.10 − x ≈ 0.10으로 봐요: x² ÷ 0.10 = 1.8 × 10^-5 ;; x = √(1.8 × 10^-6) = 1.3 × 10^-3 ;; pH = 2.87 // Let x be the amount ionized: Ka = {x × x|0.10 − x}. x is tiny, so take 0.10 − x ≈ 0.10: x² ÷ 0.10 = 1.8 × 10^-5 ;; x = √(1.8 × 10^-6) = 1.3 × 10^-3 ;; pH = 2.87
 E 식초를 NaOH로 적정할 때 알맞은 지시약은? 메틸 오렌지(pH 3.1~4.4), 페놀프탈레인(8.2~10) // Which indicator suits titrating vinegar with NaOH: methyl orange (pH 3.1–4.4) or phenolphthalein (8.2–10)?
 > 약산 + 강염기의 당량점은 약 8.7이에요. ;; 변색 범위에 그 값이 든 페놀프탈레인이에요. // A weak acid and strong base reach equivalence near pH 8.7. ;; Phenolphthalein changes in that range.
 #4
 + 완충 용액의 pH = pKa + log {[짝염기]|[약산]}이에요. 둘이 같으면 pH = pKa예요. // Buffer pH = pKa + log {[conjugate base]|[weak acid]}; equal amounts give pH = pKa.
-+ 공통 이온을 넣으면 잘 안 녹는 염은 더 안 녹아요. // A common ion makes a slightly soluble salt even less soluble.
++ AgCl이 녹으면 Ag⁺와 Cl⁻가 나와요. 물에 이미 Cl⁻가 많으면 평형이 고체 쪽으로 밀려 덜 녹아요. 이것이 공통 이온 효과예요. // Dissolving AgCl makes Ag⁺ and Cl⁻. If the water already has plenty of Cl⁻, the equilibrium is pushed back to the solid and less dissolves. This is the common ion effect.
 E AgCl의 Ksp는 1.8 × 10^-10이에요. 물에서의 용해도는? // AgCl has Ksp = 1.8 × 10^-10. Find its solubility in water.
 > [Ag⁺] = [Cl⁻] = s → s² = 1.8 × 10^-10 ;; s = 1.3 × 10^-5 mol/L // [Ag⁺] = [Cl⁻] = s, so s² = 1.8 × 10^-10 ;; s = 1.3 × 10^-5 mol/L
 E 0.10 mol/L NaCl 용액에서 AgCl의 용해도는? // Find the solubility of AgCl in 0.10 mol/L NaCl.
@@ -388,7 +388,7 @@ E 0.10 mol/L NaCl 용액에서 AgCl의 용해도는? // Find the solubility of A
 E 아세트산 0.20 mol/L와 아세트산 나트륨 0.20 mol/L인 용액의 pH는? (pKa 4.74) 산을 조금 넣으면? // Find the pH of 0.20 mol/L acetic acid with 0.20 mol/L sodium acetate (pKa 4.74). What if a little acid is added?
 > 비가 1이라 log 1 = 0 → pH = 4.74 ;; 넣은 H⁺를 아세트산 이온이 붙잡아요. ;; pH가 아주 조금만 내려가요. // The ratio is 1 and log 1 = 0, so pH = 4.74 ;; Acetate captures the added H⁺. ;; pH drops only slightly.
 #5
-+ 짝산-짝염기는 H⁺ 하나만 달라요. 산이 셀수록 짝염기는 약해요. // A conjugate pair differs by one H⁺. The stronger the acid, the weaker its conjugate base.
++ 산이 H⁺ 하나를 주고 남은 것이 짝염기예요. H⁺를 쉽게 주는 센산이라면, 남은 짝염기는 되찾으려는 힘이 약해요. // What is left after an acid gives one H⁺ is its conjugate base. If the acid gives H⁺ away easily (strong), its conjugate base hardly tries to take it back (weak).
 + 염도 pH를 바꿔요: NH₄Cl 용액은 산성, CH₃COONa 용액은 염기성이에요. // Salts affect pH: NH₄Cl is acidic and CH₃COONa is basic.
 E HCO₃⁻의 짝산과 짝염기는? // Give the conjugate acid and conjugate base of HCO₃⁻.
 > H⁺를 더하면 짝산: H₂CO₃ ;; H⁺를 빼면 짝염기: CO₃²⁻ ;; 둘 다 될 수 있어 양쪽성 물질이에요. // Add H⁺ for the acid: H₂CO₃ ;; Remove H⁺ for the base: CO₃²⁻ ;; It can act both ways: amphiprotic
@@ -398,7 +398,7 @@ E 아세트산의 Ka가 1.8 × 10^-5면 아세트산 이온의 Kb는? // Acetic 
 > Kb = Kw ÷ Ka ;; 1.0 × 10^-14 ÷ (1.8 × 10^-5) = 5.6 × 10^-10 // Kb = Kw ÷ Ka ;; 1.0 × 10^-14 ÷ (1.8 × 10^-5) = 5.6 × 10^-10
 @sch4u-f 2
 #1
-+ 산화수 규칙: 원소는 0, 단원자 이온은 전하, 산소는 대개 −2, 수소는 대개 +1, 합은 전체 전하예요. // Oxidation numbers: elements 0, simple ions equal their charge, O usually −2, H usually +1, and the sum equals the total charge.
++ 산화수는 전자를 얼마나 잃거나 얻었는지 셈하려고 원자마다 매긴 수예요. 원소는 0, 단원자 이온은 전하, 산소는 대개 −2, 수소는 대개 +1이고, 모두 더하면 전체 전하예요. // An oxidation number is assigned to each atom to keep count of electrons lost or gained. Elements are 0, simple ions equal their charge, oxygen is usually −2, hydrogen usually +1, and they add up to the total charge.
 + 반쪽 반응으로 맞추기: 원자 → O는 H₂O로 → H는 H⁺로 → 전하는 전자로. // Balancing half-reactions: atoms, then O with H₂O, H with H⁺, and charge with electrons.
 E MnO₄⁻에서 Mn, Cr₂O₇²⁻에서 Cr의 산화수는? // Find the oxidation numbers of Mn in MnO₄⁻ and Cr in Cr₂O₇²⁻.
 > Mn + 4 × (−2) = −1 → Mn = +7 ;; 2Cr + 7 × (−2) = −2 → Cr = +6 // Mn + 4 × (−2) = −1, so Mn = +7 ;; 2Cr + 7 × (−2) = −2, so Cr = +6
@@ -407,7 +407,7 @@ E 2Mg + O₂ → 2MgO에서 산화제와 환원제는? // Name the oxidizing and
 E 산성에서 MnO₄⁻ → Mn²⁺의 반쪽 반응을 맞추세요. // Balance MnO₄⁻ → Mn²⁺ in acid.
 > O 4개 → 오른쪽에 4H₂O ;; H 8개 → 왼쪽에 8H⁺ ;; 전하: 왼쪽 +7, 오른쪽 +2 → 전자 5개 ;; MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O // 4 O: add 4H₂O on the right ;; 8 H: add 8H⁺ on the left ;; Charge: +7 left, +2 right, so 5 electrons ;; MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O
 #2
-+ 염다리는 양쪽의 전하를 맞춰 줘요. 없으면 전하가 쌓여 전류가 곧 멈춰요. // The salt bridge balances charge; without it charge builds up and current stops.
++ 전자가 떠난 쪽에는 +이온이, 받은 쪽에는 −이온이 남아 전하가 치우쳐요. 염다리의 이온이 양쪽으로 가서 이것을 맞춰 줘요. 없으면 전류가 곧 멈춰요. // Where electrons leave, + ions build up; where they arrive, − ions are left over. Ions from the salt bridge move to each side and balance this. Without it the current soon stops.
 + 표준 환원 전위가 큰 쪽이 환원전극이에요. E°는 반응식을 몇 배 해도 곱하지 않아요. // The half-cell with the higher reduction potential is the cathode. Do not multiply E° when scaling equations.
 E Ag(+0.80 V)와 Cu(+0.34 V)로 만든 전지의 E°와 전자가 흐르는 방향은? // Find E° and electron direction for a cell of Ag (+0.80 V) and Cu (+0.34 V).
 > 환원전극 Ag, 산화전극 Cu ;; 0.80 − 0.34 = 0.46 V ;; 전자는 Cu에서 Ag로 가요. // cathode Ag, anode Cu ;; 0.80 − 0.34 = 0.46 V ;; Electrons go from Cu to Ag.
@@ -417,13 +417,13 @@ E Cu(+0.34 V)는 H⁺(0.00 V)가 든 산에 저절로 녹을까요? // Does Cu (
 + 전하 → 전자의 몰 → 물질의 몰 → 질량 순서로 계산해요. // Work from charge to moles of electrons, to moles of substance, to mass.
 + 물에 녹인 염을 전기 분해하면 물이 대신 반응하기도 해요. // In water solutions, water itself may react instead of the salt.
 E 2.0 A로 1.0시간 구리(Cu²⁺)를 도금했어요. 구리의 질량은? (63.55 g/mol) // Copper (Cu²⁺) is plated with 2.0 A for 1.0 h. Find the mass (63.55 g/mol).
-> Q = 2.0 × 3600 = 7200 C ;; n(e⁻) = 7200 ÷ 96 500 = 0.0746 mol ;; Cu는 절반: 0.0373 × 63.55 = 2.4 g // Q = 2.0 × 3600 = 7200 C ;; n(e⁻) = 7200 ÷ 96 500 = 0.0746 mol ;; Cu is half: 0.0373 × 63.55 = 2.4 g
+> Q = 2.0 × 3600 = 7200 C ;; n(e⁻) = 7200 ÷ 96 500 = 0.0746 mol ;; Cu²⁺ 하나에 전자가 2개 드니 구리의 몰은 절반이에요: 0.0373 × 63.55 = 2.4 g // Q = 2.0 × 3600 = 7200 C ;; n(e⁻) = 7200 ÷ 96 500 = 0.0746 mol ;; Each Cu²⁺ needs 2 electrons, so the moles of copper are half: 0.0373 × 63.55 = 2.4 g
 E 은(Ag⁺) 10.8 g을 5.0 A로 입히는 데 걸리는 시간은? (108 g/mol) // How long does 5.0 A take to plate 10.8 g of silver (Ag⁺, 108 g/mol)?
 > 10.8 ÷ 108 = 0.100 mol, 전자도 0.100 mol ;; Q = 0.100 × 96 500 = 9650 C ;; 9650 ÷ 5.0 = 1930 s (약 32분) // 10.8 ÷ 108 = 0.100 mol, and 0.100 mol of electrons ;; Q = 0.100 × 96 500 = 9650 C ;; 9650 ÷ 5.0 = 1930 s (about 32 min)
 E 녹인 NaCl을 전기 분해하면 두 전극에서 무엇이 생길까요? // What forms at each electrode when molten NaCl is electrolysed?
 > 환원전극: Na⁺ + e⁻ → Na ;; 산화전극: 2Cl⁻ → Cl₂ + 2e⁻ ;; 물에 녹인 경우에는 Na 대신 H₂가 나와요. // cathode: Na⁺ + e⁻ → Na ;; anode: 2Cl⁻ → Cl₂ + 2e⁻ ;; In water solution H₂ forms instead of Na.
 #4
-+ 희생 양극: 철보다 쉽게 산화되는 아연이나 마그네슘을 붙이면 그것이 대신 녹아요. // Sacrificial anode: attach zinc or magnesium, which oxidizes more easily, and it corrodes instead of iron.
++ 철에 아연이나 마그네슘을 붙이면, 전자를 더 잘 내놓는 그 금속이 먼저 산화돼요. 철은 전자를 받아 멀쩡해요. 대신 녹아 없어져서 희생 양극이라고 해요. // Attach zinc or magnesium to iron and that metal, which gives up electrons more easily, oxidizes first. The iron receives electrons and stays whole. The other metal is used up instead, so it is called a sacrificial anode.
 + 알루미늄은 산화막이 단단히 붙어 안쪽을 지켜 주지만, 녹은 부스러져 계속 안으로 들어가요. // Aluminum's oxide sticks and protects it; rust flakes off, so corrosion continues.
 E 아연 도금은 긁혀도 철을 지키는데 주석 도금은 긁히면 더 빨리 녹슬어요. 까닭은? // Scratched zinc plating still protects iron, but scratched tin plating speeds rusting. Why?
 > 아연(−0.76 V)은 철(−0.44 V)보다 쉽게 산화돼 대신 녹아요. ;; 주석(−0.14 V)은 철보다 산화되기 어려워요. ;; 철이 산화전극이 되어 먼저 녹슬어요. // Zinc (−0.76 V) oxidizes more easily than iron (−0.44 V), so it goes first. ;; Tin (−0.14 V) oxidizes less easily. ;; Iron becomes the anode and rusts first.

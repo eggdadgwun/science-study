@@ -3,23 +3,23 @@
 @sbi4u-b | 🧫 | 생화학 // Biochemistry
 # 생체 고분자 // Biological macromolecules
 ~rows 🍞 탄수화물: 단당류, 빠른 에너지와 구조 ; 🧈 지질: 글리세롤과 지방산, 에너지 저장과 막 ; 🥩 단백질: 아미노산, 효소와 구조 ; 🧬 핵산: 뉴클레오타이드, 유전 정보 // 🍞 Carbohydrates: monosaccharides, quick energy and structure ; 🧈 Lipids: glycerol and fatty acids, storage and membranes ; 🥩 Proteins: amino acids, enzymes and structure ; 🧬 Nucleic acids: nucleotides, genetic information
-작은 단위가 물을 내보내며 이어지면 큰 분자가 되고(탈수 합성), 물을 넣으면 끊어져요(가수 분해). // Small units join by releasing water (dehydration synthesis) and split by adding water (hydrolysis).
+작은 단위 둘이 만날 때 한쪽에서 H, 다른 쪽에서 OH가 빠져 물이 되고 그 자리가 이어져요(탈수 합성). 소화는 그 반대예요. 결합 사이에 물을 넣어 다시 끊어요(가수 분해). // When two small units meet, one loses H and the other OH. These form water, and the units join there (dehydration synthesis). Digestion is the reverse: water is added to the bond to break it (hydrolysis).
 * 탈수 합성: 물이 빠져나오며 작은 분자들이 이어지는 반응 // dehydration synthesis: joining molecules by removing water
 * 가수 분해: 물을 더해 큰 분자를 끊는 반응 // hydrolysis: breaking a large molecule by adding water
 # 단백질의 구조 // Protein structure
 ~flow 📿 1차: 아미노산 순서 > 🌀 2차: 나선과 병풍 > 🧶 3차: 전체로 접힘 > 🧩 4차: 여러 사슬이 모임 // 📿 Primary: amino acid order > 🌀 Secondary: helix and sheet > 🧶 Tertiary: overall fold > 🧩 Quaternary: several chains
-모양이 하는 일을 정해요. 열이나 pH로 모양이 망가지면 기능도 잃어요. // Shape decides function. Heat or pH can ruin the shape and the job.
+단백질은 아미노산 사슬이 정해진 모양으로 접힌 것이에요. 열쇠처럼 모양이 맞아야 일할 수 있어서, 열이나 pH로 모양이 풀리면 기능도 잃어요. // A protein is an amino acid chain folded into a set shape. Like a key it works only if the shape fits, so when heat or pH undoes the shape, the function is lost.
 * 변성: 단백질이 모양을 잃어 기능하지 못하게 되는 것 // denaturation: a protein losing its shape and function
 * 펩타이드 결합: 아미노산과 아미노산을 잇는 결합 // peptide bond: the link between two amino acids
 # 효소 // Enzymes
 ~draw plot sat ; 기질 농도//substrate concentration ; 반응 속도//reaction rate ; 활성 부위가 모두 차면 최대 속도//max rate when all active sites are full
-효소는 활성화 에너지를 낮춰 반응을 빠르게 하고, 자신은 소모되지 않아요. // Enzymes lower activation energy and are not used up.
+반응이 시작되려면 먼저 넘어야 할 에너지 언덕이 있어요(활성화 에너지). 효소는 기질을 알맞게 붙잡아 이 언덕을 낮춰요. 반응 뒤에는 그대로 남아 다시 일해요. // Every reaction has an energy hill to climb first (activation energy). An enzyme holds the substrate in just the right way and lowers that hill. Afterwards it is unchanged and works again.
 * 활성 부위: 효소에서 기질이 결합하는 자리 // active site: the place on an enzyme where the substrate binds
 * 기질: 효소가 작용하는 반응물 // substrate: the reactant an enzyme acts on
 * 경쟁적 저해제: 기질 대신 같은 자리에 붙어 방해하는 물질 // competitive inhibitor: a molecule that blocks the substrate by taking its place
 # 세포막과 수송 // Membranes and transport
 ~vs 🛝 수동 수송: 농도 기울기를 따라, 에너지 안 씀, 확산 삼투 촉진확산 ; 🧗 능동 수송: 농도 기울기를 거슬러, ATP 사용, Na⁺/K⁺ 펌프 // 🛝 Passive: down the gradient, no energy, diffusion osmosis facilitated diffusion ; 🧗 Active: against the gradient, uses ATP, Na⁺/K⁺ pump
-막은 인지질 두 겹에 단백질이 떠 있는 유동 모자이크예요. 작고 무극성인 분자는 그냥 지나가요. // The membrane is a fluid mosaic: a phospholipid bilayer with proteins. Small non-polar molecules pass straight through.
+막은 인지질이 두 겹으로 서고 그 사이에 단백질이 떠다니는 유동 모자이크예요. 가운데가 기름 성질이라 작고 무극성인 분자는 그냥 지나가지만, 이온이나 큰 극성 분자는 단백질 통로가 있어야 해요. // The membrane is a fluid mosaic: two layers of phospholipids with proteins drifting in them. Its middle is oily, so small non-polar molecules slip through, but ions and large polar molecules need a protein passage.
 * 인지질: 머리는 물을 좋아하고 꼬리는 싫어하는 막의 분자 // phospholipid: a membrane molecule with a water-loving head and water-fearing tails
 * 능동 수송: 에너지를 써서 낮은 농도에서 높은 농도로 옮기는 것 // active transport: using energy to move substances against their gradient
 E 효소 반응에 경쟁적 저해제가 있을 때 기질을 아주 많이 넣으면? // With a competitive inhibitor present, what happens if you add a lot of substrate?
@@ -50,23 +50,23 @@ x1 불포화 지방산에는 이중 결합이 없어요. → 하나 이상 있�
 @sbi4u-c | ⚡ | 대사 과정 // Metabolic Processes
 # ATP와 에너지 // ATP
 ~cycle ⚡ ATP > 💪 일을 함 (Pᵢ 방출) > 🔋 ADP > 🍬 호흡이 다시 충전 // ⚡ ATP > 💪 Work done (Pᵢ released) > 🔋 ADP > 🍬 Respiration recharges it
-ATP는 세포의 충전지예요. 끝의 인산이 떨어질 때 나오는 에너지로 일해요. // ATP is the cell's rechargeable battery; releasing its end phosphate powers work.
+ATP는 인산 세 개가 줄줄이 붙은 분자예요. 인산은 모두 −전하라 서로 밀고 있어서, 끝의 것이 떨어지고 더 안정한 물질이 되면서 에너지가 나와요. 세포는 이 에너지로 일해요. // ATP has three phosphates in a row. They are all negative and push each other, so when the last one comes off and more stable products form, energy is released. Cells run on that energy.
 * ATP: 세포가 바로 쓰는 에너지 운반 분자 // ATP: the molecule cells use as immediate energy currency
 * 산화 환원 반응: 전자를 잃는 반응과 얻는 반응이 함께 일어나는 것 // redox reaction: one substance losing electrons while another gains them
 # 세포 호흡의 단계 // Stages of respiration
 ~flow 🍬 해당 과정 (세포질) > 🚪 피루브산 산화 > 🔄 크렙스 회로 (기질) > ⛓️ 전자 전달계 (내막) > ⚡ ATP 약 30개 // 🍬 Glycolysis (cytoplasm) > 🚪 Pyruvate oxidation > 🔄 Krebs cycle (matrix) > ⛓️ Electron transport (inner membrane) > ⚡ About 30 ATP
-NADH와 FADH₂가 전자를 전자 전달계로 날라요. ATP 대부분은 마지막 단계에서 생겨요. // NADH and FADH₂ carry electrons to the transport chain, where most ATP is made.
+세포는 포도당을 한 번에 태우지 않고 조금씩 풀어, 나온 전자를 NADH와 FADH₂에 실어요. 이 둘이 전자를 전자 전달계로 나르고, ATP 대부분은 거기서 만들어져요. // Cells do not burn glucose all at once. They take it apart bit by bit and load the electrons onto NADH and FADH₂. These carry them to the electron transport chain, where most ATP is made.
 = C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + ATP
 * 해당 과정: 세포질에서 포도당 하나를 피루브산 둘로 쪼개는 과정 // glycolysis: splitting one glucose into two pyruvate in the cytoplasm
 * 화학 삼투: 막을 사이에 둔 H⁺ 농도 차이로 ATP를 만드는 것 // chemiosmosis: using an H⁺ gradient across a membrane to make ATP
 * 크렙스 회로: 아세틸 CoA의 탄소를 CO₂로 내보내며 전자를 모으는 순환 과정 // Krebs cycle: a cycle that releases CO₂ from acetyl-CoA and collects electrons
 # 산소가 없을 때 // Without oxygen
 ~vs 🏃 젖산 발효: 근육과 유산균, 젖산, ATP 2개 ; 🍞 알코올 발효: 효모, 에탄올과 CO₂, ATP 2개 // 🏃 Lactic acid: muscle and some bacteria, lactate, 2 ATP ; 🍞 Alcohol: yeast, ethanol and CO₂, 2 ATP
-발효의 목적은 NAD⁺를 되살려 해당 과정이 계속되게 하는 거예요. // Fermentation regenerates NAD⁺ so glycolysis can continue.
+해당 과정은 NAD⁺가 있어야 돌아가는데, 돌 때마다 NADH로 바뀌어 없어져요. 산소가 있으면 전자 전달계가 되돌려 주지만, 없으면 발효가 대신 되돌려요. 발효의 목적은 이것이에요. // Glycolysis needs NAD⁺, and each round turns it into NADH. With oxygen, the electron transport chain turns it back. Without oxygen, fermentation does, and that is its purpose.
 * 발효: 산소 없이 NAD⁺를 되살려 ATP를 조금 만드는 과정 // fermentation: making a little ATP without oxygen by regenerating NAD⁺
 # 광합성 // Photosynthesis
 ~vs ☀️ 명반응: 틸라코이드 막, 물을 쪼갬, O₂ ATP NADPH 생성 ; 🌙 캘빈 회로: 스트로마, CO₂를 고정, ATP NADPH 사용, G3P 생성 // ☀️ Light reactions: thylakoid membrane, split water, make O₂ ATP NADPH ; 🌙 Calvin cycle: stroma, fixes CO₂, uses ATP NADPH, makes G3P
-광합성에서 나오는 산소는 CO₂가 아니라 물에서 와요. // The oxygen released comes from water, not CO₂.
+명반응은 물을 쪼개 전자를 얻고, 남은 산소를 내보내요. 그래서 우리가 마시는 산소는 CO₂가 아니라 물에서 온 거예요. // The light reactions split water to get electrons and release the leftover oxygen. So the oxygen we breathe comes from water, not CO₂.
 * 캘빈 회로: ATP와 NADPH로 CO₂를 당으로 바꾸는 과정 // Calvin cycle: using ATP and NADPH to turn CO₂ into sugar
 * 틸라코이드: 빛을 흡수하는 엽록체 속 납작한 주머니 // thylakoid: the flattened sac in a chloroplast where light is captured
 E 사이안화물은 전자 전달계의 마지막 단백질을 막아요. 왜 치명적일까요? // Cyanide blocks the last protein of the electron transport chain. Why is it deadly?
@@ -97,13 +97,13 @@ x3 효모의 발효에서는 젖산이 나와요. → 에탄올과 CO₂가 나�
 @sbi4u-d | 🧬 | 분자 유전학 // Molecular Genetics
 # DNA의 구조와 복제 // DNA and replication
 ~draw dna A,T,G,C,T,A
-A는 T와, G는 C와 짝을 지어요. 복제하면 새 DNA마다 원래 가닥이 하나씩 들어 있어요(반보존적). // A pairs with T and G with C. Each new DNA keeps one original strand (semiconservative).
+A는 T와, G는 C와만 짝이 맞아요. 그래서 한 가닥만 있어도 다른 쪽을 만들 수 있어요. 복제할 때는 두 가닥을 풀고 각각에 새 짝을 붙이므로, 새 DNA마다 원래 가닥이 하나씩 남아요(반보존적). // A fits only T, and G only C, so either strand is enough to rebuild the other. In replication the strands separate and each gets a new partner, so every new DNA keeps one old strand (semi-conservative).
 * 반보존적 복제: 새 이중 나선마다 원래 가닥이 하나씩 남는 방식 // semiconservative replication: each new double helix keeps one old strand
 * DNA 중합 효소: 새 가닥에 뉴클레오타이드를 붙이는 효소 // DNA polymerase: the enzyme that adds nucleotides to a new strand
 * 헬리케이스: 이중 나선을 푸는 효소 // helicase: the enzyme that unwinds the double helix
 # 중심 원리 // From gene to protein
 ~flow 🧬 DNA > ✍️ 전사 (핵) > 📜 mRNA > 🏭 번역 (리보솜) > 🧶 단백질 // 🧬 DNA > ✍️ Transcription (nucleus) > 📜 mRNA > 🏭 Translation (ribosome) > 🧶 Protein
-mRNA의 염기 세 개(코돈)가 아미노산 하나를 정해요. AUG는 시작, UAA·UAG·UGA는 멈춤이에요. // Three mRNA bases (a codon) specify one amino acid. AUG starts; UAA, UAG and UGA stop.
+염기는 4가지, 아미노산은 20가지예요. 하나씩이면 4, 둘씩이면 16가지뿐이라 모자라고, 셋이면 64가지로 충분해요. 이 세 개 묶음이 코돈이에요. AUG는 시작, UAA·UAG·UGA는 멈춤이에요. // There are 4 bases but 20 amino acids. Singles give 4 codes and pairs 16, too few; threes give 64, enough. This group of three is a codon. AUG means start, and UAA, UAG and UGA mean stop.
 * 전사: DNA의 정보를 mRNA로 옮겨 쓰는 과정 // transcription: copying DNA information into mRNA
 * 번역: mRNA를 읽어 아미노산을 잇는 과정 // translation: reading mRNA to join amino acids
 * 코돈: 아미노산 하나를 정하는 mRNA 염기 세 개 // codon: three mRNA bases that specify one amino acid
@@ -114,7 +114,7 @@ mRNA의 염기 세 개(코돈)가 아미노산 하나를 정해요. AUG는 시�
 * 오페론: 함께 켜지고 꺼지는 세균 유전자 묶음 // operon: a cluster of bacterial genes controlled together
 # 생명 공학 // Biotechnology
 ~rows ✂️ 제한 효소: DNA를 특정 서열에서 자름 ; 📈 PCR: DNA를 수백만 배로 늘림 ; 📏 전기 영동: 조각을 크기별로 나눔 ; 🎯 CRISPR: 원하는 곳을 찾아 편집 // ✂️ Restriction enzyme: cuts DNA at a specific sequence ; 📈 PCR: copies DNA millions of times ; 📏 Gel electrophoresis: sorts fragments by size ; 🎯 CRISPR: finds and edits a chosen spot
-DNA는 음전하를 띠어 양극으로 가고, 짧은 조각이 더 멀리 가요. // DNA is negative, so it moves to the positive end; short pieces go farther.
+겔은 아주 촘촘한 그물 같은 젤리예요. 전기를 걸면 −전하인 DNA가 양극으로 끌려가는데, 짧은 조각일수록 그물을 쉽게 빠져나가 더 멀리 가요. // A gel is a jelly like a very fine net. Turn on the electricity and negative DNA is pulled to the positive end. Short pieces slip through the net easily and go further.
 * 플라스미드: 세균에 있는 작은 고리 모양 DNA // plasmid: a small circular DNA in bacteria
 * 재조합 DNA: 서로 다른 생물의 유전 물질을 이어 만든 것 // recombinant DNA: genetic material joined from different sources
 E 주형 DNA가 3′-TAC GGA ATT-5′ 이면 mRNA는? // The template DNA is 3′-TAC GGA ATT-5′. What is the mRNA?
@@ -142,12 +142,12 @@ x1 DNA 중합 효소는 3′→5′ 방향으로 새 가닥을 만들어요. →
 @sbi4u-e | 🌡️ | 항상성 // Homeostasis
 # 되먹임 // Feedback
 ~cycle 🌡️ 체온이 오름 > 🧠 시상하부가 감지 > 💦 땀이 나고 혈관이 넓어짐 > 😌 체온이 내려감 // 🌡️ Body warms > 🧠 Hypothalamus senses > 💦 Sweat, vessels widen > 😌 Body cools
-음성 되먹임은 변화를 되돌리고, 양성 되먹임은 키워요(출산 때의 옥시토신). // Negative feedback reverses a change; positive feedback amplifies it (oxytocin in childbirth).
+음성 되먹임은 벗어난 값을 되돌려요. 더우면 땀을 내 식히는 것처럼요. 양성 되먹임은 변화를 더 키워 일을 끝까지 밀고 가요. 출산 때 옥시토신이 진통을 일으키고, 진통이 옥시토신을 더 나오게 해요. // Negative feedback brings a value back, like sweating to cool down. Positive feedback makes the change grow until the job is done: in birth, oxytocin causes contractions, and contractions release more oxytocin.
 * 항상성: 몸속 환경을 일정하게 지키는 것 // homeostasis: keeping internal conditions steady
 * 음성 되먹임: 변화를 원래대로 되돌리는 조절 // negative feedback: control that reverses a change
 # 신경계 // The nervous system
 ~flow 🔋 안정 −70 mV > 🚪 Na⁺ 들어옴: 탈분극 > 📈 +40 mV > 🚪 K⁺ 나감: 재분극 > 🔁 펌프가 회복 // 🔋 Resting −70 mV > 🚪 Na⁺ enters: depolarize > 📈 +40 mV > 🚪 K⁺ leaves: repolarize > 🔁 Pump restores
-역치를 넘으면 전부, 못 넘으면 전혀 일어나지 않아요. 시냅스는 신경 전달 물질이 건너가요. // It is all-or-none once threshold is reached. Neurotransmitters carry the signal across synapses.
+신경 세포 안은 쉴 때 바깥보다 음(약 −70 mV)이에요. 자극으로 안쪽이 역치까지 올라가면 통로가 활짝 열려 신호가 나가요. 못 미치면 아무 일도 없어요. 세포와 세포 사이의 틈(시냅스)은 신경 전달 물질이 건너가요. // At rest the inside of a neuron is negative (about −70 mV). If a stimulus raises it to threshold, channels open wide and a signal fires; below that nothing happens. Neurotransmitters carry the message across the gap (synapse) to the next cell.
 * 활동 전위: 신경을 따라 전해지는 전압의 빠른 변화 // action potential: a rapid voltage change travelling along a neuron
 * 시냅스: 신경 세포와 다음 세포 사이의 틈 // synapse: the gap between a neuron and the next cell
 * 말이집: 신경 신호를 빠르게 하는 절연 껍질 // myelin sheath: the insulating layer that speeds nerve signals
@@ -157,7 +157,7 @@ x1 DNA 중합 효소는 3′→5′ 방향으로 새 가닥을 만들어요. →
 * 호르몬: 피를 타고 가서 멀리 있는 세포에 신호를 주는 물질 // hormone: a chemical messenger carried in blood to target cells
 # 콩팥 // The kidney
 ~flow 🩸 사구체 여과 > 🔙 세뇨관 재흡수 > ➕ 분비 > 💧 집합관에서 물 조절 > 🚽 오줌 // 🩸 Filtration in glomerulus > 🔙 Reabsorption in tubule > ➕ Secretion > 💧 Water adjusted in collecting duct > 🚽 Urine
-물을 적게 마시면 ADH가 늘어 진한 오줌이 조금 나와요. // Drink little and ADH rises, giving a small amount of concentrated urine.
+ADH는 콩팥에 '물을 아껴라' 하고 알리는 호르몬이에요. 물을 적게 마시면 ADH가 늘고, 집합관이 물을 더 되찾아 진한 오줌이 조금 나와요. // ADH is the hormone that tells the kidneys to save water. Drink little and ADH rises, the collecting ducts take back more water, and you make a small amount of dark urine.
 * 네프론: 콩팥에서 피를 거르는 기본 단위 // nephron: the kidney's basic filtering unit
 * 재흡수: 걸러진 물과 양분을 다시 피로 돌려보내는 것 // reabsorption: returning filtered water and nutrients to blood
 E 밥을 먹은 뒤 혈당이 어떻게 조절되나요? // How is blood sugar controlled after a meal?
@@ -188,13 +188,13 @@ x2 탈분극은 K⁺가 나가서 일어나요. → Na⁺가 들어와서 일어
 @sbi4u-f | 📈 | 개체군 동태 // Population Dynamics
 # 개체군의 특징 // Describing populations
 ~vs 🎯 모여 있는 분포: 자원이 모여 있을 때, 늑대 무리, 가장 흔함 ; 📐 고른 분포: 세력권 경쟁, 펭귄 둥지 ; 🎲 무작위 분포: 서로 영향이 적음, 민들레 // 🎯 Clumped: resources are patchy, wolf packs, most common ; 📐 Uniform: competition for territory, nesting penguins ; 🎲 Random: little interaction, dandelions
-개체군은 한곳에 사는 같은 종의 무리예요. 밀도는 넓이로 나눠 구해요. // A population is one species in one area. Density is number divided by area.
+개체군은 한곳에 사는 같은 종의 무리예요. 넓이가 다른 곳끼리 견주려면 수를 넓이로 나눈 밀도를 써요. 다 셀 수 없는 동물은 일부에 표시해서 전체를 짐작해요. // A population is the members of one species living in one place. To compare places of different size, use density: number divided by area. When animals cannot all be counted, mark some and estimate the rest.
 = 표지-재포획: N = {M × n|m} // mark–recapture: N = {M × n|m}
 * 개체군 밀도: 단위 넓이에 사는 개체 수 // population density: number of individuals per unit area
 * 표지 재포획법: 표시해 놓아준 뒤 다시 잡아 전체 수를 어림하는 방법 // mark–recapture: estimating numbers by tagging, releasing and catching again
 # 생장 곡선 // Growth curves
 ~draw plot exp+logistic ; 시간//time ; 개체 수//population ; 파랑: 지수(J자), 빨강: 로지스트(S자)//blue: exponential (J), red: logistic (S)
-자원이 충분하면 J자로 늘고, 자원이 한정되면 환경 수용력 K에서 S자로 멈춰요. // With unlimited resources growth is J-shaped; with limits it levels off at carrying capacity K in an S.
+한 쌍이 여러 새끼를 낳고 그 새끼들도 낳으면 점점 더 빨리 늘어요(J자). 하지만 먹이와 자리가 모자라지면 느려지다가 환경이 먹여 살릴 수 있는 수, 환경 수용력 K 근처에서 멈춰요(S자). // When offspring have offspring, numbers grow faster and faster (J shape). But as food and space run short, growth slows and levels off near the number the environment can support, the carrying capacity K (S shape).
 = ΔN = (출생 + 이입) − (사망 + 이출) // ΔN = (births + immigration) − (deaths + emigration)
 * 지수 생장: 자원이 충분할 때 점점 더 빨리 늘어나는 것 // exponential growth: ever-faster increase with unlimited resources
 * 로지스트 생장: 환경 수용력에 가까워지며 느려지는 증가 // logistic growth: increase that slows as it nears carrying capacity
@@ -209,7 +209,7 @@ x2 탈분극은 K⁺가 나가서 일어나요. → Na⁺가 들어와서 일어
 * 상리 공생: 두 종이 모두 이익을 얻는 관계 // mutualism: a relationship that benefits both species
 * 생태 발자국: 한 사람의 생활을 받치는 데 필요한 땅과 물의 넓이 // ecological footprint: the land and water needed to support a person's lifestyle
 E 물고기 80마리에 표시해 놓아주고, 나중에 100마리를 잡으니 표시된 것이 20마리였어요. 전체는? // 80 fish are tagged. Later 100 are caught and 20 have tags. Estimate the population.
-> N = {80 × 100|20}
+> 다시 잡은 100마리 중 20마리, 곧 {1|5}에 표시가 있었어요. 그러면 처음 표시한 80마리도 전체의 {1|5}쯤이에요: N = {80 × 100|20} // Of 100 recaught, 20, that is {1|5}, were marked. So the 80 first marked are about {1|5} of all: N = {80 × 100|20}
 > 약 400마리 // about 400 fish
 ! 환경 수용력은 변하지 않는다고 하기 → 먹이, 기후, 서식지에 따라 바뀌어요 // Treating carrying capacity as fixed → it changes with food, climate and habitat
 ! 출생률이 내리면 인구가 바로 준다고 하기 → 젊은 층이 많으면 한동안 계속 늘어요 // Expecting instant decline when birth rate falls → a young population keeps growing for a while
@@ -229,22 +229,22 @@ x4 편리 공생은 두 종 모두 이익이에요. → 한쪽만 이익이고 �
 @sch4u-b | ⚗️ | 유기 화학 // Organic Chemistry
 # 탄화수소 // Hydrocarbons
 ~rows 알케인: C−C 단일 결합, CₙH₂ₙ₊₂ ; 알켄: C=C 이중 결합, CₙH₂ₙ ; 알카인: C≡C 삼중 결합, CₙH₂ₙ₋₂ ; 방향족: 벤젠 고리 C₆H₆ // Alkane: C−C single bonds, CₙH₂ₙ₊₂ ; Alkene: a C=C double bond, CₙH₂ₙ ; Alkyne: a C≡C triple bond, CₙH₂ₙ₋₂ ; Aromatic: benzene ring, C₆H₆
-탄소 수는 meth, eth, prop, but, pent, hex로 나타내요. 가장 긴 사슬을 찾고 가지에 작은 번호를 붙여요. // Count carbons with meth, eth, prop, but, pent, hex. Find the longest chain and give branches the lowest numbers.
+탄소와 수소로만 된 물질이 탄화수소예요. 이름의 앞부분은 탄소 수예요: meth 1, eth 2, prop 3, but 4, pent 5, hex 6. 가장 긴 사슬이 이름의 바탕이고, 가지가 붙은 자리는 가장 작은 번호가 되게 세요. // Hydrocarbons contain only carbon and hydrogen. The start of the name counts carbons: meth 1, eth 2, prop 3, but 4, pent 5, hex 6. The longest chain is the base name, and you number so branches get the lowest numbers.
 * 탄화수소: 탄소와 수소로만 된 화합물 // hydrocarbon: a compound of only carbon and hydrogen
 * 구조 이성질체: 분자식은 같고 연결 순서가 다른 화합물 // structural isomers: same molecular formula, different connections
 # 작용기 // Functional groups
 ~rows 알코올: −OH, 에탄올 ; 알데하이드: 끝의 C=O, 메탄알 ; 케톤: 가운데의 C=O, 아세톤 ; 카복실산: −COOH, 식초의 에탄산 ; 에스터: −COO−, 과일 향 ; 아민: −NH₂, 생선 냄새 // Alcohol: −OH, ethanol ; Aldehyde: C=O at the end, methanal ; Ketone: C=O in the middle, acetone ; Carboxylic acid: −COOH, ethanoic acid in vinegar ; Ester: −COO−, fruity smells ; Amine: −NH₂, fishy smell
-작용기가 분자의 성질을 정해요. −OH가 있으면 수소 결합으로 끓는점이 높아져요. // Functional groups decide properties. An −OH group allows hydrogen bonding and raises the boiling point.
+작용기는 분자에서 반응이 일어나는 특별한 부분이에요. 사슬이 달라도 작용기가 같으면 성질이 비슷해요. −OH가 있으면 분자끼리 수소 결합으로 붙잡아 끓는점이 높아져요. // A functional group is the special part of a molecule where reactions happen. Molecules with the same group behave alike even if the chains differ. With −OH, molecules hold each other by hydrogen bonds, so the boiling point is higher.
 * 작용기: 분자의 화학적 성질을 정하는 원자 무리 // functional group: a group of atoms that determines how a molecule reacts
 * 카보닐기: 탄소와 산소가 이중 결합한 C=O 부분 // carbonyl group: a carbon double-bonded to oxygen
 # 유기 반응 // Organic reactions
 ~rows 첨가: C=C에 원자가 더해짐 ; 치환: H가 다른 원자로 바뀜 ; 제거: 물이 빠지며 C=C가 생김 ; 산화: 1차 알코올 → 알데하이드 → 카복실산 ; 에스터화: 산 + 알코올 → 에스터 + 물 // Addition: atoms add across C=C ; Substitution: H is swapped for another atom ; Elimination: water leaves and C=C forms ; Oxidation: 1° alcohol → aldehyde → carboxylic acid ; Esterification: acid + alcohol → ester + water
-알케인은 치환, 알켄은 첨가를 해요. 브로민수의 색이 사라지면 이중 결합이 있다는 뜻이에요. // Alkanes substitute; alkenes add. Bromine water losing its colour indicates a multiple bond.
+알케인은 탄소의 손이 모두 차 있어서, 새 원자가 오려면 H 하나와 자리를 바꿔야 해요(치환). 알켄은 이중 결합 하나를 풀어 빈손을 만들 수 있어 그냥 붙어요(첨가). 브로민수의 색이 바로 사라지면 이중 결합이 있다는 뜻이에요. // In alkanes every bonding spot is taken, so a new atom must swap with an H (substitution). Alkenes can open one bond of the double bond and simply add atoms (addition). If bromine water loses its colour at once, there is a double bond.
 * 첨가 반응: 이중 결합이 열리며 원자가 붙는 반응 // addition reaction: atoms joining across a double or triple bond
 * 에스터화: 카복실산과 알코올이 물을 내놓으며 결합하는 반응 // esterification: a carboxylic acid and alcohol joining with loss of water
 # 고분자 // Polymers
 ~vs 🔗 첨가 중합: 이중 결합이 열림, 부산물 없음, 폴리에틸렌 ; 💧 축합 중합: 작용기끼리 반응, 물이 빠짐, 나일론 폴리에스터 // 🔗 Addition polymer: double bonds open, no by-product, polyethylene ; 💧 Condensation polymer: functional groups react, water leaves, nylon polyester
-플라스틱은 가볍고 편하지만 잘 썩지 않아요. 단백질과 DNA도 고분자예요. // Plastics are light and useful but persist. Proteins and DNA are polymers too.
+고분자는 작은 단위체가 수백, 수천 개 이어진 긴 분자예요. 플라스틱도, 단백질과 DNA도 고분자예요. 플라스틱은 가볍고 편하지만 이것을 자를 수 있는 생물이 거의 없어 잘 썩지 않아요. // A polymer is a long molecule of hundreds or thousands of small monomers. Plastics are polymers, and so are proteins and DNA. Plastics are light and handy, but hardly any organisms can cut them, so they do not rot.
 * 단량체: 길게 이어져 큰 분자를 만드는 작은 분자 // monomer: a small molecule that links into a long chain
 * 축합 중합: 물 같은 작은 분자를 내놓으며 길게 이어지는 반응 // condensation polymerization: chain building that releases small molecules such as water
 E 에탄올과 에탄산을 황산과 함께 데우면? // Ethanol and ethanoic acid are warmed with sulfuric acid. What forms?
@@ -275,22 +275,22 @@ x1 C₃H₆은 언제나 알케인이에요. → 알케인이라면 C₃H₈이�
 @sch4u-c | 💎 | 물질의 구조와 성질 // Structure and Properties of Matter
 # 양자 모형과 전자 배치 // Electron configuration
 ~flow 1s² > 2s² > 2p⁶ > 3s² > 3p⁶ > 4s² > 3d¹⁰ > 4p⁶
-전자는 에너지가 낮은 오비탈부터 채워요. 4s가 3d보다 먼저 차요. // Electrons fill the lowest-energy orbitals first; 4s fills before 3d.
+오비탈은 전자가 있을 확률이 높은 공간이에요. 전자는 에너지가 낮은 오비탈부터 채워요. 4s가 3d보다 에너지가 조금 낮아 먼저 차요. // An orbital is a region where an electron is likely to be. Electrons fill the lowest-energy orbitals first. 4s is slightly lower than 3d, so it fills first.
 * 오비탈: 전자가 있을 확률이 높은 공간 // orbital: a region where an electron is likely to be found
 * 파울리 배타 원리: 한 오비탈에는 스핀이 반대인 전자 둘까지만 들어간다는 규칙 // Pauli exclusion principle: at most two electrons, with opposite spins, per orbital
 * 훈트 규칙: 에너지가 같은 자리에는 전자가 하나씩 먼저 들어간다는 규칙 // Hund's rule: electrons occupy equal-energy orbitals singly before pairing
 # VSEPR과 분자 모양 // Molecular shapes
 ~rows 직선형: 180°, CO₂ ; 평면 삼각형: 120°, BF₃ ; 사면체: 109.5°, CH₄ ; 삼각뿔: 약 107°, NH₃ ; 굽은형: 약 105°, H₂O // Linear: 180°, CO₂ ; Trigonal planar: 120°, BF₃ ; Tetrahedral: 109.5°, CH₄ ; Trigonal pyramidal: about 107°, NH₃ ; Bent: about 105°, H₂O
-전자쌍은 서로 밀어내 가장 멀리 떨어져요. 비공유 전자쌍은 더 세게 밀어 각을 줄여요. // Electron pairs repel and spread out. Lone pairs push harder and shrink the angle.
+전자는 모두 −라 전자쌍끼리 서로 밀어 가장 멀리 떨어져요. 그 배치가 분자의 모양을 정해요. 비공유 전자쌍은 한 원자에만 붙어 자리를 더 차지하므로 더 세게 밀어 각을 줄여요. // Electrons are all negative, so electron pairs push each other as far apart as possible, and that sets the molecule's shape. A lone pair belongs to one atom and spreads out more, so it pushes harder and narrows the angles.
 * VSEPR 이론: 전자쌍이 서로 밀어 분자 모양을 정한다는 이론 // VSEPR theory: electron-pair repulsion determines molecular shape
 * 비공유 전자쌍: 결합에 쓰이지 않은 전자쌍 // lone pair: a pair of electrons not used in bonding
 # 분자 사이의 힘 // Intermolecular forces
 ~rows 런던 분산력: 모든 분자, 전자가 많을수록 셈 ; 쌍극자-쌍극자: 극성 분자끼리 ; 수소 결합: H가 N, O, F에 붙은 경우 ; 이온-쌍극자: 이온과 물 // London dispersion: all molecules, stronger with more electrons ; Dipole–dipole: between polar molecules ; Hydrogen bonding: H attached to N, O or F ; Ion–dipole: ions and water
-분자 사이의 힘이 셀수록 끓는점이 높아요. 분자 속 공유 결합보다는 훨씬 약해요. // Stronger intermolecular forces mean higher boiling points, though they are far weaker than covalent bonds.
+물이 끓을 때 H와 O가 떨어지는 것이 아니라 물 분자끼리 떨어져요. 이 분자 사이의 힘이 셀수록 끓는점이 높아요. 분자 속 공유 결합보다는 훨씬 약해요. // When water boils, H and O do not separate; water molecules separate from each other. The stronger this force between molecules, the higher the boiling point. It is much weaker than the covalent bonds inside.
 * 런던 분산력: 순간적으로 전자가 쏠려 생기는 약한 인력 // London dispersion force: weak attraction from momentary uneven electrons
 # 고체의 종류 // Types of solids
 ~vs 🧂 이온: 단단하고 부서짐, 녹으면 전도 ; 🔩 금속: 전자의 바다, 펴지고 전도 ; 🧊 분자: 무르고 낮은 녹는점 ; 💎 공유 그물: 매우 단단, 매우 높은 녹는점 // 🧂 Ionic: hard, brittle, conducts when melted ; 🔩 Metallic: electron sea, malleable, conducts ; 🧊 Molecular: soft, low melting point ; 💎 Network: very hard, very high melting point
-다이아몬드와 흑연은 모두 탄소지만 연결이 달라 성질이 아주 달라요. // Diamond and graphite are both carbon, but different bonding gives very different properties.
+다이아몬드와 흑연은 모두 탄소예요. 다이아몬드는 탄소마다 넷과 사방으로 이어져 아주 단단하고, 흑연은 셋과만 이어진 판이 겹쳐 있어 판끼리 미끄러져요. 연결이 성질을 정해요. // Diamond and graphite are both carbon. In diamond each carbon joins four others in all directions, so it is very hard. In graphite each joins three, making stacked sheets that slide. How atoms connect decides the properties.
 * 금속 결합: 양이온과 자유 전자 사이의 인력 // metallic bonding: attraction between positive ions and free electrons
 * 공유 그물 고체: 모든 원자가 전자쌍을 공유하며 이어진 고체 // network solid: one where every atom is linked by covalent bonds
 E NH₃의 모양과 극성은? // What are the shape and polarity of NH₃?
@@ -321,30 +321,30 @@ x1 p 오비탈 하나에는 전자가 6개 들어가요. → 오비탈 하나에
 @sch4u-d | 🔥 | 에너지 변화와 반응 속도 // Energy Changes and Rates of Reaction
 # 열화학 // Thermochemistry
 ~vs 🔥 발열 반응: 열을 내보냄, ΔH가 음수, 연소 ; 🧊 흡열 반응: 열을 흡수함, ΔH가 양수, 냉찜질 팩 // 🔥 Exothermic: releases heat, ΔH negative, combustion ; 🧊 Endothermic: absorbs heat, ΔH positive, cold pack
-결합을 끊을 때 에너지를 쓰고 결합이 생길 때 에너지가 나와요. // Breaking bonds takes energy; forming bonds releases it.
+붙어 있는 자석을 떼려면 힘이 들고, 놓으면 철컥 붙어요. 결합도 끊을 때 에너지를 쓰고 생길 때 에너지가 나와요. 나온 것이 더 많으면 발열, 쓴 것이 더 많으면 흡열이에요. // Pulling magnets apart takes effort, and they snap together when let go. Bonds likewise take energy to break and release energy when they form. If more is released the reaction is exothermic; if more is used, endothermic.
 = q = mcΔT,   ΔH = Σ끊은 결합 − Σ생긴 결합 // q = mcΔT,   ΔH = Σbroken − Σformed
 * 엔탈피 변화: 일정한 압력에서 반응이 주고받는 열 // enthalpy change: heat exchanged by a reaction at constant pressure
 * 열량계: 반응에서 드나드는 열을 재는 장치 // calorimeter: a device that measures heat in a reaction
 # 헤스 법칙 // Hess's law
 ~flow 📋 주어진 식을 봄 > 🔄 뒤집으면 ΔH 부호 반대 > ✖️ n배 하면 ΔH도 n배 > ➕ 더해서 목표 식 완성 // 📋 Look at given equations > 🔄 Reverse: change sign of ΔH > ✖️ Multiply: multiply ΔH > ➕ Add to get the target
-어떤 길로 가든 처음과 끝이 같으면 ΔH는 같아요. // ΔH depends only on the start and end, not the path.
+산꼭대기까지 어느 길로 가도 올라간 높이는 같아요. ΔH도 처음과 끝만으로 정해져요. 그래서 직접 재기 어려운 반응은 잴 수 있는 반응들을 더해서 구해요. // Whichever path you take up a mountain, you climb the same height. ΔH also depends only on start and finish. So a reaction that is hard to measure can be found by adding ones that can be measured.
 = ΔH° = ΣΔH°f(생성물) − ΣΔH°f(반응물) // ΔH° = ΣΔH°f(products) − ΣΔH°f(reactants)
 * 헤스 법칙: ΔH가 반응 경로와 관계없다는 법칙 // Hess's law: ΔH does not depend on the path
 * 표준 생성 엔탈피: 원소에서 화합물 1몰이 생길 때의 ΔH // standard enthalpy of formation: ΔH for making one mole from its elements
 # 활성화 에너지 // Activation energy
 ~draw plot exo+endo ; 반응 진행//progress ; 에너지//energy ; 파랑: 발열, 빨강: 흡열//blue: exothermic, red: endothermic
-입자는 충분한 에너지와 알맞은 방향으로 부딪혀야 반응해요. 촉매는 언덕이 낮은 다른 길을 줘요. // Particles must collide with enough energy and the right orientation. A catalyst offers a path with a lower hill.
+부딪힌다고 다 반응하지는 않아요. 원래 결합을 끊을 만큼 세게(활성화 에너지), 알맞은 방향으로 부딪혀야 해요. 촉매는 언덕이 낮은 다른 길을 내주어 넘는 입자를 늘려요. // Not every collision causes a reaction. Particles must hit hard enough to break the old bonds (activation energy) and in the right direction. A catalyst offers another route with a lower hill, so more get over.
 * 활성화 에너지: 반응이 시작되는 데 필요한 최소 에너지 // activation energy: the minimum energy needed to react
 * 촉매: 소모되지 않으면서 반응을 빠르게 하는 물질 // catalyst: a substance that speeds a reaction without being used up
 # 반응 속도식 // Rate laws
 ~rows 0차: 농도를 2배로 해도 속도 그대로 ; 1차: 농도 2배, 속도 2배 ; 2차: 농도 2배, 속도 4배 ; 느린 단계: 전체 속도를 정함 // Zero order: double concentration, same rate ; First order: double concentration, double rate ; Second order: double concentration, four times the rate ; Slow step: sets the overall rate
-차수는 반응식의 계수가 아니라 실험으로 구해요. // Orders come from experiment, not from the coefficients.
+반응식의 계수는 전체 결과일 뿐, 실제로 어떤 차례로 부딪히는지는 알려 주지 않아요. 그래서 차수는 농도를 바꿔 가며 속도를 재어 구해요. // The coefficients show only the overall result, not the order in which particles really collide. So the order of reaction is found by changing concentrations and measuring the rate.
 = 속도 = k[A]^m[B]^n // rate = k[A]^m[B]^n
 * 반응 메커니즘: 반응이 실제로 일어나는 단계들 // reaction mechanism: the series of steps by which a reaction occurs
 * 속도 결정 단계: 반응 단계 중 가장 느린 단계 // rate-determining step: the slowest step in a mechanism
 E [A]를 2배로 하니 속도가 4배, [B]를 2배로 하니 그대로예요. 속도식은? // Doubling [A] makes the rate 4 times; doubling [B] changes nothing. Write the rate law.
-> A는 2차 (2² = 4) // second order in A (2² = 4)
-> B는 0차 (2⁰ = 1) // zero order in B (2⁰ = 1)
+> [A]가 2배일 때 속도는 4배예요. 2를 몇 번 곱하면 4인지 물어요: 2² = 4 → A는 2차 // Doubling [A] makes the rate 4 times. Ask what power of 2 gives 4: 2² = 4 → order 2 in A
+> [B]가 2배여도 속도는 그대로(1배)예요: 2⁰ = 1 → B는 0차 // Doubling [B] leaves the rate the same (1 times): 2⁰ = 1 → order 0 in B
 > 속도 = k[A]² // rate = k[A]²
 ! 계수를 그대로 차수로 쓰기 → 차수는 실험으로 정해요 // Using coefficients as orders → orders are experimental
 ! 촉매가 ΔH를 줄인다고 하기 → 활성화 에너지만 낮추고 ΔH는 그대로예요 // Saying a catalyst lowers ΔH → it lowers only activation energy
@@ -367,24 +367,24 @@ x4 가장 빠른 단계가 전체 속도를 정해요. → 가장 느린 단계�
 @sch4u-e | ⚖️ | 화학계와 평형 // Chemical Systems and Equilibrium
 # 동적 평형 // Dynamic equilibrium
 ~vs ✅ 평형에서 같은 것: 정반응과 역반응의 속도 ; ❌ 꼭 같지 않은 것: 반응물과 생성물의 농도 // ✅ Equal at equilibrium: forward and reverse rates ; ❌ Not necessarily equal: reactant and product concentrations
-겉으로는 멈춘 것 같지만 양쪽 반응이 같은 속도로 계속 일어나요. // It looks still, but both reactions continue at equal rates.
+올라가는 계단에 오르는 사람과 내려가는 사람이 같은 수로 있으면 층마다 사람 수는 그대로예요. 화학 평형도 양쪽 반응이 같은 속도로 계속되어 양이 안 변하는 것이지 멈춘 것이 아니에요. // If as many people go up a staircase as come down, the number on each floor stays the same. Equilibrium is like this: both reactions go on at equal speed, so amounts stay constant, but nothing has stopped.
 = K = {[생성물]^(계수)|[반응물]^(계수)} // K = {[products]^(coeff)|[reactants]^(coeff)}
 * 동적 평형: 정반응과 역반응의 속도가 같은 상태 // dynamic equilibrium: forward and reverse reactions at equal rates
 * 평형 상수: 평형에서 생성물과 반응물 농도의 비 // equilibrium constant: the product-to-reactant ratio at equilibrium
 # 르샤틀리에 원리 // Le Châtelier's principle
 ~rows 반응물을 더함: 오른쪽으로 이동 ; 압력을 높임: 기체 몰수가 적은 쪽으로 ; 온도를 높임: 흡열 쪽으로, K도 변함 ; 촉매를 넣음: 이동 없음, 빨리 도달 // Add reactant: shifts right ; Raise pressure: toward fewer gas moles ; Raise temperature: endothermic direction, K changes ; Add catalyst: no shift, reached sooner
-평형은 변화를 줄이는 쪽으로 움직여요. K를 바꾸는 것은 온도뿐이에요. // The system shifts to reduce the change. Only temperature changes K.
+평형을 건드리면 그 변화를 줄이는 쪽으로 움직여요. 반응물을 더 넣으면 써 버리는 쪽으로, 압력을 높이면 기체 분자가 적은 쪽으로 가요. 농도와 압력은 K를 바꾸지 않고, 온도만 K를 바꿔요. // Disturb an equilibrium and it shifts to reduce the change. Add reactant and it uses some up; raise the pressure and it goes to the side with fewer gas molecules. Concentration and pressure do not change K; only temperature does.
 * 르샤틀리에 원리: 평형이 주어진 변화를 줄이는 쪽으로 움직인다는 원리 // Le Châtelier's principle: an equilibrium shifts to reduce a disturbance
 * 반응 지수: 지금 농도로 계산해 K와 비교하는 값 Q // reaction quotient: the value Q found from current concentrations and compared with K
 # 산과 염기의 평형 // Acid–base equilibrium
 ~layers 🍋 pH 2: [H⁺] = 10⁻² mol/L, 레몬즙 ; 💧 pH 7: [H⁺] = 10⁻⁷ mol/L, 순수한 물 (25 °C) ; 🧼 pH 12: [H⁺] = 10⁻¹² mol/L, 비눗물 // 🍋 pH 2: [H⁺] = 10⁻² mol/L, lemon juice ; 💧 pH 7: [H⁺] = 10⁻⁷ mol/L, pure water (25 °C) ; 🧼 pH 12: [H⁺] = 10⁻¹² mol/L, soapy water
-브뢴스테드 산은 H⁺를 주고 염기는 받아요. 약산은 일부만 이온이 되어 Ka가 작아요. // Brønsted acids donate H⁺ and bases accept it. Weak acids ionize partly, so Ka is small.
+브뢴스테드 산은 H⁺를 주는 물질, 염기는 받는 물질이에요. 강산은 거의 모두 주지만 약산은 일부만 줘요. 얼마나 주는지를 나타낸 평형 상수가 Ka라서, 약산은 Ka가 작아요. // A Brønsted acid gives H⁺ and a base takes it. A strong acid gives nearly all of it, a weak acid only some. Ka is the equilibrium constant showing how much, so weak acids have small Ka.
 = pH = −log[H⁺],   pH + pOH = 14,   Ka × Kb = Kw
 * 짝산-짝염기: H⁺ 하나 차이로 바뀌는 한 쌍 // conjugate acid–base pair: two species that differ by one H⁺
 * 산 이온화 상수: 약산이 이온이 되는 정도를 나타내는 Ka // acid ionization constant: Ka, how far a weak acid ionizes
 # 완충 용액과 용해도곱 // Buffers and Ksp
 ~cycle 🩸 혈액 pH 7.4 > ➕ 산이 들어옴 > 🛡️ HCO₃⁻가 H⁺를 붙잡음 > 💨 CO₂로 내쉼 // 🩸 Blood pH 7.4 > ➕ Acid enters > 🛡️ HCO₃⁻ grabs H⁺ > 💨 Exhaled as CO₂
-완충 용액은 약산과 그 짝염기가 함께 있어 pH가 잘 변하지 않아요. // A buffer holds a weak acid and its conjugate base, so its pH resists change.
+완충 용액에는 약산과 짝염기가 함께 넉넉히 있어요. 산이 들어오면 짝염기가 H⁺를 붙잡고, 염기가 들어오면 약산이 H⁺를 내놓아 지워서 pH가 거의 그대로예요. // A buffer holds plenty of both a weak acid and its conjugate base. Add acid and the base catches the H⁺; add base and the weak acid gives H⁺ to cancel it. So the pH hardly changes.
 = AgCl(s) ⇌ Ag⁺ + Cl⁻,   Ksp = [Ag⁺][Cl⁻]
 * 완충 용액: 산이나 염기를 조금 넣어도 pH가 거의 안 변하는 용액 // buffer: a solution that resists pH change
 * 용해도곱 상수: 잘 안 녹는 염의 포화 용액에서 이온 농도의 곱 // solubility product constant: the product of ion concentrations in a saturated solution
@@ -413,20 +413,20 @@ x4 강산과 그 짝염기로 완충 용액을 만들어요. → 약산과 그 �
 @sch4u-f | 🔋 | 전기 화학 // Electrochemistry
 # 산화와 환원 // Oxidation and reduction
 ~vs ➖ 산화: 전자를 잃음, 산화수 증가, 환원제가 겪음 ; ➕ 환원: 전자를 얻음, 산화수 감소, 산화제가 겪음 // ➖ Oxidation: loses electrons, oxidation number rises, happens to the reducing agent ; ➕ Reduction: gains electrons, oxidation number falls, happens to the oxidizing agent
-LEO the lion says GER: Lose Electrons Oxidation, Gain Electrons Reduction으로 외워요. // Remember LEO says GER: Lose Electrons Oxidation, Gain Electrons Reduction.
+산화는 전자를 잃는 것, 환원은 얻는 것이에요. 누가 잃으면 누군가는 얻으므로 늘 함께 일어나요. 영어로는 LEO the lion says GER(Lose Electrons Oxidation, Gain Electrons Reduction)로 기억해요. // Oxidation is losing electrons and reduction is gaining them. If one loses, another gains, so they always happen together. Remember LEO the lion says GER: Lose Electrons Oxidation, Gain Electrons Reduction.
 * 산화: 전자를 잃는 것 // oxidation: the loss of electrons
 * 환원: 전자를 얻는 것 // reduction: the gain of electrons
 * 산화수: 전자를 완전히 주고받았다고 볼 때의 전하 // oxidation number: the charge an atom would have if electrons were fully transferred
 # 갈바니 전지 // Galvanic cells
 ~draw cellv
-저절로 일어나는 반응이 전류를 만들어요. 전자는 도선을 따라 산화전극에서 환원전극으로 가요. // A spontaneous reaction makes current. Electrons flow through the wire from anode to cathode.
+두 금속 가운데 전자를 더 잘 내놓는 쪽이 있어요. 둘을 바로 닿게 하지 않고 도선으로 이으면 전자가 도선을 지나가며 전류가 돼요. 전자를 내놓는 쪽이 산화전극, 받는 쪽이 환원전극이에요. // One of two metals gives up electrons more readily. Keep them apart and join them with a wire, and the electrons travel through it as a current. The metal giving electrons is the anode; the one receiving is the cathode.
 = E°전지 = E°환원전극 − E°산화전극 // E°cell = E°cathode − E°anode
 * 산화전극: 전자를 잃는 반응이 일어나는 전극 // anode: the electrode where electrons are lost
 * 환원전극: 전자를 얻는 반응이 일어나는 전극 // cathode: the electrode where electrons are gained
 * 염다리: 이온을 흐르게 해 전하 균형을 맞추는 부분 // salt bridge: the part that lets ions flow to balance charge
 # 전기 분해 // Electrolysis
 ~vs 🔋 갈바니 전지: 저절로 일어남, 화학 → 전기, 산화전극이 − ; 🔌 전해 전지: 전원이 필요, 전기 → 화학, 산화전극이 + // 🔋 Galvanic: spontaneous, chemical → electrical, anode is − ; 🔌 Electrolytic: needs a power supply, electrical → chemical, anode is +
-도금, 알루미늄 생산, 충전이 전기 분해예요. 산화는 두 전지 모두 산화전극에서 일어나요. // Plating, aluminum production and recharging are electrolysis. Oxidation is always at the anode.
+갈바니 전지는 저절로 일어나는 반응으로 전기를 만들고, 전기 분해는 거꾸로 전기를 넣어 저절로 안 일어나는 반응을 시켜요. 도금, 알루미늄 생산, 충전이 그 예예요. 산화는 두 전지 모두 산화전극에서 일어나요. // A galvanic cell makes electricity from a reaction that goes by itself. Electrolysis is the reverse: electricity forces one that would not. Plating, making aluminum and charging are examples. In both, oxidation happens at the anode.
 = n(e⁻) = {It|F},   F = 96 500 C/mol
 * 전기 분해: 전기로 저절로 안 되는 반응을 일으키는 것 // electrolysis: using electricity to drive a non-spontaneous reaction
 # 부식과 방지 // Corrosion

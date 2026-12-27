@@ -3,17 +3,17 @@
 @sbi3u-b | 🦠 | 생물의 다양성 // Diversity of Living Things
 # 분류 체계 // Classification
 ~flow 🌍 역 > 👑 계 > 📦 문 > 📚 강 > 📋 목 > 👪 과 > 🐾 속 > 🐺 종 // 🌍 Domain > 👑 Kingdom > 📦 Phylum > 📚 Class > 📋 Order > 👪 Family > 🐾 Genus > 🐺 Species
-아래로 갈수록 더 비슷한 생물만 남아요. 학명은 속명과 종소명을 이탤릭으로 써요(Canis lupus). // Groups get more similar as you go down. A scientific name is genus plus species, in italics (Canis lupus).
+분류는 큰 무리를 점점 작게 나누는 일이에요(역 → 계 → 문 → 강 → 목 → 과 → 속 → 종). 아래로 갈수록 더 비슷한 생물만 남아요. 학명은 맨 아래 두 단계인 속과 종의 이름을 이탤릭으로 써요(Canis lupus). // Classification splits big groups into smaller ones (domain → kingdom → phylum → class → order → family → genus → species), so lower levels hold only closer relatives. A scientific name uses the last two levels, genus and species, in italics (Canis lupus).
 * 이명법: 속명과 종소명 두 단어로 이름을 붙이는 방법 // binomial nomenclature: naming organisms with two words, genus and species
 * 계통수: 생물 사이의 진화 관계를 가지로 나타낸 그림 // phylogenetic tree: a branching diagram of evolutionary relationships
 # 원핵과 진핵 // Prokaryotes and eukaryotes
 ~vs 원핵세포: 핵이 없음, 고리 모양 DNA, 세균과 고세균 ; 진핵세포: 핵이 있음, 막으로 싸인 소기관, 원생 균류 식물 동물 // Prokaryote: no nucleus, circular DNA, Bacteria and Archaea ; Eukaryote: has a nucleus, membrane-bound organelles, protists fungi plants animals
-고세균은 핵이 없지만 유전자를 비교하면 세균보다 진핵생물에 더 가까워요. // Archaea have no nucleus, yet genetically they are closer to eukaryotes than to bacteria.
+고세균은 세균처럼 핵이 없어 겉모습이 비슷해요. 그런데 유전자를 비교해 보니 세균보다 핵이 있는 진핵생물에 더 가까워서 따로 한 역으로 나눴어요. // Archaea look like bacteria because they also have no nucleus. But comparing genes shows they are closer to eukaryotes, which have a nucleus, so they were given their own domain.
 * 원핵세포: 막으로 싸인 핵이 없는 세포 // prokaryotic cell: a cell without a membrane-bound nucleus
 * 진핵세포: 핵과 막으로 싸인 소기관이 있는 세포 // eukaryotic cell: a cell with a nucleus and membrane-bound organelles
 # 바이러스 // Viruses
 ~cycle 🔗 세포에 붙음 > 💉 유전 물질을 넣음 > 🏭 부품을 복제 > 🧩 조립 > 💥 세포를 터뜨리고 나옴 // 🔗 Attach to cell > 💉 Inject genetic material > 🏭 Copy the parts > 🧩 Assemble > 💥 Burst out
-바이러스는 세포가 아니며 숙주 세포 안에서만 늘어나요. 항생제는 세균에만 들어요. // A virus is not a cell and copies itself only inside a host. Antibiotics work only on bacteria.
+바이러스는 유전 물질을 단백질 껍데기로 싼 것뿐이고 세포가 아니에요. 혼자서는 늘어나지 못해 숙주 세포의 장치를 빌려 써요. 항생제는 세균의 구조를 공격하는 약이라 바이러스에는 듣지 않아요. // A virus is just genetic material in a protein coat, not a cell. It cannot multiply alone, so it borrows a host cell's machinery. Antibiotics attack bacterial structures, so they do nothing to viruses.
 * 용균성 주기: 바이러스가 늘어난 뒤 숙주 세포를 터뜨리는 과정 // lytic cycle: viral reproduction that ends by bursting the host cell
 * 숙주: 기생 생물이나 바이러스가 살아가는 생물 // host: the organism a parasite or virus lives in
 # 여섯 계 // The six kingdoms
@@ -49,7 +49,7 @@ x3 모든 바이러스의 유전 물질은 DNA예요. → RNA를 가진 것도 �
 @sbi3u-c | 🐢 | 진화 // Evolution
 # 자연 선택 // Natural selection
 ~flow 🎲 변이가 있음 > 👶 너무 많이 태어남 > ⚔️ 생존 경쟁 > 🏆 유리한 개체가 살아남음 > 🧬 유리한 형질이 퍼짐 // 🎲 Variation exists > 👶 Too many offspring > ⚔️ Struggle to survive > 🏆 The better suited survive > 🧬 Helpful traits spread
-진화하는 것은 개체가 아니라 집단이에요. 환경이 어떤 형질이 유리한지를 정해요. // Populations evolve, not individuals. The environment decides which traits are an advantage.
+한 마리의 유전자는 사는 동안 거의 그대로예요. 바뀌는 것은 집단 안에서 어떤 유전자를 가진 개체가 많은지예요. 그래서 진화하는 것은 개체가 아니라 집단이라고 해요. // One animal's genes stay nearly the same all its life. What changes is how common each gene is within the group. So populations evolve, not individuals.
 * 자연 선택: 환경에 유리한 형질을 가진 개체가 더 많이 살아남아 번식하는 과정 // natural selection: individuals with helpful traits surviving and reproducing more
 * 적응: 생존과 번식에 도움이 되는 물려받은 형질 // adaptation: an inherited trait that helps survival and reproduction
 * 진화: 세대를 거치며 집단의 유전적 구성이 바뀌는 것 // evolution: change in a population's genetic makeup over generations
@@ -60,7 +60,7 @@ x3 모든 바이러스의 유전 물질은 DNA예요. → RNA를 가진 것도 �
 * 상사 기관: 조상은 다르지만 하는 일이 비슷한 기관 // analogous structures: parts with similar jobs but different origins
 # 집단이 변하는 까닭 // Why populations change
 ~icons 🎲 돌연변이 ; ✈️ 유전자 흐름 ; 🎯 유전적 부동 ; 🏆 자연 선택 ; 🦚 성 선택 // 🎲 Mutation ; ✈️ Gene flow ; 🎯 Genetic drift ; 🏆 Natural selection ; 🦚 Sexual selection
-돌연변이는 새 변이의 근원이에요. 유전적 부동은 작은 집단에서 우연히 크게 일어나요. // Mutation is the source of new variation. Genetic drift is chance, strongest in small populations.
+돌연변이는 DNA가 바뀌는 일이고, 없던 변이가 새로 생기는 근원이에요. 유전적 부동은 유리해서가 아니라 우연히 유전자 비율이 바뀌는 일이에요. 동전을 10번 던질 때가 1000번보다 한쪽으로 치우치기 쉽듯, 작은 집단에서 크게 일어나요. // Mutation is a change in DNA and the source of brand-new variation. Genetic drift is gene proportions changing by chance, not advantage. If you toss a coin 10 times the result is more likely to be lopsided than with 1000 tosses, and in the same way drift is stronger in small populations.
 * 유전적 부동: 우연 때문에 집단의 유전자 비율이 바뀌는 것 // genetic drift: change in gene frequencies by chance
 * 돌연변이: DNA에 생긴 변화 // mutation: a change in DNA
 # 종 분화 // Speciation
@@ -95,19 +95,19 @@ x3 유전적 부동은 큰 집단에서 가장 강해요. → 작은 집단에�
 @sbi3u-d | 🧬 | 유전 과정 // Genetic Processes
 # 감수 분열 // Meiosis
 ~flow 📖 DNA 복제 2n > 🤝 상동 염색체가 짝지음 > 🔀 교차 > ➗ 1분열: 상동 염색체 분리 > ✂️ 2분열: 염색 분체 분리 > 🥚 생식세포 4개 n // 📖 DNA copied 2n > 🤝 Homologues pair up > 🔀 Crossing over > ➗ Meiosis I: homologues part > ✂️ Meiosis II: chromatids part > 🥚 Four gametes n
-생식세포는 염색체 수가 절반이에요(사람 46 → 23). 교차와 무작위 배열로 모두 달라져요. // Gametes have half the chromosomes (46 → 23 in humans). Crossing over and random alignment make each one unique.
+정자와 난자가 만나면 염색체가 합쳐져요. 그래서 미리 절반으로 줄여 두어야(사람 46 → 23) 세대마다 수가 그대로예요. 이때 염색체끼리 조각을 바꾸고(교차) 아무렇게나 줄을 서서(무작위 배열) 생식세포가 모두 달라져요. // When sperm and egg meet, their chromosomes add up. So the number must first be halved (46 → 23 in humans) to stay the same each generation. On the way, chromosomes swap pieces (crossing over) and line up at random (independent assortment), so every gamete is different.
 * 감수 분열: 염색체 수가 반으로 줄어 생식세포가 생기는 분열 // meiosis: division that halves the chromosome number to make gametes
 * 상동 염색체: 부모에게서 하나씩 받은 크기와 모양이 같은 한 쌍 // homologous chromosomes: a matching pair, one from each parent
 * 교차: 짝지은 염색체가 조각을 맞바꾸는 것 // crossing over: paired chromosomes exchanging segments
 # 멘델 유전 // Mendelian inheritance
 ~draw punnett Aa ; Aa
-우성 대립유전자가 하나라도 있으면 우성 형질이 나타나요. Aa × Aa는 표현형 3:1, 유전자형 1:2:1이에요. // One dominant allele is enough to show the dominant trait. Aa × Aa gives 3:1 phenotypes and 1:2:1 genotypes.
+형질마다 유전자를 부모에게서 하나씩, 두 개 받아요. 둘 중 하나만 있어도 나타나는 것이 우성(A), 둘 다 있어야 나타나는 것이 열성(a)이에요. Aa × Aa의 자손은 AA 1 : Aa 2 : aa 1이고, 겉으로는 우성 3 : 열성 1이에요. // For each trait you get two genes, one from each parent. A dominant one (A) shows even if there is just one; a recessive one (a) shows only when both are a. Aa × Aa gives AA 1 : Aa 2 : aa 1, which looks like 3 dominant : 1 recessive.
 * 대립유전자: 같은 유전자의 서로 다른 형태 // allele: one version of a gene
 * 유전자형: Aa처럼 개체가 가진 유전자의 조합 // genotype: the alleles an organism has, such as Aa
 * 표현형: 겉으로 나타나는 형질 // phenotype: the trait that actually shows
 # 여러 가지 유전 // Other patterns
 ~rows 불완전 우성: 빨강 × 흰색 → 분홍 ; 공동 우성: AB형 혈액처럼 둘 다 나타남 ; 복대립: 대립유전자가 셋 이상 (ABO) ; 성 연관: X 염색체에 있어 남자에게 많음 // Incomplete dominance: red × white → pink ; Codominance: both show, as in type AB blood ; Multiple alleles: three or more versions (ABO) ; Sex-linked: on the X chromosome, more common in males
-색각 이상과 혈우병은 X 연관 열성이에요. 남자는 X가 하나라 유전자 하나로도 나타나요. // Colour blindness and hemophilia are X-linked recessive. Males have one X, so one copy is enough.
+여자는 X가 둘, 남자는 X와 Y예요. X에 있는 열성 유전자는 여자에게서는 다른 X가 가려 줄 수 있지만, 남자는 X가 하나뿐이라 바로 나타나요. 색각 이상과 혈우병이 그래요. // Females have two X chromosomes; males have an X and a Y. In females the other X can mask a recessive gene on one X, but males have only one X, so it shows. Colour blindness and hemophilia work this way.
 * 보인자: 열성 유전자를 가졌지만 증상이 없는 사람 // carrier: someone with a recessive allele but no symptoms
 # 유전 질환과 기술 // Disorders and technology
 ~rows 🧩 비분리: 염색체가 안 나뉘어 생김 ; 3️⃣ 다운 증후군: 21번 염색체가 3개 ; 🌳 가계도: 가족의 형질을 나타낸 그림 ; 🖼️ 핵형: 염색체를 크기순으로 늘어놓은 사진 // 🧩 Nondisjunction: chromosomes fail to separate ; 3️⃣ Down syndrome: three copies of chromosome 21 ; 🌳 Pedigree: a family chart of a trait ; 🖼️ Karyotype: chromosomes arranged by size
@@ -137,17 +137,17 @@ x2 Aa와 AA는 표현형이 늘 달라요. → 완전 우성이면 표현형이 
 @sbi3u-e | 🫁 | 동물의 구조와 기능 // Animals: Structure and Function
 # 소화 // Digestion
 ~flow 👄 입: 녹말 분해 시작 > 🫗 식도: 연동 운동 > 🧪 위: 단백질, 산성 > 🌀 작은창자: 분해 완료, 흡수 > 💧 큰창자: 물 흡수 // 👄 Mouth: starch begins > 🫗 Esophagus: peristalsis > 🧪 Stomach: protein, acid > 🌀 Small intestine: finish, absorb > 💧 Large intestine: absorb water
-효소가 큰 분자를 작은 분자로 잘라요. 쓸개즙은 지방을 작은 방울로 나눠요. // Enzymes cut large molecules into small ones. Bile breaks fat into small droplets.
+음식의 분자는 너무 커서 창자 벽을 지나지 못해요. 효소가 가위처럼 작은 분자로 잘라요. 쓸개즙은 효소가 아니라, 기름을 작은 방울로 흩어 효소가 닿을 겉넓이를 넓혀요. // Food molecules are too big to cross the gut wall, so enzymes cut them into small ones like scissors. Bile is not an enzyme; it breaks fat into tiny drops so enzymes have more surface to work on.
 * 효소: 생물에서 화학 반응을 빠르게 하는 단백질 // enzyme: a protein that speeds up reactions in living things
 * 연동 운동: 근육이 물결치듯 음식을 밀어내는 움직임 // peristalsis: wave-like muscle contractions that push food along
 # 호흡 // Respiration
 ~vs 😮‍💨 들숨: 가로막이 내려감, 갈비뼈가 올라감, 허파 압력이 낮아짐 ; 💨 날숨: 가로막이 올라감, 갈비뼈가 내려감, 허파 압력이 높아짐 // 😮‍💨 Inhale: diaphragm moves down, ribs move up, lung pressure drops ; 💨 Exhale: diaphragm moves up, ribs move down, lung pressure rises
-공기는 압력이 높은 곳에서 낮은 곳으로 움직여요. 폐포에서 기체가 확산으로 바뀌어요. // Air moves from high to low pressure. Gases are exchanged by diffusion in the alveoli.
+숨을 들이쉴 때는 가로막이 내려가 가슴속이 넓어지고 압력이 낮아져 공기가 들어와요. 폐포에서는 산소가 많은 공기에서 적은 피로, 이산화탄소는 그 반대로 확산해요. // When you breathe in, the diaphragm moves down, the chest gets bigger and its pressure drops, so air flows in. In the alveoli, oxygen diffuses from oxygen-rich air to oxygen-poor blood, and carbon dioxide goes the other way.
 * 가로막: 허파 아래에서 숨쉬기를 돕는 근육 // diaphragm: the sheet of muscle below the lungs that drives breathing
 * 헤모글로빈: 적혈구에서 산소를 붙잡아 나르는 단백질 // hemoglobin: the protein in red blood cells that carries oxygen
 # 순환 // Circulation
 ~cycle 💙 우심방·우심실 > 🫁 허파 > ❤️ 좌심방·좌심실 > 🧍 온몸 // 💙 Right atrium, ventricle > 🫁 Lungs > ❤️ Left atrium, ventricle > 🧍 Body
-왼쪽 심실 벽이 가장 두꺼워요. 온몸으로 보내야 하기 때문이에요. // The left ventricle has the thickest wall because it pumps to the whole body.
+오른쪽 심실은 바로 옆 허파로, 왼쪽 심실은 머리부터 발끝까지 피를 보내요. 더 센 압력이 필요해 왼쪽 심실 벽이 가장 두꺼워요. // The right ventricle pumps to the nearby lungs, but the left pumps from head to toe. It needs more pressure, so its wall is the thickest.
 = 심박출량 = 심박수 × 1회 박출량 // cardiac output = heart rate × stroke volume
 * 동맥: 심장에서 나가는 피가 흐르는 혈관 // artery: a vessel that carries blood away from the heart
 * 정맥: 심장으로 돌아오는 피가 흐르는 혈관 // vein: a vessel that carries blood back to the heart
@@ -157,7 +157,7 @@ x2 Aa와 AA는 표현형이 늘 달라요. → 완전 우성이면 표현형이 
 운동, 식사, 금연이 가장 효과적인 예방이에요. // Exercise, diet and not smoking are the best prevention.
 * 혈압: 피가 혈관 벽을 미는 압력 // blood pressure: the push of blood on vessel walls
 E 심박수 70회/분, 1회 박출량 70 mL일 때 심박출량은? // Heart rate is 70/min and stroke volume is 70 mL. What is the cardiac output?
-> 70 × 70 = 4900 mL/min
+> 심박출량은 1분에 내보내는 피의 양이에요. 뛴 횟수 × 한 번의 양 = 70 × 70 = 4900 mL/min // Cardiac output is the blood pumped each minute: beats × volume per beat = 70 × 70 = 4900 mL/min
 > 약 4.9 L/min // about 4.9 L/min
 ! 산소가 적은 피는 파랗다고 하기 → 언제나 붉고 어두운 빨강일 뿐이에요 // Saying low-oxygen blood is blue → it is dark red
 ! 쓸개즙을 효소라고 하기 → 지방을 잘게 흩을 뿐 분해 효소가 아니에요 // Calling bile an enzyme → it emulsifies fat but does not digest it
@@ -183,22 +183,22 @@ x2 숨을 들이쉬면 허파의 압력이 올라가요. → 부피가 늘어 �
 @sbi3u-f | 🌱 | 식물의 해부, 생장, 기능 // Plants: Anatomy, Growth and Function
 # 식물의 조직 // Plant tissues
 ~rows 🛡️ 표피 조직: 겉을 덮고 보호 ; 🥬 기본 조직: 광합성, 저장, 지지 ; 🚰 관다발 조직: 물과 당분 운반 ; 🌱 분열 조직: 계속 나뉘어 자라게 함 // 🛡️ Dermal: covers and protects ; 🥬 Ground: photosynthesis, storage, support ; 🚰 Vascular: moves water and sugar ; 🌱 Meristem: keeps dividing for growth
-끝의 분열 조직은 길이를, 옆의 분열 조직은 굵기를 늘려요. // Apical meristems add length; lateral meristems add width.
+식물은 온몸이 자라지 않고, 세포가 나뉘는 분열 조직에서만 자라요. 줄기와 뿌리 끝의 분열 조직은 길이를, 옆의 분열 조직은 굵기를 늘려요. // Plants do not grow all over, only at meristems, where cells divide. Those at the tips of stems and roots add length, and those along the sides add thickness.
 * 분열 조직: 계속 세포 분열을 하는 식물 조직 // meristem: plant tissue whose cells keep dividing
 * 관다발 조직: 물관부와 체관부로 된 운반 조직 // vascular tissue: transport tissue made of xylem and phloem
 # 외떡잎과 쌍떡잎 // Monocots and dicots
 ~vs 🌾 외떡잎식물: 떡잎 1장, 나란히맥, 꽃잎 3의 배수, 관다발이 흩어짐 ; 🌻 쌍떡잎식물: 떡잎 2장, 그물맥, 꽃잎 4나 5의 배수, 관다발이 고리 모양 // 🌾 Monocot: one seed leaf, parallel veins, petals in 3s, scattered bundles ; 🌻 Dicot: two seed leaves, net veins, petals in 4s or 5s, bundles in a ring
-옥수수와 튤립은 외떡잎, 단풍나무와 콩은 쌍떡잎이에요. // Corn and tulips are monocots; maples and beans are dicots.
+싹 틀 때 나오는 첫 잎(떡잎)이 한 장이면 외떡잎, 두 장이면 쌍떡잎이에요. 옥수수와 튤립은 외떡잎, 단풍나무와 콩은 쌍떡잎이에요. // A monocot has one seed leaf (cotyledon) when it sprouts, and a dicot has two. Corn and tulips are monocots; maples and beans are dicots.
 * 떡잎: 씨앗 속에 들어 있는 첫 잎 // cotyledon: the seed leaf inside a seed
 # 물과 당분의 이동 // Transport
 ~flow 🌍 흙 속의 물 > 🥕 뿌리털로 삼투 > 🚰 물관을 따라 오름 > 🍃 잎 > ☁️ 기공으로 증산 // 🌍 Soil water > 🥕 Osmosis into root hairs > 🚰 Up the xylem > 🍃 Leaf > ☁️ Out through stomata
-잎에서 물이 증발하면 물 분자끼리 당기는 힘으로 물기둥이 끌려 올라가요. // As water evaporates from leaves, cohesion pulls the whole column upward.
+식물에는 심장이 없어요. 잎의 기공에서 물이 증발하면(증산), 서로 붙잡고 있는 물 분자들이 줄줄이 끌려 올라가요. 빨대로 빠는 것과 비슷해요. // Plants have no heart. When water evaporates from the leaves (transpiration), water molecules that hold on to each other are pulled up in a chain, a bit like sipping through a straw.
 * 증산: 잎에서 물이 수증기로 빠져나가는 것 // transpiration: water vapour leaving through the leaves
 * 기공: 잎에서 기체와 수증기가 드나드는 구멍 // stoma: a pore in the leaf for gases and water vapour
 * 공변세포: 구멍을 열고 닫는 한 쌍의 세포 // guard cells: the pair of cells that open and close a leaf pore
 # 생장과 번식 // Growth and reproduction
 ~cycle 🌸 꽃가루받이 > 🥚 수정 > 🌰 씨앗과 열매 > 🌬️ 퍼짐 > 🌱 발아 // 🌸 Pollination > 🥚 Fertilization > 🌰 Seed and fruit > 🌬️ Dispersal > 🌱 Germination
-옥신은 빛 반대쪽 세포를 더 길게 해서 줄기가 빛 쪽으로 굽어요. // Auxin makes cells on the shaded side longer, so the stem bends toward light.
+옥신은 세포를 길게 늘이는 식물 호르몬이에요. 빛이 한쪽에서 오면 어두운 쪽으로 모여 그쪽 세포가 더 길어지고, 줄기는 빛 쪽으로 굽어요. // Auxin is a plant hormone that lengthens cells. When light comes from one side it gathers on the dark side, those cells grow longer, and the stem bends toward the light.
 * 굴광성: 식물이 빛 쪽으로 굽어 자라는 성질 // phototropism: growth toward light
 * 옥신: 세포를 길어지게 하는 식물 호르몬 // auxin: a plant hormone that lengthens cells
 E 비닐봉지로 싼 잎과 싸지 않은 잎 중 어느 쪽 줄기의 물이 더 빨리 줄까요? // One shoot's leaves are bagged in plastic, another's are open. Which uses water faster?
@@ -229,17 +229,17 @@ x2 쌍떡잎식물의 관다발은 흩어져 있어요. → 고리 모양으로 
 @sch3u-b | 🧲 | 물질, 화학적 경향, 화학 결합 // Matter, Chemical Trends, and Chemical Bonding
 # 동위 원소 // Isotopes
 ~vs ¹²C: 양성자 6, 중성자 6, 안정함 ; ¹³C: 양성자 6, 중성자 7, 안정함 ; ¹⁴C: 양성자 6, 중성자 8, 방사성 // ¹²C: 6 protons, 6 neutrons, stable ; ¹³C: 6 protons, 7 neutrons, stable ; ¹⁴C: 6 protons, 8 neutrons, radioactive
-주기율표의 원자량은 자연에 있는 동위 원소의 비율로 구한 평균이에요. // Atomic mass on the periodic table is a weighted average of natural isotopes.
+같은 원소에도 질량이 다른 동위 원소가 섞여 있어요. 주기율표의 원자량은 흔한 것은 많이, 드문 것은 적게 쳐서 구한 평균이에요. // An element is a mix of isotopes with different masses. The atomic mass on the periodic table is an average that counts common ones more and rare ones less.
 = 평균 원자량 = Σ(질량 × 존재 비율) // average atomic mass = Σ(mass × abundance)
 * 동위 원소: 양성자 수는 같고 중성자 수가 다른 원자 // isotopes: atoms with the same protons but different neutrons
 # 주기적 경향 // Periodic trends
 ~rows 원자 반지름: 오른쪽으로 작아지고 아래로 커짐 ; 이온화 에너지: 오른쪽으로 커지고 아래로 작아짐 ; 전기 음성도: 플루오린이 가장 큼 ; 전자 친화도: 전자를 얻을 때의 에너지 변화 // Atomic radius: shrinks to the right, grows downward ; Ionization energy: grows to the right, shrinks downward ; Electronegativity: greatest at fluorine ; Electron affinity: energy change on gaining an electron
-오른쪽으로 갈수록 핵의 전하가 커져 전자를 세게 당겨요. 아래로 갈수록 껍질이 늘어 멀어져요. // Across a period, greater nuclear charge pulls electrons in. Down a group, extra shells put them farther away.
+오른쪽으로 가면 양성자가 늘어 핵이 전자를 더 세게 당겨서 원자가 작아져요. 아래로 가면 껍질이 하나 더 생겨 바깥 전자가 멀어져서 원자가 커져요. // Going right, more protons pull the electrons harder, so atoms get smaller. Going down, there is one more shell and the outer electrons are further away, so atoms get bigger.
 * 이온화 에너지: 기체 원자에서 전자 하나를 떼는 데 드는 에너지 // ionization energy: energy needed to remove an electron from a gaseous atom
 * 전기 음성도: 결합에서 원자가 공유 전자를 당기는 세기 // electronegativity: how strongly an atom pulls shared electrons
 # 화학 결합 // Chemical bonds
 ~vs 이온 결합: 전자를 주고받음, 금속 + 비금속, 녹는점 높음 ; 극성 공유: 고르지 않게 공유, H₂O, HCl ; 무극성 공유: 고르게 공유, Cl₂, O₂ // Ionic: electrons transferred, metal + non-metal, high melting point ; Polar covalent: unequal sharing, H₂O, HCl ; Non-polar covalent: equal sharing, Cl₂, O₂
-전기 음성도 차이가 약 1.7보다 크면 이온 결합, 작으면 공유 결합으로 봐요. // As a guide, an electronegativity difference above about 1.7 is ionic; smaller is covalent.
+전기 음성도는 결합한 원자가 전자를 당기는 세기예요. 차이가 크면(약 1.7 넘게) 한쪽이 전자를 가져가 이온 결합, 작으면 함께 써서 공유 결합으로 봐요. // Electronegativity is how strongly a bonded atom pulls electrons. With a big difference (above about 1.7) one atom takes the electron: ionic. With a small one they share: covalent.
 * 공유 결합: 두 원자가 전자쌍을 함께 써서 생긴 결합 // covalent bond: one formed by sharing electron pairs
 * 극성 분자: 전하가 한쪽으로 치우친 분자 // polar molecule: one with uneven charge, positive at one end
 * 수소 결합: H가 N, O, F에 붙은 분자끼리 강하게 당기는 힘 // hydrogen bond: strong attraction between molecules with H bonded to N, O or F
@@ -248,7 +248,7 @@ x2 쌍떡잎식물의 관다발은 흩어져 있어요. → 고리 모양으로 
 다원자 이온(SO₄²⁻, NO₃⁻, CO₃²⁻, OH⁻, NH₄⁺)은 통째로 외우고 묶어서 다뤄요. // Learn polyatomic ions (SO₄²⁻, NO₃⁻, CO₃²⁻, OH⁻, NH₄⁺) as whole units.
 * 다원자 이온: 여러 원자가 결합해 전체로 전하를 띤 이온 // polyatomic ion: a bonded group of atoms with an overall charge
 E 염소는 ³⁵Cl(34.97 u) 75.8%, ³⁷Cl(36.97 u) 24.2%예요. 평균 원자량은? // Chlorine is 75.8% ³⁵Cl (34.97 u) and 24.2% ³⁷Cl (36.97 u). Find its average mass.
-> 34.97 × 0.758 = 26.51
+> 비율을 소수로 바꿔 곱해요(75.8% = 0.758): 34.97 × 0.758 = 26.51 // Turn the percent into a decimal (75.8% = 0.758) and multiply: 34.97 × 0.758 = 26.51
 > 36.97 × 0.242 = 8.95
 > 합: 35.45 u // sum: 35.45 u
 ! 오른쪽으로 갈수록 전자가 많으니 원자가 커진다고 하기 → 같은 껍질에서 핵이 더 세게 당겨 작아져요 // Expecting atoms to grow across a period → the stronger nucleus pulls the same shell inward
@@ -275,12 +275,12 @@ x1 동위 원소는 양성자 수가 서로 달라요. → 중성자 수가 달�
 @sch3u-c | 🎆 | 화학 반응 (SCH3U) // Chemical Reactions (SCH3U)
 # 다섯 가지 반응 // Five reaction types
 ~rows 합성: 2Mg + O₂ → 2MgO ; 분해: 2H₂O₂ → 2H₂O + O₂ ; 단일 치환: Zn + 2HCl → ZnCl₂ + H₂ ; 이중 치환: AgNO₃ + NaCl → AgCl + NaNO₃ ; 완전 연소: CH₄ + 2O₂ → CO₂ + 2H₂O // Synthesis: 2Mg + O₂ → 2MgO ; Decomposition: 2H₂O₂ → 2H₂O + O₂ ; Single displacement: Zn + 2HCl → ZnCl₂ + H₂ ; Double displacement: AgNO₃ + NaCl → AgCl + NaNO₃ ; Complete combustion: CH₄ + 2O₂ → CO₂ + 2H₂O
-반응물의 꼴을 보면 종류와 생성물을 예상할 수 있어요. // The pattern of reactants tells you the type and predicts the products.
+반응물의 모양을 보면 결과를 짐작할 수 있어요. 원소 둘이면 합성, 화합물 하나면 분해, 원소와 화합물이면 단일 치환, 화합물 둘이면 이중 치환, 연료와 산소면 연소예요. // The reactants hint at the result. Two elements: synthesis. One compound: decomposition. An element and a compound: single displacement. Two compounds: double displacement. A fuel and oxygen: combustion.
 * 합성 반응: 둘 이상의 물질이 하나로 합쳐지는 반응 // synthesis reaction: two or more substances combining into one
 * 분해 반응: 한 물질이 둘 이상으로 나뉘는 반응 // decomposition reaction: one substance breaking into two or more
 # 활동도 서열 // The activity series
 ~flow Li > Na > Mg > Al > Zn > Fe > Cu > Ag
-왼쪽(위)의 금속이 오른쪽 금속의 이온을 밀어내요. 아래 금속은 위의 금속을 밀어내지 못해요. // A metal displaces ions of any metal after it in the list, never one before it.
+활동도 서열은 전자를 잘 내놓는 금속부터 줄 세운 표예요. 앞쪽 금속은 뒤쪽 금속의 이온에게 전자를 떠넘기고 자기가 이온이 돼요. 거꾸로는 일어나지 않아요. // The activity series ranks metals by how readily they give up electrons. A higher metal hands its electrons to the ions of a lower one and becomes an ion itself. The reverse does not happen.
 * 활동도 서열: 금속을 반응성이 큰 순서로 늘어놓은 목록 // activity series: a list of metals from most to least reactive
 # 완전 연소와 불완전 연소 // Combustion
 ~vs 🔵 완전 연소: 산소 충분, CO₂ + H₂O, 파란 불꽃, 에너지 많음 ; 🟡 불완전 연소: 산소 부족, CO와 그을음도 생김, 노란 불꽃, 에너지 적음 // 🔵 Complete: plenty of O₂, CO₂ + H₂O, blue flame, more energy ; 🟡 Incomplete: too little O₂, also CO and soot, yellow flame, less energy
@@ -288,7 +288,7 @@ x1 동위 원소는 양성자 수가 서로 달라요. → 중성자 수가 달�
 * 불완전 연소: 산소가 모자라 일산화 탄소나 그을음이 생기는 연소 // incomplete combustion: burning with too little oxygen, giving carbon monoxide or soot
 # 산화물과 산성비 // Oxides and acid rain
 ~flow 🏭 황이 든 연료를 태움 > 💨 SO₂ > ☁️ 물과 산소를 만남 > 🌧️ 산성비 > 🐟 호수의 pH 하락 // 🏭 Burning sulfur-rich fuel > 💨 SO₂ > ☁️ Meets water and oxygen > 🌧️ Acid rain > 🐟 Lake pH drops
-비금속 산화물은 물과 만나 산이 되고, 금속 산화물은 염기가 돼요. // Non-metal oxides form acids with water; metal oxides form bases.
+SO₂처럼 비금속과 산소가 붙은 것이 물에 녹으면 산이 되고, CaO처럼 금속과 산소가 붙은 것은 염기가 돼요. 굴뚝의 SO₂가 산성비가 되는 까닭이에요. // A non-metal joined to oxygen, such as SO₂, makes an acid in water; a metal oxide such as CaO makes a base. This is why SO₂ from smokestacks becomes acid rain.
 * 산성비: 황과 질소 산화물이 녹아 pH가 낮아진 비 // acid precipitation: rain made acidic by sulfur and nitrogen oxides
 * 세정 장치: 굴뚝 연기에서 산성 기체를 없애는 장치 // scrubber: a device that removes acidic gases from smokestacks
 E 구리선을 질산 은 수용액에 넣으면? // What happens when copper wire is placed in silver nitrate solution?
@@ -319,28 +319,28 @@ x3 완전 연소의 불꽃은 노란색이고 그을음이 많아요. → 파란
 @sch3u-d | ⚖️ | 화학 반응의 양적 관계 // Quantities in Chemical Reactions
 # 몰 // The mole
 ~icons 🥚 달걀 1다스 = 12개 ; 🧪 1몰 = 6.02 × 10²³개 ; ⚖️ 탄소 1몰 = 12.01 g ; 💧 물 1몰 = 18.02 g // 🥚 1 dozen eggs = 12 ; 🧪 1 mole = 6.02 × 10²³ ; ⚖️ 1 mol carbon = 12.01 g ; 💧 1 mol water = 18.02 g
-몰은 아주 많은 입자를 세는 묶음 단위예요. 몰 질량은 주기율표의 숫자에 g/mol을 붙인 거예요. // The mole is a counting unit like a dozen. Molar mass is the periodic-table number in g/mol.
+원자는 너무 작아 하나씩 셀 수 없어요. 달걀 12개를 '한 판'처럼 묶듯, 6.02 × 10^23개를 1몰로 묶어 세요. 이 수로 정하면 1몰의 질량이 주기율표의 숫자에 g을 붙인 값이 되어 저울로 셀 수 있어요. // Atoms are too small to count one by one. Just as eggs are counted by the dozen, we count particles in groups of 6.02 × 10^23, called 1 mole. With this number, the mass of 1 mole is the periodic table value in grams, so a balance can do the counting.
 = n = {m|M},   N = n × 6.02 × 10^23
 * 몰: 입자 6.02 × 10²³개의 묶음 // mole: a group of 6.02 × 10²³ particles
 * 몰 질량: 물질 1몰의 질량(g/mol) // molar mass: the mass of one mole of a substance (g/mol)
 * 아보가드로수: 묶음 하나에 든 입자의 수, 6.02 × 10²³ // Avogadro constant: the number 6.02 × 10²³
 # 조성과 실험식 // Composition and formulas
 ~flow % 조성 > 100 g으로 가정 > 각각 몰로 바꿈 > 가장 작은 수로 나눔 > 실험식 // % composition > Assume 100 g > Convert to moles > Divide by the smallest > Empirical formula
-실험식은 가장 간단한 비율, 분자식은 실제 개수예요. CH₂O와 C₆H₁₂O₆처럼요. // Empirical is the simplest ratio; molecular is the actual count, like CH₂O and C₆H₁₂O₆.
+실험식은 원자 수의 가장 간단한 비, 분자식은 분자 하나에 실제로 든 수예요. 포도당은 C₆H₁₂O₆이고 6으로 나누면 CH₂O예요. 질량 실험으로는 비만 알 수 있어서 실험식이 먼저 나와요. // An empirical formula gives the simplest ratio of atoms; a molecular formula gives the real numbers in one molecule. Glucose is C₆H₁₂O₆, and dividing by 6 gives CH₂O. Mass experiments reveal only the ratio, so the empirical formula comes first.
 * 실험식: 원자 수의 가장 간단한 정수비를 나타낸 식 // empirical formula: the simplest whole-number ratio of atoms
 * 분자식: 분자 속 원자의 실제 개수를 나타낸 식 // molecular formula: the actual number of atoms in a molecule
 # 화학량론 // Stoichiometry
 ~flow A의 질량 > A의 몰 (÷M) > B의 몰 (계수 비) > B의 질량 (×M) // mass of A > moles of A (÷M) > moles of B (mole ratio) > mass of B (×M)
-계수는 질량비가 아니라 몰비예요. 그래서 꼭 몰을 거쳐 가야 해요. // Coefficients are mole ratios, not mass ratios, so you must go through moles.
+반응식의 계수는 입자의 개수 비예요. 입자마다 질량이 달라 g끼리 바로 견줄 수 없으므로, g → 몰 → 계수의 비로 몰 → g 순서로 가요. // Coefficients give the ratio of particles. Different particles have different masses, so grams cannot be compared directly. Go grams → moles → moles by the coefficient ratio → grams.
 * 한계 반응물: 먼저 다 떨어져 생성물의 양을 정하는 반응물 // limiting reactant: the one used up first, which sets how much product forms
 # 수득률 // Percentage yield
 ~vs 🧮 이론적 수득량: 계산으로 구한 최대량 ; 🧪 실제 수득량: 실험에서 얻은 양, 흘림, 옆 반응, 덜 끝난 반응 // 🧮 Theoretical yield: maximum by calculation ; 🧪 Actual yield: what you really collect, spills, side reactions, incomplete reaction
-실제로 얻는 양은 보통 이론값보다 적어요. // The actual yield is usually less than the theoretical one.
+이론값은 한계 반응물이 모두 생성물이 됐을 때의 양이에요. 실제로는 덜 반응하거나 그릇에 묻어 없어져 보통 그보다 적어요. // The theoretical yield is what you would get if all the limiting reactant became product. In practice some does not react or is lost on the glassware, so you usually get less.
 = 수득률 = 실제 ÷ 이론 × 100% // percentage yield = actual ÷ theoretical × 100%
 * 수득률: 이론값에 대한 실제로 얻은 양의 백분율 // percentage yield: actual product as a percent of the theoretical amount
 E 메테인 8.0 g이 완전 연소하면 물은 몇 g 생기나요? (CH₄ + 2O₂ → CO₂ + 2H₂O) // How many grams of water form when 8.0 g of CH₄ burns completely?
 > CH₄: 8.0 ÷ 16.0 = 0.50 mol
-> 몰비 1 : 2 → 물 1.0 mol // ratio 1 : 2 → 1.0 mol water
+> 계수를 보면 CH₄ 1개에 물 2개가 생겨요. 그래서 물은 0.50 × 2 = 1.0 mol // The coefficients show 1 CH₄ makes 2 H₂O, so water is 0.50 × 2 = 1.0 mol
 > 1.0 × 18.0 = 18 g
 ! 질량에 계수를 바로 곱하기 → 몰로 바꾼 뒤 계수의 비를 써요 // Applying coefficients to grams → convert to moles first
 ! 질량이 적은 쪽이 한계 반응물이라고 하기 → 몰을 계수로 나눈 값이 작은 쪽이에요 // Assuming the smaller mass is limiting → compare moles divided by coefficients
@@ -363,7 +363,7 @@ x4 젖은 생성물을 재면 수득률이 실제보다 낮게 나와요. → �
 @sch3u-e | 🥤 | 용액과 용해도 // Solutions and Solubility
 # 물이 녹이는 방법 // How water dissolves things
 ~flow 🧂 이온 결정 > 💧 극성 물이 둘러쌈 > 🔓 이온이 떨어져 나옴 > 🌊 수화된 이온 // 🧂 Ionic crystal > 💧 Polar water surrounds it > 🔓 Ions pulled apart > 🌊 Hydrated ions
-비슷한 것끼리 녹아요. 극성은 극성에, 무극성은 무극성에 잘 녹아요. // Like dissolves like: polar in polar, non-polar in non-polar.
+녹으려면 용매가 용질을 끌어당겨야 해요. 극성인 물은 +와 −가 있는 이온이나 극성 분자를 잘 끌지만, 기름 같은 무극성은 끌지 못해요. 그래서 비슷한 것끼리 녹아요. // To dissolve something, the solvent must attract it. Polar water attracts ions and polar molecules, which have + and − parts, but not non-polar oil. So like dissolves like.
 * 용해도: 어떤 온도에서 용매에 녹을 수 있는 최대량 // solubility: the maximum that dissolves at a given temperature
 * 전해질: 물에 녹아 전기가 통하는 물질 // electrolyte: a substance whose solution conducts electricity
 # 농도 // Concentration
@@ -373,18 +373,18 @@ x4 젖은 생성물을 재면 수득률이 실제보다 낮게 나와요. → �
 * 몰 농도: 용액 1 L에 들어 있는 용질의 몰수 // molar concentration: moles of solute in one litre of solution
 # 묽히기 // Dilution
 ~vs 묽히기 전: C₁ 진함, V₁ 적음 ; 묽힌 뒤: C₂ 연함, V₂ 많음, 용질의 몰수는 같음 // Before: C₁ high, V₁ small ; After: C₂ low, V₂ large, moles of solute unchanged
-물만 더하므로 용질의 양은 그대로예요. 진한 산은 물에 천천히 부어요. // Only water is added, so the solute is unchanged. Always add acid slowly to water.
+물을 더해도 녹아 있던 용질은 그대로예요. 용질의 몰수 = 농도 × 부피이므로, 묽히기 전의 CV와 뒤의 CV가 같아요. 진한 산은 물에 천천히 부어요. // Adding water does not change the solute already there. Moles of solute = concentration × volume, so CV before equals CV after. Pour concentrated acid slowly into water.
 = C₁V₁ = C₂V₂
 * 묽히기: 용매를 더해 농도를 낮추는 것 // dilution: lowering concentration by adding solvent
 * 표준 용액: 농도를 정확히 아는 용액 // standard solution: one whose concentration is known exactly
 # 앙금과 산·염기 // Precipitates, acids and bases
 ~rows 항상 녹음: Na⁺, K⁺, NH₄⁺, NO₃⁻ 화합물 ; 앙금: AgCl, PbI₂, BaSO₄ ; 강산: 물에서 거의 모두 이온이 됨 ; 약산: 일부만 이온이 됨 (식초) // Always soluble: compounds of Na⁺, K⁺, NH₄⁺, NO₃⁻ ; Precipitates: AgCl, PbI₂, BaSO₄ ; Strong acid: ionizes almost completely ; Weak acid: ionizes only partly (vinegar)
-알짜 이온 반응식에는 실제로 변한 이온만 써요: Ag⁺ + Cl⁻ → AgCl(s). // A net ionic equation shows only what changes: Ag⁺ + Cl⁻ → AgCl(s).
+물에 녹은 이온 화합물은 이온으로 흩어져 있어요. 알짜 이온 반응식에는 그중 정말 붙어서 변한 이온만 써요: Ag⁺ + Cl⁻ → AgCl(s). (s)는 고체라는 뜻이에요. // Dissolved ionic compounds are spread out as ions. A net ionic equation shows only those that really joined and changed: Ag⁺ + Cl⁻ → AgCl(s). The (s) means solid.
 * 구경꾼 이온: 반응 앞뒤로 변하지 않는 이온 // spectator ion: one that does not change in the reaction
 * 적정: 농도를 아는 용액으로 모르는 농도를 알아내는 실험 // titration: using a known solution to find an unknown concentration
 E NaCl 5.85 g을 녹여 250 mL 용액을 만들었어요. 몰 농도는? // 5.85 g of NaCl is made up to 250 mL. What is the concentration?
-> n = 5.85 ÷ 58.5 = 0.100 mol
-> V = 0.250 L
+> g을 몰로 바꿔요(NaCl 58.5 g/mol): n = 5.85 ÷ 58.5 = 0.100 mol // Change grams to moles (NaCl is 58.5 g/mol): n = 5.85 ÷ 58.5 = 0.100 mol
+> mL를 1000으로 나눠 L로: V = 0.250 L // Divide mL by 1000 to get L: V = 0.250 L
 > C = 0.100 ÷ 0.250 = 0.400 mol/L
 ! 부피를 mL로 넣기 → C = n ÷ V 에는 L를 써요 // Using mL → C = n ÷ V needs litres
 ! 진한 산과 강산을 같게 보기 → 진하다는 양, 강하다는 이온화 정도예요 // Confusing concentrated with strong → one is amount, the other is degree of ionization
@@ -407,19 +407,19 @@ x1 설탕물은 전기가 잘 통해요. → 설탕은 이온이 되지 않아 �
 @sch3u-f | 🎈 | 기체와 대기 화학 // Gases and Atmospheric Chemistry
 # 분자 운동론 // Kinetic molecular theory
 ~icons 💨 분자는 멀리 떨어져 있음 ; ➰ 끊임없이 마구 움직임 ; 🎱 부딪혀도 에너지를 안 잃음 ; 🌡️ 더우면 더 빠름 // 💨 Molecules are far apart ; ➰ Constant random motion ; 🎱 Collisions lose no energy ; 🌡️ Hotter means faster
-압력은 분자가 벽에 부딪혀 생겨요. 기체 계산에는 꼭 켈빈 온도를 써요. // Pressure comes from molecules hitting the walls. Always use kelvins in gas calculations.
+기체 분자는 빠르게 날아다니며 벽에 부딪혀요. 그 수많은 부딪힘이 벽을 미는 것이 압력이에요. 0 °C는 '운동이 없음'이 아니라서 비로 계산할 수 없고, 분자 운동이 가장 작은 곳을 0으로 잡은 켈빈을 써요. // Gas molecules fly about and hit the walls, and those countless hits are pressure. 0 °C does not mean "no motion", so ratios fail in Celsius. We use kelvin, whose zero is where molecular motion is at its minimum.
 = T(K) = t(°C) + 273
 * 이상 기체: 분자의 크기와 끌어당김을 무시한 상상의 기체 // ideal gas: an imagined gas whose molecules have no size or attraction
 * 절대 영도: 입자 운동이 가장 적은 온도, −273 °C // absolute zero: the lowest possible temperature, −273 °C
 # 기체 법칙 // The gas laws
 ~rows 보일: T 일정, P가 2배면 V는 반 ; 샤를: P 일정, T가 2배면 V도 2배 ; 게이뤼삭: V 일정, T가 2배면 P도 2배 ; 아보가드로: T와 P가 같으면 V는 몰수에 비례 // Boyle: constant T, double P gives half V ; Charles: constant P, double T gives double V ; Gay-Lussac: constant V, double T gives double P ; Avogadro: same T and P, V depends on moles
-하나를 고정하고 나머지 둘의 관계를 보면 돼요. 합치면 식 하나예요. // Hold one constant and compare the other two. They combine into one equation.
+하나를 고정하고 봐요. 온도가 같을 때 부피를 줄이면 더 자주 부딪혀 압력이 커지고, 압력이 같을 때 데우면 더 세게 밀어 부피가 커져요. 이것을 합친 것이 아래 식이에요. // Hold one thing fixed. At constant temperature, a smaller volume means more hits and more pressure. At constant pressure, heating makes the molecules push outward and the volume grows. The formula below combines these.
 = {P₁V₁|T₁} = {P₂V₂|T₂}
 * 보일 법칙: 온도가 같을 때 압력과 부피가 반비례한다는 법칙 // Boyle's law: at constant temperature, pressure and volume are inversely related
 * 샤를 법칙: 압력이 같을 때 부피가 절대 온도에 비례한다는 법칙 // Charles's law: at constant pressure, volume is proportional to kelvin temperature
 # 이상 기체 방정식 // The ideal gas law
 ~draw plot inv ; 압력 P//pressure P ; 부피 V//volume V ; 온도가 같으면 P × V 는 일정//P × V is constant at fixed T
-네 값 중 셋을 알면 나머지를 구해요. R의 단위에 맞춰 kPa, L, mol, K를 써요. // Know three values and find the fourth. Match the units of R: kPa, L, mol, K.
+앞의 법칙은 변하기 전과 뒤를 견줬어요. 이 식은 한순간의 상태만으로 풀어요. P, V, n, T 가운데 셋을 알면 나머지가 나와요. R의 단위에 맞춰 kPa, L, mol, K를 써요. // Earlier laws compared before and after. This one works for a single moment: know three of P, V, n and T and you get the fourth. Use kPa, L, mol and K to match R.
 = PV = nRT,   R = 8.31 kPa·L/(mol·K)
 * 몰 부피: 정해진 조건에서 기체 1몰의 부피 (STP에서 22.4 L) // molar volume: the volume of one mole of gas (22.4 L at STP)
 # 대기 화학 // The atmosphere
@@ -429,7 +429,7 @@ x1 설탕물은 전기가 잘 통해요. → 설탕은 이온이 되지 않아 �
 * 오존층: 해로운 자외선을 흡수하는 성층권의 층 // ozone layer: the stratospheric region that absorbs harmful UV
 E 27 °C, 2.0 L인 풍선을 127 °C로 데우면 부피는? (압력 일정) // A 2.0 L balloon at 27 °C is heated to 127 °C at constant pressure. Find its volume.
 > 켈빈으로: 300 K, 400 K // In kelvins: 300 K and 400 K
-> V₂ = 2.0 × {400|300}
+> 압력이 같으면 부피는 켈빈 온도에 비례해요: V₂ = 2.0 × {400|300} // At constant pressure, volume is proportional to kelvin temperature: V₂ = 2.0 × {400|300}
 > 약 2.7 L // about 2.7 L
 ! 섭씨로 계산하기 → 27 °C에서 54 °C로 가도 부피는 2배가 아니에요. 켈빈으로 바꿔요 // Using Celsius → 27 °C to 54 °C does not double the volume; convert to kelvins
 ! 오존은 다 좋다고 하기 → 땅 가까운 오존은 허파에 해로워요 // Saying all ozone is good → at ground level it harms lungs
@@ -452,12 +452,12 @@ x2 단단한 통의 기체를 데우면 압력이 줄어요. → 압력이 커�
 @sph3u-b | 🏃 | 운동학 // Kinematics
 # 스칼라와 벡터 // Scalars and vectors
 ~vs 📏 스칼라: 크기만, 거리, 속력, 시간 ; ➡️ 벡터: 크기와 방향, 변위, 속도, 가속도 // 📏 Scalar: size only, distance, speed, time ; ➡️ Vector: size and direction, displacement, velocity, acceleration
-동쪽 3 km, 서쪽 1 km를 걸으면 거리는 4 km, 변위는 동쪽 2 km예요. // Walk 3 km east then 1 km west: distance is 4 km, displacement is 2 km east.
+거리는 걸은 길이를 모두 더한 것, 변위는 출발점에서 도착점까지의 곧은 거리와 방향이에요. 동쪽 3 km, 서쪽 1 km를 걸으면 거리는 4 km이지만 변위는 동쪽 2 km예요. // Distance adds up all the path you walked. Displacement is the straight line from start to finish, with its direction. Walk 3 km east and 1 km west: the distance is 4 km but the displacement is 2 km east.
 * 변위: 처음 위치에서 나중 위치까지의 곧은 거리와 방향 // displacement: the straight-line change in position, with direction
 * 속도: 시간에 대한 변위의 변화율 // velocity: rate of change of displacement
 # 가속도 // Acceleration
 ~draw plot up+flat ; 시간 t//time t ; 속도 v//velocity v ; 기울기 = 가속도, 아래 넓이 = 변위//slope = acceleration, area = displacement
-가속도는 1초마다 속도가 얼마나 바뀌는지예요. 느려질 때는 속도와 반대 방향이에요. // Acceleration is how much velocity changes each second. When slowing down it points opposite to the motion.
+가속도는 속도가 1초마다 얼마나 바뀌는지예요. 2 m/s²는 1초마다 속도가 2 m/s씩 늘어난다는 뜻이에요. 느려질 때는 속도와 반대 방향이에요. // Acceleration is how much velocity changes every second. 2 m/s² means it gains 2 m/s each second. When slowing down, it points opposite to the velocity.
 = a = {v₂ − v₁|Δt}
 * 가속도: 시간에 대한 속도의 변화율 // acceleration: rate of change of velocity
 * 등가속도 운동: 속도가 일정한 비율로 변하는 운동 // uniform acceleration: motion whose velocity changes at a constant rate
@@ -467,12 +467,12 @@ x2 단단한 통의 기체를 데우면 압력이 줄어요. → 압력이 커�
 * 자유 낙하: 중력만 받으며 떨어지는 운동 // free fall: motion under gravity alone
 # 포물선 운동 // Projectile motion
 ~draw projectile
-수평과 수직을 따로 풀고 시간으로 이어요. 수평은 속도가 일정하고 수직은 9.8 m/s²로 가속돼요. // Solve horizontal and vertical separately, linked by time. Horizontal velocity is constant; vertical accelerates at 9.8 m/s².
+중력은 아래로만 당겨요. 그래서 수평으로는 속도가 그대로이고 수직으로만 9.8 m/s²로 가속돼요. 두 방향을 따로 풀고, 같은 공이므로 시간이 같다는 점으로 이어요. // Gravity pulls only downward. So horizontal velocity stays the same and only the vertical part accelerates at 9.8 m/s². Solve them separately and link them by time, which is the same for both.
 * 포물체: 던진 뒤 중력만 받으며 움직이는 물체 // projectile: an object moving only under gravity after launch
 * 사거리: 던진 물체가 수평으로 간 거리 // range: the horizontal distance travelled by a launched object
 E 정지한 차가 3.0 m/s²로 6.0초 가속했어요. 이동 거리는? // A car starts from rest and accelerates at 3.0 m/s² for 6.0 s. How far does it go?
 > v₁ = 0, a = 3.0, Δt = 6.0
-> Δd = ½ × 3.0 × 6.0² 
+> v₁ = 0이라 Δd = v₁Δt + ½aΔt²에서 뒷부분만 남아요: Δd = ½ × 3.0 × 6.0² // With v₁ = 0, only the last part of Δd = v₁Δt + ½aΔt² is left: Δd = ½ × 3.0 × 6.0²
 > 54 m
 ! 가장 높은 점에서 가속도가 0이라고 하기 → 속도만 0이고 가속도는 9.8 m/s² 아래쪽이에요 // Saying acceleration is zero at the top → only velocity is; acceleration is still 9.8 m/s² down
 ! 무거운 공이 더 빨리 떨어진다고 하기 → 공기 저항이 없으면 똑같이 떨어져요 // Expecting heavier balls to fall faster → without air resistance they fall together
@@ -492,13 +492,13 @@ x4 포물선 운동에서 수평 속도는 계속 줄어요. → 공기 저항�
 @sph3u-c | 🥊 | 힘 // Forces
 # 뉴턴의 세 법칙 // Newton's laws
 ~rows 1️⃣ 관성: 알짜힘이 0이면 속도가 그대로 ; 2️⃣ 가속도: F = ma, 힘 방향으로 가속 ; 3️⃣ 작용 반작용: 같은 크기, 반대 방향, 서로 다른 물체에 ; ⚖️ 평형: 힘의 합이 0인 상태 // 1️⃣ Inertia: zero net force means constant velocity ; 2️⃣ Acceleration: F = ma, along the net force ; 3️⃣ Action–reaction: equal, opposite, on different objects ; ⚖️ Equilibrium: forces add to zero
-움직이려면 힘이 계속 필요하다는 생각은 틀려요. 힘은 속도를 바꿀 때 필요해요. // Motion does not need a constant force. Force is needed to change velocity.
+밀던 상자가 멈추는 것은 힘이 없어서가 아니라 마찰이 반대로 밀기 때문이에요. 힘이 하나도 없으면 속도는 그대로예요. 힘은 속도를 바꿀 때 필요해요. // A pushed box stops not because it lacks a force but because friction pushes back. With no force at all, velocity stays the same. Force is needed to change velocity.
 = F = ma (N = kg·m/s²)
 * 관성: 물체가 지금의 운동 상태를 지키려는 성질 // inertia: an object's tendency to keep its state of motion
 * 알짜힘: 물체에 작용하는 모든 힘의 벡터 합 // net force: the vector sum of all forces on an object
 # 자유 물체도 // Free-body diagrams
 ~draw fbd 수직 항력//normal force ; 미는 힘//applied ; 중력 mg//gravity mg ; 마찰력//friction
-한 물체만 그리고 그 물체가 받는 힘을 모두 화살표로 그려요. 그다음 방향마다 F = ma를 써요. // Draw one object with every force acting on it as an arrow. Then apply F = ma in each direction.
+물체 하나만 따로 떼어 그리고, 그 물체가 받는 힘을 모두 화살표로 그려요. 그러면 빠진 힘 없이 방향마다 더해 F = ma를 쓸 수 있어요. // Draw just one object by itself with an arrow for every force acting on it. Then you can add the forces in each direction without missing any and write F = ma.
 * 수직 항력: 표면이 물체를 수직으로 미는 힘 // normal force: the perpendicular push of a surface
 * 자유 물체도: 한 물체가 받는 힘을 모두 나타낸 그림 // free-body diagram: a sketch of all forces on one object
 # 중력과 무게 // Gravity and weight
@@ -508,7 +508,7 @@ x4 포물선 운동에서 수평 속도는 계속 줄어요. → 공기 저항�
 * 무게: 물체에 작용하는 중력의 크기 // weight: the force of gravity on an object
 # 마찰 // Friction
 ~draw plot fric ; 미는 힘//applied force ; 마찰력//friction ; 움직이기 전 마찰이 더 커요//static friction can exceed kinetic
-멈춰 있을 때(정지 마찰)가 미끄러질 때(운동 마찰)보다 최대 마찰이 커요. 그래서 처음 밀 때 가장 힘들어요. // Maximum static friction is larger than kinetic friction, so starting to move is hardest.
+멈춰 있을 때는 두 겉면이 더 단단히 맞물려 있어요. 그래서 정지 마찰의 최댓값이 운동 마찰보다 크고, 처음 밀 때 가장 힘들어요. // At rest the two surfaces grip each other more firmly. So the maximum static friction is greater than kinetic friction, and starting to push is the hardest part.
 = F_f = μF_N
 * 정지 마찰력: 움직이지 않는 물체에 작용하는 마찰 // static friction: friction on an object that is not sliding
 * 마찰 계수: 두 면이 얼마나 거친지 나타내는 수 μ // coefficient of friction: the number μ describing how rough two surfaces are together
@@ -536,13 +536,13 @@ x1 움직이는 물체에는 반드시 움직이는 방향의 힘이 있어요. 
 @sph3u-d | 🔋 | 에너지와 사회 // Energy and Society
 # 일과 일률 // Work and power
 ~tri W,P,t
-일은 힘과 이동 방향이 나란한 만큼만 계산해요. 일률은 얼마나 빨리 일하는지예요. // Only the part of the force along the motion does work. Power is how fast work is done.
+비스듬히 끌면 힘의 일부만 앞으로 끄는 데 쓰여요. 그래서 이동 방향과 나란한 몫인 F cos θ만 세요. 일률은 그 일을 1초에 얼마나 했는지예요. // Pull at an angle and only part of the force pulls forward, so count just the part along the motion, F cos θ. Power is how much of that work is done each second.
 = W = FΔd cos θ,   P = {W|Δt}
 * 일률: 1초 동안 한 일의 양 // power: the rate of doing work
 * 와트: 1초에 1 J의 일을 하는 일률 // watt: one joule per second
 # 역학적 에너지 보존 // Conservation of energy
 ~vs ⛰️ 꼭대기: 위치 에너지 최대, 운동 에너지 최소 ; 🎢 가장 낮은 곳: 위치 에너지 최소, 운동 에너지 최대 // ⛰️ Top: most potential energy, least kinetic energy ; 🎢 Bottom: least potential energy, most kinetic energy
-마찰이 없으면 두 에너지의 합은 늘 같아요. 속력이 2배면 운동 에너지는 4배예요. // Without friction their total stays the same. Double the speed and kinetic energy is four times greater.
+떨어지는 공은 높이를 잃는 만큼 빨라져요. 위치 에너지가 운동 에너지로 바뀔 뿐 합은 그대로예요(마찰이 없을 때). 운동 에너지는 속력의 제곱에 비례해, 속력이 2배면 4배예요. // A falling ball speeds up as it loses height. Potential energy just turns into kinetic energy and the total stays the same (without friction). Kinetic energy depends on speed squared, so twice the speed means 4 times the energy.
 = E_k = ½mv²,   E_g = mgh
 * 운동 에너지: 움직이는 물체가 가진 에너지 // kinetic energy: energy of motion
 * 중력 위치 에너지: 높이 때문에 가진 에너지 // gravitational potential energy: energy due to height
@@ -560,7 +560,7 @@ x1 움직이는 물체에는 반드시 움직이는 방향의 힘이 있어요. 
 * 반감기: 방사성 물질의 양이 절반이 되는 데 걸리는 시간 // half-life: time for half of a radioactive sample to decay
 * 핵분열: 무거운 원자핵이 쪼개지며 에너지를 내는 반응 // nuclear fission: splitting a heavy nucleus to release energy
 E 20 m 높이에서 정지한 공을 떨어뜨렸어요. 땅에 닿기 직전 속력은? // A ball is dropped from rest at 20 m. How fast is it just before landing?
-> mgh = ½mv² 이므로 v = √(2gh) // mgh = ½mv², so v = √(2gh)
+> 처음의 mgh가 모두 ½mv²가 돼요. 양쪽의 m을 지우고 v를 구하면 v = √(2gh) // All of the starting mgh becomes ½mv². Cancel m and solve for v: v = √(2gh)
 > √(2 × 9.8 × 20) = √(392)
 > 약 19.8 m/s // about 19.8 m/s
 ! 반감기가 두 번 지나면 모두 없어진다고 하기 → {1|4} 이 남아요 // Thinking nothing is left after two half-lives → {1|4} remains
@@ -581,7 +581,7 @@ x2 마찰이 있으면 에너지가 사라져요. → 열에너지로 바뀌어�
 @sph3u-e | 🎸 | 파동과 소리 // Waves and Sound
 # 파동의 성질 // Properties of waves
 ~draw wave
-파동은 에너지를 옮기지만 물질을 옮기지는 않아요. // Waves transfer energy, not matter.
+운동장에서 파도타기 응원을 하면 파도는 옆으로 돌지만 사람은 제자리에서 앉았다 일어나요. 파동도 에너지는 옮기지만 물질은 옮기지 않아요. // In a stadium wave, the wave travels around but people just stand and sit in place. A wave likewise carries energy without carrying matter.
 = v = fλ,   f = {1|T}
 * 파장: 마루에서 다음 마루까지의 거리 // wavelength: the distance from one crest to the next
 * 진동수: 1초 동안 지나가는 파동의 수(Hz) // frequency: the number of waves passing each second (Hz)
@@ -593,7 +593,7 @@ x2 마찰이 있으면 에너지가 사라져요. → 열에너지로 바뀌어�
 * 횡파: 진행 방향과 수직으로 떨리는 파동 // transverse wave: one that vibrates at right angles to its travel
 # 간섭과 공명 // Interference and resonance
 ~vs ➕ 보강 간섭: 마루 + 마루, 더 커짐 ; ➖ 상쇄 간섭: 마루 + 골, 작아짐, 소음 제거 헤드폰 // ➕ Constructive: crest + crest, larger ; ➖ Destructive: crest + trough, smaller, noise-cancelling headphones
-고유 진동수에 맞춰 힘을 주면 진폭이 크게 자라요. 이것이 공명이에요. // Pushing at an object's natural frequency makes its amplitude grow. That is resonance.
+물체마다 한 번 건드리면 저절로 떨리는 박자(고유 진동수)가 있어요. 그 박자에 맞춰 밀면 밀 때마다 에너지가 쌓여 진폭이 크게 자라요. 이것이 공명이에요. // Everything has a rhythm it vibrates at when tapped (its natural frequency). Push in time with that rhythm and energy builds up with every push, so the amplitude grows large. This is resonance.
 = 맥놀이 진동수 = |f₁ − f₂| // beat frequency = |f₁ − f₂|
 * 공명: 고유 진동수로 힘을 받아 진폭이 커지는 현상 // resonance: large vibrations when driven at the natural frequency
 * 정상파: 마디와 배가 제자리에 있는 파동 // standing wave: a pattern whose nodes stay in place
@@ -602,7 +602,7 @@ x2 마찰이 있으면 에너지가 사라져요. → 열에너지로 바뀌어�
 사람은 대략 20 Hz~20 000 Hz를 들어요. 85 dB보다 큰 소리를 오래 들으면 귀가 상해요. // People hear roughly 20 Hz to 20 000 Hz. Long exposure above 85 dB damages hearing.
 * 도플러 효과: 움직임 때문에 들리는 진동수가 달라지는 현상 // Doppler effect: change in observed frequency caused by motion
 E 440 Hz 소리의 파장은? (소리의 속력 343 m/s) // What is the wavelength of a 440 Hz note (speed 343 m/s)?
-> λ = v ÷ f = 343 ÷ 440
+> v = fλ를 f로 나누면 λ = v ÷ f = 343 ÷ 440 // Divide v = fλ by f: λ = v ÷ f = 343 ÷ 440
 > 약 0.78 m // about 0.78 m
 ! 진동수를 높이면 소리가 빨라진다고 하기 → 속력은 매질이 정하고 파장이 짧아져요 // Thinking higher frequency travels faster → the medium sets the speed; wavelength shrinks
 ! 우주에서 폭발음이 들린다고 하기 → 매질이 없어 소리가 전해지지 않아요 // Hearing explosions in space → sound needs a medium
@@ -622,23 +622,23 @@ x3 두 파동이 만나면 서로 튕겨 나가요. → 겹친 뒤 그대로 지
 @sph3u-f | 🧲 | 전기와 자기 // Electricity and Magnetism
 # 회로 분석 // Circuit analysis
 ~draw circuit parallel
-접점에 들어온 전류와 나간 전류는 같고, 한 바퀴 돌면 전압의 합은 0이에요(키르히호프). // Current into a junction equals current out, and voltages around a loop add to zero (Kirchhoff).
+전하는 없어지거나 쌓이지 않으므로 갈림길에 들어온 전류와 나간 전류가 같아요. 전지가 준 에너지는 한 바퀴 도는 동안 모두 쓰이므로, 오른 전압과 내린 전압을 더하면 0이에요. 이 둘이 키르히호프의 법칙이에요. // Charge does not vanish or pile up, so the current into a junction equals the current out. The energy the battery gives is all used in one trip round, so voltage rises and drops add to 0. These are Kirchhoff's laws.
 = V = IR,   P = IV = I²R
 * 키르히호프 전류 법칙: 접점에 들어온 양과 나간 양이 같다는 법칙 // Kirchhoff's current law: charge flow into a junction equals flow out
 * 키르히호프 전압 법칙: 닫힌 길을 한 바퀴 돌면 합이 0이라는 법칙 // Kirchhoff's voltage law: gains and drops around a loop add to zero
 # 전류가 만드는 자기장 // Magnetic fields from currents
 ~rows 직선 도선: 엄지는 전류, 손가락은 자기장 ; 코일: 손가락은 전류, 엄지는 N극 ; 전동기 원리: 전류가 자기장에서 힘을 받음 ; 전자석: 코일 속에 철심을 넣은 것 // Straight wire: thumb is current, fingers curl with the field ; Coil: fingers are current, thumb points north ; Motor principle: a current in a field feels a force ; Electromagnet: a coil around an iron core
-외르스테드는 전류 옆의 나침반이 움직이는 것을 발견했어요. 관습 전류로는 오른손을 써요. // Oersted noticed a compass turning near a current. Use the right hand for conventional current.
+전류가 흐르면 둘레에 자기장이 빙 둘러 생겨요. 외르스테드가 전선 옆의 나침반이 움직이는 것을 보고 알아냈어요. 오른손 엄지를 관습 전류의 방향으로 세우면, 감긴 손가락이 자기장의 방향이에요. // A current makes a magnetic field that circles around it. Oersted found this when a compass beside a wire moved. Point your right thumb along the conventional current and your curled fingers show the field.
 * 전자석: 전류가 흐를 때만 자석이 되는 장치 // electromagnet: a magnet that works only while current flows
 * 솔레노이드: 도선을 원통 모양으로 여러 번 감은 코일 // solenoid: a long cylindrical coil of wire
 # 전자기 유도 // Electromagnetic induction
 ~flow 🧲 자석이 움직임 > 🔄 코일 속 자기장이 변함 > ⚡ 전류가 유도됨 > 🛑 변화를 방해하는 방향 (렌츠) // 🧲 Magnet moves > 🔄 Field through the coil changes > ⚡ Current is induced > 🛑 It opposes the change (Lenz)
-자석이 가만히 있으면 전류가 생기지 않아요. 변화가 있어야 해요. // A still magnet induces nothing; there must be change.
+전류를 만드는 것은 자석 자체가 아니라 코일을 지나는 자기장의 '변화'예요. 그래서 자석이나 코일이 움직여야 하고, 가만히 있으면 전류가 생기지 않아요. // What makes a current is not the magnet itself but a change in the magnetic field through the coil. So the magnet or coil must move; if both are still there is no current.
 * 전자기 유도: 변하는 자기장이 전류를 만드는 현상 // electromagnetic induction: a changing magnetic field producing a current
 * 렌츠 법칙: 유도된 흐름은 그것을 만든 변화를 방해한다는 법칙 // Lenz's law: an induced current opposes the change that caused it
 # 변압기와 송전 // Transformers
 ~flow 🏭 발전소 > ⬆️ 승압 변압기 > 🗼 고압 송전선 > ⬇️ 강압 변압기 > 🏠 집 120 V // 🏭 Power plant > ⬆️ Step-up transformer > 🗼 High-voltage lines > ⬇️ Step-down transformer > 🏠 Home 120 V
-전압을 높이면 전류가 줄어 송전선에서 열로 잃는 에너지(I²R)가 크게 줄어요. // Raising voltage lowers current, which sharply cuts heat loss (I²R) in the lines.
+보낼 전력 P = IV는 정해져 있어요. V를 10배로 높이면 I는 10분의 1이면 돼요. 전선의 열 손실은 I²R이라 전류가 줄면 제곱으로 줄어요. // The power to send, P = IV, is fixed. Raise V 10 times and I need only be a tenth. Heat lost in the wire is I²R, so it falls with the square of the current.
 = {V_s|V_p} = {N_s|N_p} = {I_p|I_s}
 * 변압기: 교류 전압을 높이거나 낮추는 장치 // transformer: a device that raises or lowers AC voltage
 * 교류: 방향이 주기적으로 바뀌는 전류 // alternating current: current that reverses direction regularly

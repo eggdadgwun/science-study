@@ -3,18 +3,18 @@
 @g7-b | 🌳 | 환경 속의 상호작용 // Interactions in the Environment
 # 생태계의 구성 // What makes an ecosystem
 ~vs 🐸 생물 요소: 식물, 동물, 균류, 세균 ; ☀️ 비생물 요소: 햇빛, 물, 공기, 흙, 온도 // 🐸 Biotic: plants, animals, fungi, bacteria ; ☀️ Abiotic: sunlight, water, air, soil, temperature
-생태계는 생물과 비생물 환경이 서로 영향을 주고받는 곳이에요. 연못도, 통나무 하나도 생태계가 될 수 있어요. // An ecosystem is living things and their non-living surroundings affecting each other. A pond, or even one rotting log, can be an ecosystem.
+생태계는 한곳에 사는 생물과, 그 둘레의 물·흙·공기·빛이 서로 영향을 주고받는 곳이에요. 크기는 상관없어서 연못도, 썩은 통나무 하나도 생태계예요. // An ecosystem is the living things in one place together with the water, soil, air and light around them, all affecting each other. Size does not matter: a pond is one, and so is a single rotting log.
 * 생물 요소: 생태계에서 살아 있거나 살아 있었던 것 // biotic factor: something in an ecosystem that is or was alive
 * 비생물 요소: 햇빛이나 물처럼 살아 있지 않은 환경 요소 // abiotic factor: a non-living part of the environment, such as light or water
 # 먹이사슬과 역할 // Food chains and roles
 ~flow ☀️ 태양 > 🌿 부들 > 🦗 메뚜기 > 🐸 개구리 > 🦅 매 // ☀️ Sun > 🌿 Cattail > 🦗 Grasshopper > 🐸 Frog > 🦅 Hawk
-화살표는 에너지가 가는 방향이에요. 생산자가 햇빛으로 양분을 만들고, 소비자는 먹어서 에너지를 얻어요. 단계마다 많은 에너지가 열로 빠져나가요. // Arrows show where energy goes. Producers make food with sunlight and consumers eat to get energy. At each step much of the energy leaves as heat.
+살려면 에너지가 필요해요. 생산자는 햇빛으로 스스로 양분을 만들고, 소비자는 다른 생물을 먹어 에너지를 얻어요. 먹이사슬의 화살표는 '먹는다'가 아니라 '에너지가 이쪽으로 간다'는 뜻이에요. // Living takes energy. Producers make their own food with sunlight, and consumers get energy by eating other living things. An arrow in a food chain does not mean "eats"; it means "the energy goes this way".
 * 생산자: 햇빛으로 스스로 양분을 만드는 생물 // producer: an organism that makes its own food using sunlight
 * 소비자: 다른 생물을 먹어 에너지를 얻는 생물 // consumer: an organism that gets energy by eating others
 * 분해자: 죽은 생물을 잘게 나누어 양분을 흙으로 돌려주는 생물 // decomposer: an organism that breaks down dead matter and returns nutrients to soil
 # 물질의 순환 // Matter is recycled
 ~cycle 🌿 식물이 양분을 만듦 > 🐇 동물이 먹음 > 🍂 죽거나 배설함 > 🍄 분해자가 나눔 > 🌱 흙에 양분이 쌓임 // 🌿 Plants make food > 🐇 Animals eat > 🍂 Death and waste > 🍄 Decomposers break it down > 🌱 Nutrients enter soil
-물질은 돌고 돌지만 에너지는 한 방향으로 흘러요. 그래서 태양이 계속 에너지를 넣어 주어야 해요. // Matter goes around and around, but energy flows one way. That is why the Sun must keep supplying it.
+물질은 버려져도 다른 생물이 다시 쓰니 돌고 돌아요. 에너지는 쓰고 나면 열이 되어 흩어지고, 흩어진 열은 다시 양분이 되지 못해요. 그래서 태양이 계속 에너지를 넣어 주어야 해요. // Matter goes around, because what one living thing drops another uses again. Energy ends up as spread-out heat, and that heat cannot be turned back into food. So the Sun must keep adding energy.
 # 변화와 균형 // Change and balance
 ~flow 🔥 산불 > 🌾 풀과 이끼 > 🌿 관목 > 🌲 어린 숲 > 🌳 성숙한 숲 // 🔥 Wildfire > 🌾 Grasses and moss > 🌿 Shrubs > 🌲 Young forest > 🌳 Mature forest
 생태계는 시간이 지나며 천천히 바뀌어요. 외래종, 오염, 서식지 파괴는 균형을 빠르게 무너뜨릴 수 있어요. // Ecosystems change slowly over time. Invasive species, pollution and habitat loss can upset the balance quickly.
@@ -56,13 +56,13 @@ x4 외래종은 언제나 생태계를 튼튼하게 해요. → 외래 침입종
 * 입자 이론: 모든 물질이 늘 움직이는 작은 알갱이로 되어 있다는 설명 // particle theory: the idea that all matter is made of tiny, always-moving pieces
 # 순물질과 혼합물 // Pure or mixed?
 ~vs 순물질: 한 종류의 입자, 증류수, 순금, 소금 ; 균일 혼합물: 고르게 섞임, 소금물, 공기, 강철 ; 불균일 혼합물: 부분이 보임, 샐러드, 흙, 초코칩쿠키 // Pure substance: one kind of particle, distilled water, pure gold, salt ; Solution: looks the same all over, salt water, air, steel ; Mechanical mixture: parts can be seen, salad, soil, trail mix
-순물질은 입자가 한 종류뿐이에요. 혼합물은 두 종류 이상이고, 고르게 섞이면 용액이라고 해요. // A pure substance has only one kind of particle. A mixture has two or more; if it is even throughout, it is a solution.
+순물질은 한 종류의 입자로만 되어 있고, 혼합물은 두 종류 이상의 입자가 섞여 있어요. 어디나 똑같이 고르게 섞인 혼합물을 용액이라고 해요. // A pure substance has only one kind of particle. A mixture has two or more kinds. A mixture that is spread evenly, the same everywhere, is called a solution.
 * 순물질: 한 종류의 입자로만 된 물질 // pure substance: matter with only one kind of particle
 * 용액: 두 물질 이상이 고르게 섞여 하나처럼 보이는 혼합물 // solution: a mixture that looks the same throughout
 * 불균일 혼합물: 섞인 부분들을 눈으로 구별할 수 있는 혼합물 // mechanical mixture: a mixture whose different parts can be seen
 # 녹이기 // Dissolving
 ~flow 🧂 소금(용질) > 💧 물(용매) > 🥄 젓고 데우기 > 🌊 소금물(용액) // 🧂 Salt (solute) > 💧 Water (solvent) > 🥄 Stir and heat > 🌊 Salt water (solution)
-녹는 물질이 용질, 녹이는 물질이 용매예요. 젓기, 데우기, 잘게 부수기는 녹는 속도를 높여요. // The solute dissolves; the solvent does the dissolving. Stirring, heating and crushing all speed it up.
+소금물에서 녹는 소금이 용질, 녹이는 물이 용매, 둘을 합친 소금물이 용액이에요. 젓거나 데우거나 잘게 부수면 용매 입자가 용질에 더 자주 부딪혀 빨리 녹아요. // In salt water, the salt that dissolves is the solute, the water that dissolves it is the solvent, and the two together are the solution. Stirring, warming and crushing make solvent particles hit the solute more often, so it dissolves faster.
 = 농도 = 용질의 질량 ÷ 용액의 부피 // concentration = mass of solute ÷ volume of solution
 * 용질: 녹아 들어가는 물질 // solute: the substance that gets dissolved
 * 용매: 다른 물질을 녹이는 물질 // solvent: the substance that does the dissolving
@@ -72,7 +72,7 @@ x4 외래종은 언제나 생태계를 튼튼하게 해요. → 외래 침입종
 물질마다 성질이 다른 점을 이용해요. 어떤 성질이 다른지 먼저 찾으면 방법이 보여요. // Use a property that differs between the parts. Find the difference first and the method follows.
 E 모래, 소금, 철가루가 섞여 있어요. 어떻게 모두 나눌까요? // Sand, salt and iron filings are mixed. How do you separate all three?
 > 자석으로 철가루를 먼저 꺼내요. // Use a magnet to remove the iron.
-> 물을 넣어 소금을 녹인 뒤 걸러서 모래를 얻어요. // Add water to dissolve the salt, then filter out the sand.
+> 물을 부으면 소금만 녹아요. 거르면 녹은 소금은 물과 함께 지나가고 모래는 거름종이에 남아요. // Add water and only the salt dissolves. When you filter, the dissolved salt passes through with the water and the sand stays on the paper.
 > 남은 소금물의 물을 증발시키면 소금이 남아요. // Evaporate the water to get the salt back.
 ! 설탕이 녹으면 사라진다고 생각하기 → 입자가 흩어졌을 뿐 질량은 그대로예요 // Thinking dissolved sugar disappears → its particles only spread out; the mass stays
 ! 맑으면 순물질이라고 판단하기 → 소금물도 맑지만 혼합물이에요 // Assuming clear means pure → salt water is clear but is a mixture
@@ -108,13 +108,13 @@ x4 소금물은 거름종이로 소금을 걸러 낼 수 있어요. → 녹은 �
 * 동하중: 바람이나 차처럼 변하거나 움직이는 힘 // dynamic load: a changing or moving force such as wind or traffic
 # 안에서 생기는 힘 // Internal forces
 ~draw beam
-다리에 짐이 실리면 윗면은 눌리고 아랫면은 당겨져요. 콘크리트는 누르는 힘에 강하고 당기는 힘에 약해서 철근을 넣어요. // A loaded beam is squeezed on top and stretched below. Concrete is strong when squeezed but weak when stretched, so steel bars are added.
+다리에 짐이 실리면 살짝 아래로 휘어요. 그러면 윗면은 짧아지며 눌리고, 아랫면은 길어지며 당겨져요. 콘크리트는 당기면 잘 갈라지므로 당기는 힘에 강한 철근을 넣어요. // Under a load a bridge bends down slightly. The top gets shorter and is squeezed, and the bottom gets longer and is stretched. Concrete cracks easily when stretched, so steel bars, which resist stretching, are put inside.
 * 압축력: 재료를 누르는 힘 // compression: a force that squeezes a material
 * 인장력: 재료를 잡아당기는 힘 // tension: a force that stretches a material
 * 비틀림: 재료를 양쪽에서 반대로 돌리는 힘 // torsion: a force that twists a material
 # 튼튼하고 안정되게 // Strong and stable
 ~icons 🔺 삼각형으로 받치기 ; ⬇️ 무게중심 낮추기 ; 🦶 바닥 넓히기 ; ⚖️ 좌우 대칭 // 🔺 Brace with triangles ; ⬇️ Lower the centre of gravity ; 🦶 Widen the base ; ⚖️ Keep it symmetrical
-네모는 밀면 찌그러지지만 삼각형은 모양이 안 변해요. 무게중심이 낮고 바닥이 넓으면 잘 안 넘어져요. // A square collapses sideways but a triangle keeps its shape. A low centre of gravity and wide base resist tipping.
+네모는 막대 길이가 그대로여도 모서리의 각이 바뀌어 찌그러져요. 삼각형은 세 변의 길이가 정해지면 모양이 하나뿐이라 찌그러지지 않아요. // A square can lean over because its corner angles change even when its bars stay the same length. A triangle has only one possible shape once its three sides are set, so it cannot lean.
 * 무게중심: 물체의 무게가 모인 것처럼 작용하는 점 // centre of gravity: the point where all of an object's weight seems to act
 E 종이 한 장으로 책을 받치는 기둥을 만들려면? // How can one sheet of paper hold up a book?
 > 평평한 종이는 쉽게 휘어요. // Flat paper bends easily.
@@ -147,12 +147,12 @@ x1 달걀은 덩어리 구조예요. → 얇은 겉면이 힘을 받는 껍데�
 @g7-e | 🔥 | 환경 속의 열 // Heat in the Environment
 # 열과 온도 // Heat and temperature
 ~vs 🌡️ 온도: 입자의 평균 운동, 단위 °C ; 🔥 열: 옮겨 가는 에너지, 단위 J // 🌡️ Temperature: average motion of particles, unit °C ; 🔥 Heat: energy being transferred, unit J
-열은 늘 뜨거운 곳에서 차가운 곳으로 가요. 얼음이 손을 차게 하는 게 아니라 손의 열이 얼음으로 가는 거예요. // Heat always moves from hot to cold. Ice does not send cold into your hand; your hand loses heat to the ice.
+열은 온도가 높은 곳에서 낮은 곳으로 옮겨 가는 에너지예요. 얼음을 쥐면 얼음의 차가움이 오는 것이 아니라, 손의 열이 얼음으로 빠져나가서 차갑게 느껴요. // Heat is energy moving from a hotter place to a colder one. When you hold ice, no cold flows into you: heat leaves your hand, and that feels cold.
 * 온도: 입자들의 평균 운동 에너지를 나타내는 값 // temperature: a measure of the average kinetic energy of particles
 * 열: 온도가 다른 두 물체 사이에서 옮겨 가는 에너지 // heat: energy that moves between objects at different temperatures
 # 열의 이동 세 가지 // Three ways heat travels
 ~rows 🥄 전도: 닿아 있는 입자끼리 전해 줘요 ; ♨️ 대류: 데워진 액체·기체가 돌아요 ; ☀️ 복사: 파동으로 빈 공간도 지나요 ; 🧥 단열: 공기층으로 이동을 막아요 // 🥄 Conduction: touching particles pass it on ; ♨️ Convection: warmed liquid or gas circulates ; ☀️ Radiation: waves cross even empty space ; 🧥 Insulation: trapped air slows the transfer
-주전자 손잡이가 뜨거워지는 건 전도, 물이 도는 건 대류, 모닥불 앞이 따뜻한 건 복사예요. // A hot kettle handle is conduction, swirling water is convection, and warmth beside a campfire is radiation.
+전도는 물질이 닿은 채 옆 입자로 열을 넘기는 것(주전자 손잡이), 대류는 데워진 물이나 공기가 직접 움직여 나르는 것, 복사는 사이에 아무것도 없어도 빛처럼 전해지는 것(모닥불 앞)이에요. // In conduction, touching particles pass heat to their neighbours (a kettle handle). In convection, warmed water or air moves and carries it. In radiation, heat travels like light, even through empty space (in front of a campfire).
 * 전도: 맞닿은 입자의 충돌로 열이 전해지는 것 // conduction: heat passing through collisions of touching particles
 * 대류: 액체나 기체가 직접 돌면서 열을 옮기는 것 // convection: heat carried by the flow of a liquid or gas
 * 복사: 물질 없이도 파동으로 열이 전해지는 것 // radiation: heat travelling as waves, needing no matter
@@ -201,23 +201,23 @@ x4 천연가스는 재생 가능 에너지예요. → 화석 연료이므로 재
 * 단세포 생물: 몸이 세포 하나로 된 생물 // unicellular organism: a living thing made of a single cell
 # 세포 소기관 // Parts of a cell
 ~draw cell plant
-식물 세포에는 동물 세포에 없는 세포벽, 엽록체, 큰 액포가 있어요. // Plant cells have three things animal cells lack: a cell wall, chloroplasts and one large vacuole.
+식물은 걸어 다니지 않고 햇빛으로 양분을 만들어요. 그래서 동물 세포에 없는 것이 있어요: 모양을 받치는 세포벽, 광합성을 하는 엽록체, 물을 담는 큰 액포. // Plants stay in place and make food from sunlight, so their cells have parts animal cells lack: a cell wall for support, chloroplasts for photosynthesis and a large vacuole to store water.
 * 핵: 유전 정보가 들어 있고 세포 활동을 조절하는 곳 // nucleus: the control centre that holds genetic information
 * 미토콘드리아: 양분에서 에너지를 꺼내는 소기관 // mitochondrion: the organelle that releases energy from food
 * 엽록체: 햇빛으로 양분을 만드는 녹색 소기관 // chloroplast: the green organelle that makes food with sunlight
 * 세포막: 드나드는 물질을 조절하는 얇은 막 // cell membrane: the thin layer that controls what enters and leaves
 # 확산과 삼투 // Diffusion and osmosis
 ~vs 확산: 많은 쪽에서 적은 쪽으로, 산소, 향수 냄새 ; 삼투: 물이 막을 지나 이동, 시든 상추가 물에서 살아남 // Diffusion: from more to less crowded, oxygen, perfume smell ; Osmosis: water crossing a membrane, limp lettuce revived in water
-물은 소금이나 설탕이 많은 쪽으로 이동해요. 그래서 소금물에 담근 오이는 쪼그라들어요. // Water moves toward the side with more dissolved salt or sugar. That is why a cucumber shrivels in brine.
+확산은 입자가 많은 곳에서 적은 곳으로 저절로 퍼지는 것이에요. 삼투는 물이 세포막을 지나 확산하는 것이에요. 소금은 막을 잘 못 지나므로, 소금물에 담근 오이에서는 대신 물이 빠져나와 쪼그라들어요. // Diffusion is particles spreading by themselves from where there are many to where there are few. Osmosis is water doing this through a cell membrane. Salt cannot cross easily, so when a cucumber sits in salt water, water leaves it instead and it shrivels.
 * 확산: 입자가 많은 곳에서 적은 곳으로 퍼지는 것 // diffusion: particles spreading from where there are more to where there are fewer
 * 삼투: 물이 선택적 투과막을 지나 이동하는 것 // osmosis: water moving through a selectively permeable membrane
 # 세포에서 몸까지 // From cell to body
 ~flow 🔬 세포 > 🧵 조직 > 🫀 기관 > 🩸 기관계 > 🧍 개체 // 🔬 Cell > 🧵 Tissue > 🫀 Organ > 🩸 Organ system > 🧍 Organism
-비슷한 세포가 모여 조직, 조직이 모여 기관이 돼요. 현미경 배율은 두 렌즈의 배율을 곱해요. // Similar cells form tissues; tissues form organs. A microscope's magnification is the two lens powers multiplied.
+비슷한 세포가 모여 한 가지 일을 하면 조직, 여러 조직이 모이면 기관, 여러 기관이 함께 일하면 기관계예요. // Similar cells doing one job form a tissue, several tissues form an organ, and organs working together form an organ system.
 = 전체 배율 = 접안렌즈 배율 × 대물렌즈 배율 // total magnification = eyepiece × objective
 * 조직: 같은 일을 하는 비슷한 세포의 모임 // tissue: a group of similar cells doing the same job
 E 접안렌즈 10배, 대물렌즈 40배일 때 전체 배율은? // The eyepiece is 10× and the objective is 40×. What is the total magnification?
-> 두 배율을 곱해요: 10 × 40 // Multiply the two: 10 × 40
+> 접안렌즈가 대물렌즈의 상을 한 번 더 키우므로 곱해요: 10 × 40 // The eyepiece enlarges the objective's image a second time, so multiply: 10 × 40
 > 400배 // 400×
 ! 식물 세포에는 미토콘드리아가 없다고 생각하기 → 식물도 호흡하므로 둘 다 있어요 // Thinking plant cells have no mitochondria → plants respire too, so they have both
 ! 배율을 더하기(10 + 40 = 50) → 곱해야 해요(400배) // Adding magnifications (10 + 40 = 50) → multiply them (400×)
@@ -248,24 +248,24 @@ x4 기관이 모이면 조직이 돼요. → 조직이 모여 기관이 돼요. 
 * 점성: 유체가 흐르지 않으려고 버티는 정도 // viscosity: a fluid's resistance to flowing
 # 밀도 // Density
 ~layers 🛢️ 식용유: 0.92 g/cm³ ; 💧 물: 1.00 g/cm³ ; 🍁 메이플 시럽: 1.33 g/cm³ // 🛢️ Cooking oil: 0.92 g/cm³ ; 💧 Water: 1.00 g/cm³ ; 🍁 Maple syrup: 1.33 g/cm³
-밀도는 같은 부피에 얼마나 많이 들어 있는지예요. 밀도가 작은 것이 위로 떠요. // Density is how much mass is packed into a volume. The less dense layer floats on top.
+밀도는 같은 부피(1 cm³)에 질량이 얼마나 들어 있는지예요. 크기가 다른 것도 공평하게 견줄 수 있어요. 밀도가 작은 것은 큰 것 위에 떠요. // Density is how much mass is packed into the same volume (1 cm³), so things of different sizes can be compared fairly. Less dense things float on denser ones.
 = 밀도 = 질량 ÷ 부피 // density = mass ÷ volume
 * 밀도: 부피 1만큼에 들어 있는 질량 // density: the mass in each unit of volume
 # 뜨고 가라앉기 // Floating and sinking
 ~draw fbd 부력//buoyant force ; - ; 무게//weight ; -
-물체가 밀어낸 유체의 무게만큼 위로 미는 힘을 받아요. 부력이 무게와 같으면 떠 있어요. // The upward push equals the weight of the fluid pushed aside. If it balances the weight, the object floats.
+물속에서 몸이 가벼운 것은 물이 위로 밀기 때문이에요. 이 힘이 부력이고, 크기는 물체가 밀어낸 유체의 무게와 같아요. // You feel light in water because the water pushes up on you. This force is buoyancy, and it equals the weight of the fluid the object pushes aside.
 * 부력: 유체가 물체를 위로 미는 힘 // buoyant force: the upward push of a fluid on an object
 * 아르키메데스 원리: 위로 미는 힘이 밀려난 유체의 무게와 같다는 법칙 // Archimedes' principle: the upward push equals the weight of displaced fluid
 # 압력과 유압 // Pressure and hydraulics
 ~draw hydraulic
-압력은 같은 힘이라도 좁은 곳에 주면 커져요. 갇힌 유체에 준 압력은 모든 방향으로 똑같이 전해져요. // The same force on a smaller area gives more pressure. Pressure on an enclosed fluid is passed on equally in every direction.
+압력은 1 m²에 힘이 얼마나 실리는지예요. 같은 힘도 좁은 곳에 모이면 압력이 커요. 갇힌 액체를 누르면 그 압력이 모든 곳에 똑같이 전해져요. // Pressure is how much force falls on each 1 m². The same force on a small area gives a large pressure. Press on an enclosed liquid and that pressure is passed on equally everywhere.
 = 압력 = 힘 ÷ 넓이 (Pa = N/m²) // pressure = force ÷ area (Pa = N/m²)
 * 압력: 단위 넓이에 작용하는 힘 // pressure: force on each unit of area
 * 파스칼 원리: 갇힌 유체에 준 압력이 모든 곳에 똑같이 전해진다는 법칙 // Pascal's law: pressure on an enclosed fluid is transmitted equally everywhere
 * 유압 장치: 액체로 힘을 전하고 키우는 장치 // hydraulic system: one that uses a liquid to transmit and multiply force
 E 질량 54 g, 부피 20 cm³인 돌이 물에 뜰까요? // A stone has mass 54 g and volume 20 cm³. Will it float in water?
-> 밀도 = 54 ÷ 20 = 2.7 g/cm³ // density = 54 ÷ 20 = 2.7 g/cm³
-> 물(1.0)보다 크므로 가라앉아요. // That is more than water (1.0), so it sinks.
+> 1 cm³에 몇 g인지 구해요: 54 ÷ 20 = 2.7 g/cm³ // Find the grams in each cm³: 54 ÷ 20 = 2.7 g/cm³
+> 물은 1 cm³에 1.0 g이에요. 돌이 같은 부피의 물보다 무거우므로 가라앉아요. // Water has 1.0 g in each cm³. The stone is heavier than the same volume of water, so it sinks.
 ! 무거우면 가라앉는다고 생각하기 → 무게가 아니라 밀도를 비교해요. 강철 배도 떠요 // Thinking heavy things sink → compare density, not weight; steel ships float
 ! 점성과 밀도를 같게 보기 → 기름은 물보다 끈적하지만 밀도는 작아요 // Mixing up viscosity and density → oil is thicker than water but less dense
 o1 공기도 유체예요. // Air is a fluid.
@@ -291,20 +291,20 @@ x4 넓이가 넓을수록 압력이 커져요. → 같은 힘이면 넓을수록
 * 시스템: 한 가지 목적을 위해 함께 일하는 부분들의 모임 // system: a group of parts that work together for a purpose
 # 일 // Work
 ~draw fbd - ; 힘//force ; - ; 마찰//friction
-과학에서 일은 힘을 주어 그 방향으로 움직였을 때만 했다고 해요. 벽을 밀어도 안 움직이면 일은 0이에요. // In science, work is done only when a force moves something in its direction. Push a wall that stays put and the work is zero.
+과학에서 일은 힘을 주어 그 힘의 방향으로 물체가 움직였을 때만 했다고 해요. 벽을 힘껏 밀어 지쳐도, 벽이 안 움직이면 벽에 한 일은 0이에요. // In science, work is done only when a force moves something in the direction of the force. You can push a wall until you are tired, but if it does not move, the work done on it is 0.
 = 일 = 힘 × 거리 (J = N·m) // work = force × distance (J = N·m)
 * 일: 힘으로 물체를 그 방향으로 움직여 전달한 에너지 // work: energy transferred when a force moves an object in its direction
 * 줄: 일과 에너지의 단위 // joule: the unit of work and energy
 # 단순 기계와 역학적 이득 // Simple machines
 ~draw lever
-기계는 일을 줄여 주지 않아요. 힘을 줄이는 대신 더 먼 거리를 움직여야 해요. // A machine does not reduce the work. You use less force but over a longer distance.
+기계는 해야 할 일의 양을 줄여 주지 않아요. 일 = 힘 × 거리이므로, 힘을 반으로 줄이려면 거리를 두 배로 움직여야 해요. // A machine does not reduce the amount of work. Since work = force × distance, halving the force means moving twice the distance.
 = 역학적 이득 = 출력 힘 ÷ 입력 힘 // mechanical advantage = output force ÷ input force
 * 역학적 이득: 기계가 힘을 몇 배로 키우는지 나타내는 수 // mechanical advantage: how many times a machine multiplies your force
 * 받침점: 지렛대가 도는 중심점 // fulcrum: the point a lever turns on
 * 도르래: 줄과 바퀴로 힘의 방향이나 크기를 바꾸는 기계 // pulley: a wheel and rope that changes a force's direction or size
 # 효율과 안전 // Efficiency and safety
 ~flow 🔋 넣은 에너지 100 J > ⚙️ 기계 > ✅ 쓸모 있는 일 70 J > ♨️ 마찰열 30 J // 🔋 Energy in 100 J > ⚙️ Machine > ✅ Useful work 70 J > ♨️ Friction heat 30 J
-마찰 때문에 넣은 에너지의 일부는 열로 바뀌어요. 기름칠과 점검이 효율과 안전을 높여요. // Friction turns some of the input into heat. Oiling and maintenance improve efficiency and safety.
+기계의 부분들이 서로 문질러지면 마찰이 생겨, 넣은 에너지의 일부가 열로 새어요. 기름칠을 하면 마찰이 줄어 효율이 올라가고 덜 닳아 안전해요. // Parts of a machine rub together, and friction turns some of the input energy into heat. Oil reduces friction, which raises efficiency and cuts wear, making it safer.
 = 효율 = 쓸모 있는 일 ÷ 넣은 일 × 100% // efficiency = useful output ÷ input × 100%
 * 효율: 넣은 에너지 중 쓸모 있게 쓰인 비율 // efficiency: the share of input energy that does useful work
 * 마찰: 맞닿은 면 사이에서 움직임을 방해하는 힘 // friction: a force between surfaces that opposes motion
@@ -332,18 +332,18 @@ x2 일의 단위는 뉴턴이에요. → 일의 단위는 줄(J)이에요. // Th
 @g8-e | 🌊 | 물 시스템 // Water Systems
 # 지구의 물 // Earth's water
 ~rows 🌊 바닷물: 약 97% ; 🧊 빙하와 만년설: 약 2% ; 💧 지하수: 1%가 안 됨 ; 🏞️ 강과 호수: 약 0.01% // 🌊 Oceans: about 97% ; 🧊 Glaciers and ice caps: about 2% ; 💧 Groundwater: less than 1% ; 🏞️ Rivers and lakes: about 0.01%
-지구는 물의 행성이지만 바로 쓸 수 있는 민물은 아주 적어요. // Earth is covered in water, but very little of it is fresh water we can easily use.
+지구의 물은 약 97%가 짠 바닷물이에요. 민물은 약 3%인데 그것도 대부분 얼음이거나 땅속에 있어, 바로 쓸 수 있는 물은 아주 적어요. // About 97% of Earth's water is salty ocean. Only about 3% is fresh, and most of that is ice or underground, so very little is ready to use.
 * 민물: 소금이 거의 없는 물 // fresh water: water with very little salt
 * 지하수: 땅속 흙과 바위 틈에 있는 물 // groundwater: water held in soil and rock underground
 # 유역 // Watersheds
 ~flow 🌧️ 비와 눈 > ⛰️ 가티노 언덕 > 🏞️ 작은 개울 > 🌊 오타와강 > 🚢 세인트로렌스강 // 🌧️ Rain and snow > ⛰️ Gatineau Hills > 🏞️ Small streams > 🌊 Ottawa River > 🚢 St. Lawrence River
-한 강으로 물이 모이는 땅 전체를 유역이라고 해요. 상류의 오염은 하류까지 내려가요. // A watershed is all the land that drains into one river. Pollution upstream travels downstream.
+유역은 비가 내리면 그 물이 모두 한 강이나 호수로 모이는 땅 전체예요. 물이 아래로 흐르므로 상류에서 버린 오염도 하류까지 내려가요. // A watershed is all the land whose rain ends up in the same river or lake. Water flows downhill, so pollution added upstream travels downstream too.
 * 유역: 빗물이 같은 강이나 호수로 모이는 땅 // watershed: the land that drains into the same river or lake
 * 지하수면: 땅속에서 물로 가득 찬 층의 윗면 // water table: the top of the zone underground that is full of water
 * 대수층: 물을 품고 흘려보내는 땅속 바위나 모래층 // aquifer: a layer of rock or sand that stores and moves water
 # 빙하, 바다, 기후 // Ice, oceans and climate
 ~icons 🧊 빙하는 민물 창고 ; 🌡️ 바다는 천천히 데워짐 ; 🌊 해류가 열을 옮김 ; 📈 얼음이 녹으면 해수면 상승 // 🧊 Glaciers store fresh water ; 🌡️ Oceans warm slowly ; 🌊 Currents carry heat ; 📈 Melting land ice raises seas
-물은 열을 많이 저장해요. 그래서 큰 호수나 바다 근처는 여름이 덜 덥고 겨울이 덜 추워요. // Water stores a lot of heat, so places near big lakes or oceans have milder summers and winters.
+물은 온도가 1 °C 바뀌는 데 열이 많이 들어요. 그래서 바다와 큰 호수는 천천히 데워지고 천천히 식어, 근처의 여름은 덜 덥고 겨울은 덜 추워요. // It takes a lot of heat to change water by 1 °C. Oceans and large lakes therefore warm and cool slowly, giving nearby places milder summers and winters.
 * 빙하: 눈이 다져져 생겨 천천히 흐르는 큰 얼음덩이 // glacier: a huge, slowly moving mass of ice formed from packed snow
 # 물 깨끗하게 하기 // Cleaning our water
 ~flow 🥅 큰 쓰레기 거르기 > 🧪 약품으로 뭉치기 > ⬇️ 가라앉히기 > 🏖️ 모래로 거르기 > 🦠 소독하기 > 🚰 가정으로 // 🥅 Screen out debris > 🧪 Add chemicals to clump dirt > ⬇️ Let clumps settle > 🏖️ Filter through sand > 🦠 Disinfect > 🚰 Homes

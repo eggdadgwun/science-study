@@ -3,7 +3,7 @@
 @snc1w-c
 # 물리적 성질과 동위 원소 // Physical properties and isotopes
 ~rows ⚖️ 밀도: 질량 ÷ 부피 ; 🔥 녹는점: 고체가 액체로 바뀌는 온도 ; ⚡ 전도성: 전기나 열이 통하는 정도 ; 🔨 전성: 두드려 펴지는 성질 // ⚖️ Density: mass ÷ volume ; 🔥 Melting point: temperature where a solid becomes liquid ; ⚡ Conductivity: how well heat or electricity passes ; 🔨 Malleability: can be hammered into sheets
-물리적 성질은 다른 물질로 바꾸지 않고 잴 수 있어요. 동위 원소는 양성자 수가 같고 중성자 수가 달라요. // Physical properties can be measured without making a new substance. Isotopes have the same protons but different neutrons.
+물리적 성질은 다른 물질로 바꾸지 않고 알 수 있는 성질이에요(색, 녹는점). 동위 원소는 양성자 수가 같아 같은 원소이지만, 중성자 수가 달라 질량이 다른 원자들이에요. // A physical property can be found without turning the substance into something else (colour, melting point). Isotopes have the same number of protons, so they are the same element, but different numbers of neutrons, so their masses differ.
 * 동위 원소: 양성자 수는 같고 중성자 수가 다른 원자 // isotope: an atom with the same protons but a different number of neutrons
 x5 철이 녹스는 것은 물리적 성질을 보여 줘요. → 새 물질이 생기므로 화학적 성질이에요. // Rusting shows a physical property of iron. → A new substance forms, so it is a chemical property.
 ?5 탄소-12와 탄소-14가 다른 점은? // How do carbon-12 and carbon-14 differ?
@@ -28,7 +28,7 @@ x5 철이 녹스는 것은 물리적 성질을 보여 줘요. → 새 물질이 
 @snc2d-c
 # 실험실 안전과 WHMIS // Lab safety and WHMIS
 ~rows 🔥 불꽃: 불이 붙기 쉬운 물질 ; 💀 해골: 적은 양으로도 심한 독성 ; 🧪 부식: 피부와 금속을 상하게 함 ; 💥 폭발: 터질 수 있는 물질 // 🔥 Flame: catches fire easily ; 💀 Skull: very toxic in small amounts ; 🧪 Corrosion: damages skin and metal ; 💥 Exploding bomb: may explode
-산을 묽힐 때는 물에 산을 천천히 부어요. 반대로 하면 뜨거워져 튈 수 있어요. // To dilute an acid, add acid slowly to water. The reverse can boil and splash.
+산이 물과 섞이면 열이 많이 나요. 물에 산을 천천히 부으면 많은 물이 열을 받아 주지만, 산에 물을 부으면 적은 물이 갑자기 끓어 산이 튀어요. // Acid mixing with water releases a lot of heat. Add acid slowly to water and the large amount of water absorbs it. Add water to acid and the little bit of water can boil suddenly and splash acid.
 * WHMIS: 일터와 실험실의 위험 물질을 알리는 캐나다의 제도 // WHMIS: Canada's system for labelling hazardous products at work and in labs
 x5 산을 묽힐 때는 산에 물을 부어야 안전해요. → 물에 산을 천천히 부어야 해요. // To dilute acid safely, pour water into the acid. → Add the acid slowly to the water.
 ?5 눈에 화학 물질이 튀었을 때 가장 먼저 할 일은? // A chemical splashes in your eye. What do you do first?
@@ -130,7 +130,7 @@ x5 축합 반응에서는 물이 소모돼요. → 축합에서는 물이 나오
 @sch3u-d
 # 일정 성분비 법칙 // The law of definite proportions
 ~rows 💧 물: 산소 88.8% · 수소 11.2% ; 🫧 이산화 탄소: 산소 72.7% · 탄소 27.3% ; 🧪 과산화 수소: 산소 94.1% · 수소 5.9% ; 🔥 메테인: 탄소 74.9% · 수소 25.1% // 💧 Water: 88.8% oxygen, 11.2% hydrogen ; 🫧 Carbon dioxide: 72.7% oxygen, 27.3% carbon ; 🧪 Hydrogen peroxide: 94.1% oxygen, 5.9% hydrogen ; 🔥 Methane: 74.9% carbon, 25.1% hydrogen
-같은 화합물은 어디서 얻든 원소의 질량비가 같아요. // A compound always has the same elements in the same mass ratio, wherever it comes from.
+물 분자는 어디서 온 물이든 늘 H 2개와 O 1개예요. 개수의 비가 늘 같으니 질량의 비도 늘 같아요. // A water molecule is always 2 H and 1 O, wherever it comes from. The number ratio never changes, so neither does the mass ratio.
 * 일정 성분비 법칙: 한 화합물의 원소 질량비는 늘 같다는 법칙 // law of definite proportions: a compound always has the same mass ratio of elements
 ?5 바닷물에서 얻은 물과 비에서 얻은 순수한 물의 산소 질량 비율은? // Compare the percent oxygen in pure water from the sea and from rain.
 > 똑같다 | 바다 쪽이 크다 | 비 쪽이 크다 | 온도에 따라 바뀐다 // They are the same | The sea's is higher | The rain's is higher | It changes with temperature
@@ -138,7 +138,7 @@ x5 축합 반응에서는 물이 소모돼요. → 축합에서는 물이 나오
 @sch3u-e
 # 용해도에 영향을 주는 것과 아레니우스 이론 // Solubility factors and Arrhenius
 ~rows 🍬 고체 용질: 온도를 높이면 대개 더 녹음 ; 🥤 기체 용질: 온도를 높이면 덜 녹음 ; 🗜️ 기체와 압력: 압력을 높이면 더 녹음 ; 🧪 아레니우스 산: 물에서 H⁺를 내놓음 // 🍬 Solid solutes: usually dissolve more when heated ; 🥤 Gas solutes: dissolve less when heated ; 🗜️ Gases and pressure: higher pressure dissolves more ; 🧪 Arrhenius acid: releases H⁺ in water
-센산은 거의 모두 이온이 되고, 약산은 일부만 이온이 돼요. 세기와 농도는 다른 말이에요. // Strong acids ionize almost completely; weak acids only partly. Strength is not concentration.
+세기는 녹은 산 가운데 몇 %가 이온이 되는지, 농도는 얼마나 많이 녹였는지예요. 센산은 묽혀도 거의 모두 이온이 되므로 여전히 센산이에요. // Strength is what percent of the dissolved acid becomes ions; concentration is how much you dissolved. A strong acid is still strong when diluted, because nearly all of it still ionizes.
 * 아레니우스 염기: 물에서 OH⁻를 내놓는 물질 // Arrhenius base: a substance that releases OH⁻ in water
 * 이온화도: 녹은 분자 가운데 이온이 된 비율 // degree of ionization: the fraction of dissolved molecules that form ions
 ?5 여름에 호수의 물고기가 산소 부족을 겪기 쉬운 까닭은? // Why may lake fish lack oxygen in summer?
@@ -187,7 +187,7 @@ s 구역은 1·2족, p 구역은 13~18족, d 구역은 3~12족이에요. // The 
 @sch4u-f
 # 표준 수소 전극과 산업 // The standard hydrogen electrode and industry
 ~rows ⚖️ 표준 수소 전극: E° = 0.00 V로 정한 기준 ; 🥄 전기 도금: 물체를 환원전극에 두고 금속을 입힘 ; 🥫 알루미늄 제련: 녹인 산화 알루미늄을 전기 분해 ; 🧂 염소-알칼리 공정: 소금물에서 Cl₂와 NaOH를 얻음 // ⚖️ Standard hydrogen electrode: the reference, E° = 0.00 V ; 🥄 Electroplating: the object is the cathode and gets coated ; 🥫 Aluminum smelting: electrolysis of molten aluminum oxide ; 🧂 Chlor-alkali process: Cl₂ and NaOH from salt water
-전극 하나의 전압은 따로 잴 수 없어서 수소 전극과 이어 비교해요. // One half-cell's voltage cannot be measured alone, so it is compared with hydrogen.
+전압은 두 곳의 차이라서 전극 하나만으로는 잴 수 없어요. 바다 높이를 0 m로 정하고 산의 높이를 재듯, 수소 전극을 0 V로 정해 놓고 비교해요. // Voltage is a difference between two places, so one electrode alone has no measurable value. Just as heights are measured from sea level as 0 m, electrodes are compared with the hydrogen electrode, set at 0 V.
 * 표준 수소 전극: 다른 반쪽 전지의 전압을 재는 기준 // standard hydrogen electrode: the reference for measuring other half-cells
 ?5 숟가락에 은을 입히려면 숟가락을 어디에 연결하나요? // To silver-plate a spoon, where is the spoon connected?
 > 환원전극 (−극) | 산화전극 (+극) | 염다리 | 전압계 // Cathode (− terminal) | Anode (+ terminal) | Salt bridge | Voltmeter
@@ -228,7 +228,7 @@ s 구역은 1·2족, p 구역은 13~18족, d 구역은 3~12족이에요. // The 
 @sph3u-f
 # 전류의 방향, 유도, 안전 // Current direction, induction and safety
 ~rows ➡️ 관습 전류: +극에서 −극으로 ; ⬅️ 전자의 흐름: −극에서 +극으로 ; 🧲 패러데이 법칙: 자기장이 변하면 전압이 생김 ; 🔌 접지: 새는 전류를 땅으로 보내 감전을 막음 // ➡️ Conventional current: from + to − ; ⬅️ Electron flow: from − to + ; 🧲 Faraday's law: a changing magnetic field makes a voltage ; 🔌 Grounding: sends stray current safely to the earth
-오른손 법칙은 관습 전류에, 왼손 법칙은 전자의 흐름에 써요. 유도 전류는 변화를 막는 방향으로 흘러요(렌츠 법칙). // Use the right hand for conventional current and the left for electron flow. Induced current opposes the change (Lenz's law).
+전자는 −라서 관습 전류와 반대로 움직여요. 그래서 관습 전류에는 오른손을, 전자의 흐름에는 왼손을 쓰면 같은 답이 나와요. 유도 전류는 자기장의 변화를 막는 쪽으로 흘러요(렌츠 법칙). // Electrons are − and move opposite to conventional current. Use the right hand for conventional current or the left for electron flow and you get the same answer. An induced current flows so as to oppose the change in the field (Lenz's law).
 * 관습 전류: +에서 −로 흐른다고 정한 전류의 방향 // conventional current: current taken as flowing from + to −
 ?5 코일 속에 자석을 가만히 두면 유도 전류는? // A magnet sits still inside a coil. The induced current is
 > 0이다 | 최대가 된다 | 점점 커진다 | 방향이 계속 바뀐다 // zero | at its maximum | steadily growing | constantly reversing
@@ -303,7 +303,7 @@ s 구역은 1·2족, p 구역은 13~18족, d 구역은 3~12족이에요. // The 
 @ses4u-f
 # 퇴적물의 운반과 구조 // Moving and depositing sediment
 ~rows 💧 용존 하중: 물에 녹아 운반되는 이온 ; 🌫️ 부유 하중: 물에 떠서 가는 진흙 ; 🪨 하상 하중: 바닥을 구르고 튀는 모래와 자갈 ; 〰️ 사층리: 바람이나 물의 방향을 알려 주는 비스듬한 층 // 💧 Dissolved load: ions carried in solution ; 🌫️ Suspended load: mud floating in the water ; 🪨 Bed load: sand and gravel rolling along the bottom ; 〰️ Cross-bedding: slanted layers showing wind or water direction
-빙하는 크고 작은 알갱이를 섞어 놓고(빙력토), 강은 크기별로 나누어 쌓아요. // Glaciers drop mixed sizes (till); rivers sort grains by size.
+물은 느려지면 무거운 것부터 내려놓아 크기별로 나뉘어요. 빙하는 고체라 큰 돌과 고운 흙을 함께 실어 와 녹은 자리에 그대로 내려놓으므로 뒤섞여 있어요(빙력토). // Water drops the heaviest pieces first as it slows, so sediments are sorted by size. A glacier is solid: it carries boulders and fine soil together and drops them where it melts, all mixed (till).
 * 하상 하중: 강바닥을 따라 움직이는 굵은 퇴적물 // bed load: coarse sediment moving along a river bottom
 * 점이 층리: 아래가 굵고 위로 갈수록 고운 층 // graded bedding: a layer that is coarse at the bottom and fine at the top
 ?5 크기가 뒤섞인 자갈과 진흙 언덕이 있어요. 무엇이 만들었을까요? // A hill holds unsorted gravel, sand and mud. What made it?
