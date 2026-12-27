@@ -13,7 +13,7 @@ const MS = globalThis.MS, errs = new Map(), KO = /[가-힣]/;
 if (new Set(scripts).size !== scripts.length) errs.set('index.html :: 같은 스크립트를 두 번 읽음', 1);
 const bad = (where, what) => errs.set(where + ' :: ' + what, 1);
 /* 네 영역이 고른지: 어느 영역도 전체의 15%(짧은 단원 시험은 10%)보다 적거나 45%보다 많지 않게 */
-const even = (p, W, lo = 0.15) => { const m = MS.paperMarks(p), all = Object.values(m).reduce((a, b) => a + b, 0); for (const c of 'KTCA') if (m[c] < all * lo || m[c] > all * 0.45) bad(W, '영역 치우침 ' + JSON.stringify(m)); };
+const even = (p, W, lo = 0.15, hi = 0.45) => { const m = MS.paperMarks(p), all = Object.values(m).reduce((a, b) => a + b, 0); for (const c of 'KTCA') if (m[c] < all * lo || m[c] > all * hi) bad(W, '영역 치우침 ' + JSON.stringify(m)); };
 const both = (o, w) => {
   if (!o || typeof o.ko !== 'string' || typeof o.en !== 'string' || !o.ko.trim() || !o.en.trim()) return bad(w, '빈 글 ' + JSON.stringify(o));
   if (KO.test(o.en)) bad(w, '영어에 한글: ' + o.en.slice(0, 80));
@@ -36,7 +36,7 @@ const pics = (p, w) => { for (const l of ['ko', 'en']) { let s; try { s = MS.pic
     for (const c of b.slice(i + 1)) { const x = Math.min(a.x1, c.x1) - Math.max(a.x0, c.x0), y = Math.min(a.y1, c.y1) - Math.max(a.y0, c.y0); if (x > 3 && y > 4) bad(w, l + ' ' + p.kind + ' 겹침: ' + a.s + ' × ' + c.s); } }); } };
 const draw = (f, w, s) => { try { const r = f(); if (/NaN(?![A-Z₃])|undefined|[가-힣]/.test(r)) bad(w, '장면 깨짐 ' + s); } catch (e) { bad(w, '장면 오류 ' + e.message + ' : ' + s); } };
 if (MS.units.length !== 51) bad('전체', '단원 ' + MS.units.length);
-const counts = [];
+const counts = [], forms = [];
 for (const u of MS.units) {
   const w = u.id; both(u.title, w);
   if (u.topics.length < 4) bad(w, '주제 ' + u.topics.length);
@@ -59,6 +59,9 @@ for (const u of MS.units) {
   if (u.gens.length && !F.length && u.id !== 'sbi4u-d') bad(w, '계산 문제는 있는데 공식표가 빔');
   let leak = 0; const sheet = (p, W, n) => { p.mc.forEach(q => { item(q, W); if (!q.cat) bad(W, '영역 없음 ' + q.id); }); if (p.mc.length !== n) bad(W, '객관식 ' + p.mc.length); if (new Set(p.mc.map(q => q.id)).size !== n) bad(W, '객관식 중복'); const f = p.mc.filter(q => q.fig).length, L = new Set(p.mc.filter(q => /:[lp]/.test(q.id)).map(q => q.unit + q.topic)); if (p.mc.some(q => !q.fig && /:r/.test(q.id) && L.has(q.unit + q.topic))) leak++; if (f < n * 0.6) bad(W, '그림 문항 ' + f + '/' + n); };
   for (let k = 0; k < 6; k++) { const p = MS.unitPaper(u.id); sheet(p, w + ' 단원 시험', 8); even(p, w + ' 단원 시험', 0.1); if (p.match.terms.length !== 4 || p.short.length !== 4) bad(w, '단원 시험 구성'); }
+  /* 고정 단원 시험 1·2회: 늘 같고, 서술형은 겹치지 않음. 서술형이 8개뿐이고 지식 문항이 낀 단원이 있어 지식은 55%까지 */
+  { const [a, b] = [0, 1].map(n => { const p = MS.unitForm(u.id, n), W = w + ' 단원 시험 ' + (n + 1) + '회'; if (JSON.stringify(p) !== JSON.stringify(MS.unitForm(u.id, n))) bad(W, '매번 다름'); sheet(p, W, 8); even(p, W, 0.1, 0.55); p.calc.forEach(q => item(q, W)); if (p.match.terms.length !== 4 || new Set(p.match.terms.map(t => t.id)).size !== 4 || p.short.length !== 4 || p.calc.length !== (u.gens.some(g => g[0] === 2) ? 1 : 0) || p.minutes !== 45) bad(W, '구성'); if ('TCA'.split('').some(c => !p.short.some(q => q.cat === c))) bad(W, '서술형 영역'); return p; }), same = f => { const I = new Set(f(a).map(q => q.id)); return f(b).filter(q => I.has(q.id)).length; };
+    if (same(p => p.short)) bad(w, '단원 시험 1·2회 서술형 겹침'); if (same(p => p.mc) > 2) bad(w, '단원 시험 1·2회 객관식 겹침 ' + same(p => p.mc)); if (same(p => p.match.terms) > Math.max(0, 8 - u.terms.length)) bad(w, '단원 시험 용어 겹침'); forms.push(u.id + ' ' + same(p => p.mc) + '/' + same(p => p.match.terms)); }
   if (leak) bad(w, '빈칸 그림에 다른 문항의 답이 보임 ' + leak + '/6');
   const e = MS.writtenPaper(u.id); if (e.short.length !== 3 || e.short.map(q => q && q.cat).join('') !== 'TCA') bad(w, '서술형 ' + e.short.length);
   for (const [, f] of MS.gen[u.id] || []) for (let k = 0; k < 400; k++) { const q = f(); q.unit = u.id; item(q, w + ' 생성'); if (k < 40) { const g = MS.gfig(u.id, MS.gen[u.id].findIndex(v => v[1] === f), q); if (!g) bad(w, '숫자 문제 그림 없음'); else pics(g, w + ' ' + q.q.en.slice(0, 30)); } }
@@ -79,5 +82,6 @@ if (v !== top) bad('버전', v + ' ≠ ' + top);
 const list = [...errs.keys()];
 if (process.argv.includes('-v')) console.log('그림 문제 ' + MS.units.reduce((s, u) => s + u.figs.length, 0) + '개, 그림 서술형 ' + MS.units.reduce((s, u) => s + u.tasks.length, 0) + '개');
 if (process.argv.includes('-v')) console.log(counts.join('\n'));
+if (process.argv.includes('-v')) console.log('단원 시험 1·2회 겹침 (객관식/용어): ' + forms.filter(f => !f.endsWith(' 0/0')).join(', '));
 if (list.length) { console.log(list.slice(0, 120).join('\n')); console.log('문제 ' + list.length + '건'); process.exit(1); }
 console.log('통과: 과목 ' + MS.courses.length + '개, 단원 ' + MS.units.length + '개, 문제 ' + MS.units.reduce((s, u) => s + [0, 1, 2].reduce((t, l) => t + MS.bankOf(u.id, l).length, 0), 0) + '개');

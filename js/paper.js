@@ -153,6 +153,19 @@
   const spare = (P, short) => { const used = f => short.some(w => w.unit === f.unit && w.topic === f.topic); return P.filter(f => !used(f)).concat(P.filter(used)); };
   MS.unitPaper = id => { const u = unit(id), N = nums([u]), c = N.findIndex(g => g[2] === 2), calc = c < 0 ? [] : N.splice(c, 1), num = N.slice(0, 1), short = deal(shuffle(u.tasks), 1, 4, base(3, num.length, calc.length))[0];
     return build({ pics: spare(shuffle(u.figs.filter(f => !f.grp)), short).slice(0, 3), labels: groups([u]).slice(0, 1), nums: num, calc, text: texts([u]), size: 8, terms: take(terms([u]), 4), short, minutes: 45 }, new Set()); };
+  /* 단원 시험 고정 회차: 1회와 2회는 서술형이 하나도 겹치지 않고, 객관식과 용어도 되도록 겹치지 않음. 후보 가운데 가장 덜 겹치는 짝을 고름 */
+  MS.UNIT_FORMS = 2;
+  const twoForms = (id, np) => { const u = unit(id), figs = u.figs.filter(f => !f.grp), N = nums([u]), X = texts([u]), B = groups([u]), T = terms([u]), P = shuffle(figs), W = deal(shuffle(u.tasks), 2, 4, base(2, N.some(g => g[2] !== 2) || N.length > 1 ? 1 : 0, N.some(g => g[2] === 2) ? 1 : 0)), ok = p => p.mc.length === 8 && p.mc.filter(q => q.fig).length >= 5;
+    const one = (i, seen, n) => { const M = N.slice(i % (N.length || 1)).concat(N.slice(0, i % (N.length || 1))), c = M.findIndex(g => g[2] === 2), calc = c < 0 ? [] : M.splice(c, 1), rest = P.filter(f => !seen.has(f.id)), pics = spare(rest, W[i]).slice(0, n);
+      return build({ pics, labels: i ? B.slice().reverse().slice(0, 2) : B.slice(0, n > 2 ? 1 : 2), nums: M.slice(0, 1), calc, text: X.slice(), size: 8, terms: i ? T.slice(4, 8).concat(T.slice(0, Math.max(0, 8 - T.length))) : T.slice(0, 4), short: W[i], minutes: 45 }, seen); };
+    let a = one(0, new Set(), np); if (!ok(a)) a = one(0, new Set(), np + 1);
+    const used = a.mc.concat(a.calc).map(q => q.id), isPic = new Set(figs.map(f => f.id));
+    let b; for (const s of [used, used.filter(x => !isPic.has(x)), []]) for (const n of np > 3 ? [1, 2, 3] : [2, 3]) if (!b || !ok(b)) b = one(1, new Set(s), n);
+    return [a, b]; };
+  const pairCost = ([a, b]) => { const ids = p => p.mc.concat(p.calc, p.match.terms).map(q => q.id), A = new Set(ids(a));
+    return ids(b).filter(x => A.has(x)).length * 10 + [a, b].reduce((t, p) => { const m = Object.values(MS.paperMarks(p)), all = m.reduce((x, y) => x + y, 0), L = new Set(p.mc.filter(q => /:[lp]/.test(q.id)).map(q => q.topic)); return t + (p.mc.length !== 8 || p.mc.filter(q => q.fig).length < 5 ? 1e6 : 0) + (m.some(v => v < all * 0.1) ? 1e5 : 0) + Math.max(0, Math.max(...m) / all - 0.45) * 100 + (p.mc.some(q => !q.fig && /:r/.test(q.id) && L.has(q.topic)) ? 1e5 : 0); }, 0); };
+  const pairs = {};
+  MS.unitForm = (id, n) => { if (!pairs[id]) { let low = Infinity; for (let v = 0; v < 120 && low; v++) { const s = MS.seeded('unit' + id + '.' + v, () => twoForms(id, 2 + v % 3)), z = pairCost(s); if (z < low) { low = z; pairs[id] = s; } } } return JSON.parse(JSON.stringify(pairs[id][n])); };
   /* 기말고사는 과목 전체, 중간고사는 앞쪽 절반 단원. 고정 10회씩. 다섯 단원이면 앞의 둘: 아직 안 배운 단원이 나오지 않게.
      block회씩 한 묶음: 묶음 안에서는 서술형·그림·용어가 겹치지 않고, 다음 묶음은 덜 나온 문항부터 씀. dear = 이미 나온 서술형을 다시 쓰는 값. 중간고사는 크게 잡아 10회 내내 서술형이 겹치지 않음. 7·8학년은 시험 기간이 없는 학년이라 이름만 '종합 평가' */
   const KIND = MS.KIND = {
