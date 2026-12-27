@@ -12,7 +12,7 @@
 , CO₂ | 이산화탄소 | C 탄소 1개, O 산소 2개. 아래 작은 숫자는 바로 앞 글자의 개수 | 숨 쉴 때 내보내는 기체 // CO₂ | carbon dioxide | one carbon C, two oxygens O. The small number counts the letter before it | the gas we breathe out
 #2
 " 식물은 햇빛을 '포도당'이라는 배터리에 담아요. 식물도 우리도 그 배터리를 꺼내 써요. 이 일을 글로 다 쓰면 길어서 기호 식으로 줄여 써요. // Plants store sunlight in a "battery" called glucose, and both plants and we use it. Writing this in words is long, so we shorten it to a symbol equation.
-. 포도당 | 식물이 만드는 가장 간단한 설탕. 세포의 연료 | 포도에서 처음 찾아 붙은 이름 // Glucose | the simplest sugar plants make, the fuel of cells | first found in grapes
+. 포도당 | 식물이 만드는 가장 간단한 설탕. 세포의 연료 | 1747년에 건포도에서 처음 얻었어요 // Glucose | the simplest sugar plants make, the fuel of cells | first obtained from raisins in 1747
 . 광합성 | 빛으로 물과 이산화탄소를 포도당으로 바꾸는 일 | 광(빛) + 합성(합쳐 만듦) // Photosynthesis | using light to turn water and carbon dioxide into glucose | photo (light) + synthesis (building)
 . 세포 호흡 | 세포가 포도당을 산소로 태우듯 풀어 에너지를 꺼내는 일 | 숨쉬기와 달리 세포 안에서 일어나요 // Cellular respiration | cells breaking down glucose with oxygen to release energy | it happens inside cells, unlike breathing
 , C₆H₁₂O₆ | 포도당 | 탄소 C 6개, 수소 H 12개, 산소 O 6개가 붙은 것 | 읽을 필요 없이 '포도당'이라고 하면 돼요 // C₆H₁₂O₆ | glucose | 6 carbons C, 12 hydrogens H and 6 oxygens O joined together | just say "glucose"
@@ -24,7 +24,7 @@
 " 빵 10개를 먹어도 몸무게가 빵 10개만큼 늘지는 않아요. 대부분은 움직이고 따뜻하게 지내는 데 써 버려요. // Eat ten loaves and you do not gain ten loaves of weight. Most is spent on moving and staying warm.
 . 영양 단계 | 먹이사슬에서 몇 번째 칸인지 | 생산자가 첫째 칸 // Trophic level | which step of the food chain | producers are step one
 . 탄소 순환 | 탄소가 공기, 생물, 땅을 돌고 도는 것 | 내쉰 CO₂를 나무가 다시 써요 // Carbon cycle | carbon going around air, life and ground | a tree reuses the CO₂ you breathe out
-. 조류 | 물에 사는, 광합성을 하는 작은 생물 | 새(조류)가 아니라 초록 물때 같은 것 // Algae | small photosynthesizing life in water | like green scum on a pond
+. 조류 | 주로 물에 사는, 광합성을 하는 생물 | 새(조류)가 아니에요. 초록 물때부터 큰 다시마까지 // Algae | photosynthesizing life, mostly in water | from green pond scum to giant kelp
 , kJ | 킬로줄 | k(킬로)는 1000배, J(줄)은 에너지 단위 | 1 kJ = 1000 J // kJ | kilojoule | k (kilo) means 1000 and J (joule) is a unit of energy | 1 kJ = 1000 J
 ; 한 칸 올라갈 때마다 10%만 남는다 => 다음 단계의 에너지 = 이 단계의 에너지 × 0.1 // only 10% remains at each step up => energy at next level = energy at this level × 0.1
 1 풀에서 1차로 한 번, 1차에서 2차로 또 한 번. 0.1을 두 번 곱해요. // Once from grass to primary, again from primary to secondary: multiply by 0.1 twice.
@@ -34,7 +34,7 @@
 . 완화 | 원인을 줄여 변화를 늦추는 것 | 완(느리게) + 화(부드럽게) // Mitigation | slowing change by cutting its cause | fewer emissions
 . 적응 | 이미 오는 변화에 맞춰 대비하는 것 | 홍수 둑 쌓기 // Adaptation | preparing for change that is already coming | building flood walls
 . 배출 | 기체 따위를 밖으로 내보내는 것 | 자동차의 CO₂ 배출 // Emission | sending gases out | CO₂ from cars
-. 영구 동토 | 2년 넘게 내내 얼어 있는 땅 | 영구(오래) + 동토(언 땅) // Permafrost | ground frozen for more than two years | permanent + frost
+. 영구 동토 | 2년 이상 내내 얼어 있는 땅 | 영구(오래) + 동토(언 땅) // Permafrost | ground frozen for at least two years in a row | permanent + frost
 . 생물 다양성 | 여러 종류의 생물이 사는 풍부한 정도 | 열대 우림은 높아요 // Biodiversity | how many kinds of living things there are | high in a rainforest
 @snc1w-c
 #1
@@ -291,7 +291,7 @@
 . 진동수 | 1초에 몇 번 출렁이는지 | 기호 f // Frequency | how many wiggles in 1 second | symbol f
 . 전자기파 | 전기와 자기의 출렁임이 함께 가는 파동 | 빛의 정식 이름 // Electromagnetic wave | electric and magnetic wiggles travelling together | the full name for light
 . 가시광선 | 눈에 보이는 빛 | 가시(볼 수 있음) // Visible light | light we can see | red to violet
-, c | 빛의 속력 | 빠르다는 라틴어 celeritas의 첫 글자 | 1초에 3.00 × 10^8 m // c | speed of light | from Latin celeritas, swiftness | 3.00 × 10^8 m each second
+, c | 빛의 속력 | 라틴어 celeritas(빠름)의 c라고도, constant(일정한 수)의 c라고도 해요 | 1초에 3.00 × 10^8 m // c | speed of light | said to be from Latin celeritas (swiftness) or from constant | 3.00 × 10^8 m each second
 , λ | 파장 | 그리스 글자 '람다'. 길이(length)의 l에 해당 | 단위는 m // λ | wavelength | Greek letter lambda, matching l for length | unit m
 , f | 진동수 | frequency의 첫 글자 | 단위 Hz: 1초에 몇 번 // f | frequency | first letter of frequency | unit Hz: times per second
 , v | 속력 | velocity의 첫 글자 | 1초에 간 거리 // v | speed | first letter of velocity | distance in 1 second
@@ -317,7 +317,7 @@
 . 굴절률 | 그 물질에서 빛이 몇 배 느려지는지 | 물 1.33, 유리 약 1.5 // Index of refraction | how many times slower light is in the material | water 1.33, glass about 1.5
 . 임계각 | 빛이 밖으로 못 나가기 시작하는 각 | 임계(넘어가는 경계) // Critical angle | the angle where light first fails to get out | "critical" means at the limit
 . 전반사 | 빛이 하나도 못 나가고 모두 되튀는 것 | 전(모두) // Total internal reflection | all the light bounces back inside | none escapes
-, n | 굴절률 | index 의 n. 단위가 없는 배수 | n₁은 첫째 물질, n₂는 둘째 물질 // n | index of refraction | from the word index. A plain ratio with no unit | n₁ is the first material, n₂ the second
+, n | 굴절률 | n으로 쓰기로 한 약속. 단위가 없는 배수 | n₁은 첫째 물질, n₂는 둘째 물질 // n | index of refraction | n by custom. A plain ratio with no unit | n₁ is the first material, n₂ the second
 , θ | 각도 | 그리스 글자 '세타'. 각에 흔히 써요 | θ₁ 들어온 각, θ₂ 꺾인 각 // θ | angle | Greek letter theta, often used for angles | θ₁ incoming, θ₂ bent
 , sin θ | 사인 | 직각삼각형에서 마주 보는 변 ÷ 빗변 | 각을 0에서 1 사이의 수로 바꿔 줘요. 계산기의 sin // sin θ | sine | opposite side ÷ longest side of a right triangle | turns an angle into a number from 0 to 1. Use the sin key
 , A B L t | 두 점의 이름, 경계면의 길이, 걸린 시간 | L은 length, t는 time | 까닭을 설명하는 그림에 써요 // A B L t | names of two points, length along the surface, time taken | L for length, t for time | used in the picture of why

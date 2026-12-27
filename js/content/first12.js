@@ -24,7 +24,7 @@
 . 소수성, 친수성 | 물을 싫어함, 물을 좋아함 | 소 = 멀리함, 친 = 가까이함 // Hydrophobic, hydrophilic | water-fearing, water-loving | "phobia" fear, "philia" love
 . 이황화 결합 | 황 원자 둘이 이어진 단단한 다리 | 이(둘) + 황 // Disulfide bond | a strong bridge of two sulfur atoms | "di" two + sulfur
 . 변성 | 접힌 모양이 풀리는 것 | 삶은 달걀 // Denaturation | the folded shape coming undone | a boiled egg
-, R | 아미노산의 곁가지 | '나머지(rest)'처럼 여러 가지가 올 자리라는 표시 | 20가지 // R | the side part of an amino acid | a stand-in for many possible parts | 20 kinds
+, R | 아미노산의 곁가지 | radical(원자 묶음)에서 왔다고 봐요. 여러 가지가 올 자리 | 20가지 // R | the side part of an amino acid | probably from "radical". A stand-in for many parts | 20 kinds
 #3
 " 산을 넘는 대신 터널로 지나가면 빨라요. 효소는 반응에 터널을 뚫어 줘요. // A tunnel is quicker than climbing over a mountain. An enzyme digs a tunnel for a reaction.
 . 효소 | 자신은 안 변하고 반응을 빠르게 하는 단백질 | 몸속의 촉매 // Enzyme | a protein that speeds a reaction without being used up | the body's catalyst
@@ -231,7 +231,7 @@
 , TSH | 갑상샘을 깨우는 호르몬 | thyroid-stimulating hormone의 첫 글자 | 뇌하수체에서 나와요 // TSH | the hormone that wakes the thyroid | thyroid-stimulating hormone | from the pituitary
 #4
 " 서랍을 정리할 때 다 쏟아 놓고 필요한 것만 도로 넣기도 해요. 콩팥이 바로 그렇게 해요. // To tidy a drawer you may dump everything and put back what you need. Kidneys work exactly so.
-. 네프론 | 피를 거르는 콩팥의 가장 작은 단위 | 콩팥 하나에 약 백만 개 // Nephron | the smallest filtering unit of a kidney | about a million in each
+. 네프론 | 피를 거르는 콩팥의 가장 작은 단위 | 콩팥 하나에 평균 90만~100만 개쯤 // Nephron | the smallest filtering unit of a kidney | on average 0.9 to 1 million in each
 . 사구체 | 피를 거르는 핏줄 뭉치 | 실타래(사) + 공(구) // Glomerulus | a ball of vessels that filters blood | Latin for "little ball"
 . 여과, 재흡수 | 작은 것을 모두 거르기, 필요한 것을 되찾기 | 쏟기 / 도로 넣기 // Filtration, reabsorption | letting small things through, taking back what is needed | dump / put back
 . 헨레 고리, 집합관 | 속을 짜게 만드는 U자 관, 물을 마지막으로 되찾는 관 | 발견자 헨레 // Loop of Henle, collecting duct | a U-shaped tube making the inside salty, the last tube taking back water | named after Henle
@@ -310,7 +310,7 @@
 . 최소 생존 개체군 | 사라지지 않고 버틸 수 있는 가장 적은 수 | 이보다 적으면 위험 // Minimum viable population | the fewest that can survive long-term | viable means able to live
 . 근친 교배 | 가까운 친척끼리 짝짓기하는 것 | 열성 병이 잘 나타나요 // Inbreeding | mating between close relatives | recessive diseases show up
 . 번식력 | 새끼를 낳을 수 있는 정도 | 종마다 달라요 // Fecundity | how many young can be produced | differs by species
-, gha | 지구 헥타르 | global hectare. 평균적인 땅 100 m × 100 m | 발자국의 단위 // gha | global hectare | average land, 100 m by 100 m | the footprint unit
+, gha | 지구 헥타르 | global hectare. 세계 평균만큼 생산하는 땅 100 m × 100 m | 발자국의 단위 // gha | global hectare | 100 m by 100 m of land with world-average output | the footprint unit
 ; 한 칸 오를 때마다 10분의 1 => 다음 단계 = 앞 단계 × 0.10 // each step up keeps a tenth => next level = level before × 0.10
 1 사람까지 몇 칸인지 세고, 칸마다 0.10을 곱해요. // Count the steps up to people and multiply by 0.10 for each.
 2 한 사람이 쓰는 땅을 한 사람 몫의 땅으로 나누면 필요한 지구의 수예요. // Divide the land one person uses by one person's share to get the number of Earths.
@@ -361,7 +361,7 @@
 , G | 중력 상수 | gravity의 G, 어디서나 같은 수 | 6.67 × 10^-11 // G | gravitational constant | G for gravity, the same everywhere | 6.67 × 10^-11
 , M | 별의 질량 | mass의 M | kg // M | mass of the star | M for mass | kg
 , r | 중심에서의 거리 | radius의 첫 글자 | m // r | distance from the centre | first letter of radius | m
-, c | 빛의 속력 | 라틴어 celeritas(빠름)의 첫 글자 | 3.0 × 10^8 m/s // c | speed of light | from Latin celeritas, swiftness | 3.0 × 10^8 m/s
+, c | 빛의 속력 | 라틴어 celeritas(빠름)의 c라고 흔히 말해요 | 3.0 × 10^8 m/s // c | speed of light | often said to be from Latin celeritas, swiftness | 3.0 × 10^8 m/s
 ; 벗어나는 속력이 빛의 속력과 같아지는 크기 => r = {2GM|c^2} // the size where escape speed equals light speed => r = {2GM|c^2}
 #4
 " 팔을 뻗어 엄지를 세우고 한 눈씩 번갈아 감아 보세요. 엄지가 움직여 보이죠? 별까지의 거리를 그렇게 재요. // Hold out your thumb and blink one eye, then the other. It jumps. We measure stars that way.
@@ -483,7 +483,7 @@
 1 100에서 몇 번 반으로 줄이면 25가 되나요? 그 번 수에 5730년을 곱해요. // How many halvings take 100 to 25? Multiply by 5730 years.
 2 1 : 7이면 모두 8이에요. 원래 8이던 것이 1만 남은 거예요. // 1 : 7 makes 8 in all. What was 8 is now 1.
 #3
-" 46억 년을 하루로 줄이면 공룡은 밤 11시쯤 사라졌어요. 큰 시간에는 이름표가 필요해요. // Shrink 4.6 billion years to a day and dinosaurs vanish near midnight. Such time needs labels.
+" 46억 년을 하루로 줄이면 공룡은 밤 11시 40분쯤 사라졌어요. 큰 시간에는 이름표가 필요해요. // Shrink 4.6 billion years to a day and dinosaurs vanish at about 11:40 pm. Such time needs labels.
 . 지질 시대 | 지구의 역사를 나눈 큰 단원 | 화석이 바뀌는 곳에서 나눠요 // Geologic time | the big chapters of Earth's history | split where fossils change
 . 선캄브리아, 고생대, 중생대, 신생대 | 아주 옛날, 옛 생물, 중간 생물, 새 생물의 시대 | 고 = 옛, 중 = 가운데, 신 = 새 // Precambrian, Paleozoic, Mesozoic, Cenozoic | the earliest time, then old, middle and new life | "paleo" old, "meso" middle, "ceno" new
 . 대멸종 | 짧은 동안 많은 종이 사라진 일 | 시대의 경계 // Mass extinction | many species lost in a short time | marks the boundaries
@@ -594,7 +594,7 @@
 . 하상 하중 | 강바닥을 구르며 옮겨지는 굵은 알갱이 | 하상 = 강바닥 // Bed load | coarse grains rolling along the river bed | carried on the bed
 . 분급 | 크기대로 나뉜 정도 | 강은 잘 나누고 얼음은 못 나눠요 // Sorting | how well grains are separated by size | rivers sort, ice does not
 . 점이 층리 | 아래는 굵고 위로 갈수록 고운 층 | 점이 = 차츰 옮겨 감 // Graded bedding | coarse at the bottom, finer upward | it changes grade by grade
-. 사층리 | 비스듬하게 쌓인 줄무늬 | 사 = 기욺. 바람의 방향을 알려 줘요 // Cross-bedding | slanted layers | show which way wind or water moved
+. 사층리 | 비스듬하게 쌓인 줄무늬 | 사 = 기욺. 물이나 바람이 흐른 방향을 알려 줘요 // Cross-bedding | slanted layers | show which way wind or water moved
 . 삼각주 | 강어귀에 쌓인 세모난 땅 | 삼각 = 세모 // Delta | the triangle of land at a river mouth | shaped like the letter Δ
 . 빙력토 | 얼음이 크고 작은 것을 섞어 내려놓은 흙 | 빙 = 얼음, 력 = 자갈 // Till | mixed debris dropped by ice | not sorted at all
 `);
@@ -772,7 +772,7 @@
 . 정반응, 역반응 | 오른쪽으로 가는 반응, 되돌아오는 반응 | 정 = 바로, 역 = 거꾸로 // Forward, reverse reaction | going right, coming back | two directions
 , Ea | 활성화 에너지 | E는 energy, a는 activation | kJ/mol // Ea | activation energy | E energy, a activation | kJ/mol
 , ΔH | 처음과 끝의 에너지 차이 | Δ 변화, H 엔탈피 | 언덕의 높이와는 달라요 // ΔH | energy difference of start and end | Δ change, H enthalpy | not the hill's height
-, k | 반응의 빠르기를 정하는 수 | 상수(Konstante)의 k | 클수록 빨라요 // k | a number setting how fast | k for constant (Konstante) | larger is faster
+, k | 반응의 빠르기를 정하는 수 | 상수를 나타낼 때 흔히 쓰는 글자 | 클수록 빨라요 // k | a number setting how fast | a letter often used for constants | larger is faster
 , A | 맞게 부딪히는 정도 | 과학자 아레니우스(Arrhenius)를 떠올려요 | 넓이나 전류가 아니에요 // A | how often they collide the right way | think of Arrhenius | not area or current
 , e | 약 2.718인 수 | 수학의 자연 상수. 전자가 아니에요 | 자꾸 줄거나 느는 것에 나와요 // e | the number about 2.718 | a constant from math, not electron | appears in steady growth or decay
 , R T RT | 기체 상수, 켈빈 온도, 둘의 곱 | T가 크면 언덕을 넘는 입자가 많아요 | 8.31 J/(mol·K), K // R T RT | gas constant, kelvin temperature, their product | higher T, more particles over the hill | 8.31 J/(mol·K), K
@@ -790,7 +790,7 @@
 . 중간체 | 만들어졌다가 바로 쓰이는 물질 | 처음에도 끝에도 없어요 // Intermediate | made then used up | absent at start and end
 , [A] [B] | A의 농도, B의 농도 | 대괄호는 '몇 mol/L인지' | A와 B는 아무 물질 // [A] [B] | concentration of A, of B | square brackets mean "mol/L of" | A and B are any substances
 , A B | 반응하는 물질 두 가지 | 이름 대신 쓴 글자 | 단위가 아니에요 // A B | two reacting substances | letters instead of names | not units
-, k | 속도 상수 | Konstante의 k | 온도가 같으면 그대로 // k | rate constant | k for constant | fixed at one temperature
+, k | 속도 상수 | 상수를 나타내는 작은 k | 온도가 같으면 그대로 // k | rate constant | k for constant | fixed at one temperature
 , m n | A의 차수, B의 차수 | 몇 번 곱하는지 | 실험으로 구해요 // m n | order in A, order in B | how many times to multiply | from experiment
 , [A]^m [B]^n [A]² | 농도를 차수만큼 곱한 것 | 위의 작은 글자는 횟수 | [A]² = [A] × [A] // [A]^m [B]^n [A]² | concentration multiplied that many times | the raised letter is the count | [A]² = [A] × [A]
 , t½ | 반감기 | t는 time, ½은 절반 | 절반이 되는 시간 // t½ | half-life | t for time, ½ for half | time to reach half
@@ -808,7 +808,7 @@
 . 증발 | 액체가 기체로 되는 것 | 분자는 그대로예요 // Vaporization | liquid turning to gas | the molecules do not change
 , E | 에너지 | energy의 첫 글자 | J // E | energy | first letter of energy | J
 , m Δm | 질량, 사라진 질량 | mass, Δ는 변한 만큼 | kg // m Δm | mass, mass lost | mass, Δ for change | kg
-, c | 빛의 속력 | 라틴어 celeritas(빠름) | 3.0 × 10^8 m/s // c | speed of light | from Latin celeritas | 3.0 × 10^8 m/s
+, c | 빛의 속력 | 라틴어 celeritas(빠름)의 c라고 흔히 말해요 | 3.0 × 10^8 m/s // c | speed of light | often said to be from Latin celeritas | 3.0 × 10^8 m/s
 , mc² Δmc^2 | 질량 × 빛의 속력 × 빛의 속력 | 엄청나게 큰 수를 두 번 곱해요 | 그래서 조금의 질량도 큰 에너지 // mc² Δmc^2 | mass × light speed × light speed | a huge number multiplied twice | so a little mass is much energy
 , n | 몰수 | number의 n | mol // n | amount in moles | n for number | mol
 ; 사라진 질량이 에너지로 => E = Δmc^2 // lost mass becomes energy => E = Δmc^2
@@ -822,7 +822,7 @@
 . 반응 지수 | 지금 이 순간의 같은 비 | K와 견줘 방향을 알아요 // Reaction quotient | the same ratio at this moment | compare with K to find the direction
 . 정반응, 역반응 | 오른쪽으로, 왼쪽으로 | 두 방향이 함께 // Forward, reverse reaction | to the right, to the left | both at once
 , [ ] [H₂] [I₂] [HI] | 그 물질의 농도 | 대괄호는 '몇 mol/L인지' | [H₂] = 수소의 농도 // [ ] [H₂] [I₂] [HI] | concentration of that substance | square brackets mean "mol/L of" | [H₂] is hydrogen's
-, K | 평형 상수 | Konstante의 K. 온도 단위가 아니에요 | 크면 생성물이 많아요 // K | equilibrium constant | K for constant, not kelvin | large means more product
+, K | 평형 상수 | 상수를 나타내는 큰 K. 온도 단위가 아니에요 | 크면 생성물이 많아요 // K | equilibrium constant | K for constant, not kelvin | large means more product
 , Q | 반응 지수 | quotient(나눈 값)의 첫 글자 | 열이나 전하가 아니에요 // Q | reaction quotient | first letter of quotient | not heat or charge
 , A B C D [A] [B] [C] [D] [A][B] [C][D] | 아무 물질과 그 농도 | 이름 대신 쓴 글자 | 붙여 쓰면 곱하기 // A B C D [A] [B] [C] [D] [A][B] [C][D] | any substances and their concentrations | letters instead of names | side by side means multiply
 , k₁ k₂ | 정반응, 역반응의 속도 상수 | 작은 k는 빠르기의 상수 | 큰 K와 달라요 // k₁ k₂ | rate constants forward and back | small k is for speed | different from big K
@@ -838,7 +838,7 @@
 . 반응 지수 | 지금의 생성물 ÷ 반응물 | K보다 작으면 오른쪽으로 // Reaction quotient | products over reactants right now | below K it moves right
 . 발열, 흡열 | 열이 나옴, 열이 듦 | 열을 생성물이나 반응물처럼 봐요 // Exothermic, endothermic | heat out, heat in | treat heat as a product or reactant
 . 하버 공정 | 질소와 수소로 암모니아를 만드는 공장의 방법 | 비료를 만들어요 // Haber process | the factory way to make ammonia | for fertilizer
-, Q K | 지금의 비, 평형일 때의 비 | quotient(나눈 값), Konstante(상수) | Q가 K가 될 때까지 움직여요 // Q K | ratio now, ratio at equilibrium | quotient, constant | it moves until Q equals K
+, Q K | 지금의 비, 평형일 때의 비 | quotient(나눈 값)의 Q, 평형 상수 K | Q가 K가 될 때까지 움직여요 // Q K | ratio now, ratio at equilibrium | quotient, constant | it moves until Q equals K
 , N₂O₄ | 사산화 이질소, 색이 없는 기체 | 질소 2, 산소 4 | 갈라지면 갈색 NO₂ // N₂O₄ | dinitrogen tetroxide, a colourless gas | 2 N and 4 O | splits into brown NO₂
 , CO₂(g) CO₂(aq) | 기체인 이산화탄소, 물에 녹은 이산화탄소 | g는 gas, aq는 물에 녹음 | 병 속의 두 모습 // CO₂(g) CO₂(aq) | carbon dioxide as gas, and dissolved | g for gas, aq for in water | both are in the bottle
 #3
@@ -1050,7 +1050,7 @@
 , E_e | 탄성 위치 에너지 | e는 elastic(탄성) | J // E_e | elastic potential energy | e for elastic | J
 , F | 힘 | force의 첫 글자 | N // F | force | first letter of force | N
 , Δd | 움직인 거리 | Δ 변한 만큼, d 위치 | m // Δd | distance moved | Δ change, d position | m
-, k | 용수철 상수 | 상수(Konstante)의 k | N/m // k | spring constant | k for constant | N/m
+, k | 용수철 상수 | 상수를 나타낼 때 흔히 쓰는 글자 | N/m // k | spring constant | k for constant | N/m
 , x | 늘어나거나 눌린 길이 | 처음 자리에서 잰 값 | m // x | how far it is stretched or squeezed | from its resting place | m
 , m a | 질량, 가속도 | mass, acceleration | kg, m/s² // m a | mass, acceleration | first letters | kg, m/s²
 , v v₁ v₂ | 속력, 처음 속력, 나중 속력 | velocity | m/s // v v₁ v₂ | speed, first and final | velocity | m/s
@@ -1067,7 +1067,7 @@
 . 주기 | 한 번 갔다 오는 시간 | s // Period | time for one round trip | s
 . 진자 | 줄에 매단 추 | 괘종시계 // Pendulum | a weight on a string | a grandfather clock
 , T | 주기 | time의 T | s // T | period | T for time | s
-, m k | 질량, 용수철 상수(뻣뻣한 정도) | mass, Konstante | kg, N/m // m k | mass, spring constant (stiffness) | mass, constant | kg, N/m
+, m k | 질량, 용수철 상수(뻣뻣한 정도) | mass의 첫 글자, 상수를 나타내는 k | kg, N/m // m k | mass, spring constant (stiffness) | mass, constant | kg, N/m
 , m/k k/m | 질량 ÷ 상수, 상수 ÷ 질량 | 빗금은 나누기 | 무거우면 느리고 뻣뻣하면 빨라요 // m/k k/m | mass ÷ constant, constant ÷ mass | the slash is divide | heavy is slow, stiff is quick
 , A kA² | 진폭, k × 진폭 × 진폭 | amplitude의 첫 글자. 암페어가 아니에요 | m // A kA² | amplitude, k × amplitude × amplitude | first letter of amplitude, not ampere | m
 , L g L/g | 줄의 길이, 9.8, 둘을 나눈 것 | length, gravity | m, m/s² // L g L/g | string length, 9.8, one over the other | length, gravity | m, m/s²
@@ -1082,7 +1082,7 @@
 . 운동량 | 움직임을 멈추기 어려운 정도 | 무겁고 빠를수록 커요 // Momentum | how hard something is to stop | larger if heavy and fast
 . 충격량 | 힘 × 힘을 준 시간 | 운동량을 바꾸는 양 // Impulse | force × time it acts | it changes momentum
 . 평균 힘 | 부딪히는 동안의 힘을 고르게 본 값 | N // Average force | the force evened out over the hit | N
-, p Δp | 운동량, 그 변화 | m은 질량이 써서 다른 글자를 골랐어요 | kg·m/s // p Δp | momentum, its change | m was taken by mass, so another letter was chosen | kg·m/s
+, p Δp | 운동량, 그 변화 | m은 이미 질량이 써요. 왜 p인지는 확실히 알려져 있지 않아요 | kg·m/s // p Δp | momentum, its change | m is taken by mass. Why p was chosen is not certain | kg·m/s
 , m v Δv | 질량, 속도, 속도의 변화 | mass, velocity | kg, m/s // m v Δv | mass, velocity, change in velocity | mass, velocity | kg, m/s
 , F Δt FΔt | 힘, 닿은 시간, 충격량 | force, time, 둘의 곱 | N, s, N·s // F Δt FΔt | force, contact time, impulse | force, time, their product | N, s, N·s
 , a | 가속도 | acceleration의 첫 글자 | m/s² // a | acceleration | its first letter | m/s²
@@ -1288,7 +1288,7 @@
 . 길이 수축 | 움직이는 물체가 가는 방향으로 짧게 재어지는 것 | 수축 = 오그라듦 // Length contraction | moving objects measure shorter along their motion | contract means shrink
 . 고유 시간 | 시계와 함께 있는 사람이 잰 시간 | 고유 = 자기만의 // Proper time | time measured by someone with the clock | "proper" means its own
 . 뮤온 | 하늘 높은 곳에서 생겨 금방 사라지는 입자 | 전자의 무거운 친척 // Muon | a short-lived particle made high in the sky | a heavy cousin of the electron
-, c | 빛의 속력 | 라틴어 celeritas(빠름) | 3.0 × 10^8 m/s // c | speed of light | Latin celeritas, swiftness | 3.0 × 10^8 m/s
+, c | 빛의 속력 | 라틴어 celeritas(빠름)의 c라고 흔히 말해요 | 3.0 × 10^8 m/s // c | speed of light | often said to be from Latin celeritas, swiftness | 3.0 × 10^8 m/s
 , 0.80c 0.60c 0.995c | 빛의 속력의 0.80배, 0.60배, 0.995배 | c를 자로 쓴 거예요 | 쿨롱이 아니에요 // 0.80c 0.60c 0.995c | 0.80, 0.60, 0.995 of light speed | c used as a ruler | not coulombs
 , v | 물체의 속력 | velocity의 첫 글자 | m/s나 c의 몇 배 // v | the object's speed | first letter of velocity | m/s or a share of c
 , Δt₀ | 함께 있는 사람이 잰 시간(고유 시간) | 작은 0은 '멈춰서 본' | s나 년 // Δt₀ | time measured beside the clock (proper time) | small 0 means "at rest with it" | s or years

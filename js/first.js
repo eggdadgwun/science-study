@@ -173,7 +173,7 @@ C₃H₈ | 프로페인 | propane
 C₄H₁₀ | 뷰테인 | butane
 C₆H₁₂O₆ | 포도당 | glucose
 NaCl | 염화 나트륨 (소금) | sodium chloride (table salt)
-HCl | 염산 | hydrochloric acid
+HCl | 염화 수소 (물에 녹으면 염산) | hydrogen chloride (hydrochloric acid in water)
 H₂SO₄ | 황산 | sulfuric acid
 H₂SO₃ | 아황산 | sulfurous acid
 HNO₃ | 질산 | nitric acid

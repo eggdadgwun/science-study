@@ -21,7 +21,7 @@
 . 물질 | 자리를 차지하고 무게가 있는 것 | 물, 흙, 공기, 우리 몸 // Matter | anything that takes up space and has mass | water, soil, air, your body
 . 에너지 | 무언가를 움직이거나 데우거나 바꿀 수 있는 능력 | 햇빛, 열, 음식 속 에너지 // Energy | the ability to move, heat or change something | sunlight, heat, the energy in food
 . 순환 | 돌고 돌아 처음으로 돌아오는 것 | 물이 비가 되고 다시 증발해요 // Cycle | going around and coming back to the start | water rains down and evaporates again
-. 탄소 | 모든 생물의 몸을 이루는 재료가 되는 원소 | 숯과 연필심도 거의 탄소예요 // Carbon | an element that every living body is built from | charcoal and pencil lead are mostly carbon
+. 탄소 | 모든 생물의 몸을 이루는 재료가 되는 원소 | 숯도, 연필심 속 흑연도 탄소예요 // Carbon | an element that every living body is built from | charcoal, and the graphite in pencil lead
 . 이산화탄소 | 탄소가 산소와 붙어 생긴 기체 | 우리가 내쉬고 식물이 빨아들여요 // Carbon dioxide | the gas made when carbon joins with oxygen | we breathe it out, plants take it in
 . 광합성 | 식물이 빛으로 물과 이산화탄소를 양분으로 바꾸는 일 | 광(빛) + 합성(합쳐 만듦) // Photosynthesis | plants using light to turn water and carbon dioxide into food | photo (light) + synthesis (putting together)
 . 균류 | 버섯과 곰팡이 무리 | 식물도 동물도 아니에요 // Fungi | the group of mushrooms and moulds | neither plants nor animals
@@ -46,7 +46,7 @@
 . 순물질 | 입자가 딱 한 종류인 물질 | '순수하다'의 순: 금, 증류수 // Pure substance | matter with only one kind of particle | gold, distilled water
 . 혼합물 | 두 종류 이상의 입자가 섞인 것 | 공기, 우유, 샐러드 // Mixture | two or more kinds of particles mixed together | air, milk, salad
 . 원소 | 더 간단한 물질로 나눌 수 없는 순물질 | 금, 산소, 철 // Element | a pure substance that cannot be split into simpler ones | gold, oxygen, iron
-. 화합물 | 원소들이 정해진 비율로 결합해 새 물질이 된 것 | 물은 수소와 산소가 2 : 1로 결합 // Compound | elements joined in a fixed ratio to make something new | water is hydrogen and oxygen joined 2 : 1
+. 화합물 | 원소들이 정해진 비율로 결합해 새 물질이 된 것 | 물은 수소 원자와 산소 원자가 2 : 1로 결합 // Compound | elements joined in a fixed ratio to make something new | water joins hydrogen and oxygen atoms 2 : 1
 . 균일 혼합물 | 어디를 떠도 똑같은 혼합물. 용액이라고도 해요 | 균일(고르고 같음): 소금물 // Homogeneous mixture | a mixture that is the same everywhere, also called a solution | "homo" means same: salt water
 . 불균일 혼합물 | 부분마다 다른 혼합물 | 과일 샐러드 // Heterogeneous mixture | a mixture that differs from part to part | "hetero" means different: fruit salad
 . 끓는점 | 액체가 끓기 시작하는 온도 | 물은 100 °C // Boiling point | the temperature at which a liquid boils | 100 °C for water

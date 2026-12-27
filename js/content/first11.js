@@ -98,7 +98,7 @@
 , A | 우성 버전 | 대문자로 써요 | 글자는 특징마다 마음대로 골라요: B, T // A | the dominant version | written as a capital | any letter may be chosen: B, T
 , a | 열성 버전 | 같은 글자의 소문자 | b, t도 같은 뜻 // a | the recessive version | the same letter, lower case | b and t work the same way
 , AA Aa aa | 유전자 짝 | 엄마에게 하나, 아빠에게 하나 | Aa는 겉으로 우성이 보여요 // AA Aa aa | the pair of alleles | one from mom, one from dad | Aa looks dominant
-, B b BB Bb bb | 갈색 눈(B)과 파란 눈(b) | 우성은 대문자 | bb만 파란 눈 // B b BB Bb bb | brown (B) and blue (b) eyes | capital for dominant | only bb is blue
+, B b BB Bb bb | 갈색 눈(B)과 파란 눈(b) | 우성은 대문자 | 연습용으로 단순하게 본 것. 실제 눈 색은 유전자 여럿이 정해요 // B b BB Bb bb | brown (B) and blue (b) eyes | capital for dominant | a simplified model: real eye colour uses many genes
 , T t TT Tt tt T_ | 큰 키(T)와 작은 키(t) | tall의 첫 글자 | T_의 빈칸은 T인지 t인지 모른다는 표시 // T t TT Tt tt T_ | tall (T) and short (t) | T for tall | the blank in T_ means "T or t, unknown"
 , AaBb | 두 특징의 짝을 이어 쓴 것 | Aa와 Bb | 특징마다 따로 계산해요 // AaBb | two traits written together | Aa and Bb | work out each trait separately
 , 3:1 | 3 대 1 | 넷 중 셋과 하나 | 비율 // 3:1 | three to one | three and one out of four | a ratio
@@ -114,7 +114,7 @@
 . X 연관 | 유전자가 X 염색체에 있다는 뜻 | 남자는 X가 하나뿐이라 가려지지 않아요 // X-linked | the gene sits on the X chromosome | males have one X, so nothing hides it
 . 보인자 | 겉으로는 괜찮지만 열성 유전자를 하나 가진 사람 | 보(지니다) + 인자 // Carrier | looks unaffected but has one recessive copy | carries it hidden
 , X^B X^b | X 염색체 위의 정상 버전(B)과 색각 이상 버전(b) | 위에 작게 붙인 글자가 유전자 | Y에는 이 유전자가 없어요 // X^B X^b | an X carrying the normal (B) or colour-blind (b) version | the raised letter is the gene | Y has no such gene
-, X Y XX XY | 성염색체 | 생긴 모양에서 온 이름 | XX 여자, XY 남자 // X Y XX XY | sex chromosomes | just names | XX female, XY male
+, X Y XX XY | 성염색체 | 모양이 아니라, 정체를 몰라 붙인 X와 그다음 글자 Y | XX 여자, XY 남자 // X Y XX XY | sex chromosomes | X for unknown, not its shape. Y is the next letter | XX female, XY male
 , I^A I^B i ii | 혈액형 유전자의 세 버전 | I^A는 A형, I^B는 B형 표지를 만들고 i는 아무것도 안 만들어요 | ii는 O형 // I^A I^B i ii | three versions of the blood type gene | I^A makes marker A, I^B makes B, i makes none | ii is type O
 , A B AB O | 혈액형 | 적혈구 겉의 표지 이름 | O는 표지가 없음 // A B AB O | blood types | named after markers on red cells | O has no marker
 , R W RR RW WW | 꽃 색의 빨강 버전(R)과 흰색 버전(W) | red, white의 첫 글자 | RW는 분홍 // R W RR RW WW | red (R) and white (W) versions | first letters | RW is pink
@@ -220,7 +220,7 @@
 . 옥신 | 세포를 길게 늘이는 호르몬 | 그늘진 쪽에 모여요 // Auxin | a hormone that lengthens cells | gathers on the shaded side
 . 지베렐린, 에틸렌, 앱시스산 | 줄기 자람과 싹트기, 열매 익기, 기공 닫기를 맡은 호르몬 | 에틸렌은 기체예요 // Gibberellin, ethylene, abscisic acid | hormones for stem growth and sprouting, ripening, closing stomata | ethylene is a gas
 . 유성 생식, 무성 생식 | 두 부모의 유전자를 섞는 번식, 혼자서 똑같이 늘리는 번식 | 씨 / 꺾꽂이 // Sexual, asexual reproduction | mixing two parents' genes, or copying oneself | seeds / cuttings
-. 꽃가루받이 | 꽃가루가 암술에 닿는 것 | 벌이나 바람이 도와요 // Pollination | pollen reaching the pistil | by bees or wind
+. 꽃가루받이 | 꽃가루가 암술머리에 닿는 것 | 벌이나 바람이 도와요 // Pollination | pollen landing on the stigma | by bees or wind
 #5
 " 용암이 굳은 자리에도 언젠가 숲이 생겨요. 누가 먼저 오고, 누가 뒤따를까요? // Even hardened lava becomes forest one day. Who comes first and who follows?
 . 천이 | 한곳의 생물 무리가 차례로 바뀌는 것 | 이어달리기처럼 // Succession | communities replacing one another in order | like a relay race
@@ -431,7 +431,7 @@
 . 아레니우스 산, 염기 | 물에서 H⁺를 내면 산, OH⁻를 내면 염기 | 과학자 아레니우스의 정의 // Arrhenius acid, base | gives H⁺ in water, or OH⁻ | defined by Svante Arrhenius
 . 이온화도 | 녹은 것 가운데 이온이 된 비율 | 산의 '세기' // Degree of ionization | the share that became ions | this is acid "strength"
 , S | 기체의 용해도 | solubility의 첫 글자. 여기서는 황이 아니에요 | 물에 녹은 양 // S | solubility of a gas | first letter of solubility, not sulfur here | amount dissolved
-, k | 기체마다 정해진 수 | 상수(독일어 Konstante)의 k | 비례 관계를 등식으로 만들어 줘요 // k | a fixed number for each gas | k for constant (German Konstante) | turns "proportional" into "equals"
+, k | 기체마다 정해진 수 | 상수(constant)를 나타낼 때 흔히 쓰는 글자 | 비례 관계를 등식으로 만들어 줘요 // k | a fixed number for each gas | a letter often used for constants | turns "proportional" into "equals"
 , P | 기체의 압력 | pressure의 첫 글자 | 세게 누를수록 많이 녹아요 // P | gas pressure | first letter of pressure | more pressure, more dissolves
 ; 세게 누를수록 그만큼 더 녹는다 => S = kP // press harder and proportionally more dissolves => S = kP
 1 뜨거울 때 110 g이 녹아 있었는데 식으면 32 g만 녹을 수 있어요. 나머지는 갈 곳이 없어요. // 110 g was dissolved when hot, but only 32 g can stay when cool. The rest has nowhere to go.
@@ -748,7 +748,7 @@
 . 맥놀이 | 비슷한 두 소리가 겹쳐 커졌다 작아졌다 하는 것 | 웅- 웅- 하고 들려요 // Beats | two close pitches together pulsing louder and softer | wah-wah-wah
 . 고유 진동수 | 물체가 혼자 흔들릴 때의 정해진 진동수 | 고유 = 본래 가진 // Natural frequency | the frequency an object swings at by itself | its own
 . 공명 | 그 박자에 맞춰 힘을 주면 크게 흔들리는 것 | 공(함께) + 명(울림) // Resonance | large swings when pushed at that rhythm | from Latin for "sound again"
-. 정상파 | 제자리에서 흔들리는 듯 보이는 파동 | 정상 = 멈춰 있음 // Standing wave | a wave that seems to stay in place | seen on a guitar string
+. 정상파 | 제자리에서 흔들리는 듯 보이는 파동 | 마루가 옆으로 나아가지 않아요. 기타 줄처럼 // Standing wave | a wave that seems to stay in place | seen on a guitar string
 , f₁ f₂ | 두 소리의 진동수 | 1, 2는 이름표 | Hz // f₁ f₂ | frequencies of the two sounds | 1 and 2 are name tags | Hz
 , f_맥놀이 | 1초에 맥놀이가 들리는 횟수 | 이름표를 붙인 f | Hz // f_beat | beats heard each second | f with a label | Hz
 , λ L f | 파장, 줄의 길이, 진동수 | L은 length(길이) | m, m, Hz // λ L f | wavelength, string length, frequency | L for length | m, m, Hz
@@ -836,7 +836,7 @@
 2 전압이 {1|20}이 되어야 하니 감은 수도 {1|20}이에요. // Voltage must drop to {1|20}, so the turns do too.
 3 전류 = 전력 ÷ 전압으로 두 경우의 전류를 구하고, 열 = 전류² × 저항에 넣어요. // Find each current as power ÷ voltage, then use heat = current² × resistance.
 #5
-" 옛날 과학자들은 전류의 방향을 동전 던지듯 정했는데 틀렸어요. 그래도 약속이라 지금까지 써요. // Early scientists guessed the direction of current, and guessed wrong. We still keep the agreement.
+" 옛날 과학자들은 전류의 방향을 짐작으로 정했는데, 나중에 보니 전선 속 전자는 반대로 가요. 그래도 약속이라 지금까지 써요. // Early scientists guessed the direction of current, but electrons in a wire turned out to move the other way. We still keep the agreement.
 . 관습 전류 | +에서 −로 간다고 정한 방향 | 회로도에 쓰는 화살표 // Conventional current | said to go from + to − | the arrow in circuit diagrams
 . 전자의 흐름 | 실제로 전자가 가는 방향, −에서 +로 | 위와 반대 // Electron flow | the way electrons really go, − to + | the opposite
 . 유도 전류 | 자기장이 변해서 생긴 전류 | 변화를 막는 쪽 // Induced current | current made by a changing field | it opposes the change
