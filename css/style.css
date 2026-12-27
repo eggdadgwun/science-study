@@ -135,6 +135,13 @@ sub{font-size:.7em}.key{border-style:solid;background:#fff}
 .steps-why{list-style:none;margin:10px 0;padding:0}.steps-why li{position:relative;padding:0 0 22px;text-align:center}.steps-why li:not(:last-child)::after{content:'↓';position:absolute;left:0;right:0;bottom:0;line-height:20px;color:#8d99b8;font-weight:700}.steps-why li:last-child{padding-bottom:4px}
 .steps-why small{display:block;color:#b34700;font-size:.92em;line-height:1.5;margin-bottom:4px}.steps-why div{background:#fff;border:2px solid #d5def2;border-radius:14px;padding:8px 10px;font-weight:700;line-height:1.9;overflow-x:auto}.steps-why .say{font-weight:600;line-height:1.7}
 .from{background:#fff7e0;border-radius:14px;padding:10px 14px}.from p{margin:4px 0 0}
+/* 먼저 알아 둘 말과 기호 */
+.first .open{background:#eef6ff;border-radius:14px;padding:10px 14px;margin:8px 0}.first h5{font-size:1.02em;margin:16px 0 6px}
+.lex{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:8px;margin:0}.lex>div{border:1px solid #d5def2;border-radius:12px;padding:8px 12px;background:#fff;min-width:0}.lex dt{font-weight:800;color:#0b6b52}.lex dt small{color:var(--muted);font-weight:600;margin-left:4px}.lex dd{margin:2px 0 0;line-height:1.65}.lex dd>small{display:block;color:var(--muted)}
+.lex.sym>div{display:flex;gap:12px;align-items:center}.lex.sym dt{flex:none;min-width:58px;max-width:45%;text-align:center;font-size:1.25em;background:#f1f5ff;color:var(--ink);border-radius:10px;padding:6px 8px;overflow-wrap:anywhere}.lex.sym dd{flex:1;min-width:0}.lex.sym dd span{display:block}
+.say2{border:1px solid #d5def2;border-radius:12px;padding:8px 12px;margin:8px 0;background:#fff;text-align:center}.say2 p{margin:0 0 4px;color:#b34700;font-weight:600}.say2 .ex{overflow-x:auto;margin:0}
+.lexrow{background:#f4f7fd;border-radius:12px;padding:8px 12px;margin:8px 0;font-size:.94em}.lexrow ul{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:4px 16px}.lexrow li{line-height:1.7;overflow-wrap:anywhere}.lexrow li b{color:#0b6b52}
+.think{background:#fff7e0;border-radius:12px;padding:8px 12px;margin:8px 0;line-height:1.8}.think b{margin-right:8px}
 /* 만화·장면 */
 .toon{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:10px 0}.toon figure{margin:0;position:relative;border:3px solid var(--ink);border-radius:16px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
 .toon figure>b{position:absolute;left:6px;top:6px;z-index:1;background:var(--ink);color:#fff;border-radius:50%;width:24px;height:24px;display:grid;place-items:center;font-size:.8em}
