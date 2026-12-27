@@ -405,7 +405,7 @@
     onGrade(mock); onUnitBtns('#/mock');
     app.querySelectorAll('[data-c]').forEach(b => b.onclick = () => {
       const c = list[+b.dataset.c], k = b.dataset.kind, fixed = b.dataset.n !== undefined, n = +b.dataset.n, get = () => (fixed ? MS.examPaper(c.id, k, n) : MS.randomPaper(c.id, k));
-      const name = MS.L(MS.kindName(c.id, k).ko + ' · ' + c.name.ko + ' ' + (fixed ? (n + 1) + '회' : '랜덤'), MS.kindName(c.id, k).en + ': ' + c.name.en + (fixed ? ' ' + (n + 1) : ' random'));
+      const name = MS.L(MS.kindName(c.id, k).ko + ' · ' + c.name.ko + ' (' + (fixed ? (n + 1) + '회' : '랜덤') + ')', MS.kindName(c.id, k).en + ': ' + c.name.en + (fixed ? ' (Exam\u00a0' + (n + 1) + ')' : ' (random)'));
       startPaper(get, { title: name, back: '#/mock', minutes: K[k].minutes, name, scope: k === 'mid' ? MS.examUnits(c.id, k).map(u => u.title) : null, exam: fixed ? key(c, k, n) : undefined });
     });
   }
