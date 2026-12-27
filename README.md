@@ -1,4 +1,4 @@
-# 과학 스터디 · Science Study
+# OntaLab · 과학 스터디
 
 바로 쓰기: https://eggdadgwun.github.io/science-study/
 
