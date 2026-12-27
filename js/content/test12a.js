@@ -6,7 +6,7 @@
 ? 단백질이 들어 있는 시료는? // Which sample contains protein?
 > C | A | B | [A와 B~A and B]
 - 뷰렛 용액이 보라색이면 단백질이에요. A는 녹말, B는 환원당이에요. // Violet with biuret means protein. A has starch and B has a reducing sugar.
-wK 네 가지 생체 고분자(탄수화물, 지질, 단백질, 핵산) 가운데 셋을 골라 단위체와 하는 일을 쓰세요. // Choose three of the four classes of macromolecules. For each, give its subunit and one function.
+wK0 네 가지 생체 고분자(탄수화물, 지질, 단백질, 핵산) 가운데 셋을 골라 단위체와 하는 일을 쓰세요. // Choose three of the four classes of macromolecules. For each, give its subunit and one function.
 + 첫째가 맞다 (예: 탄수화물, 단당류, 에너지) // First correct (e.g. carbohydrate, monosaccharide, energy)
 + 둘째가 맞다 (예: 단백질, 아미노산, 효소) // Second correct (e.g. protein, amino acid, enzymes)
 + 셋째가 맞다 (예: 핵산, 뉴클레오타이드, 유전 정보) // Third correct (e.g. nucleic acid, nucleotide, genetic information)
@@ -70,7 +70,7 @@ wC 전자 전달계가 ATP를 만드는 과정을 2, 3, 4를 써서 설명하세
 ? 전력 질주에서 젖산이 빨리 늘어난 까닭은? // Why does lactate rise quickly during sprinting?
 > [산소 공급이 모자라 발효가 일어난다~Oxygen supply is too low, so fermentation occurs] | [광합성이 일어난다~Photosynthesis occurs] | [근육에 포도당이 없다~The muscles have no glucose] | [산소가 너무 많다~There is too much oxygen]
 - 산소가 모자라면 피루브산이 젖산으로 바뀌며 NAD⁺를 되돌려요. // Without enough oxygen, pyruvate becomes lactate, which regenerates NAD⁺.
-wK 젖산 발효와 알코올 발효를 생성물로 비교하고, 유산소 호흡과 ATP의 양을 비교하세요. // Compare the products of lactate and alcohol fermentation, and compare the ATP yield with aerobic respiration.
+wK0 젖산 발효와 알코올 발효를 생성물로 비교하고, 유산소 호흡과 ATP의 양을 비교하세요. // Compare the products of lactate and alcohol fermentation, and compare the ATP yield with aerobic respiration.
 + 젖산 발효: 젖산 // Lactate fermentation: lactate
 + 알코올 발효: 에탄올과 CO₂ // Alcohol fermentation: ethanol and CO₂
 + 발효는 포도당 하나에 ATP 2개, 유산소 호흡은 약 30개 // Fermentation gives 2 ATP per glucose, aerobic about 30
@@ -437,7 +437,7 @@ wA E°(Cu²⁺/Cu) = +0.34 V, E°(Zn²⁺/Zn) = −0.76 V 입니다. 전지 전�
 ? X, Y, Z를 차례로 바르게 쓴 것은? // Which list correctly gives X, Y and Z?
 > [전기 → 화학, 음수, 산화전극~electrical → chemical, negative, anode] | [화학 → 전기, 음수, 환원전극~chemical → electrical, negative, cathode] | [전기 → 화학, 양수, 환원전극~electrical → chemical, positive, cathode] | [전기 → 화학, 음수, 환원전극~electrical → chemical, negative, cathode]
 - 산화는 어느 전지에서나 산화전극에서 일어나요. // Oxidation always happens at the anode, in both cells.
-wA 2.00 A의 전류를 4825초 흘려 Cu²⁺에서 얻는 구리의 질량을 구하세요. (F = 96 500 C/mol, Cu 63.55 g/mol) // A 2.00 A current runs for 4825 s through Cu²⁺ solution. Find the mass of copper. (F = 96 500 C/mol, Cu 63.55 g/mol)
+wA0 2.00 A의 전류를 4825초 흘려 Cu²⁺에서 얻는 구리의 질량을 구하세요. (F = 96 500 C/mol, Cu 63.55 g/mol) // A 2.00 A current runs for 4825 s through Cu²⁺ solution. Find the mass of copper. (F = 96 500 C/mol, Cu 63.55 g/mol)
 + 전자 2.00 × 4825 ÷ 96 500 = 0.100 mol // Electrons: 2.00 × 4825 ÷ 96 500 = 0.100 mol
 + 구리 0.0500 mol // Copper: 0.0500 mol
 + 3.18 g // 3.18 g

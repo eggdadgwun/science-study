@@ -50,7 +50,7 @@ wC A를 계속 가열하면 B가 됩니다. 입자의 움직임과 간격을 써
 ? 끓는 동안의 온도를 볼 때 혼합물은 어느 것인가? // Based on its temperature while boiling, which one is a mixture?
 > B | A | C | [A와 C~A and C]
 - 순물질은 정해진 온도에서 끓지만, 혼합물은 끓는 동안 온도가 바뀌어요. // A pure substance boils at one temperature. A mixture's temperature changes as it boils.
-wA 집에 있는 물질을 순물질, 균일 혼합물, 불균일 혼합물로 하나씩 예를 들고 까닭을 하나 쓰세요. // Give one household example each of a pure substance, a solution and a mechanical mixture. Justify one of them.
+wA0 집에 있는 물질을 순물질, 균일 혼합물, 불균일 혼합물로 하나씩 예를 들고 까닭을 하나 쓰세요. // Give one household example each of a pure substance, a solution and a mechanical mixture. Justify one of them.
 + 순물질의 예가 맞다 (예: 설탕, 증류수) // Correct pure substance (e.g. sugar, distilled water)
 + 균일 혼합물(용액)의 예가 맞다 (예: 소금물, 식초) // Correct solution (e.g. salt water, vinegar)
 + 불균일 혼합물의 예가 맞다 (예: 샐러드, 시리얼과 우유) // Correct mechanical mixture (e.g. salad, cereal and milk)
@@ -95,7 +95,7 @@ wA 캐나다 오타와에 지붕을 설계합니다. 고려할 바깥 힘 두 �
 ? 주름을 접은 다리는 평평한 다리보다 몇 배의 힘을 버텼나? // How many times more load did the folded bridge hold than the flat one?
 > 9 | 16 | 2 | 20
 - 18 ÷ 2 = 9배예요. // 18 ÷ 2 = 9 times.
-wK 다리 한가운데에 짐을 올렸을 때 다리의 윗면과 아랫면에 생기는 속힘을 각각 쓰고 설명하세요. // A load is placed in the middle of a bridge. Name and describe the internal force on the top and on the bottom.
+wK0 다리 한가운데에 짐을 올렸을 때 다리의 윗면과 아랫면에 생기는 속힘을 각각 쓰고 설명하세요. // A load is placed in the middle of a bridge. Name and describe the internal force on the top and on the bottom.
 + 윗면: 압축력, 눌려 짧아지려 한다 // Top: compression, squeezed together
 + 아랫면: 인장력, 당겨져 늘어나려 한다 // Bottom: tension, stretched apart
 #4
@@ -176,7 +176,7 @@ wT 시든 상추를 맹물에 담그면 다시 아삭해집니다. 물 입자의
 ? C의 전체 배율은? // What is the total magnification of C?
 > 150× | 25× | 15× | 1500×
 - 전체 배율은 두 렌즈 배율의 곱이에요: 15 × 10 = 150. // Multiply the two lenses: 15 × 10 = 150.
-wC 세포, 조직, 기관, 기관계를 작은 것부터 쓰고 사람 몸에서 예를 하나씩 드세요. // List cell, tissue, organ and organ system from smallest to largest, with a human example of each.
+wC0 세포, 조직, 기관, 기관계를 작은 것부터 쓰고 사람 몸에서 예를 하나씩 드세요. // List cell, tissue, organ and organ system from smallest to largest, with a human example of each.
 + 순서가 맞다: 세포 → 조직 → 기관 → 기관계 // Correct order: cell → tissue → organ → organ system
 + 세포와 조직의 예가 맞다 (근육 세포, 근육 조직) // Correct cell and tissue examples (muscle cell, muscle tissue)
 + 기관과 기관계의 예가 맞다 (심장, 순환계) // Correct organ and system examples (heart, circulatory system)
@@ -194,7 +194,7 @@ wT 액체 C를 데우면 막대의 길이가 어떻게 될지 예측하고 입�
 ? 물(1.0 g/cm³)에 가라앉는 물체는? // Which object sinks in water (1.0 g/cm³)?
 > B | A | C | D
 - B의 밀도는 90 ÷ 60 = 1.5 g/cm³로 물보다 커요. // B's density is 90 ÷ 60 = 1.5 g/cm³, greater than water.
-wA 모양이 울퉁불퉁한 돌의 밀도를 재는 방법을 차례로 쓰세요. // Describe the steps to find the density of an irregular rock.
+wA0 모양이 울퉁불퉁한 돌의 밀도를 재는 방법을 차례로 쓰세요. // Describe the steps to find the density of an irregular rock.
 + 저울로 질량을 잰다 // Measure the mass on a balance
 + 물에 넣어 올라간 물의 부피를 읽는다 // Find the volume by water displacement
 + 질량을 부피로 나눈다 // Divide mass by volume
@@ -203,7 +203,7 @@ wA 모양이 울퉁불퉁한 돌의 밀도를 재는 방법을 차례로 쓰세�
 ? 그림의 나무토막은 어떻게 될까? // What will the log in the diagram do?
 > [떠 있는다~float at rest] | [가라앉는다~sink] | [위로 점점 빨라진다~speed up upward] | [옆으로 움직인다~move sideways]
 - 위아래 힘의 크기가 같아 균형을 이뤄요. // The upward and downward forces are equal, so they balance.
-wC 쇠못은 가라앉는데 쇠로 만든 큰 배는 뜹니다. 까닭을 설명하세요. // An iron nail sinks but a large steel ship floats. Explain why.
+wC0 쇠못은 가라앉는데 쇠로 만든 큰 배는 뜹니다. 까닭을 설명하세요. // An iron nail sinks but a large steel ship floats. Explain why.
 + 배 안에 공기가 많아 전체 밀도가 물보다 작다 // The ship holds air, so its average density is less than water
 + 배가 밀어낸 물의 무게만큼 큰 부력을 받는다 // It displaces a lot of water, so the buoyant force equals its weight
 #4
@@ -211,7 +211,7 @@ wC 쇠못은 가라앉는데 쇠로 만든 큰 배는 뜹니다. 까닭을 설�
 ? 큰 피스톤이 미는 힘은? // What force does the large piston exert?
 > 300 N | 20 N | 600 N | 40 N
 - 압력이 같아요: 20 ÷ 2 = 10 N/cm², 10 × 30 = 300 N. // The pressure is equal: 20 ÷ 2 = 10 N/cm², and 10 × 30 = 300 N.
-wA 공기가 든 주사기와 물이 든 주사기의 끝을 막고 누르면 어떻게 다른지, 브레이크에 액체를 쓰는 까닭과 이어 쓰세요. // Compare pushing a sealed syringe of air with one of water, and link this to why brakes use a liquid.
+wA0 공기가 든 주사기와 물이 든 주사기의 끝을 막고 누르면 어떻게 다른지, 브레이크에 액체를 쓰는 까닭과 이어 쓰세요. // Compare pushing a sealed syringe of air with one of water, and link this to why brakes use a liquid.
 + 공기는 눌려 부피가 줄고 물은 거의 줄지 않는다 // Air compresses, water hardly compresses
 + 공기는 입자 사이가 넓기 때문이다 // Because gas particles are far apart
 + 그래서 액체가 힘을 바로 전달해 브레이크에 알맞다 // So a liquid passes the force on at once, which suits brakes
@@ -221,7 +221,7 @@ wA 공기가 든 주사기와 물이 든 주사기의 끝을 막고 누르면 �
 ? 자전거라는 시스템의 출력(output)은? // What is the output of the bicycle system?
 > [바퀴가 돌아 앞으로 감~the wheel turns and the bike moves] | [페달을 밟는 힘~the push on the pedals] | [체인의 길이~the length of the chain] | [자전거의 색~the colour of the bike]
 - 페달을 밟는 힘은 입력, 바퀴의 움직임은 출력이에요. // The push on the pedals is the input. The motion is the output.
-wA 병원이라는 사회 시스템의 입력, 하는 일, 출력을 하나씩 쓰세요. // For a hospital as a social system, give one input, one process and one output.
+wA0 병원이라는 사회 시스템의 입력, 하는 일, 출력을 하나씩 쓰세요. // For a hospital as a social system, give one input, one process and one output.
 + 입력 (예: 환자, 약, 전기) // Input (e.g. patients, medicine, electricity)
 + 하는 일 (예: 진찰, 수술) // Process (e.g. diagnosis, surgery)
 + 출력 (예: 건강해진 사람, 쓰레기) // Output (e.g. healthier people, waste)

@@ -24,7 +24,7 @@ wA 마찰 계수가 0.20일 때의 가속도를 구하세요. (cos 30° = 0.866)
 ? 반지름이 0.50 m일 때 물체의 질량은? // The radius is 0.50 m. What is the mass of the object?
 > 1.0 kg | 2.0 kg | 4.0 kg | 0.50 kg
 - 기울기 = m/r = 2.0 이므로 m = 2.0 × 0.50 = 1.0 kg. // The slope is m/r = 2.0, so m = 2.0 × 0.50 = 1.0 kg.
-wC 원운동을 하는 물체가 속력이 일정해도 가속하는 까닭과, 줄이 끊어지면 가는 방향을 쓰세요. // Explain why an object in uniform circular motion accelerates at constant speed, and which way it goes if the string breaks.
+wC0 원운동을 하는 물체가 속력이 일정해도 가속하는 까닭과, 줄이 끊어지면 가는 방향을 쓰세요. // Explain why an object in uniform circular motion accelerates at constant speed, and which way it goes if the string breaks.
 + 속도의 방향이 계속 바뀐다 // The direction of its velocity keeps changing
 + 가속도는 중심을 향한다 // The acceleration points to the centre
 + 끊어지면 원의 접선 방향으로 곧게 간다 // It moves in a straight line along the tangent
@@ -88,7 +88,7 @@ wT 충돌 전후의 운동 에너지를 비교해 탄성 충돌인지 판단하�
 ? 정지한 공에 부딪친 뒤 두 공이 A와 B로 움직였습니다. 옳은 설명은? // A ball hits a ball at rest and they leave with momenta A and B. Which is correct?
 > [A와 B의 수직 성분은 크기가 같고 반대이다~The perpendicular components of A and B are equal and opposite] | [A와 B의 크기를 더하면 처음의 크기이다~The sizes of A and B add to the original size] | [운동량은 보존되지 않는다~Momentum is not conserved] | [B의 운동량은 0이다~B has zero momentum]
 - 처음에 수직 성분이 0이었으므로 뒤에도 합이 0이에요. // The perpendicular momentum was zero before, so it adds to zero after.
-wC 베타 붕괴에서 전자의 에너지가 예상보다 작았던 자료가 중성미자의 발견으로 이어진 과정을 쓰세요. // Explain how missing energy in beta decay led to the discovery of the neutrino.
+wC0 베타 붕괴에서 전자의 에너지가 예상보다 작았던 자료가 중성미자의 발견으로 이어진 과정을 쓰세요. // Explain how missing energy in beta decay led to the discovery of the neutrino.
 + 전자의 에너지와 운동량만으로는 보존 법칙이 맞지 않았다 // Energy and momentum did not balance with the electron alone
 + 파울리가 보이지 않는 중성 입자를 제안했다 // Pauli proposed an unseen neutral particle
 + 나중에 실험으로 찾아냈다 // It was later detected by experiment
@@ -125,7 +125,7 @@ wA 이 판 사이에 질량 3.2 × 10^(−15) kg인 기름방울이 떠 있습�
 ? 같은 자기장에 수직으로 들어갈 때 가장 큰 원을 그리는 것은? // The particles enter the same magnetic field at right angles. Which moves in the largest circle?
 > Q | P | R | [모두 같다~all the same]
 - r = mv ÷ (qB) 이므로 질량이 큰 Q가 가장 커요. // r = mv ÷ (qB), so Q, with the larger mass, has the largest radius.
-wC 자기력이 입자의 속력을 바꾸지 않는 까닭과, 질량 분석기가 이 자료를 쓰는 방법을 쓰세요. // Explain why the magnetic force does not change the speed, and how a mass spectrometer uses this idea.
+wC0 자기력이 입자의 속력을 바꾸지 않는 까닭과, 질량 분석기가 이 자료를 쓰는 방법을 쓰세요. // Explain why the magnetic force does not change the speed, and how a mass spectrometer uses this idea.
 + 힘이 늘 속도에 수직이다 // The force is always perpendicular to the velocity
 + 그래서 일을 하지 않는다 // So it does no work
 + 반지름을 재면 전하와 속력을 알 때 질량을 구할 수 있다 // Measuring the radius gives the mass if charge and speed are known
@@ -171,7 +171,7 @@ wC 편광이 빛이 횡파임을 보여 주는 까닭과, 편광 선글라스가
 ? 맨 위가 검게 보이는 까닭은? // Why does the very top look black?
 > [앞면에서 반사된 빛만 반 파장 뒤집혀 상쇄된다~Only the front reflection is inverted, so the two reflections cancel] | [빛이 없다~There is no light] | [막이 빛을 모두 흡수한다~The film absorbs all light] | [막에 구멍이 있다~There is a hole]
 - 두께가 거의 0이면 경로 차는 없지만 위상이 반대라 상쇄돼요. // With almost no thickness there is no path difference, but the phases are opposite.
-wA 안경의 반사 방지 코팅 원리를 설명하고, 얇은 막 간섭의 다른 예를 하나 쓰세요. // Explain how an anti-reflective coating works, and give another example of thin-film interference.
+wA0 안경의 반사 방지 코팅 원리를 설명하고, 얇은 막 간섭의 다른 예를 하나 쓰세요. // Explain how an anti-reflective coating works, and give another example of thin-film interference.
 + 막의 앞면과 뒷면에서 반사된 빛이 상쇄된다 // Light reflected from the two surfaces cancels
 + 두께를 막 속 파장의 {1|4}로 만든다 // The thickness is {1|4} of the wavelength in the film
 + 예: 기름막의 무지개색 // e.g. rainbow colours on an oil slick
@@ -282,7 +282,7 @@ wA 먼지 구름 속에서 태어나는 별을 보려면 어떤 파장이 좋은
 ? 안쪽 행성의 밀도가 큰 까닭은? // Why are the inner planets denser?
 > [태양 가까이는 뜨거워 암석과 금속만 굳었다~It was hot near the Sun, so only rock and metal condensed] | [안쪽 행성이 더 크다~The inner planets are larger] | [태양이 안쪽 행성을 눌렀다~The Sun squeezed them] | [바깥 행성은 비어 있다~The outer planets are hollow]
 - 서리선 바깥에서는 얼음도 굳어 큰 핵이 기체를 끌어모았어요. // Beyond the frost line ice also condensed, and large cores pulled in gas.
-wC 태양계가 원반 모양이고 행성이 같은 방향으로 도는 까닭을 성운설로 설명하세요. // Use the nebular theory to explain why the solar system is flat and the planets orbit the same way.
+wC0 태양계가 원반 모양이고 행성이 같은 방향으로 도는 까닭을 성운설로 설명하세요. // Use the nebular theory to explain why the solar system is flat and the planets orbit the same way.
 + 돌던 가스와 먼지 구름이 중력으로 오그라들었다 // A rotating cloud of gas and dust contracted under gravity
 + 빨리 돌면서 납작한 원반이 되었다 // It spun faster and flattened into a disk
 + 행성이 그 원반에서 만들어져 같은 방향으로 돈다 // Planets formed in that disk, so they share its direction
@@ -291,7 +291,7 @@ wC 태양계가 원반 모양이고 행성이 같은 방향으로 도는 까닭�
 ? 4 AU에 있는 소행성의 주기는? // What is the period of an asteroid at 4 AU?
 > [8년~8 years] | [4년~4 years] | [16년~16 years] | [2년~2 years]
 - T² = 4³ = 64 이므로 T = 8년이에요. // T² = 4³ = 64, so T = 8 years.
-wC 혜성이 태양 가까이에서 빠르고 멀리서 느린 까닭을 케플러의 제2법칙과 에너지로 설명하세요. // Use Kepler's second law and energy to explain why a comet moves fast near the Sun and slowly far away.
+wC0 혜성이 태양 가까이에서 빠르고 멀리서 느린 까닭을 케플러의 제2법칙과 에너지로 설명하세요. // Use Kepler's second law and energy to explain why a comet moves fast near the Sun and slowly far away.
 + 같은 시간에 같은 넓이를 쓸고 지나간다 // It sweeps equal areas in equal times
 + 가까우면 짧은 거리라 더 빨리 가야 한다 // Close in the radius is short, so it must move faster
 + 가까워질 때 중력 위치 에너지가 운동 에너지로 바뀐다 // Gravitational potential energy becomes kinetic as it approaches
@@ -309,7 +309,7 @@ wA C 크기의 충돌이 공룡의 멸종과 이어진다는 증거 하나와, �
 ? 별이 태양과 비슷할 때 생명체가 살 만한 행성은? // The star is like the Sun. Which planet is most likely to be habitable?
 > Y | X | Z | [X와 Z~X and Z]
 - 액체 물이 있을 수 있는 온도와 대기를 갖췄어요. // It has a temperature that allows liquid water, and an atmosphere.
-wA 유로파처럼 태양에서 먼 위성이 생명체를 찾을 곳으로 꼽히는 까닭과, 외계 행성을 찾는 방법 하나를 쓰세요. // Explain why Europa, far from the Sun, is a target in the search for life, and describe one way to find exoplanets.
+wA0 유로파처럼 태양에서 먼 위성이 생명체를 찾을 곳으로 꼽히는 까닭과, 외계 행성을 찾는 방법 하나를 쓰세요. // Explain why Europa, far from the Sun, is a target in the search for life, and describe one way to find exoplanets.
 + 얼음 밑에 액체 바다가 있을 것으로 본다 // It probably has a liquid ocean under the ice
 + 목성의 조석력이 열을 준다 // Tidal forces from Jupiter provide heat
 + 별의 밝기가 줄어드는 것을 본다 (통과법) // Watch for a dip in starlight (transit method)
@@ -318,7 +318,7 @@ wA 유로파처럼 태양에서 먼 위성이 생명체를 찾을 곳으로 꼽�
 ? 명왕성이 만족하지 못한 조건은? // Which test does Pluto fail?
 > [궤도 둘레를 치웠다~It has cleared its orbit] | [태양을 돈다~It orbits the Sun] | [둥글다~It is round] | [모두 만족한다~It passes all of them]
 - 카이퍼 띠의 다른 천체들과 궤도를 함께 써서 왜행성이에요. // It shares its orbit with other Kuiper Belt objects, so it is a dwarf planet.
-wA 만유인력이 구심력이 된다는 식에서 v = √(GM/r)을 이끌어 내고, 먼 행성이 느린 까닭을 쓰세요. // Starting from gravity acting as the centripetal force, derive v = √(GM/r), and explain why distant planets are slower.
+wA0 만유인력이 구심력이 된다는 식에서 v = √(GM/r)을 이끌어 내고, 먼 행성이 느린 까닭을 쓰세요. // Starting from gravity acting as the centripetal force, derive v = √(GM/r), and explain why distant planets are slower.
 + {GMm|r²} = {mv²|r} // {GMm|r²} = {mv²|r}
 + m과 r을 지워 v² = {GM|r} // Cancel m and r to get v² = {GM|r}
 + r이 클수록 v가 작다 // A larger r gives a smaller v
@@ -391,7 +391,7 @@ wC 2와 3의 이름을 쓰고, 순환이 꼭 그림의 차례대로 일어나지
 ? 재활용하면 에너지를 몇 % 줄일 수 있는가? // By what percentage does recycling reduce the energy used?
 > 80% | 20% | 48% | 12%
 - (60 − 12) ÷ 60 = 80%예요. // (60 − 12) ÷ 60 = 80%.
-wA 서드베리의 니켈 광산이 지역에 준 좋은 점과 환경 문제, 되살리는 방법을 하나씩 쓰세요. // Give one benefit, one environmental problem and one form of restoration connected to nickel mining in Sudbury.
+wA0 서드베리의 니켈 광산이 지역에 준 좋은 점과 환경 문제, 되살리는 방법을 하나씩 쓰세요. // Give one benefit, one environmental problem and one form of restoration connected to nickel mining in Sudbury.
 + 좋은 점 (예: 일자리) // Benefit (e.g. jobs)
 + 문제 (예: SO₂로 산성비가 내려 나무가 죽었다) // Problem (e.g. SO₂ caused acid rain and killed trees)
 + 되살리기 (예: 석회를 뿌리고 나무를 심었다) // Restoration (e.g. spreading lime and planting trees)
@@ -400,7 +400,7 @@ wA 서드베리의 니켈 광산이 지역에 준 좋은 점과 환경 문제, �
 ? 쓰레기 매립지의 바닥에 가장 알맞은 재료는? // Which material is best for lining the bottom of a landfill?
 > [점토~clay] | [자갈~gravel] | [모래~sand] | [자갈과 모래~gravel and sand]
 - 투수성이 가장 작아 더러운 물이 지하수로 새지 않아요. // It has the lowest permeability, so dirty water does not reach groundwater.
-wK 쇄설성, 화학적, 유기적 퇴적암이 만들어지는 방법과 예를 하나씩 쓰세요. // For clastic, chemical and organic sedimentary rocks, describe how each forms and give an example.
+wK0 쇄설성, 화학적, 유기적 퇴적암이 만들어지는 방법과 예를 하나씩 쓰세요. // For clastic, chemical and organic sedimentary rocks, describe how each forms and give an example.
 + 쇄설성: 부서진 알갱이가 붙음, 사암 // Clastic: broken grains cemented, sandstone
 + 화학적: 물이 증발해 남음, 암염 // Chemical: left by evaporating water, rock salt
 + 유기적: 생물의 유해, 석탄 // Organic: remains of living things, coal

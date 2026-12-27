@@ -10,7 +10,10 @@ const html = read('index.html');
 const scripts = [...html.matchAll(/<script src="([^"]+)"/g)].map(m => m[1]);
 for (const f of scripts) if (!/\/(app|update)\.js$/.test(f)) vm.runInThisContext(read(f), { filename: f });
 const MS = globalThis.MS, errs = new Map(), KO = /[가-힣]/;
+if (new Set(scripts).size !== scripts.length) errs.set('index.html :: 같은 스크립트를 두 번 읽음', 1);
 const bad = (where, what) => errs.set(where + ' :: ' + what, 1);
+/* 네 영역이 고른지: 어느 영역도 전체의 15%(짧은 단원 시험은 10%)보다 적거나 45%보다 많지 않게 */
+const even = (p, W, lo = 0.15) => { const m = MS.paperMarks(p), all = Object.values(m).reduce((a, b) => a + b, 0); for (const c of 'KTCA') if (m[c] < all * lo || m[c] > all * 0.45) bad(W, '영역 치우침 ' + JSON.stringify(m)); };
 const both = (o, w) => {
   if (!o || typeof o.ko !== 'string' || typeof o.en !== 'string' || !o.ko.trim() || !o.en.trim()) return bad(w, '빈 글 ' + JSON.stringify(o));
   if (KO.test(o.en)) bad(w, '영어에 한글: ' + o.en.slice(0, 80));
@@ -49,14 +52,15 @@ for (const u of MS.units) {
   /* 그림 문제와 시험지 */
   u.topics.forEach((t, i) => { if (!u.figs.some(f => f.topic === i && !f.grp)) bad(w, '그림 문제 없음: ' + t.h.ko); if (!u.tasks.some(f => f.topic === i)) bad(w, '그림 서술형 없음: ' + t.h.ko); });
   u.figs.forEach(f => { if (!f.fig || !f.pool || !f.explain) return bad(w, '그림 문제 빠진 것 ' + f.id); pics(f.fig, w + ' ' + f.id); both(f.explain, w + ' ' + f.id); if (f.pool.length < 4) bad(w, '보기 부족 ' + f.id); });
-  u.tasks.forEach(f => { both(f.q, f.id); if (!/^[KTCA]$/.test(f.cat) || f.pts.length < 2 || !f.fig) bad(w, '서술형 기준 ' + f.id); f.pts.forEach(p => both(p, f.id)); });
+  u.tasks.forEach(f => { both(f.q, f.id); if (!/^[KTCA]$/.test(f.cat) || f.pts.length < 2 || (!f.fig && /\b(shown|(the|this) (graph|table|diagram))\b/i.test(f.q.en) && !/design|plan/i.test(f.q.en))) bad(w, '서술형 기준 ' + f.id); f.pts.forEach(p => both(p, f.id)); });
+  { const O = u.tasks.filter(f => /:o/.test(f.id)); if (O.length < 3 || O.some(f => f.pts.length !== 3)) bad(w, '평가표 서술형 ' + O.length); if (new Set(u.tasks.map(f => f.id)).size !== u.tasks.length || new Set(u.tasks.map(f => f.q.en)).size !== u.tasks.length) bad(w, '서술형 중복'); if ('TCA'.split('').some(c => !u.tasks.some(f => f.cat === c))) bad(w, '서술형에 없는 영역'); }
   const F = MS.formulas([u.id]); F.forEach(f => both(f, w + ' 공식표')); if (new Set(F.map(f => f.en)).size !== F.length) bad(w, '공식 중복');
   /* 계산 문제가 있으면 공식표도 있어야 함. sbi4u-d는 외울 규칙뿐이라 뺌 */
   if (u.gens.length && !F.length && u.id !== 'sbi4u-d') bad(w, '계산 문제는 있는데 공식표가 빔');
   let leak = 0; const sheet = (p, W, n) => { p.mc.forEach(q => { item(q, W); if (!q.cat) bad(W, '영역 없음 ' + q.id); }); if (p.mc.length !== n) bad(W, '객관식 ' + p.mc.length); if (new Set(p.mc.map(q => q.id)).size !== n) bad(W, '객관식 중복'); const f = p.mc.filter(q => q.fig).length, L = new Set(p.mc.filter(q => /:[lp]/.test(q.id)).map(q => q.unit + q.topic)); if (p.mc.some(q => !q.fig && /:r/.test(q.id) && L.has(q.unit + q.topic))) leak++; if (f < n * 0.6) bad(W, '그림 문항 ' + f + '/' + n); };
-  for (let k = 0; k < 6; k++) { const p = MS.unitPaper(u.id); sheet(p, w + ' 단원 시험', 10); if (p.match.terms.length !== 5 || p.short.length !== 2) bad(w, '단원 시험 구성'); }
+  for (let k = 0; k < 6; k++) { const p = MS.unitPaper(u.id); sheet(p, w + ' 단원 시험', 8); even(p, w + ' 단원 시험', 0.1); if (p.match.terms.length !== 4 || p.short.length !== 4) bad(w, '단원 시험 구성'); }
   if (leak) bad(w, '빈칸 그림에 다른 문항의 답이 보임 ' + leak + '/6');
-  const e = MS.writtenPaper(u.id); if (e.short.length !== 3) bad(w, '서술형 ' + e.short.length);
+  const e = MS.writtenPaper(u.id); if (e.short.length !== 3 || e.short.map(q => q && q.cat).join('') !== 'TCA') bad(w, '서술형 ' + e.short.length);
   for (const [, f] of MS.gen[u.id] || []) for (let k = 0; k < 400; k++) { const q = f(); q.unit = u.id; item(q, w + ' 생성'); if (k < 40) { const g = MS.gfig(u.id, MS.gen[u.id].findIndex(v => v[1] === f), q); if (!g) bad(w, '숫자 문제 그림 없음'); else pics(g, w + ' ' + q.q.en.slice(0, 30)); } }
 }
 for (const id of Object.keys(MS.gen)) if (!MS.unit(id)) bad('생성기', '없는 단원 ' + id);
@@ -64,7 +68,7 @@ for (const c of MS.courses) {
   for (const k of ['mid', 'fin']) {
     const K = MS.KIND[k], us = MS.examUnits(c.id, k).map(u => u.id), all = MS.units.filter(u => u.course === c.id).map(u => u.id), used = new Set();
     if (k === 'mid' && (us.length < 2 || us.length > all.length / 2 || us.some((id, i) => id !== all[i]))) bad(c.id, '중간고사 범위 ' + us);
-    const check = (a, W) => { if (a.mc.length !== K.size) bad(W, '객관식 ' + a.mc.length); if (a.mc.filter(q => q.fig).length < K.size * 0.6) bad(W, '그림 부족 ' + a.mc.filter(q => q.fig).length); if (a.short.length !== K.short || a.match.terms.length !== K.terms || a.minutes !== K.minutes) bad(W, '구성'); a.mc.concat(a.calc).forEach(q => item(q, W)); const ids = a.mc.concat(a.short, a.calc, a.match.terms); if (ids.some(q => !us.includes(q.unit))) bad(W, '범위 밖 문제'); if (us.some(id => !ids.some(q => q.unit === id))) bad(W, '빠진 단원'); if (new Set(a.mc.map(q => q.id)).size !== a.mc.length) bad(W, '객관식 중복'); };
+    const check = (a, W) => { even(a, W); if (a.mc.length !== K.size) bad(W, '객관식 ' + a.mc.length); if (a.mc.filter(q => q.fig).length < K.size * 0.6) bad(W, '그림 부족 ' + a.mc.filter(q => q.fig).length); if (a.short.length !== K.short || a.match.terms.length !== K.terms || a.minutes !== K.minutes) bad(W, '구성'); a.mc.concat(a.calc).forEach(q => item(q, W)); const ids = a.mc.concat(a.short, a.calc, a.match.terms); if (ids.some(q => !us.includes(q.unit))) bad(W, '범위 밖 문제'); if (us.some(id => !ids.some(q => q.unit === id))) bad(W, '빠진 단원'); if (new Set(a.mc.map(q => q.id)).size !== a.mc.length) bad(W, '객관식 중복'); };
     for (let n = 0; n < K.n; n++) { const a = MS.examPaper(c.id, k, n), W = c.id + ' ' + k + ' ' + (n + 1) + '회'; if (JSON.stringify(a) !== JSON.stringify(MS.examPaper(c.id, k, n))) bad(W, '매번 다름'); check(a, W); a.mc.concat(a.short, a.calc).map(q => q.id).concat(a.match.terms.map(t => '용어 ' + t.id)).forEach(id => { if (used.has(id)) bad(W, '회차 간 중복 ' + id); used.add(id); }); const pool = MS.units.filter(u => us.includes(u.id)).flatMap(u => u.tasks); if (k === 'mid' && 'TCA'.split('').some(c => pool.filter(q => q.cat === c).length >= K.n && !a.short.some(q => q.cat === c))) bad(W, '서술형 영역 ' + a.short.map(q => q.cat)); }
     for (let r = 0; r < 20; r++) check(MS.randomPaper(c.id, k), c.id + ' ' + k + ' 랜덤');
   }

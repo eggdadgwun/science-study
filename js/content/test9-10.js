@@ -182,7 +182,7 @@ wT D는 근육 세포일 가능성이 큽니다. 까닭을 쓰고, 줄기세포�
 ? 달릴 때 두 값이 함께 늘어나는 까닭은? // Why do both values increase during running?
 > [근육에 산소를 더 많이 보내려고~to deliver more oxygen to the muscles] | [음식을 더 빨리 소화하려고~to digest food faster] | [뼈를 만들려고~to build bone] | [체온을 낮추지 않으려고~to stop cooling]
 - 호흡계가 산소를 받아들이고 순환계가 근육으로 날라요. // The respiratory system takes in oxygen and the circulatory system carries it to muscles.
-wC 산소가 공기에서 다리 근육까지 가는 길을 순서대로 쓰세요. // Trace the path of oxygen from the air to a leg muscle.
+wC0 산소가 공기에서 다리 근육까지 가는 길을 순서대로 쓰세요. // Trace the path of oxygen from the air to a leg muscle.
 + 코/입 → 기관 → 폐의 폐포 // Nose/mouth → trachea → alveoli in the lungs
 + 폐포에서 모세혈관의 피로 확산한다 // Diffuses into blood in the capillaries
 + 심장 왼쪽 → 동맥 → 근육 // Left side of the heart → arteries → muscle
@@ -297,7 +297,7 @@ wK 이 파동들의 공통점 하나와, 1과 6이 다른 점 두 가지를 쓰�
 ? 거울 면과 35°를 이루며 빛이 들어옵니다. 반사각은? // A ray makes 35° with the mirror surface. What is the angle of reflection?
 > 55° | 35° | 70° | 145°
 - 각은 법선에서 재요. 입사각 = 90 − 35 = 55°이고 반사각도 55°예요. // Angles are measured from the normal. 90 − 35 = 55°, and the angle of reflection is equal.
-wA 자동차의 옆 거울에 볼록 거울을 쓰는 까닭과 주의할 점을 쓰세요. // Explain why a convex mirror is used on a car's passenger side, and what drivers must watch for.
+wA0 자동차의 옆 거울에 볼록 거울을 쓰는 까닭과 주의할 점을 쓰세요. // Explain why a convex mirror is used on a car's passenger side, and what drivers must watch for.
 + 넓은 범위를 볼 수 있다 // It gives a wider field of view
 + 상이 작아 실제보다 멀리 있는 것처럼 보인다 // The image is smaller, so cars seem farther away than they are
 #3

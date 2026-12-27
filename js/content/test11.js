@@ -52,7 +52,7 @@ wC 가뭄 동안 크고 단단한 씨앗만 남았습니다. 그래프의 변화
 ? 이 계통수에서 도마뱀과 가장 가까운 동물은? // In this cladogram, which animal is most closely related to the lizard?
 > [쥐~mouse] | [개구리~frog] | [물고기~fish] | [모두 같다~all equally]
 - 도마뱀과 쥐가 가장 최근의 공통 조상을 함께 가져요. // The lizard and mouse share the most recent common ancestor.
-wA 박쥐의 날개와 사람의 팔, 박쥐의 날개와 곤충의 날개를 비교해 상동과 상사를 설명하세요. // Use a bat wing, a human arm and an insect wing to explain homologous and analogous structures.
+wA0 박쥐의 날개와 사람의 팔, 박쥐의 날개와 곤충의 날개를 비교해 상동과 상사를 설명하세요. // Use a bat wing, a human arm and an insect wing to explain homologous and analogous structures.
 + 박쥐 날개와 사람 팔은 상동: 뼈의 구조가 같다 // Bat wing and human arm are homologous: same bone plan
 + 이것은 공통 조상의 증거이다 // This is evidence of a common ancestor
 + 박쥐와 곤충의 날개는 상사: 하는 일만 같고 구조가 다르다 // Bat and insect wings are analogous: same job, different structure
@@ -78,7 +78,7 @@ wC 단계 A에서 일어나는 일과, 이런 종 분화의 이름을 쓰세요.
 ? 6시간에 DNA의 양이 4에서 2로 줄어든 사건은? // What event halves the DNA from 4 to 2 at 6 h?
 > [감수 1분열~meiosis I] | [감수 2분열~meiosis II] | [DNA 복제~DNA replication] | [수정~fertilization]
 - 감수 1분열에서 상동 염색체가 나뉘고, 8시간에 2분열로 다시 절반이 돼요. // Homologous chromosomes separate in meiosis I. Meiosis II halves it again at 8 h.
-wK 감수분열이 다양성을 만드는 방법 두 가지와, 체세포 분열과 다른 점 하나를 쓰세요. // Give two ways meiosis creates variation and one way it differs from mitosis.
+wK0 감수분열이 다양성을 만드는 방법 두 가지와, 체세포 분열과 다른 점 하나를 쓰세요. // Give two ways meiosis creates variation and one way it differs from mitosis.
 + 교차 // Crossing over
 + 염색체의 독립적 배열 // Independent assortment
 + 염색체 수가 절반인 서로 다른 세포 4개를 만든다 // It makes four different cells with half the chromosomes
@@ -87,7 +87,7 @@ wK 감수분열이 다양성을 만드는 방법 두 가지와, 체세포 분열
 ? 큰 키(T)가 우성입니다. 키가 작은 자손은 어느 칸인가? // Tall (T) is dominant. Which box shows short offspring?
 > 4 | 1 | [2와 3~2 and 3] | [1과 4~1 and 4]
 - tt인 칸 4만 작아요. 확률은 25%예요. // Only box 4 (tt) is short, a 25% chance.
-wT 키가 큰 식물의 유전자형이 TT인지 Tt인지 알아내는 교배를 설계하세요. // Design a cross to find out whether a tall plant is TT or Tt.
+wT0 키가 큰 식물의 유전자형이 TT인지 Tt인지 알아내는 교배를 설계하세요. // Design a cross to find out whether a tall plant is TT or Tt.
 + 키가 작은 식물(tt)과 교배한다 (검정 교배) // Cross it with a short plant (tt), a test cross
 + 모두 크면 TT이다 // All tall offspring means TT
 + 절반쯤 작으면 Tt이다 // About half short means Tt
@@ -96,7 +96,7 @@ wT 키가 큰 식물의 유전자형이 TT인지 Tt인지 알아내는 교배를
 ? 색맹 대립유전자 b는 X 염색체에 있는 열성입니다. 이 부모의 아들이 색맹일 확률은? // Colour blindness (b) is X-linked recessive. What is the chance that a son of these parents is colour blind?
 > 50% | 25% | 0% | 100%
 - 아들은 X^B Y와 X^b Y 두 가지이고, 그중 하나가 색맹이에요. // Sons are X^B Y or X^b Y, and one of the two is colour blind.
-wA A형(I^A i)과 B형(I^B i) 부모의 자녀에게 나올 수 있는 혈액형을 모두 구하고 풀이를 쓰세요. // Parents have blood types A (I^A i) and B (I^B i). Find all possible blood types of their children. Show your work.
+wA0 A형(I^A i)과 B형(I^B i) 부모의 자녀에게 나올 수 있는 혈액형을 모두 구하고 풀이를 쓰세요. // Parents have blood types A (I^A i) and B (I^B i). Find all possible blood types of their children. Show your work.
 + 퍼넷 사각형을 바르게 그렸다 // Correct Punnett square
 + AB형, A형, B형, O형이 모두 나온다 // Types AB, A, B and O are all possible
 + 각각 25%이다 // Each has a 25% chance
@@ -133,7 +133,7 @@ wC 치즈 샌드위치의 단백질과 녹말이 1번부터 5번까지 가는 �
 ? 표에서 알 수 있는 것은? // What does the table show?
 > [몸은 O₂의 일부를 쓰고 CO₂를 내보낸다~The body uses some O₂ and releases CO₂] | [몸은 O₂를 모두 쓴다~The body uses all the O₂] | [몸은 N₂를 만든다~The body makes N₂] | [내쉬는 공기에는 O₂가 없다~Exhaled air has no O₂]
 - 21%에서 16%로 줄지만 여전히 산소가 남아 있어요. // Oxygen drops from 21% to 16%, so much is left.
-wK 숨을 들이쉴 때 가로막, 가슴 부피, 압력이 어떻게 바뀌는지 쓰세요. // Describe what happens to the diaphragm, chest volume and pressure when you inhale.
+wK0 숨을 들이쉴 때 가로막, 가슴 부피, 압력이 어떻게 바뀌는지 쓰세요. // Describe what happens to the diaphragm, chest volume and pressure when you inhale.
 + 가로막이 수축해 내려간다 // The diaphragm contracts and moves down
 + 가슴 부피가 커진다 // Chest volume increases
 + 폐의 압력이 낮아져 공기가 들어온다 // Pressure in the lungs drops and air flows in
@@ -188,7 +188,7 @@ wA A와 B의 예를 하나씩 쓰고, 줄기 단면에서 관다발이 어떻게
 ? 비닐을 씌웠을 때 물을 가장 적게 잃은 까닭은? // Why was the least water lost when the plant was covered?
 > [둘레의 습도가 높아졌다~The air around it became humid] | [뿌리가 사라졌다~The roots disappeared] | [기공이 더 많아졌다~It grew more stomata] | [바람이 더 불었다~There was more wind]
 - 안팎의 수증기 차이가 작아져 증산이 느려져요. // The difference in water vapour gets smaller, so transpiration slows.
-wC 물이 뿌리에서 높은 나무 꼭대기까지 올라가는 과정을 설명하세요. // Explain how water rises from the roots to the top of a tall tree.
+wC0 물이 뿌리에서 높은 나무 꼭대기까지 올라가는 과정을 설명하세요. // Explain how water rises from the roots to the top of a tall tree.
 + 잎에서 물이 증발하며 끌어당긴다 (증산) // Water evaporating from leaves pulls (transpiration)
 + 물 분자끼리 붙어 있어 끊어지지 않는다 (응집) // Water molecules stick together (cohesion)
 + 물이 물관 벽에 붙는다 (부착) 또는 뿌리로 삼투가 일어난다 // Water sticks to xylem walls (adhesion), or enters roots by osmosis
@@ -280,7 +280,7 @@ wA 황산 구리 용액을 아연 통에 담아도 될까요? 반응식과 함�
 ? B에서 나올 위험이 큰 독성 기체는? // Which toxic gas is more likely to come from flame B?
 > CO | N₂ | O₂ | H₂O
 - 산소가 모자라 불완전 연소가 일어나면 일산화탄소와 그을음이 생겨요. // With too little oxygen, incomplete combustion makes carbon monoxide and soot.
-wC 프로페인(C₃H₈)의 완전 연소 반응식을 맞춰 쓰고, 집에서 CO를 막는 방법 하나를 쓰세요. // Write the balanced equation for complete combustion of propane (C₃H₈), and give one way to prevent CO poisoning at home.
+wC0 프로페인(C₃H₈)의 완전 연소 반응식을 맞춰 쓰고, 집에서 CO를 막는 방법 하나를 쓰세요. // Write the balanced equation for complete combustion of propane (C₃H₈), and give one way to prevent CO poisoning at home.
 + 생성물이 CO₂와 H₂O이다 // Products are CO₂ and H₂O
 + C₃H₈ + 5O₂ → 3CO₂ + 4H₂O // C₃H₈ + 5O₂ → 3CO₂ + 4H₂O
 + 환기하거나 CO 경보기를 단다 // Ventilate or install a CO alarm
@@ -345,7 +345,7 @@ wC 일정 성분비 법칙을 쓰고, 위 자료로 배수 비례 법칙도 설�
 ? 자료를 가장 잘 설명하는 것은? // Which statement best explains the data?
 > [비슷한 것끼리 녹는다~like dissolves like] | [무거운 물질만 녹는다~only heavy substances dissolve] | [모든 고체는 물에 녹는다~all solids dissolve in water] | [기름은 모든 것을 녹인다~oil dissolves everything]
 - 극성인 물은 이온과 극성 분자를, 비극성인 기름은 비극성 물질을 녹여요. // Polar water dissolves ionic and polar substances. Non-polar oil dissolves non-polar ones.
-wC NaCl이 물에 녹을 때 물 분자가 Na⁺와 Cl⁻를 어떻게 둘러싸는지 설명하세요. // Describe how water molecules arrange around Na⁺ and Cl⁻ as NaCl dissolves.
+wC0 NaCl이 물에 녹을 때 물 분자가 Na⁺와 Cl⁻를 어떻게 둘러싸는지 설명하세요. // Describe how water molecules arrange around Na⁺ and Cl⁻ as NaCl dissolves.
 + 물의 산소(δ−)가 Na⁺ 쪽을 향한다 // Oxygen (δ−) points toward Na⁺
 + 물의 수소(δ+)가 Cl⁻ 쪽을 향한다 // Hydrogen (δ+) points toward Cl⁻
 + 이온을 결정에서 떼어 내 둘러싼다 (수화) // They pull ions off the crystal and surround them (hydration)
@@ -418,7 +418,7 @@ wT 풍선 속 기체의 질량이 44.0 g일 때 어떤 기체일지 몰 질량�
 ? 대기압이 100 kPa일 때 산소의 부분 압력은? // If the air pressure is 100 kPa, what is the partial pressure of oxygen?
 > 21 kPa | 78 kPa | 100 kPa | 1 kPa
 - 21% × 100 kPa = 21 kPa예요. // 21% of 100 kPa is 21 kPa.
-wA 대기의 질을 나쁘게 하는 기체 하나의 근원과 해로움, 줄이는 방법을 쓰세요. // Choose one gas that harms air quality. State its source, its effect and a way to reduce it.
+wA0 대기의 질을 나쁘게 하는 기체 하나의 근원과 해로움, 줄이는 방법을 쓰세요. // Choose one gas that harms air quality. State its source, its effect and a way to reduce it.
 + 근원 (예: NO₂, 자동차) // Source (e.g. NO₂ from vehicles)
 + 해로움 (예: 폐를 자극하고 스모그를 만든다) // Effect (e.g. irritates lungs, forms smog)
 + 줄이는 방법 (예: 촉매 변환기, 대중교통) // Reduction (e.g. catalytic converters, transit)
@@ -427,7 +427,7 @@ wA 대기의 질을 나쁘게 하는 기체 하나의 근원과 해로움, 줄�
 ? 아르곤의 부분 압력은? // What is the partial pressure of argon?
 > 10 kPa | 35 kPa | 85 kPa | 180 kPa
 - 95 − 60 − 25 = 10 kPa. // 95 − 60 − 25 = 10 kPa.
-wA 물 위에서 모은 산소의 전체 압력이 101.3 kPa, 수증기압이 2.3 kPa입니다. 마른 산소의 압력을 구하고 까닭을 쓰세요. // Oxygen is collected over water. The total pressure is 101.3 kPa and the water vapour pressure is 2.3 kPa. Find the pressure of the dry oxygen and explain.
+wA0 물 위에서 모은 산소의 전체 압력이 101.3 kPa, 수증기압이 2.3 kPa입니다. 마른 산소의 압력을 구하고 까닭을 쓰세요. // Oxygen is collected over water. The total pressure is 101.3 kPa and the water vapour pressure is 2.3 kPa. Find the pressure of the dry oxygen and explain.
 + 모은 기체에 수증기가 섞여 있다 // Water vapour is mixed with the gas
 + 101.3 − 2.3 = 99.0 kPa // 101.3 − 2.3 = 99.0 kPa
 @sph3u-b
@@ -482,7 +482,7 @@ wT 1초에서 4초 사이의 평균 속도를 구하고, 이 물체가 가속하
 ? 수레의 운동에 대한 설명으로 옳은 것은? // Which statement about the cart is correct?
 > [알짜힘이 0이라 같은 속도로 간다~The net force is zero, so its velocity stays constant] | [곧 멈춘다~It will soon stop] | [앞으로 점점 빨라진다~It speeds up] | [미는 힘이 마찰력보다 크다~The push is larger than friction]
 - 뉴턴의 제1법칙: 알짜힘이 0이면 속도가 변하지 않아요. // Newton's first law: with zero net force, velocity does not change.
-wC 스케이트를 탄 두 사람(50 kg, 75 kg)이 서로 밉니다. 힘과 가속도를 비교하세요. // Two skaters (50 kg and 75 kg) push off each other. Compare the forces and the accelerations.
+wC0 스케이트를 탄 두 사람(50 kg, 75 kg)이 서로 밉니다. 힘과 가속도를 비교하세요. // Two skaters (50 kg and 75 kg) push off each other. Compare the forces and the accelerations.
 + 서로 받는 힘의 크기는 같다 // The forces are equal in size
 + 방향은 반대이다 // They are opposite in direction
 + a = F/m 이므로 50 kg인 사람의 가속도가 1.5배 크다 // Since a = F/m, the 50 kg skater accelerates 1.5 times as much
@@ -518,7 +518,7 @@ wT 상자의 무게가 100 N일 때 정지 마찰 계수와 운동 마찰 계수
 ? 행성 X의 중력장 세기는? // What is the gravitational field strength on planet X?
 > 5.0 N/kg | 9.8 N/kg | 10 N/kg | 0.2 N/kg
 - 기울기 30 ÷ 6 = 5.0 N/kg이에요. // The slope is 30 ÷ 6 = 5.0 N/kg.
-wC 깃털과 망치를 달에서 떨어뜨리면 함께 떨어집니다. 지구에서와 다른 까닭을 쓰세요. // A feather and a hammer dropped on the Moon land together. Explain why this differs from Earth.
+wC0 깃털과 망치를 달에서 떨어뜨리면 함께 떨어집니다. 지구에서와 다른 까닭을 쓰세요. // A feather and a hammer dropped on the Moon land together. Explain why this differs from Earth.
 + 달에는 공기 저항이 거의 없다 // There is almost no air resistance on the Moon
 + 가속도는 질량과 상관없이 같다 // The acceleration does not depend on mass
 @sph3u-d
@@ -527,7 +527,7 @@ wC 깃털과 망치를 달에서 떨어뜨리면 함께 떨어집니다. 지구�
 ? 일률(power)이 가장 큰 기계는? // Which motor has the greatest power?
 > [B (250 W)~B (250 W)] | [A (100 W)~A (100 W)] | [C (100 W)~C (100 W)] | [모두 같다~all the same]
 - P = W ÷ t: A 1000 ÷ 10, B 1000 ÷ 4, C 800 ÷ 8. // P = W ÷ t: A 1000 ÷ 10, B 1000 ÷ 4, C 800 ÷ 8.
-wA 수레를 수평과 30°로 50 N의 힘으로 8.0 m 끌었습니다. 한 일을 구하세요. (cos 30° = 0.866) // A wagon is pulled 8.0 m with 50 N at 30° to the horizontal. Find the work done. (cos 30° = 0.866)
+wA0 수레를 수평과 30°로 50 N의 힘으로 8.0 m 끌었습니다. 한 일을 구하세요. (cos 30° = 0.866) // A wagon is pulled 8.0 m with 50 N at 30° to the horizontal. Find the work done. (cos 30° = 0.866)
 + W = FΔd cos θ 를 썼다 // Uses W = FΔd cos θ
 + 50 × 8.0 × 0.866 // 50 × 8.0 × 0.866
 + 약 350 J // About 350 J
@@ -554,7 +554,7 @@ wA 0 °C의 얼음 0.50 kg을 모두 녹여 20 °C의 물로 만드는 열을 �
 ? 36시간 뒤의 방사능은? // What will the activity be after 36 h?
 > 12.5 Bq | 25 Bq | 50 Bq | 0 Bq
 - 반감기는 6시간이고 36시간은 6번이에요: 800 ÷ 64 = 12.5. // The half-life is 6 h, so 36 h is 6 half-lives: 800 ÷ 64 = 12.5.
-wC 핵분열과 핵융합의 차이를 쓰고, 캐나다의 CANDU 원자로가 쓰는 것과 좋은 점 하나를 쓰세요. // Compare fission and fusion, state which one a CANDU reactor uses, and give one advantage.
+wC0 핵분열과 핵융합의 차이를 쓰고, 캐나다의 CANDU 원자로가 쓰는 것과 좋은 점 하나를 쓰세요. // Compare fission and fusion, state which one a CANDU reactor uses, and give one advantage.
 + 분열은 무거운 핵이 쪼개지고 융합은 가벼운 핵이 합쳐진다 // Fission splits heavy nuclei, fusion joins light ones
 + CANDU는 핵분열을 쓴다 // CANDU uses fission
 + 좋은 점 (예: 발전할 때 CO₂가 거의 없다, 천연 우라늄을 쓴다) // Advantage (e.g. little CO₂ when running, uses natural uranium)
@@ -563,7 +563,7 @@ wC 핵분열과 핵융합의 차이를 쓰고, 캐나다의 CANDU 원자로가 �
 ? X, Y, Z를 차례로 바르게 쓴 것은? // Which list correctly names X, Y and Z?
 > [알파, 베타, 감마~alpha, beta, gamma] | [감마, 베타, 알파~gamma, beta, alpha] | [베타, 알파, 감마~beta, alpha, gamma] | [알파, 감마, 베타~alpha, gamma, beta]
 - 알파는 종이, 베타는 알루미늄에 막히고 감마는 납으로 줄여요. // Alpha is stopped by paper, beta by aluminum, and gamma is reduced by lead.
-wA 우라늄-238이 알파 붕괴를 하면 생기는 핵의 질량수와 원자번호를 구하고, 연기 감지기에 알파를 쓰는 까닭을 쓰세요. (우라늄 원자번호 92) // Uranium-238 (atomic number 92) undergoes alpha decay. Find the mass number and atomic number of the new nucleus, and explain why smoke detectors use an alpha source.
+wA0 우라늄-238이 알파 붕괴를 하면 생기는 핵의 질량수와 원자번호를 구하고, 연기 감지기에 알파를 쓰는 까닭을 쓰세요. (우라늄 원자번호 92) // Uranium-238 (atomic number 92) undergoes alpha decay. Find the mass number and atomic number of the new nucleus, and explain why smoke detectors use an alpha source.
 + 질량수 234 // Mass number 234
 + 원자번호 90 (토륨) // Atomic number 90 (thorium)
 + 공기를 잘 이온화하지만 밖으로 거의 나오지 않는다 // It ionizes air well but hardly leaves the detector
@@ -600,7 +600,7 @@ wA 이 줄의 진동수가 150 Hz일 때 파동의 속력과 기본 진동수를
 ? 두 소리를 바르게 비교한 것은? // Which comparison is correct?
 > [B가 더 높고 A가 더 크다~B is higher in pitch, A is louder] | [A가 더 높고 B가 더 크다~A is higher in pitch, B is louder] | [B가 더 높고 더 크다~B is higher and louder] | [둘은 같은 소리이다~They sound the same]
 - 진동수가 높낮이를, 진폭이 크기를 정해요. // Frequency sets pitch and amplitude sets loudness.
-wA 25 °C인 날 번개를 본 뒤 3.0초 만에 천둥을 들었습니다. 번개까지의 거리를 구하세요. // On a 25 °C day you hear thunder 3.0 s after the lightning. How far away was it?
+wA0 25 °C인 날 번개를 본 뒤 3.0초 만에 천둥을 들었습니다. 번개까지의 거리를 구하세요. // On a 25 °C day you hear thunder 3.0 s after the lightning. How far away was it?
 + v = 331.4 + 0.606 × 25 // v = 331.4 + 0.606 × 25
 + 약 347 m/s // About 347 m/s
 + 약 1040 m // About 1040 m
@@ -654,7 +654,7 @@ wC 전기를 높은 전압으로 보내는 까닭을 전류와 전력 손실로 
 ? 화살표가 나타내는 것은? // What do the arrows show?
 > [관습적인 전류의 방향~conventional current] | [전자가 움직이는 방향~electron flow] | [양성자의 방향~proton flow] | [자기장의 방향~the magnetic field]
 - 관습 전류는 +에서 −로, 전자는 −에서 +로 가요. // Conventional current goes from + to −. Electrons go from − to +.
-wA 금속으로 된 세탁기에 접지선이 있는 까닭과, 회로 차단기가 하는 일을 쓰세요. // Explain why a metal washing machine has a ground wire, and what a circuit breaker does.
+wA0 금속으로 된 세탁기에 접지선이 있는 까닭과, 회로 차단기가 하는 일을 쓰세요. // Explain why a metal washing machine has a ground wire, and what a circuit breaker does.
 + 새어 나온 전류를 사람 대신 땅으로 보낸다 // It sends stray current to the earth instead of through a person
 + 전류가 너무 크면 회로를 끊는다 // A breaker opens the circuit when the current is too large
 `);
