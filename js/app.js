@@ -70,9 +70,17 @@
   const stop = () => { clearInterval(timer); timer = null; };
   const go = h => { if (location.hash === h) route(); else location.hash = h; };
 
+  /* 로고 옆 과목명: 단원이나 한 과목의 문제를 볼 때는 그 과목, 나머지는 과학 */
+  const subject = () => {
+    const [, page, arg] = location.hash.split('/');
+    const ids = page === 'unit' && unit(arg) ? [unit(arg).course] : page === 'play' && session ? [...new Set((session.items || session.paper.mc.concat(session.paper.short)).map(i => (i.unit || '').split('-')[0]))] : [];
+    const c = ids.length === 1 && course(ids[0]);
+    return c ? '<i>' + esc(c.code) + ' </i>' + esc(P(c.name).slice(c.code.length + 1)) : T('과학', 'Science');
+  };
+
   function header() {
     document.documentElement.lang = db.lang;
-    document.getElementById('brand').innerHTML = '<img class="logo" src="img/logo.svg" alt=""><span>OntaLab</span>';
+    document.getElementById('brand').innerHTML = '<img class="logo" src="img/logo.svg" alt=""><span>OntaLab<small>' + subject() + '</small></span>';
     document.getElementById('nav').innerHTML = [['#/', '🏠', T('홈', 'Home')], ['#/mock', '📝', T('실전 시험', 'Exam')], ['#/wrong', '🔁', T('오답노트', 'Review')], ['#/progress', '🏆', T('내 기록', 'My page')]]
       .map(([h, i, n]) => '<a href="' + h + '"' + ((location.hash || '#/') === h ? ' class="on"' : '') + '><i>' + i + '</i>' + n + '</a>').join('');
     document.getElementById('me').innerHTML = A.avatar(ava(db.cur));

@@ -111,6 +111,7 @@ details.good{background:var(--good)}details.bad{background:var(--bad)}summary{cu
 :root{--accent:#0f8a6a;--bg:#f2fbf6}
 body{background-image:radial-gradient(#c9eedd 1.6px,transparent 1.7px)}
 header{background:linear-gradient(100deg,#0f8a6a,#2b7de0)}
+#brand span{display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;line-height:1.15}#brand small{font-size:.72em;font-weight:700;padding:2px 9px;border-radius:12px;background:#ffffff2e}#brand small i{font-style:normal}@media(max-width:480px){#brand{flex:1 1 0;min-width:0}#brand span{min-width:0}#brand small i{display:none}#brand span{flex-direction:column;align-items:flex-start}#brand small{font-size:.62em}}
 .emo{width:84px;height:84px;border-radius:24px;display:grid;place-items:center;font-size:46px;line-height:1;background:linear-gradient(135deg,#dff6e9,#dcebff);flex:none}.emo.small{width:46px;height:46px;font-size:25px;border-radius:14px}
 sub{font-size:.7em}.key{border-style:solid;background:#fff}
 .words{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px}
