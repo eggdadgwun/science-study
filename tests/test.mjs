@@ -17,7 +17,7 @@ const even = (p, W, lo = 0.15) => { const m = MS.paperMarks(p), all = Object.val
 const both = (o, w) => {
   if (!o || typeof o.ko !== 'string' || typeof o.en !== 'string' || !o.ko.trim() || !o.en.trim()) return bad(w, '빈 글 ' + JSON.stringify(o));
   if (KO.test(o.en)) bad(w, '영어에 한글: ' + o.en.slice(0, 80));
-  for (const s of [o.ko, o.en]) { if (/undefined|NaN(?![A-Z])|Infinity|\[object/.test(s)) bad(w, '깨진 값: ' + s.slice(0, 80)); if (/\s(\/\/|→\s*$)/.test(s)) bad(w, '구분자 남음: ' + s.slice(0, 80)); }
+  for (const s of [o.ko, o.en]) { if (/undefined|NaN(?![A-Z₃])|Infinity|\[object/.test(s)) bad(w, '깨진 값: ' + s.slice(0, 80)); if (/\s(\/\/|→\s*$)/.test(s)) bad(w, '구분자 남음: ' + s.slice(0, 80)); }
 };
 const item = (it, w) => {
   both(it.q, w); both(it.explain, w);
@@ -29,12 +29,12 @@ const item = (it, w) => {
 };
 /* 그림: 글자끼리 겹치거나 화면 밖으로 나가는지 */
 const pics = (p, w) => { for (const l of ['ko', 'en']) { let s; try { s = MS.picFig(p, l); } catch (e) { bad(w, '그림 오류 ' + p.kind + ' ' + e.message); continue; }
-  if (!/^<svg/.test(s) || /NaN(?![A-Z])|undefined/.test(s)) bad(w, l + ' 그림 깨짐 ' + p.kind);
+  if (!/^<svg/.test(s) || /NaN(?![A-Z₃])|undefined/.test(s)) bad(w, l + ' 그림 깨짐 ' + p.kind);
   if (l === 'en' && KO.test(s)) bad(w, '영어 그림에 한글 ' + p.kind);
   const vb = (s.match(/viewBox="([^"]+)"/) || [])[1].split(' ').map(Number), b = MS.keyBoxes;
   b.forEach((a, i) => { if (a.x0 < vb[0] - 1 || a.x1 > vb[0] + vb[2] + 1 || a.y0 < vb[1] - 2 || a.y1 > vb[1] + vb[3] + 2) bad(w, l + ' ' + p.kind + ' 밖으로 나감: ' + a.s);
     for (const c of b.slice(i + 1)) { const x = Math.min(a.x1, c.x1) - Math.max(a.x0, c.x0), y = Math.min(a.y1, c.y1) - Math.max(a.y0, c.y0); if (x > 3 && y > 4) bad(w, l + ' ' + p.kind + ' 겹침: ' + a.s + ' × ' + c.s); } }); } };
-const draw = (f, w, s) => { try { const r = f(); if (/NaN(?![A-Z])|undefined|[가-힣]/.test(r)) bad(w, '장면 깨짐 ' + s); } catch (e) { bad(w, '장면 오류 ' + e.message + ' : ' + s); } };
+const draw = (f, w, s) => { try { const r = f(); if (/NaN(?![A-Z₃])|undefined|[가-힣]/.test(r)) bad(w, '장면 깨짐 ' + s); } catch (e) { bad(w, '장면 오류 ' + e.message + ' : ' + s); } };
 if (MS.units.length !== 51) bad('전체', '단원 ' + MS.units.length);
 const counts = [];
 for (const u of MS.units) {
@@ -70,7 +70,7 @@ for (const c of MS.courses) {
     if (K.n !== 10) bad(c.id, k + ' 회차 수 ' + K.n);
     if (k === 'mid' && (us.length < 2 || us.length > all.length / 2 || us.some((id, i) => id !== all[i]))) bad(c.id, '중간고사 범위 ' + us);
     const check = (a, W) => { even(a, W); if (a.mc.length !== K.size) bad(W, '객관식 ' + a.mc.length); if (a.mc.filter(q => q.fig).length < K.size * 0.6) bad(W, '그림 부족 ' + a.mc.filter(q => q.fig).length); if (a.short.length !== K.short || a.match.terms.length !== K.terms || a.minutes !== K.minutes) bad(W, '구성'); a.mc.concat(a.calc).forEach(q => item(q, W)); const ids = a.mc.concat(a.short, a.calc, a.match.terms); if (ids.some(q => !us.includes(q.unit))) bad(W, '범위 밖 문제'); if (us.some(id => !ids.some(q => q.unit === id))) bad(W, '빠진 단원'); if (new Set(a.mc.map(q => q.id)).size !== a.mc.length) bad(W, '객관식 중복'); };
-    for (let n = 0; n < K.n; n++) { const a = MS.examPaper(c.id, k, n), W = c.id + ' ' + k + ' ' + (n + 1) + '회'; if (JSON.stringify(a) !== JSON.stringify(MS.examPaper(c.id, k, n))) bad(W, '매번 다름'); check(a, W); used.forEach((b, j) => { const every = shared(a, b, p => p.mc.concat(p.short, p.calc, p.match.terms)); if (Math.floor(j / K.block) === Math.floor(n / K.block) && every) bad(W, (j + 1) + '회와 겹침 ' + every); if (shared(a, b, p => p.short) > Math.ceil(K.short / 2) || shared(a, b, p => p.mc) > K.size / 2) bad(W, (j + 1) + '회와 너무 비슷함 ' + shared(a, b, p => p.short) + ' ' + shared(a, b, p => p.mc)); }); used.push(a); if (a.calc.length !== Math.min(K.calc, us.reduce((t, id) => t + MS.unit(id).gens.filter(g => g[0] === 2).length, 0))) bad(W, '계산 문제 ' + a.calc.length); const pool = MS.units.filter(u => us.includes(u.id)).flatMap(u => u.tasks); if (k === 'mid' && 'TCA'.split('').some(c => pool.filter(q => q.cat === c).length >= K.block && !a.short.some(q => q.cat === c))) bad(W, '서술형 영역 ' + a.short.map(q => q.cat)); }
+    for (let n = 0; n < K.n; n++) { const a = MS.examPaper(c.id, k, n), W = c.id + ' ' + k + ' ' + (n + 1) + '회'; if (JSON.stringify(a) !== JSON.stringify(MS.examPaper(c.id, k, n))) bad(W, '매번 다름'); check(a, W); used.forEach((b, j) => { const every = shared(a, b, p => p.mc.concat(p.short, p.calc, p.match.terms)); if (Math.floor(j / K.block) === Math.floor(n / K.block) && every) bad(W, (j + 1) + '회와 겹침 ' + every); if (shared(a, b, p => p.short) > (k === 'mid' ? 0 : Math.ceil(K.short / 2)) || shared(a, b, p => p.mc) > K.size / 2) bad(W, (j + 1) + '회와 너무 비슷함 ' + shared(a, b, p => p.short) + ' ' + shared(a, b, p => p.mc)); }); used.push(a); if (a.calc.length !== Math.min(K.calc, us.reduce((t, id) => t + MS.unit(id).gens.filter(g => g[0] === 2).length, 0))) bad(W, '계산 문제 ' + a.calc.length); const pool = MS.units.filter(u => us.includes(u.id)).flatMap(u => u.tasks); if (k === 'mid' && 'TCA'.split('').some(c => pool.filter(q => q.cat === c).length >= K.block && !a.short.some(q => q.cat === c))) bad(W, '서술형 영역 ' + a.short.map(q => q.cat)); }
     for (let r = 0; r < 20; r++) check(MS.randomPaper(c.id, k), c.id + ' ' + k + ' 랜덤');
   }
 }

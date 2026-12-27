@@ -35,6 +35,7 @@
 - `js/content/test*.js` 그림 시험 문제와 채점 기준, `js/paper.js` 시험지 만들기
 - `js/content/write*.js` 성취 평가표에 맞춘 서술형 (탐구 설계·의사소통·적용)
 - `js/content/model*.js` 그 서술형의 수준 4 모범 답안
+- `js/content/write2-*.js` 중간고사 단원에 더 쓴 서술형 (채점 기준과 모범 답안을 함께 적음)
 - `js/content/formula.js` 시험지 공식표 (계산 문제를 넣으면 필요한 공식도 여기에)
 - `js/pics3.js` 시험 그림(그래프, 표, 번호 붙은 그림), `js/pics.js` 개념 그림, `js/pics2.js` 풀이 그림, `js/scene.js` 만화와 장면
 - `js/app.js` 화면
