@@ -23,7 +23,10 @@
         const a = lay(m[7], z); put(a, z * 0.62, 0); const W = a.w;
         out.push([w, (x, y, col) => '<path d="M' + n1(x + z * 0.05) + ' ' + n1(y - z * 0.3) + 'l' + n1(z * 0.13) + ' ' + n1(-z * 0.06) + 'l' + n1(z * 0.17) + ' ' + n1(z * 0.42) + 'l' + n1(z * 0.2) + ' ' + n1(-z * 1.02) + 'h' + n1(W + z * 0.1) + '" fill="none" stroke="' + col + '" stroke-width="1.8"/>']);
         w += W + z * 0.72; up = Math.max(up, z);
-      } else run(m[0], 0, 1);
+      } else m[0].split(MS.art.glyphRun).forEach((p, i) => {
+        if (!p) return; if (!(i % 2) || !MS.art.glyph(p)) return run(p, 0, 1);
+        const W = z * 1.3; out.push([w + W / 2, (x, y) => MS.art.glyphAt(p, x, y - z * 0.36, z * 1.25)]); w += W; up = Math.max(up, z);
+      });
     }
     return { w, up, dn, draw: (x, y, col) => out.map(([dx, f]) => f(x + dx, y, col)).join('') };
   };
@@ -43,7 +46,7 @@
   const el = (x, y, rx, ry, fill = 'none', stroke = INK, w = 2.5, dash) => '<ellipse cx="' + n1(x) + '" cy="' + n1(y) + '" rx="' + n1(rx) + '" ry="' + n1(ry) + '" fill="' + fill + '" stroke="' + stroke + '" stroke-width="' + w + '"' + (dash ? ' stroke-dasharray="6 5"' : '') + '/>';
   /* 알약 모양 글상자. y 는 가운데 */
   const b = (x, y, s, fill = C.cream, z = 16, col = INK) => { const v = say(s); let q = z, g = lay(v, q); while (g.w > 330) g = lay(v, q -= 0.5); const h = g.up + g.dn + 12, w = g.w + 22; x = Math.max(w / 2 + 3, Math.min(357 - w / 2, x)); return k(x - w / 2, y - h / 2, w, h, fill, 'none', Math.min(14, h / 2)) + t(x, y - h / 2 + 6 + g.up, s, q, col); };
-  const S = (h, ...p) => '<svg viewBox="0 0 360 ' + h + '" class="pic key" aria-hidden="true">' + p.flat(9).join('') + '</svg>';
+  const S = (h, ...p) => '<svg viewBox="0 0 360 ' + h + '" class="pic key" aria-hidden="true">' + MS.art.calm(p.flat(9).join('')) + '</svg>';
   const FILL = [C.sky, C.rose, C.cream, C.mint, C.lav, C.peach];
   /* 계단식 풀이: [식, 다음 화살표 옆 설명] */
   const flow = (items, more = '') => {

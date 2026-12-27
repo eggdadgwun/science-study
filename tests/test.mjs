@@ -77,6 +77,15 @@ for (const c of MS.courses) {
     for (let r = 0; r < 20; r++) check(MS.randomPaper(c.id, k), c.id + ' ' + k + ' 랜덤');
   }
 }
+/* 그림에 쓰는 이모지는 모두 삽화가 있어야 하고, 그린 결과에 이모지 글자가 남으면 안 됨 */
+{ const A = MS.art, RX = /\p{Emoji_Presentation}|\p{Extended_Pictographic}\ufe0f|\u20e3|[\u{1F1E6}-\u{1F1FF}]/u;
+  for (const k of A.glyphKeys) try { if (/NaN|undefined/.test(A.glyph(k))) bad('삽화', k); } catch (e) { bad('삽화', k + ' ' + e.message); }
+  const look = (s, w) => { for (const m of s.matchAll(/<text[^>]*>([^<]*)</g)) if (RX.test(m[1])) bad(w, '이모지가 삽화로 안 바뀜 ' + m[1]); };
+  const pic = (p, w) => p && ['ko', 'en'].forEach(L => look(MS.picFig(p, L), w));
+  for (const u of MS.units) { look(A.icon(u.id), u.id);
+    u.topics.forEach((t, i) => { (t.comic || []).forEach(p => look(MS.scene.panel(p.s, 'day'), u.id + ' 만화 ' + i)); if (t.past) look(MS.scene.past(1900, t.past.n.en, t.past.s), u.id + ' 역사 ' + i); pic(t.pic, u.id + ' 개념 ' + i); });
+    u.examples.forEach((e, i) => { if (e.scene) look(MS.scene.strip(e.scene), u.id + ' 예제 ' + i); pic(e.pic, u.id + ' 풀이 ' + i); });
+    [...u.figs, ...u.tasks].forEach(q => pic(q.fig, u.id + ' 문제 ' + (q.id || ''))); } }
 const v = globalThis.APP_VERSION || (globalThis.window && window.APP_VERSION), top = (read('CHANGELOG.md').match(/v(\d+\.\d+\.\d+)/) || [])[1];
 if (v !== top) bad('버전', v + ' ≠ ' + top);
 const list = [...errs.keys()];

@@ -13,7 +13,7 @@
     gem: path('M-13 -16H13L23 -4L0 21L-23 -4Z', K, '#7fd4ff', 2.5) + path('M-13 -16L-7 -4L0 21L7 -4L13 -16M-23 -4H23M-7 -4L0 -16L7 -4', K, 'none', 2) + path('M-15 -10L-18 -6', C.white, 'none', 3),
     flame: path('M0 -24Q3 -12 12 -5Q20 4 15 14Q10 23 0 23Q-10 23 -15 14Q-19 4 -10 -5Q-7 -2 -6 1Q-3 -9 0 -24Z', K, C.orange, 2.5) + path('M0 0Q9 8 6 15Q3 20 0 20Q-4 20 -7 15Q-9 9 0 0Z', 'none', C.yellow, 0),
     paper: '<g transform="rotate(-6)">' + rect(-16, -21, 32, 42, C.white, 4, S(2.5)) + path('M-9 -12H9M-9 -5H4', C.grey, 'none', 3) + path('M-9 8L-2 15L11 0', C.green, 'none', 5) + '</g>',
-    star: star(0, 1, 24, C.yellow, { ...S(2.5), 'stroke-linejoin': 'round' }) + circ(-5, 0, 2, K) + circ(5, 0, 2, K) + path('M-4 5q4 4 8 0', K, 'none', 2),
+    star: star(0, 1, 24, C.yellow, { ...S(2.5), 'stroke-linejoin': 'round' }),
     crown: path('M-22 14L-24 -11L-11 0L0 -19L11 0L24 -11L22 14Z', K, C.yellow, 2.5) + circ(-24, -12, 3.5, C.pink, S(2)) + circ(24, -12, 3.5, C.pink, S(2)) + circ(0, -20, 3.5, C.blue, S(2)) + circ(0, 6, 4, C.red, S(2)),
     book: path('M0 -13Q-11 -21 -24 -16V14Q-11 9 0 17Q11 9 24 14V-16Q11 -21 0 -13Z', K, C.white, 2.5) + path('M0 -13V17M-18 -8Q-11 -10 -6 -6M-18 0Q-11 -2 -6 2M18 -8Q11 -10 6 -6M18 0Q11 -2 6 2', C.blue, 'none', 2.5),
     target: circ(-1, 1, 21, C.red, S(2.5)) + circ(-1, 1, 14, C.white) + circ(-1, 1, 7, C.red) + path('M-1 1L18 -18', K, 'none', 3) + path('M13 -20L15 -14L21 -13L25 -19L19 -20L18 -25Z', K, C.yellow, 2)
@@ -52,16 +52,16 @@
       + (on ? g(50, 46, 1.02, E[k]) + path('M27 32Q31 24 38 21', C.white, 'none', 4) : '<g opacity=".28">' + g(50, 46, 1.02, E[k]) + '</g>' + path('M43 45V38a7 7 0 0 1 14 0v7', '#7d879b', 'none', 4) + rect(38, 44, 24, 19, '#7d879b', 5) + circ(50, 53, 3, C.white))
       + (on ? star(88, 14, 8, C.yellow, S(1.5)) : ''), 'medal'); };
 
-  /* 꽃 화분: 그날 푼 문제가 많을수록 씨앗 → 새싹 → 봉오리 → 꽃 → 활짝 웃는 꽃(20문제) */
+  /* 꽃 화분: 그날 푼 문제가 많을수록 씨앗 → 새싹 → 봉오리 → 꽃 → 활짝 핀 꽃(20문제) */
   LG.stage = n => (n >= 20 ? 4 : n >= 10 ? 3 : n >= 5 ? 2 : n >= 1 ? 1 : 0);
   LG.pot = (n, i) => { const q = LG.stage(n), top = [118, 96, 72, 52, 40][q], c = [C.pink, C.purple, C.blue, C.orange, C.red, '#e86fd0', '#4fb8ee'][i % 7], leaf = (y, s) => path('M50 ' + y + 'q' + 5 * s + ' -15 ' + 22 * s + ' -13q' + -2 * s + ' 14 ' + -22 * s + ' 13Z', K, '#7ddc9b', 2);
     const petals = (r, d, w) => Array.from({ length: 8 }, (_, k) => el(50, top - d, w, r, c, 'stroke="' + K + '" stroke-width="2" transform="rotate(' + k * 45 + ' 50 ' + top + ')"')).join('');
     return svg(100, 160, (q ? path('M50 122V' + top, '#2f9e6b', 'none', 5) : '') + (q >= 1 ? leaf(q > 1 ? 112 : top + 8, 1) + leaf(q > 1 ? 104 : top + 5, -1) : '')
       + (q === 2 ? path('M50 ' + (top + 12) + 'Q36 ' + top + ' 50 ' + (top - 20) + 'Q64 ' + top + ' 50 ' + (top + 12) + 'Z', K, c, 2.5) + path('M39 ' + (top + 2) + 'Q50 ' + (top + 20) + ' 61 ' + (top + 2), K, '#7ddc9b', 2) : '')
       + (q === 3 ? petals(10, 14, 7) + circ(50, top, 9, C.yellow, S(2)) : '')
-      + (q === 4 ? petals(13, 20, 9) + circ(50, top, 15, C.yellow, S(2.5)) + circ(45, top - 2, 2, K) + circ(55, top - 2, 2, K) + path('M45 ' + (top + 4) + 'q5 5 10 0', K, 'none', 2) + star(88, 14, 8, C.yellow, S(1.5)) + star(12, 22, 6, C.yellow, S(1.5)) : '')
+      + (q === 4 ? petals(13, 20, 9) + circ(50, top, 15, C.yellow, S(2.5)) + star(88, 14, 8, C.yellow, S(1.5)) + star(12, 22, 6, C.yellow, S(1.5)) : '')
       + el(50, 124, 25, 6, '#8a5a36', 'stroke="' + K + '" stroke-width="2"') + (q ? '' : el(50, 118, 6, 4.5, '#ffe9c9', 'stroke="' + K + '" stroke-width="2"'))
-      + path('M27 127H73L67 154H33Z', K, q === 4 ? C.yellow : '#e88b5a') + rect(22, 121, 56, 11, q === 4 ? '#ffe08a' : '#f3a273', 4, S()) + (q ? circ(43, 140, 2.2, K) + circ(57, 140, 2.2, K) + path('M46 144q4 4 8 0', K, 'none', 2) : path('M39 141q4 3 8 0M53 141q4 3 8 0', K, 'none', 2)), 'pot'); };
+      + path('M27 127H73L67 154H33Z', K, q === 4 ? C.yellow : '#e88b5a') + rect(22, 121, 56, 11, q === 4 ? '#ffe08a' : '#f3a273', 4, S()), 'pot'); };
 
   /* 발자국 도장, 20문제를 넘긴 날은 별 도장 */
   LG.stamp = big => svg(60, 60, big ? circ(30, 30, 28, '#fff1c2') + star(30, 31, 25, C.yellow, S(2.5)) + g(30, 33, 0.42, paw(K)) : circ(30, 30, 28, C.mint) + g(30, 31, 0.9, paw('#2f9e6b')), 'stamp');
@@ -75,15 +75,16 @@
     const at = t => [64 + 420 * t, 214 - 104 * t + 20 * Math.sin(t * 7)], line = (a, b) => 'M' + Array.from({ length: 41 }, (_, i) => at(a + (b - a) * i / 40).map(v => v.toFixed(1)).join(' ')).join('L'), t = Math.max(0, Math.min(1, part)), [x, y] = at(t * 0.93), [fx, fy] = at(1);
     const cloud = (cx, cy, k) => g(cx, cy, k, circ(-20, 4, 14, C.white) + circ(0, -5, 19, C.white) + circ(21, 4, 14, C.white) + rect(-32, 3, 66, 15, C.white, 8)), tree = (cx, cy, k, c) => g(cx, cy, k, rect(-5, 14, 10, 20, '#a8683a', 2, S(2.5)) + path('M0 -42L25 -6H-25ZM0 -22L30 18H-30Z', K, c, 2.5));
     const bloom = (cx, cy, c) => [0, 1, 2, 3, 4].map(i => circ((cx + 6 * Math.cos(i * 1.257)).toFixed(1), (cy + 6 * Math.sin(i * 1.257)).toFixed(1), 4, c)).join('') + circ(cx, cy, 3.5, C.yellow);
-    return svg(640, 270, '<defs><clipPath id="lgtrail"><rect width="640" height="270" rx="24"/></clipPath></defs><g clip-path="url(#lgtrail)">' + rect(0, 0, 640, 270, '#cdeaff', 0)
-      + circ(78, 58, 40, '#ffe9a8') + circ(78, 58, 28, C.yellow) + circ(69, 55, 2.8, K) + circ(87, 55, 2.8, K) + path('M71 64q7 7 14 0', K, 'none', 2.5) + cloud(178, 48, 0.95) + cloud(360, 34, 0.7)
+    return svg(640, 270, MS.art.calm('<defs><clipPath id="lgtrail"><rect width="640" height="270" rx="24"/></clipPath></defs><g clip-path="url(#lgtrail)">' + rect(0, 0, 640, 270, '#cdeaff', 0)
+      + circ(78, 58, 40, '#ffe9a8') + circ(78, 58, 28, C.yellow) + cloud(178, 48, 0.95) + cloud(360, 34, 0.7)
       + path('M130 200L270 52L410 200Z', 'none', '#b6c8f5', 0) + path('M238 86L270 52L302 86L286 80L270 92L254 80Z', 'none', C.white, 0) + path('M320 190L452 30L600 190Z', 'none', '#9db3ee', 0) + path('M422 66L452 30L485 66L468 60L453 74L438 60Z', 'none', C.white, 0)
       + path('M0 196L' + Array.from({ length: 41 }, (_, i) => at(i / 40)).map(([p, q]) => p.toFixed(1) + ' ' + (q - 24).toFixed(1)).join('L') + 'Q560 90 640 104V270H0Z', 'none', '#a5e3bd', 0) + path('M0 238Q170 188 340 214T640 150V270H0Z', 'none', '#7fd3a2', 0)
       + tree(30, 168, 0.8, '#4fbf85') + tree(604, 104, 0.8, '#4fbf85') + tree(186, 152, 0.6, '#5fcb94') + tree(398, 200, 0.7, '#4fbf85')
       + path(line(0, 1), '#fff6dd', 'none', 20) + path(line(0, 1), '#d9b98a', 'none', 3, { 'stroke-dasharray': '2 12' }) + (t > 0.01 ? path(line(0, t * 0.93), C.orange, 'none', 7) : '')
       + bloom(120, 246, C.pink) + bloom(232, 236, C.white) + bloom(440, 246, '#ffd3e0') + bloom(604, 214, C.pink) + bloom(468, 226, C.white)
-      + path('M' + fx + ' ' + fy.toFixed(1) + 'V' + (fy - 84).toFixed(1), K, 'none', 5) + path('M' + fx + ' ' + (fy - 82).toFixed(1) + 'h66l-14 18l14 18h-66Z', K, C.red, 3) + MS.art.text(fx + 27, fy - 57, 'Lv.' + (lv + 1), 19, C.white, 'middle', 800)
+      + path('M' + fx + ' ' + fy.toFixed(1) + 'V' + (fy - 84).toFixed(1), K, 'none', 5) + path('M' + fx + ' ' + (fy - 82).toFixed(1) + 'h66l-14 18l14 18h-66Z', K, C.red, 3) + MS.art.text(fx + 27, fy - 57, 'Lv.' + (lv + 1), 19, C.white, 'middle', 800))
       + put(mascot(t >= 0.6 ? 'cheer' : 'happy', 'lgr'), 522, fy - 26, 100, 108)
       + el(x.toFixed(1), (y + 2).toFixed(1), 27, 7, '#27304a', 'opacity=".18"') + put(avatar(av, 'lga'), x - 41, y - 80, 82, 85) + '</g>', 'trail');
   };
+  ['ico', 'chip', 'sign', 'medal', 'pot', 'stamp', 'cup'].forEach(k => { const f = LG[k]; LG[k] = (...a) => MS.art.calm(f(...a)); });
 })(typeof window !== 'undefined' ? window : globalThis);

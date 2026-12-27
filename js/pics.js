@@ -4,7 +4,7 @@
   const FILL = [sk, pk, yl, mn, lv, pc], EMO = /^((?:\p{Extended_Pictographic}|[\u{1F1E6}-\u{1F1FF}])[\uFE0F\u200D\p{Extended_Pictographic}\u{1F1E6}-\u{1F1FF}]*)\s*(.*)$/u;
   const item = s => { const m = EMO.exec(s.trim()); return m ? { e: m[1], s: m[2] } : { e: '', s: s.trim() }; };
   const list = (s, sep) => s.split(sep).map(v => v.trim()).filter(Boolean);
-  const emo = (x, y, e, z = 30) => '<text x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" font-size="' + z + '" text-anchor="middle">' + e + '</text>';
+  const emo = (x, y, e, z = 30) => MS.art.glyphAt(e, x, y - z * 0.36, z * 1.12) || '<text x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" font-size="' + z + '" text-anchor="middle">' + e + '</text>';
   /* 폭에 맞춰 줄바꿈 */
   const wrap = (s, z, w) => { const out = []; let cur = ''; s.split(' ').forEach(p => { const n = cur ? cur + ' ' + p : p; if (cur && X.wide(n, z) > w) { out.push(cur); cur = p; } else cur = n; }); return out.concat(cur); };
   /* 가운데 y 기준 여러 줄 */
