@@ -280,6 +280,24 @@
     save(); paperView(); window.scrollTo(0, 0); if (pct >= 80) confetti();
   }
 
+  /* 짧은 정답지: 정답 글자, 채점 기준, 모범 답안만. 제목은 시험지의 말로, 나머지는 보는 사람의 말로 */
+  function answerKey(s) {
+    const p = s.paper, all = MS.paperMarks(p), total = Object.values(all).reduce((a, b) => a + b, 0), mk = n => ' <span class="mk">[' + n + T('점', n === 1 ? ' mark' : ' marks') + ']</span>', cat = c => ' <i class="cat">' + c + '</i>';
+    let no = 0;
+    const grid = a => '<div class="kg">' + a.map(k => '<span>' + (++no) + '. <b>' + ABCD[k] + '</b></span>').join('') + '</div>', ticks = a => '<ul>' + a.map(t => '<li>' + fmt(t) + '</li>').join('') + '</ul>', part = (t, n) => '<h3 class="part">' + t + mk(n) + '</h3>';
+    return '<article class="paper akey"><div class="ph"><div><h2>' + within(s.lang, () => esc(P(s.title))) + '</h2></div><div class="nm"><p><b>' + T('정답지', 'Answer Key') + '</b> · ' + T('전체 ', 'Total: ') + total + T('점', ' marks') + '</p></div></div>' +
+      (p.mc.length ? part(T('객관식', 'Multiple Choice'), p.mc.length) + grid(p.mc.map(q => q.answer)) : '') +
+      (p.match ? part(T('짝짓기', 'Matching'), p.match.terms.length) + grid(p.match.terms.map((_, i) => p.match.order.indexOf(i))) : '') +
+      (p.short.length ? part(T('서술형', 'Short Answer'), p.short.reduce((a, q) => a + q.pts.length, 0)) + '<p class="dir">' + T('답에 들어 있는 것마다 1점이에요.', 'Give 1 mark for each point included.') + '</p>' + p.short.map(q => '<div class="kq"><b>' + (++no) + '.</b>' + mk(q.pts.length) + cat(q.cat) + ticks(q.pts) + (q.model ? '<p class="km"><b>' + T('수준 4 모범 답안', 'Level 4 answer') + '</b> · ' + fmt(q.model) + '</p>' : '') + '</div>').join('') : '') +
+      (p.calc.length ? part(T('계산 문제', 'Problem Solving'), p.calc.length * 4) + '<p class="dir">' + T('문제마다 아래 네 가지에 1점씩이에요.', 'For each question, give 1 mark for each of these four points.') + '</p><div class="k4">' + ticks(CALC) + '</div>' + p.calc.map(q => '<div class="kq"><b>' + (++no) + '.</b> <b class="ka">' + fmt(q.choices[q.answer]) + '</b><p>' + fmt(q.explain) + '</p></div>').join('') : '') + '</article>';
+  }
+  /* 화면에는 안 보이고 종이에만 나온다. 끝나면 치워서 다음 인쇄는 다시 시험지 */
+  const dropKey = () => { document.body.classList.remove('keyprint'); document.querySelectorAll('.akey').forEach(e => e.remove()); };
+  function printKey() {
+    const s = session; if (s.state === 'write' && !confirm(T('정답지에는 답이 모두 나와요. 인쇄할까요?', 'The answer key shows every answer. Print it?'))) return;
+    dropKey(); app.insertAdjacentHTML('beforeend', answerKey(s)); document.body.classList.add('keyprint'); window.print();
+  }
+
   function paperView() {
     const s = session, p = s.paper, w = s.state === 'write', PL = f => within(s.lang, f), all = MS.paperMarks(p), total = Object.values(all).reduce((a, b) => a + b, 0), score = tally(s);
     let no = 0, part = 0;
@@ -311,7 +329,7 @@
       (p.match ? head(T('짝짓기', 'Matching'), T('용어마다 알맞은 뜻의 글자를 고르세요.', 'Write the letter of the correct definition beside each term.'), p.match.terms.length) + matchHtml() : '') +
       (p.short.length ? head(T('서술형', 'Short Answer'), T('완전한 문장으로 답하고, 그림이나 자료가 있으면 근거로 쓰세요. 동그라미 글자는 평가 영역이에요.', 'Answer in full sentences and refer to any figure or data. The circled letter shows the category.'), p.short.reduce((a, q) => a + q.pts.length, 0)) + shortHtml() : '') +
       (p.calc.length ? head(T('계산 문제', 'Problem Solving'), T('풀이 과정을 모두 쓰세요. 답에는 단위를 붙이세요.', 'Show all your work. Include units in your answer.'), p.calc.length * 4) + calcHtml() : ''));
-    app.innerHTML = '<div class="top ptop"><button id="pquit" aria-label="' + T('나가기', 'Quit') + '">✕</button><button id="plang">🌐 ' + (s.lang === 'en' ? '한국어' : 'English') + '</button><button id="pprint">🖨️ ' + T('인쇄', 'Print') + '</button>' + (w && s.minutes ? '<b id="clock">' + clock(s) + '</b>' : '<span></span>') + '</div>' + banner + '<article class="paper' + (w ? '' : ' marked') + '" lang="' + s.lang + '">' + sheet + '<p class="end">— ' + PL(() => T('수고했어요', 'End of test')) + ' —</p></article><div class="actions">' + (w ? '<button class="primary grow" id="phand">' + T('제출하기', 'Submit') + '</button>' : s.state === 'mark' ? '<button class="primary grow" id="pdone">' + T('채점 끝내기', 'Finish marking') + '</button>' : '') + '</div>';
+    app.innerHTML = '<div class="top ptop"><button id="pquit" aria-label="' + T('나가기', 'Quit') + '">✕</button><button id="plang">🌐 ' + (s.lang === 'en' ? '한국어' : 'English') + '</button><button id="pprint">🖨️ ' + T('인쇄', 'Print') + '</button><button id="pkey">🔑 ' + T('정답지', 'Key') + '</button>' + (w && s.minutes ? '<b id="clock">' + clock(s) + '</b>' : '<span></span>') + '</div>' + banner + '<article class="paper' + (w ? '' : ' marked') + '" lang="' + s.lang + '">' + sheet + '<p class="end">— ' + PL(() => T('수고했어요', 'End of test')) + ' —</p></article><div class="actions">' + (w ? '<button class="primary grow" id="phand">' + T('제출하기', 'Submit') + '</button>' : s.state === 'mark' ? '<button class="primary grow" id="pdone">' + T('채점 끝내기', 'Finish marking') + '</button>' : '') + '</div>';
     const on = (id, f) => { const e = document.getElementById(id); if (e) e.onclick = f; };
     /* 답을 고를 때 화면을 새로 그리지 않아 쓰던 글이 그대로 남음 */
     app.querySelectorAll('[data-mc]').forEach(b => b.onclick = () => { const [i, k] = b.dataset.mc.split('.').map(Number); s.mc[i] = s.mc[i] === k ? null : k; b.parentNode.querySelectorAll('button').forEach((x, j) => x.classList.toggle('sel', s.mc[i] === j)); });
@@ -322,8 +340,9 @@
     // 공식표와 모범 답안은 접혀 있어도 인쇄할 때는 펼치고, 끝나면 되돌린다 (Ctrl+P도 같다). 채점한 시험지에서는 안 쓴 답 줄을 빼고, 쓴 답은 길어도 다 나오게 한다
     let shut = [];
     window.onbeforeprint = () => { shut = [...document.querySelectorAll('.sheetf:not([open]),.model:not([open])')]; shut.forEach(d => { d.open = true; }); app.querySelectorAll('.paper textarea').forEach(b => { b.classList.toggle('has', !!b.value.trim()); b.style.minHeight = w ? b.rows * 32 + 'px' : ''; }); };
-    window.onafterprint = () => { shut.forEach(d => { d.open = false; }); shut = []; app.querySelectorAll('.paper textarea').forEach(b => { b.style.minHeight = ''; }); };
-    on('pprint', () => window.print());
+    window.onafterprint = () => { shut.forEach(d => { d.open = false; }); shut = []; app.querySelectorAll('.paper textarea').forEach(b => { b.style.minHeight = ''; }); dropKey(); };
+    on('pprint', () => { dropKey(); window.print(); });
+    on('pkey', printKey);
     on('pquit', () => { const used = s.mc.some(v => v !== null) || Object.values(s.text).some(Boolean); if (w && used && !confirm(T('나가면 쓴 답이 지워져요. 나갈까요?', 'Your answers will be lost. Leave?'))) return; go(s.back); });
     on('phand', () => { const blank = s.mc.filter(v => v === null).length + s.pair.filter(v => v === '').length; if (blank && !confirm(T('안 푼 문제가 ' + blank + '개 있어요. 제출할까요?', blank + ' unanswered. Submit anyway?'))) return; handIn(); });
     on('pdone', closePaper);
