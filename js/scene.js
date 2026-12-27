@@ -1,6 +1,6 @@
 /* 만화 칸과 장면. 토큰을 빈칸으로 나눔: 이모지, 짧은 글, / 는 다음 줄, [이름] 은 아래 SP 의 작은 그림 */
 (function (G) {
-  const MS = G.MS, A = MS.art, { C, owl, avatar } = A, X = MS.keyLib, { st, l, o, k, a, el, I, sk, pk, yl, mn, lv, pc } = X;
+  const MS = G.MS, A = MS.art, { C, mascot, avatar } = A, X = MS.keyLib, { st, l, o, k, a, el, I, sk, pk, yl, mn, lv, pc } = X;
   const EMO = /^[\p{Extended_Pictographic}\u{1F1E6}-\u{1F1FF}]/u, xml = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
   const dots = (f, c = C.blue) => f.map(([x, y]) => o(x, y, 4, c, I, 1)).join(''), jar = f => k(-20, -16, 40, 38, '#fff', I, 8) + k(-14, -23, 28, 7, C.grey, I, 2) + f;
   /* 가운데 (0,0), 크기 약 44 */
@@ -84,6 +84,6 @@
     strip: (s, bg = 'lab') => stage(s, 360, 104, bg, 'strip'),
     /* 역사 한 장면: 액자, 인물, 소품, 연도 */
     past: (year, name, s) => '<svg viewBox="0 0 360 150" class="strip past" aria-hidden="true"><rect width="360" height="150" fill="#f7e8c8"/><rect y="118" width="360" height="32" fill="#c99b64"/>' + '<path d="M0 0H360V10Q330 30 300 10T240 10T180 10T120 10T60 10T0 10Z" fill="#b5483f"/>' + '<g transform="translate(14 14) scale(.98)">' + person(name) + '</g>' + '<svg x="100" y="14" width="256" height="98" viewBox="0 0 256 98">' + place(s, 256, 98, 8) + '</svg>' + '</svg>',
-    face: (who, av) => who === 'owl' ? owl('happy', 'face') : who === 'cheer' ? owl('cheer', 'face') : who === 'think' ? owl('think', 'face') : avatar(av, 'face')
+    face: (who, av) => who === 'mascot' ? mascot('happy', 'face') : who === 'cheer' ? mascot('cheer', 'face') : who === 'think' ? mascot('think', 'face') : avatar(av, 'face')
   };
 })(typeof window !== 'undefined' ? window : globalThis);

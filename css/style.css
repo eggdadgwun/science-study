@@ -20,7 +20,7 @@ button:active{transform:translateY(3px);box-shadow:none}button:disabled{cursor:d
 .center.card{text-align:center}
 .hero{display:flex;align-items:center;gap:12px;background:linear-gradient(135deg,#ffe7f0,#e4ecff);border-radius:26px;padding:14px}
 .hero>div:nth-child(2){flex:1}
-.owl{width:96px;height:104px;flex:none;animation:bob 2.4s ease-in-out infinite}
+.mascot{width:96px;height:104px;flex:none;animation:bob 2.4s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(-6px)}}
 .bubble{background:#fff;border-radius:18px;padding:10px 14px;font-weight:700;margin-bottom:8px}
 .chips{display:flex;flex-wrap:wrap;gap:6px}.chips span{background:#fff;border-radius:20px;padding:2px 10px;font-size:.88em;font-weight:700}
@@ -55,13 +55,13 @@ button:active{transform:translateY(3px);box-shadow:none}button:disabled{cursor:d
 .choices .good,.feedback.good{background:var(--good);border-color:#35c28f}.choices .bad,.feedback.bad{background:var(--bad);border-color:#ef5466}
 details.good{background:var(--good)}details.bad{background:var(--bad)}summary{cursor:pointer;font-weight:700}
 .feedback{display:flex;gap:12px;align-items:flex-start;border:2px solid;border-radius:22px;padding:12px;margin-top:12px;animation:pop .3s}
-.feedback .owl{width:70px;height:76px}.feedback p{margin:4px 0}
+.feedback .mascot{width:70px;height:76px}.feedback p{margin:4px 0}
 @keyframes pop{from{transform:scale(.9);opacity:0}}
 .actions{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.mid{justify-content:center}
 .score{font-size:3em;font-weight:800;margin:0;color:var(--accent)}.muted{color:var(--muted)}mark{background:#ffe88a;padding:0 6px;border-radius:6px}
 .confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:9}.confetti i{position:absolute;top:-12px;width:9px;height:14px;border-radius:3px;animation:fall 1.4s ease-in forwards}
 @keyframes fall{to{transform:translateY(105vh) rotate(720deg)}}
-@media(prefers-reduced-motion:reduce){.owl{animation:none}.confetti{display:none}}
+@media(prefers-reduced-motion:reduce){.mascot{animation:none}.confetti{display:none}}
 .row{display:flex;gap:12px;align-items:flex-start;margin:10px 0}.row p{margin:0}
 .avatars{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}.avatars button{padding:4px}.avatars .on{border-color:var(--accent);background:#e8ebff}.avatars .ava{width:56px;height:56px;display:block}
 .week{display:flex;gap:6px;align-items:flex-end;height:140px}.week div{flex:1;text-align:center}.week i{display:block;background:linear-gradient(#8b6cf6,#4f9dff);border-radius:8px 8px 0 0;min-height:3px}
@@ -70,9 +70,9 @@ details.good{background:var(--good)}details.bad{background:var(--bad)}summary{cu
 .fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.25;margin:0 3px;font-size:.92em}
 .fr>span:first-child{border-bottom:2px solid currentColor}.fr>span{padding:0 4px}
 .ov{border-top:2px solid currentColor;padding:0 2px}
-@media(max-width:480px){.hero .owl{width:70px;height:76px}.ring{width:64px;height:64px}.ring span{width:48px;height:48px;font-size:1em}.choices{grid-template-columns:1fr}.badges{grid-template-columns:repeat(2,1fr)}.tabs button{font-size:.85em}}
+@media(max-width:480px){.hero .mascot{width:70px;height:76px}.ring{width:64px;height:64px}.ring span{width:48px;height:48px;font-size:1em}.choices{grid-template-columns:1fr}.badges{grid-template-columns:repeat(2,1fr)}.tabs button{font-size:.85em}}
 
-.say{display:flex;gap:8px;align-items:center}.say .owl{width:64px;height:70px}.say .bubble{flex:1;background:#eef1ff;font-size:1.08em;line-height:1.7;margin:0}
+.say{display:flex;gap:8px;align-items:center}.say .mascot{width:64px;height:70px}.say .bubble{flex:1;background:#eef1ff;font-size:1.08em;line-height:1.7;margin:0}
 .rule{border:2px dashed #ffc83d;border-radius:16px;padding:8px 14px;margin-top:8px}.rule p{margin:4px 0}
 .mat{display:inline-flex;flex-direction:column;vertical-align:middle;border-left:2px solid;border-right:2px solid;border-radius:8px;padding:0 6px;margin:0 3px}.mat>span{display:flex}.mat i{font-style:normal;min-width:1.8em;text-align:center}
 
@@ -107,7 +107,7 @@ details.good{background:var(--good)}details.bad{background:var(--bad)}summary{cu
 /* 예제·실수·OX 그림. 풀이를 열면 빈칸 그림은 숨김 */
 .sol>.key{margin:10px auto}.blank:has(+.sol[open]){display:none}.ox .key{margin:8px auto;border-style:solid;background:#fff}.ox .why p{font-weight:700}
 
-/* ---- 과학 스터디 ---- */
+/* ---- OntaLab ---- */
 :root{--accent:#0f8a6a;--bg:#f2fbf6}
 body{background-image:radial-gradient(#c9eedd 1.6px,transparent 1.7px)}
 header{background:linear-gradient(100deg,#0f8a6a,#2b7de0)}
