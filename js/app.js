@@ -72,7 +72,7 @@
 
   function header() {
     document.documentElement.lang = db.lang;
-    document.getElementById('brand').innerHTML = A.owl('happy', 'logo') + '<span>' + T('수리 과학', 'Suri Science') + '</span>';
+    document.getElementById('brand').innerHTML = '<img class="logo" src="img/logo.svg" alt=""><span>' + T('수리 과학', 'Suri Science') + '</span>';
     document.getElementById('nav').innerHTML = [['#/', '🏠', T('홈', 'Home')], ['#/mock', '📝', T('실전 시험', 'Exam')], ['#/wrong', '🔁', T('오답노트', 'Review')], ['#/progress', '🏆', T('내 기록', 'My page')]]
       .map(([h, i, n]) => '<a href="' + h + '"' + ((location.hash || '#/') === h ? ' class="on"' : '') + '><i>' + i + '</i>' + n + '</a>').join('');
     document.getElementById('me').innerHTML = A.avatar(ava(db.cur));

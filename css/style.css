@@ -3,7 +3,7 @@
 body{margin:0;font:16px/1.6 "Pretendard",system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:var(--bg) radial-gradient(#ffe7b8 1.6px,transparent 1.7px) 0 0/22px 22px}
 header{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px 14px;background:linear-gradient(100deg,#6d5ef8,#4f9dff);color:#fff}
 #brand{display:flex;align-items:center;gap:6px;font-weight:800;font-size:1.2em;text-decoration:none;color:#fff;margin-right:auto}
-.logo{width:40px;height:44px;background:#fff;border-radius:14px;padding:2px}
+.logo{width:44px;height:44px;flex:none}
 #me .ava{width:40px;height:40px;display:block}#user{max-width:120px}
 #update{width:100%;background:#ffc83d;color:#27304a;font-weight:800}#update[hidden]{display:none}
 nav{display:flex;gap:6px;width:100%}

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="OntaLab raccoon">
+  <rect width="128" height="128" rx="30" fill="#CDEDE8"/>
+  <!-- ears -->
+  <path d="M25 53 L27 24 Q28 17 35 20 L58 33 Z" fill="#37424B"/>
+  <path d="M103 53 L101 24 Q100 17 93 20 L70 33 Z" fill="#37424B"/>
+  <path d="M33 43 L34 29 L46 35 Z" fill="#4DB6AC"/>
+  <path d="M95 43 L94 29 L82 35 Z" fill="#4DB6AC"/>
+  <!-- cheek fluff -->
+  <path d="M24 62 L12 75 L21 78 L16 90 L28 90 L30 101 L48 104 L80 104 L98 101 L100 90 L112 90 L107 78 L116 75 L104 62 Z" fill="#FFFFFF"/>
+  <!-- head -->
+  <path d="M64 27 C38 27 22 43 22 65 C22 74 27 80 35 84 L93 84 C101 80 106 74 106 65 C106 43 90 27 64 27 Z" fill="#7B8A96"/>
+  <!-- forehead stripe -->
+  <path d="M64 27 C60 27 57 28 57 28 L61 54 L67 54 L71 28 C71 28 68 27 64 27 Z" fill="#37424B"/>
+  <!-- brows -->
+  <path d="M29 52 Q38 38 55 44 L58 54 L30 62 Z" fill="#FFFFFF"/>
+  <path d="M99 52 Q90 38 73 44 L70 54 L98 62 Z" fill="#FFFFFF"/>
+  <!-- mask -->
+  <path d="M59 55 C45 47 29 54 23 73 C28 87 46 90 58 77 Z" fill="#37424B"/>
+  <path d="M69 55 C83 47 99 54 105 73 C100 87 82 90 70 77 Z" fill="#37424B"/>
+  <!-- muzzle -->
+  <path d="M64 66 C54 72 43 84 43 93 C43 104 53 110 64 110 C75 110 85 104 85 93 C85 84 74 72 64 66 Z" fill="#FFFFFF"/>
+  <!-- lenses -->
+  <circle cx="43" cy="68" r="18" fill="#4DB6AC" fill-opacity="0.3"/>
+  <circle cx="85" cy="68" r="18" fill="#4DB6AC" fill-opacity="0.3"/>
+  <!-- eyes -->
+  <circle cx="45" cy="69" r="9.5" fill="#FFFFFF"/>
+  <circle cx="83" cy="69" r="9.5" fill="#FFFFFF"/>
+  <circle cx="46" cy="70" r="6.5" fill="#1B2329"/>
+  <circle cx="82" cy="70" r="6.5" fill="#1B2329"/>
+  <circle cx="48.5" cy="67.5" r="2.2" fill="#FFFFFF"/>
+  <circle cx="84.5" cy="67.5" r="2.2" fill="#FFFFFF"/>
+  <!-- lens highlights -->
+  <g stroke="#FFFFFF" stroke-linecap="round" stroke-opacity="0.75" fill="none">
+    <path d="M31 67 L41 56" stroke-width="3"/>
+    <path d="M33 73 L36 70" stroke-width="2"/>
+    <path d="M73 67 L83 56" stroke-width="3"/>
+    <path d="M75 73 L78 70" stroke-width="2"/>
+  </g>
+  <!-- frames -->
+  <g fill="none" stroke="#1E7F74" stroke-width="5" stroke-linecap="round">
+    <circle cx="43" cy="68" r="18"/>
+    <circle cx="85" cy="68" r="18"/>
+    <path d="M61 66 Q64 62 67 66"/>
+    <path d="M25 65 L20 62"/>
+    <path d="M103 65 L108 62"/>
+  </g>
+  <!-- nose and mouth -->
+  <path d="M57 88 Q64 84 71 88 Q71 95 64 97 Q57 95 57 88 Z" fill="#1B2329"/>
+  <path d="M64 97 V100 M56 100 Q60 105 64 100 Q68 105 72 100" fill="none" stroke="#1B2329" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
