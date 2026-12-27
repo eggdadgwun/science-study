@@ -168,7 +168,7 @@
   const unitKey = (id, n) => 'u|' + id + '|' + n;
   const unitBtns = id => '<div class="sets" data-unit="' + id + '">' + Array.from({ length: MS.UNIT_FORMS }, (_, n) => { const best = me().exams[unitKey(id, n)]; return '<button data-form="' + n + '" class="' + (best >= 90 ? 'full' : '') + '"><b>' + T((n + 1) + '회', 'Form ' + ABCD[n]) + '</b><small>' + (best === undefined ? T('도전!', 'Try it!') : (best >= 90 ? '⭐ ' : '') + T('최고 ' + best + '점', 'Best ' + best)) + '</small></button>'; }).join('') + '<button data-form=""><b>🎲</b><small>' + T('랜덤 시험', 'Random') + '</small></button></div>';
   const onUnitBtns = back => app.querySelectorAll('[data-form]').forEach(b => b.onclick = () => {
-    const id = b.closest('[data-unit]').dataset.unit, u = unit(id), v = b.dataset.form, n = +v, name = MS.L('단원 시험 · ' + u.title.ko + ' ' + (v ? (n + 1) + '회' : '랜덤'), 'Unit Test: ' + u.title.en + (v ? ', Form ' + ABCD[n] : ' (random)'));
+    const id = b.closest('[data-unit]').dataset.unit, u = unit(id), v = b.dataset.form, n = +v, name = MS.L('단원 시험 · ' + u.title.ko + ' ' + (v ? (n + 1) + '회' : '랜덤'), 'Unit Test: ' + u.title.en + (v ? ', Form\u00a0' + ABCD[n] : ' (random)'));
     startPaper(() => (v ? MS.unitForm(id, n) : MS.unitPaper(id)), { title: name, name, back, minutes: 45, unitId: id, exam: v ? unitKey(id, n) : undefined });
   });
 

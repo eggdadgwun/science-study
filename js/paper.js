@@ -60,7 +60,7 @@
   MS.units.forEach(u => u.topics.forEach((T, t) => {
     const p = T.pic, sep = p && CUT[p.kind]; if (!sep) return;
     const def = p.kind === 'rows' || p.kind === 'layers', C = ['ko', 'en'].map(g => list(p[g], sep)), n = C[0].length; if (C[1].length !== n || n < 4 || (def && !C[1].every(s => s.includes(': ')))) return;
-    const at = def ? [0, 1, 2, 3] : [n - 4, n - 3, n - 2, n - 1].filter(i => i > 0), nm = C.map(a => a.map(s => item(def ? pair(s)[0] : s).s));
+    const at = def ? [0, 1, 2, 3] : [n - 4, n - 3, n - 2, n - 1].filter(i => i > 0), nm = C.map(a => a.map(s => item(def ? pair(s)[0] : s).s.replace(/^\d\uFE0F?\u20E3\s*/, '')));
     if (def && C[1].some((s, i) => nm[1][i].toLowerCase().split(/[\s,(–]+/).some(w => w.length > 4 && pair(s)[1].toLowerCase().includes(w.replace(/s$/, ''))))) return;
     const f = { kind: p.kind }; ['ko', 'en'].forEach((g, j) => { f[g] = C[j].map((s, i) => { const z = at.indexOf(i); return z < 0 ? s : N4[z] + (def ? ': ' + pair(s)[1] : ''); }).join(sep); });
     at.forEach((i, z) => u.figs.push({ id: u.id + ':p' + t + '.' + z, unit: u.id, level: def ? 0 : 1, topic: t, cat: 'K', grp: 'p' + t, fig: f, q: L('그림의 ' + N4[z] + '에 들어갈 알맞은 말은?', 'Which label belongs at ' + N4[z] + '?'), pool: [i, ...(at.length < 4 ? [...at, 0] : at).filter(m => m !== i)].map(m => L(nm[0][m], nm[1][m])), explain: L(at.map((m, y) => N4[y] + ' ' + nm[0][m]).join(', '), at.map((m, y) => N4[y] + ' ' + nm[1][m]).join(', ')) }));
@@ -87,7 +87,7 @@
     'sch3u-e': [n => `beak ${n[0]} mol | ${n[1]} mL`, n => `beak ${n[1]} mol/L | ${n[0]} mL > ? mol/L | ${n[2]} mL`],
     'sch3u-f': [n => `jars few ${n[0]} kPa, ${n[1]} L ; many ${n[2]} kPa, ? L`, n => `jars gas ${n[1]} °C, ${n[0]} L ; hot ${n[2]} °C, ? L`, n => `card 🛢️ ; n = ${n[0]} mol ; V = ${n[1]} L ; T = ${n[2]} K ; P = ?`],
     'sph3u-b': [n => `obj 🚗 ; v ${n[0]} → ${n[1]} m/s ; m Δt = ${n[2]} s`, n => `obj 🚗 ; v v_1 = ${n[0]} m/s ; m a = ${n[1]} m/s² ; d Δd = ? (Δt = ${n[2]} s)`, n => `cliff Δy = ? ; ${n[0]} m/s ; Δt = ${n[1]} s`],
-    'sph3u-c': [n => `obj 📦 ; F ${n[1]} N ; f ${n[2]} N ; m ${n[0]} kg`, n => `force 📦 ; D F_g = ? (${n[0]} kg)`, n => `obj 📦 ; f F_f = ? ; m ${n[0]} kg ; v [미끄러지는 방향~sliding], μ = ${n[1]}`],
+    'sph3u-c': [n => `obj 📦 ; F ${n[1]} N ; f ${n[2]} N ; m ${n[0]} kg`, n => `force 📦 ; D F_g = ? (${n[0]} kg)`, n => `obj 📦 ; f F_f = ? ; m ${n[0]} kg ; v [운동 방향~sliding], μ = ${n[1]}`],
     'sph3u-d': [n => `obj 🛒 ; m ${n[0]} kg ; v ${n[1]} m/s`, n => `card 🫖 ; ${W} ${n[0]} kg ; ΔT = ${n[1]} °C ; c = 4180 J/(kg·°C)`, n => `gr [시간 (일)~time (days)] ; [남은 비율 (%)~remaining (%)] ; ~0,100 ${n[1]},50 ${n[1] * 2},25 ${n[1] * 3},12.5 ${n[1] * 4},6.25`],
     'sph3u-e': [n => `waves 1 ; λ = ${n[1]} m ; f = ${n[0]} Hz`, n => `card 🎵 ; f_1 = ${n[0]} Hz ; f_2 = ${n[1]} Hz`, (n, m) => `card 🌡️ ; [공기 온도~air temperature] = ${m(/at (\S+) °C/).replace('-', '−')} °C ; [소리의 빠르기~speed of sound] = ?`],
     'sph3u-f': [n => `tab ⚡ | [1차 코일~Primary] | [2차 코일~Secondary] ; [감은 수~Turns] | ${n[0]} | ${n[1]} ; [전압~Voltage] | ${n[2]} V | ?`, n => `card 🔌 ; V = ${n[0]} V ; I = ${n[1]} A ; P = ?`],
