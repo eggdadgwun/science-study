@@ -23,7 +23,7 @@ T3 효모의 발효 속도가 당의 종류에 따라 달라지는지 알아보�
 + 같은 시간 동안 나온 CO₂의 부피를 잰다 // Measures CO₂ volume over the same time
 + 온도, 효모의 양, 당의 농도를 똑같이 둔다 // Controls temperature, yeast and sugar concentration
 T4 빛의 색에 따른 광합성 속도를 재었더니 초록빛에서도 0이 아니었습니다. 이 결과를 해석하고, 자료를 더 믿을 수 있게 하는 방법을 쓰세요. // Photosynthesis was measured under different colours of light, and the rate under green was not zero. Interpret this and suggest how to make the data more reliable.
-+ 엽록소는 초록빛을 적게 흡수하지만 전혀 못 하는 것은 아니다 // Chlorophyll absorbs little green light, but not none
++ 엽록소는 초록빛을 적게 흡수하지만, 두꺼운 잎은 안쪽까지 들어온 초록빛도 쓴다 // Chlorophyll absorbs green light weakly, but whole leaves still use green light that reaches deeper cells
 + 카로티노이드 같은 보조 색소도 빛을 흡수한다 // Accessory pigments such as carotenoids also absorb light
 + 빛의 세기를 똑같이 맞추고 되풀이한다 // Matches light intensity and repeats trials
 A2 청산가리(시안화물)는 전자 전달계의 마지막 효소를 막습니다. 세포에 생기는 일을 차례로 설명하고, 연구소의 안전 수칙을 하나 제안하세요. // Cyanide blocks the last enzyme of the electron transport chain. Explain in order what happens in the cell, and propose one laboratory safety rule.
@@ -113,8 +113,8 @@ C3 촉매가 반응을 빠르게 하는 까닭을 산을 넘는 터널에 비유
 + 반응 전후의 에너지 차이(ΔH)는 그대로이다 // ΔH is unchanged
 + 비유의 한계 하나 (예: 촉매는 반응에 참여했다가 다시 생긴다) // One limit (e.g. a catalyst takes part and is regenerated)
 A5 난방 연료로 천연가스와 수소를 비교하세요. 에너지, 환경, 저장의 면에서 따져 하나를 추천하세요. // Compare natural gas and hydrogen as heating fuels in terms of energy, environment and storage, and recommend one.
-+ 천연가스는 타면 CO₂가 나오고 수소는 물이 나온다 // Natural gas releases CO₂; hydrogen produces water
-+ 수소는 부피당 에너지가 작고 저장이 어렵다 (또는 만드는 데 에너지가 든다) // Hydrogen has low energy per volume and is hard to store (or takes energy to make)
++ 천연가스는 타면 CO₂가 나오고 수소는 물이 나온다 (수소도 뜨거운 불꽃에서 질소 산화물은 생길 수 있다) // Natural gas releases CO₂; hydrogen produces water (though its hot flame can still form nitrogen oxides)
++ 수소는 부피당 에너지가 천연가스의 약 3분의 1이고 저장이 어렵다 (또는 만드는 데 에너지가 든다) // Hydrogen has about one-third the energy of natural gas per volume and is hard to store (or takes energy to make)
 + 근거가 있는 추천 // A supported recommendation
 @sch4u-e
 T2 [Fe(SCN)]²⁺ 평형에서 온도를 바꾸면 색이 달라집니다. 이 반응이 발열인지 흡열인지 알아내는 실험을 설계하세요. (Fe³⁺ + SCN⁻ ⇌ [Fe(SCN)]²⁺, 생성물이 붉은색) // The [Fe(SCN)]²⁺ equilibrium changes colour with temperature. Design an experiment to decide if it is exothermic or endothermic. (Fe³⁺ + SCN⁻ ⇌ [Fe(SCN)]²⁺, product is red)
@@ -127,7 +127,7 @@ T4 완충 용액이 물보다 pH 변화를 잘 견디는지 확인하는 실험�
 + 완충 용액은 거의 변하지 않다가 짝염기가 다 쓰이면 급히 떨어진다 // The buffer stays nearly constant, then drops when the conjugate base is used up
 A2 높은 산에 오른 사람은 어지러울 수 있습니다. Hb + O₂ ⇌ HbO₂ 평형으로 까닭을 설명하고, 몸이 적응하는 방법과 안전 대책을 쓰세요. // Climbers can feel dizzy at high altitude. Explain why using Hb + O₂ ⇌ HbO₂, and give one way the body adapts and one safety measure.
 + 산소가 적어 평형이 왼쪽으로 이동해 HbO₂가 줄어든다 // Less O₂ shifts the equilibrium left, so there is less HbO₂
-+ 몸이 헤모글로빈(적혈구)을 더 만들어 오른쪽으로 되돌린다 // The body makes more hemoglobin (red blood cells), shifting it back right
++ 여러 주에 걸쳐 헤모글로빈(적혈구)을 더 만들어 평형을 오른쪽으로 되돌린다 // Over weeks the body makes more hemoglobin (red blood cells), shifting it back right
 + 안전 대책 (예: 천천히 오르기, 산소통) // A safety measure (e.g. climb slowly, carry oxygen)
 @sch4u-f
 T2 농도가 갈바니 전지의 전압에 주는 영향을 알아보는 실험을 설계하세요. // Design an experiment to find how ion concentration affects the voltage of a galvanic cell.
@@ -223,7 +223,7 @@ C1 “빅뱅은 우주 공간의 한 점에서 일어난 폭발”이라는 오�
 A5 도시의 빛 공해가 천문 관측과 생물에 주는 영향을 쓰고, 시에 제안할 해결책을 쓰세요. // Describe how light pollution affects astronomy and living things, and propose a solution for a city.
 + 밝은 하늘이 어두운 별을 가린다 // A bright sky hides faint stars
 + 생물에 주는 영향 (예: 철새가 길을 잃는다) // An effect on living things (e.g. migrating birds lose their way)
-+ 해결책 (예: 아래로만 비추는 가로등) // A solution (e.g. shielded street lights that point down)
++ 해결책 (예: 아래로만 비추는 가로등, 철새가 지나는 때 불 끄기) // A solution (e.g. shielded lights that point down, lights out during migration)
 @ses4u-c
 T2 외계 행성의 공전 주기와 별까지의 거리 자료로 별의 질량이 태양과 같은지 알아보는 방법을 쓰세요. // Describe how to use the periods and orbital radii of exoplanets to test whether their star has the Sun's mass.
 + 행성마다 T²과 a³을 구한다 (년, AU) // Calculates T² and a³ for each planet (years, AU)
@@ -253,7 +253,7 @@ C2 상대 연령과 절대 연령의 차이를 박물관 관람객에게 설명�
 A4 오래된 기후 자료(빙하 코어)가 오늘날의 기후 정책에 어떤 도움을 주는지 쓰고, 자료의 한계도 하나 쓰세요. // Explain how old climate records such as ice cores help today's climate policy, and give one limit of the data.
 + 갇힌 공기로 과거의 CO₂ 농도를 알 수 있다 // Trapped air shows past CO₂ levels
 + 지금의 농도가 예전보다 훨씬 높다는 것을 견줄 수 있다 // It shows that today's level is far above past values
-+ 한계 (예: 약 80만~100만 년까지만 알 수 있다) // Limit (e.g. records reach back only about 800 000 to 1 million years)
++ 한계 (예: 끊기지 않은 기록은 약 120만 년 전까지뿐이다) // Limit (e.g. continuous records reach back only about 1.2 million years)
 @ses4u-e
 T1 흰 광물 세 개(석영, 방해석, 석고)를 구별하는 검사 순서를 쓰고 결과를 해석하세요. // Describe a sequence of tests to tell apart three white minerals (quartz, calcite, gypsum) and interpret the results.
 + 묽은 염산에 거품이 나면 방해석이다 // Fizzing in dilute hydrochloric acid shows calcite
@@ -266,7 +266,7 @@ C2 화강암과 현무암의 결정 크기가 다른 까닭을, 암석을 모으
 A4 온타리오 북부에 전기차 배터리에 쓸 광물 광산을 열려고 합니다. 이익과 환경 영향을 하나씩 들고, 원주민 공동체와 관련해 필요한 절차를 제안하세요. // A mine for electric-car battery minerals is planned in northern Ontario. Give one benefit, one environmental effect, and a step needed with Indigenous communities.
 + 이익 (예: 일자리, 탄소 배출이 적은 차의 재료) // Benefit (e.g. jobs, materials for low-emission cars)
 + 환경 영향 (예: 수질 오염, 이탄지 훼손) // Environmental effect (e.g. water pollution, damaged peatlands)
-+ 시작 전에 협의하고 동의를 구한다 // Consult and seek consent before starting
++ 시작하기 전에 협의하고(정부의 법적 의무) 동의를 구한다 // Consult before starting (a legal duty of government) and seek consent
 @ses4u-f
 T2 해저가 넓어지는지 확인하려고 합니다. 해령에서 거리가 다른 곳의 암석으로 무엇을 재고, 어떤 결과를 예상하는지 쓰세요. // You want to test sea-floor spreading with rocks collected at different distances from a mid-ocean ridge. State what to measure and the results you expect.
 + 암석의 나이와 해령까지의 거리를 잰다 // Measures rock age and distance from the ridge

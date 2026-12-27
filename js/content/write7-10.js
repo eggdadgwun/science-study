@@ -13,7 +13,7 @@ C2 4학년 동생에게 먹이 사슬에서 식물이 사라지면 매까지 줄
 + 어려운 말을 쉬운 말로 풀어 썼다 // Uses simple words that suit a younger reader
 A4 오타와의 한 공원에 외래종 식물인 마늘냉이가 퍼지고 있습니다. 토종 식물에 주는 영향과 주민이 할 수 있는 일 두 가지를 쓰세요. // Garlic mustard, an invasive plant, is spreading in an Ottawa park. State its effect on native plants and two things residents can do.
 + 빛, 물, 공간을 두고 경쟁해 토종 식물이 줄어든다 // It competes for light, water and space, so native plants decrease
-+ 실천 방안 하나 (예: 씨가 맺히기 전에 뽑기) // One action (e.g. pull plants before they set seed)
++ 실천 방안 하나 (예: 씨가 맺히기 전에 뽑고 퇴비로 만들지 않기) // One action (e.g. pull plants before they set seed and do not compost them)
 + 다른 실천 방안 하나 (예: 신발과 장비의 흙 털기, 발견하면 신고하기) // A second action (e.g. clean boots and gear, report sightings)
 C3 낙엽이 썩어 다시 나무의 양분이 되는 과정을 학교 정원 안내판에 쓰세요. 화살표를 쓰세요. // For a school garden sign, use arrows to explain how fallen leaves become nutrients for trees again.
 + 낙엽 → 분해자 → 흙의 양분 → 나무의 순서가 맞다 // Correct order: leaves → decomposers → soil nutrients → tree
@@ -83,7 +83,7 @@ A3 겨울 도로에 뿌린 소금 때문에 길가의 나무가 마르는 까닭
 + 흙의 소금 농도가 뿌리 세포보다 높아진다 // The soil becomes saltier than the root cells
 + 물이 뿌리에서 흙으로 빠져나간다 // Water leaves the roots and enters the soil
 + 알맞은 방안 (예: 소금을 덜 쓰거나 모래를 쓴다) // A suitable action (e.g. use less salt or use sand)
-C1 “모래알도 자라는 것처럼 보이니 살아 있다”는 동생의 말에, 세포설을 써서 답하는 글을 쓰세요. // Your younger brother says a growing sand pile must be alive. Reply using the cell theory.
+C1 “모래 더미가 점점 커지니 살아 있다”는 동생의 말에, 세포설을 써서 답하는 글을 쓰세요. // Your younger brother says a growing sand pile must be alive. Reply using the cell theory.
 + 생물은 모두 하나 이상의 세포로 이루어진다 // All living things are made of one or more cells
 + 세포는 이미 있던 세포에서 생긴다 // Cells come from existing cells
 + 모래는 세포가 없고 쌓일 뿐이라고 알기 쉽게 답했다 // Explains simply that sand has no cells and only piles up
@@ -239,7 +239,7 @@ A4 속이 쓰릴 때 먹는 제산제의 원리를 화학으로 설명하고, �
 C5 WHMIS 표지가 붙은 염산 병을 처음 쓰는 학생에게 안전 안내문을 쓰세요. // Write a safety notice for a student using a bottle of hydrochloric acid with WHMIS labels for the first time.
 + 부식성 그림 표지의 뜻을 설명했다 // Explains the corrosion pictogram
 + 보호 장비 (예: 보안경, 장갑) // Protective equipment (e.g. goggles, gloves)
-+ 피부에 닿았을 때 할 일 (물로 오래 씻고 선생님께 알리기) // What to do on skin contact (rinse for a long time and tell the teacher)
++ 피부에 닿았을 때 할 일 (바로 흐르는 물로 15분 이상 씻고 선생님께 알리기) // What to do on skin contact (rinse at once under running water for at least 15 minutes and tell the teacher)
 @snc2d-d
 T2 밝은 색과 어두운 색 표면 가운데 어느 쪽이 햇빛에 더 뜨거워지는지 실험하고, 결과를 북극 얼음과 연결하세요. // Design a test of whether light or dark surfaces warm more in light, and link the result to Arctic ice.
 + 표면의 색만 바꾸고 온도 변화를 잰다 // Changes only surface colour and measures the temperature change

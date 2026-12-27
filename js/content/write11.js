@@ -15,7 +15,7 @@ A4 농부가 밭에 옥수수 한 품종만 심습니다. 이때의 위험을 �
 + 알맞은 방안 (예: 여러 품종 심기, 돌려짓기) // A suitable action (e.g. several varieties, crop rotation)
 A3 학교에서 독감 예방 접종을 알리려고 합니다. 백신이 몸을 지키는 원리를 쓰고, 해마다 다시 맞는 까닭과 실천 방안을 하나 쓰세요. // Your school is promoting flu shots. Explain how a vaccine protects the body, why it is given every year, and one other action to limit spread.
 + 면역계가 항원을 미리 기억해 빠르게 대응한다 // The immune system remembers the antigen and responds faster
-+ 독감 바이러스는 자주 변이한다 // Flu viruses mutate often
++ 독감 바이러스는 자주 변이하고 면역도 시간이 지나면 약해진다 // Flu viruses mutate often, and immunity fades over time
 + 다른 실천 방안 (예: 손 씻기, 아프면 집에서 쉬기) // Another action (e.g. hand washing, staying home when sick)
 @sbi3u-c
 T1 세균에 항생제 내성이 생기는 것을 보여 주는 실험 결과로 “항생제가 돌연변이를 일으킨다”고 결론 내린 학생이 있습니다. 이 결론을 평가하고 고치세요. // A student saw resistant bacteria appear and concluded, “The antibiotic caused the mutation.” Evaluate and correct the conclusion.
@@ -54,7 +54,7 @@ C2 폐포가 기체 교환에 알맞은 까닭 세 가지를 의대생 노트처
 + 모세 혈관이 둘러싸 농도 차이를 유지한다 (또는 표면이 촉촉하다) // Capillaries surround them and maintain the gradient (or the surface is moist)
 A4 청소년의 전자 담배 사용을 줄이는 학교 캠페인을 제안하세요. 호흡계나 순환계에 주는 영향을 근거로 쓰세요. // Propose a school campaign to reduce teen vaping, supported by its effects on the respiratory or circulatory system.
 + 호흡계 영향 (예: 폐의 자극과 염증) // Respiratory effect (e.g. lung irritation and inflammation)
-+ 순환계나 신경계 영향 (예: 니코틴이 심박수와 혈압을 높인다) // Another effect (e.g. nicotine raises heart rate and blood pressure)
++ 순환계나 신경계 영향 (예: 니코틴이 심박수와 혈압을 한동안 높인다) // Another effect (e.g. nicotine raises heart rate and blood pressure for a time)
 + 실행할 수 있는 활동을 제안했다 // Proposes a practical activity
 @sbi3u-f
 T3 바람이 증산량에 주는 영향을 알아보는 실험을 설계하세요. // Design an experiment to find how wind affects the rate of transpiration.
@@ -81,7 +81,7 @@ C2 주기율표에서 왼쪽에서 오른쪽으로 갈수록 원자 반지름이
 A5 연기 감지기에는 반감기가 약 432년인 아메리슘-241이 조금 들어 있습니다. 긴 반감기가 알맞은 까닭, 평소에 안전한 까닭, 버릴 때 할 일을 쓰세요. // Smoke detectors contain a little americium-241, with a half-life of about 432 years. Explain why a long half-life suits this use, why it is safe in normal use, and how to dispose of it.
 + 오랫동안 방사선의 세기가 거의 그대로이다 // Its activity stays nearly constant for years
 + 알파 입자는 공기 몇 cm나 케이스에 막힌다 // Alpha particles are stopped by a few centimetres of air or the case
-+ 뜯지 말고 지역의 수거 안내를 따른다 // Do not open it, and follow local disposal rules
++ 뜯지 말고 지역 안내대로 버린다 (캐나다에서는 가정용은 일반 쓰레기로 버릴 수 있고 재활용함에는 넣지 않는다) // Do not open it; follow local rules (in Canada, household units may go in regular garbage, not recycling)
 @sch3u-c
 T2 금속 X, Y, Z와 그 질산염 용액이 있습니다. 활동도 순서를 정하는 실험과 해석 방법을 쓰세요. // You have metals X, Y and Z and their nitrate solutions. Describe an experiment to rank their activity and how to interpret it.
 + 각 금속을 다른 금속의 질산염 용액에 넣는다 // Places each metal in the other metals' nitrate solutions
@@ -104,7 +104,7 @@ C1 몰을 처음 듣는 친구에게 1다스에 비유해 설명하고, 왜 화�
 + 다스가 12개이듯 몰은 6.02 × 10^23개이다 // A dozen is 12, a mole is 6.02 × 10^23
 + 입자는 너무 작아 하나씩 셀 수 없다 // Particles are too small to count one by one
 + 질량을 재서 입자 수를 알 수 있다고 연결했다 // Links measuring mass to finding the number of particles
-A3 자동차 에어백은 고체가 분해되며 나오는 질소로 부풉니다. 고체의 양을 정확히 계산해야 하는 까닭을 너무 적을 때와 너무 많을 때로 나눠 쓰고, 필요한 계산 단계를 쓰세요. // A car airbag fills with nitrogen from a decomposing solid. Explain why the amount must be calculated exactly (too little, too much) and list the calculation steps.
+A3 자동차 에어백은 고체가 빠르게 반응하며 나오는 질소 같은 기체로 부풉니다. 고체의 양을 정확히 계산해야 하는 까닭을 너무 적을 때와 너무 많을 때로 나눠 쓰고, 필요한 계산 단계를 쓰세요. // A car airbag fills with gas, such as nitrogen, from a fast-reacting solid. Explain why the amount must be calculated exactly (too little, too much) and list the calculation steps.
 + 적으면 덜 부풀어 보호하지 못한다 // Too little: the bag does not inflate enough to protect
 + 많으면 너무 세게 부풀거나 터져 다칠 수 있다 // Too much: it inflates too hard or bursts and may injure
 + 필요한 기체의 몰 → 몰 비 → 고체의 질량 // Moles of gas needed → mole ratio → mass of solid
@@ -159,7 +159,7 @@ T1 알짜힘과 가속도의 관계를 알아보는 실험을 설계하세요. �
 C4 겨울용 타이어를 써야 하는 까닭을 정지 마찰과 운동 마찰을 써서 새 운전자에게 설명하세요. // Explain to a new driver why winter tires matter, using static and kinetic friction.
 + 구르는 바퀴의 접지면에는 정지 마찰이 작용한다 // Rolling tires grip the road through static friction
 + 바퀴가 미끄러지면 더 작은 운동 마찰이 작용한다 // If tires slide, the smaller kinetic friction acts
-+ 겨울용 타이어는 눈길에서 마찰 계수가 커 더 잘 멈춘다 // Winter tires have a higher coefficient of friction on snow and stop better
++ 겨울용 타이어는 7 °C 아래에서도 고무가 말랑해 마찰이 커서 더 짧은 거리에서 멈춘다 // Winter tire rubber stays flexible below 7 °C, so friction is greater and stopping distance is shorter
 A1 안전띠와 머리 받침이 사람을 보호하는 까닭을 관성으로 설명하고, 뒷자리 승객도 매야 하는 까닭을 쓰세요. // Use inertia to explain how seat belts and head restraints protect people, and why rear passengers must buckle up too.
 + 차가 멈춰도 몸은 앞으로 계속 움직이려 해서 안전띠가 힘을 준다 // When the car stops, the body keeps moving, so the belt supplies a force
 + 뒤에서 받히면 머리 받침이 머리를 함께 가속시킨다 // In a rear hit, the head restraint accelerates the head with the body
