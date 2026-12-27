@@ -319,10 +319,10 @@
     app.querySelectorAll('[data-text]').forEach(b => { const fit = () => { if (b.scrollHeight > b.clientHeight + 4) b.style.height = Math.ceil(b.scrollHeight / 32) * 32 + 'px'; }; b.oninput = () => { s.text[b.dataset.text] = b.value; fit(); }; if (b.value) fit(); });
     app.querySelectorAll('[data-pt]').forEach(b => b.onchange = () => { const [i, j] = b.dataset.pt.split('.').map(Number); s.pts[i][j] = b.checked; const o = tally(s); 'KTCA'.split('').forEach(c => { document.getElementById('k' + c).textContent = o[c][0]; }); document.getElementById('ksum').textContent = sums(o)[0]; });
     on('plang', () => { const y = window.scrollY; s.lang = s.lang === 'en' ? 'ko' : 'en'; db.paper = s.lang; save(); paperView(); window.scrollTo(0, y); });
-    // 공식표는 접혀 있어도 인쇄할 때는 펼치고, 끝나면 되돌린다 (Ctrl+P도 같다)
+    // 공식표와 모범 답안은 접혀 있어도 인쇄할 때는 펼치고, 끝나면 되돌린다 (Ctrl+P도 같다). 채점한 시험지에서는 안 쓴 답 줄을 빼고, 쓴 답은 길어도 다 나오게 한다
     let shut = [];
-    window.onbeforeprint = () => { shut = [...document.querySelectorAll('.sheetf:not([open])')]; shut.forEach(d => { d.open = true; }); };
-    window.onafterprint = () => { shut.forEach(d => { d.open = false; }); shut = []; };
+    window.onbeforeprint = () => { shut = [...document.querySelectorAll('.sheetf:not([open]),.model:not([open])')]; shut.forEach(d => { d.open = true; }); app.querySelectorAll('.paper textarea').forEach(b => { b.classList.toggle('has', !!b.value.trim()); b.style.minHeight = w ? b.rows * 32 + 'px' : ''; }); };
+    window.onafterprint = () => { shut.forEach(d => { d.open = false; }); shut = []; app.querySelectorAll('.paper textarea').forEach(b => { b.style.minHeight = ''; }); };
     on('pprint', () => window.print());
     on('pquit', () => { const used = s.mc.some(v => v !== null) || Object.values(s.text).some(Boolean); if (w && used && !confirm(T('나가면 쓴 답이 지워져요. 나갈까요?', 'Your answers will be lost. Leave?'))) return; go(s.back); });
     on('phand', () => { const blank = s.mc.filter(v => v === null).length + s.pair.filter(v => v === '').length; if (blank && !confirm(T('안 푼 문제가 ' + blank + '개 있어요. 제출할까요?', blank + ' unanswered. Submit anyway?'))) return; handIn(); });
