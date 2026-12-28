@@ -275,7 +275,7 @@ x1 C₃H₆은 언제나 알케인이에요. → 알케인이라면 C₃H₈이�
 @sch4u-c | 💎 | 물질의 구조와 성질 // Structure and Properties of Matter
 # 양자 모형과 전자 배치 // Electron configuration
 ~flow 1s² > 2s² > 2p⁶ > 3s² > 3p⁶ > 4s² > 3d¹⁰ > 4p⁶
-오비탈은 전자가 있을 확률이 높은 공간이에요. 전자는 에너지가 낮은 오비탈부터 채워요. 4s가 3d보다 에너지가 조금 낮아 먼저 차요. // An orbital is a region where an electron is likely to be. Electrons fill the lowest-energy orbitals first. 4s is slightly lower than 3d, so it fills first.
+오비탈은 전자가 있을 확률이 높은 공간이에요. 원자 전체의 에너지가 가장 낮아지도록 전자를 채워요. 칼륨과 칼슘에서는 4s가 3d보다 먼저 차고, 전자 배치를 쓸 때는 그 뒤의 원소도 이 순서를 따라요. // An orbital is a region where an electron is likely to be. Electrons are placed so that the whole atom has the lowest energy. In potassium and calcium 4s fills before 3d, and we keep this order when writing configurations for the elements after them.
 * 오비탈: 전자가 있을 확률이 높은 공간 // orbital: a region where an electron is likely to be found
 * 파울리 배타 원리: 한 오비탈에는 스핀이 반대인 전자 둘까지만 들어간다는 규칙 // Pauli exclusion principle: at most two electrons, with opposite spins, per orbital
 * 훈트 규칙: 에너지가 같은 자리에는 전자가 하나씩 먼저 들어간다는 규칙 // Hund's rule: electrons occupy equal-energy orbitals singly before pairing

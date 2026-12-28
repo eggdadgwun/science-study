@@ -192,7 +192,7 @@ x2 숨을 들이쉬면 허파의 압력이 올라가요. → 부피가 늘어 �
 * 떡잎: 씨앗 속에 들어 있는 첫 잎 // cotyledon: the seed leaf inside a seed
 # 물과 당분의 이동 // Transport
 ~flow 🌍 흙 속의 물 > 🥕 뿌리털로 삼투 > 🚰 물관을 따라 오름 > 🍃 잎 > ☁️ 기공으로 증산 // 🌍 Soil water > 🥕 Osmosis into root hairs > 🚰 Up the xylem > 🍃 Leaf > ☁️ Out through stomata
-식물에는 심장이 없어요. 잎의 기공에서 물이 증발하면(증산), 서로 붙잡고 있는 물 분자들이 줄줄이 끌려 올라가요. 빨대로 빠는 것과 비슷해요. // Plants have no heart. When water evaporates from the leaves (transpiration), water molecules that hold on to each other are pulled up in a chain, a bit like sipping through a straw.
+식물에는 심장이 없어요. 물 분자들은 서로 붙잡고 있어서 긴 사슬 같아요. 잎의 기공에서 물이 증발하면(증산) 사슬의 위쪽 끝이 당겨지고, 아래의 물이 줄줄이 끌려 올라가요. // Plants have no heart. Water molecules hold on to each other like a long chain. When water evaporates from the leaves (transpiration), the top of the chain is pulled and the water below is drawn up behind it.
 * 증산: 잎에서 물이 수증기로 빠져나가는 것 // transpiration: water vapour leaving through the leaves
 * 기공: 잎에서 기체와 수증기가 드나드는 구멍 // stoma: a pore in the leaf for gases and water vapour
 * 공변세포: 구멍을 열고 닫는 한 쌍의 세포 // guard cells: the pair of cells that open and close a leaf pore
@@ -319,7 +319,7 @@ x3 완전 연소의 불꽃은 노란색이고 그을음이 많아요. → 파란
 @sch3u-d | ⚖️ | 화학 반응의 양적 관계 // Quantities in Chemical Reactions
 # 몰 // The mole
 ~icons 🥚 달걀 1다스 = 12개 ; 🧪 1몰 = 6.02 × 10²³개 ; ⚖️ 탄소 1몰 = 12.01 g ; 💧 물 1몰 = 18.02 g // 🥚 1 dozen eggs = 12 ; 🧪 1 mole = 6.02 × 10²³ ; ⚖️ 1 mol carbon = 12.01 g ; 💧 1 mol water = 18.02 g
-원자는 너무 작아 하나씩 셀 수 없어요. 달걀 12개를 '한 판'처럼 묶듯, 6.02 × 10^23개를 1몰로 묶어 세요. 이 수로 정하면 1몰의 질량이 주기율표의 숫자에 g을 붙인 값이 되어 저울로 셀 수 있어요. // Atoms are too small to count one by one. Just as eggs are counted by the dozen, we count particles in groups of 6.02 × 10^23, called 1 mole. With this number, the mass of 1 mole is the periodic table value in grams, so a balance can do the counting.
+원자는 너무 작아 하나씩 셀 수 없어요. 연필 12자루를 '한 다스'로 묶어 세듯, 6.02 × 10^23개를 1몰로 묶어 세요. 이 수로 정하면 1몰의 질량이 주기율표의 숫자에 g을 붙인 값이 되어 저울로 셀 수 있어요. // Atoms are too small to count one by one. Just as pencils are counted by the dozen, we count particles in groups of 6.02 × 10^23, called 1 mole. With this number, the mass of 1 mole is the periodic table value in grams, so a balance can do the counting.
 = n = {m|M},   N = n × 6.02 × 10^23
 * 몰: 입자 6.02 × 10²³개의 묶음 // mole: a group of 6.02 × 10²³ particles
 * 몰 질량: 물질 1몰의 질량(g/mol) // molar mass: the mass of one mole of a substance (g/mol)

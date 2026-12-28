@@ -215,7 +215,7 @@ x4 야구공은 파장이 없어요. → 너무 짧아 관찰할 수 없을 뿐�
 * 우주 배경 복사: 초기 우주가 남긴 마이크로파 // cosmic microwave background: microwaves left from the early universe
 # 별의 분류 // Classifying stars
 ~flow 🔵 O > 🔷 B > ⚪ A > 🤍 F > 🟡 G 태양 > 🟠 K > 🔴 M // 🔵 O > 🔷 B > ⚪ A > 🤍 F > 🟡 G Sun > 🟠 K > 🔴 M
-쇠를 달구면 붉다가 더 뜨거워지면 푸르스름한 흰색이 돼요. 별도 파란 별이 빨간 별보다 뜨거워요. O형이 가장 뜨겁고 M형이 가장 차요. H-R도는 별을 표면 온도(가로)와 광도(세로)로 늘어놓은 그림이에요. // Heated iron glows red, then bluish white when hotter. Stars too: blue is hotter than red. Type O is hottest and M coolest. An H-R diagram plots stars by surface temperature (across) and luminosity (up).
+쇠를 달구면 붉은색, 노란색, 흰색 순으로 빛나요. 뜨거울수록 색이 바뀌는 거예요. 별은 쇠가 녹는 온도보다 훨씬 뜨거울 수 있어 푸른빛까지 나요. 그래서 파란 별이 빨간 별보다 뜨거워요. O형이 가장 뜨겁고 M형이 가장 차요. H-R도는 별을 표면 온도(가로)와 광도(세로)로 늘어놓은 그림이에요. // Heated iron glows red, then yellow, then white: colour changes with temperature. Stars can be far hotter than melting iron, so some even shine blue. That is why blue stars are hotter than red ones. Type O is hottest and M coolest. An H-R diagram plots stars by surface temperature (across) and luminosity (up).
 * H-R도: 별의 광도와 표면 온도를 나타낸 그림 // H–R diagram: a plot of stars' luminosity against surface temperature
 * 광도: 별이 1초 동안 내는 전체 에너지 // luminosity: total energy a star gives off each second
 * 주계열성: 중심에서 수소를 태우며 안정된 별 // main-sequence star: a stable star fusing hydrogen in its core

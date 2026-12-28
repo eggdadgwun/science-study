@@ -199,7 +199,7 @@
 . 체관 | 잎에서 만든 당분을 온몸으로 나르는 관 | 양분이 가는 관 // Phloem | tubes carrying sugar from the leaves | from Greek for bark
 . 기공 | 잎 뒷면의 작은 숨구멍 | 기(공기) + 공(구멍) // Stomata | tiny breathing holes under a leaf | Greek for mouth
 . 공변세포 | 기공을 열고 닫는 한 쌍의 세포 | 문지기 둘 // Guard cells | a pair of cells opening and closing each stoma | two gatekeepers
-. 증산 | 잎의 물이 기공으로 증발해 나가는 것 | 빨대로 빨듯 물을 끌어올려요 // Transpiration | water evaporating out through the stomata | it pulls water up like a straw
+. 증산 | 잎의 물이 기공으로 증발해 나가는 것 | 위에서 사슬을 당기듯 물을 끌어올려요 // Transpiration | water evaporating out through the stomata | it pulls water up like a chain pulled from the top
 #5
 " 몸을 열지 않고 속을 보려면, 몸을 지나가거나 튕겨 나오는 무언가를 써야 해요. // To see inside without cutting, we need something that passes through or bounces back.
 . 방사선 | 에너지를 싣고 퍼져 나가는 빛이나 입자 | 햇빛도 넓은 뜻의 방사선 // Radiation | light or particles spreading out with energy | sunlight counts too

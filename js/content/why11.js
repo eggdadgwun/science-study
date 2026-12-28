@@ -169,7 +169,7 @@
 & '산성비'는 1852년 맨체스터의 비를 연구한 스미스가 1872년 책에서 널리 알렸어요. 온타리오 서드베리는 제련소 배출을 줄인 뒤 호수가 되살아난 곳으로 유명해요. // Robert Angus Smith studied Manchester's rain in 1852 and popularized "acid rain" in 1872. Sudbury, Ontario, is known for lakes recovering after smelter emissions fell.
 @sch3u-d
 #1
-% 원자는 너무 작아 못 세니 묶음으로 세어요. 달걀 12개를 한 판으로 세는 것과 같아요. // Atoms are too small to count, so count in bundles, like a dozen eggs.
+% 원자는 너무 작아 못 세니 묶음으로 세어요. 달걀 12개를 한 다스로 세는 것과 같아요. // Atoms are too small to count, so count in bundles, like a dozen eggs.
 % n = {m|M} :: 한 묶음이 M 그램이면, 묶음 수는 나눗셈 // if a bundle is M grams, divide to get the number
 % N = n × 6.02 × 10^23 :: 묶음마다 6.02 × 10^23개 // 6.02 × 10^23 in every bundle
 & 1811년 아보가드로가 '같은 부피의 기체에는 같은 수의 분자가 있다'고 했고, 1909년 페랭이 그 수를 재어 아보가드로의 이름을 붙였어요. // In 1811 Avogadro said equal gas volumes hold equal numbers of molecules; in 1909 Jean Perrin measured the number and named it after him.

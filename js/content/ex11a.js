@@ -161,7 +161,7 @@ E 빵과 버터, 달걀을 먹었어요. 각 영양소는 어디서부터 화학
 @sbi3u-f 3
 #1
 + 기본 조직은 세 세포로 돼요: 유조직(저장, 광합성), 후각 조직(어린 줄기 지지), 후벽 조직(단단한 지지). // Ground tissue has parenchyma (storage, photosynthesis), collenchyma (support in young stems) and sclerenchyma (hard support).
-+ 형성층은 봄에 물이 많을 때 큰 물관을, 여름 뒤에는 작은 물관을 만들어요. 큰 것은 밝고 작은 것은 어둡게 보여 한 해에 한 쌍씩 고리가 생겨요. 이것이 나이테예요. // The vascular cambium makes large vessels in wet spring and small ones later in summer. Large ones look light and small ones dark, so each year leaves one pair of rings.
++ 형성층은 봄에는 크고 벽이 얇은 물관을, 여름 뒤에는 작고 벽이 두꺼운 물관을 만들어요. 큰 것은 밝고 작은 것은 어둡게 보여 한 해에 한 쌍씩 고리가 생겨요. 이것이 나이테예요. // The vascular cambium makes large, thin-walled vessels in spring and small, thick-walled ones later in summer. Large ones look light and small ones dark, so each year leaves one pair of rings.
 E 나무에 1 m 높이로 이름을 새겼어요. 나무가 3 m 더 자란 뒤 글씨의 높이는? // Initials are carved 1 m up a tree. How high are they after the tree grows 3 m taller?
 > 길이 생장은 가지 끝의 분열 조직에서만 일어나요. ;; 줄기 중간은 굵어지기만 해요. ;; 그대로 1 m예요. // Growth in length happens only at the tips. ;; The trunk only thickens. ;; They are still at 1 m.
 E 셀러리의 질긴 실은 어떤 조직이고 무슨 일을 할까요? // What are celery's tough strings and what do they do?

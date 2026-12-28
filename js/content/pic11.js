@@ -395,7 +395,7 @@ $ 1872 | 로버트 앵거스 스미스//Robert Angus Smith | 🏭 🌧️ 🧪 �
 #1
 ^ :lab 🍚 🔢 😵 | 쌀 한 가마니의 쌀알을 어떻게 세? 하나씩? // How do you count the grains in a sack of rice? One by one?
 ^ :lab ⚖️ 🍚 ÷ | 100알의 무게를 재서 나누면 되죠! 원자도 무게로 세요. // Weigh 100 grains and divide! We count atoms by weighing too.
-^ :room 🥚 12 = 🥚📦 | 달걀 12개를 한 판이라고 하듯이 원자도 묶음이 있어? // Eggs come in dozens. Do atoms come in bundles?
+^ :room 🥚 12 = 🥚📦 | 달걀 12개를 한 다스라고 하듯이 원자도 묶음이 있어? // Eggs come in dozens. Do atoms come in bundles?
 ^ :lab 1mol = 6.02×10²³ | 있죠, 1몰! 물 18 g, 한두 모금에 분자가 이만큼 들어 있어요. // Yes, one mole! Just 18 g of water, a sip, holds this many molecules.
 $ 1909 | 장 페랭//Jean Perrin | 🔬 ⚪ 🔢 🏷️
 : :lab 💧 36g ❓

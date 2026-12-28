@@ -97,7 +97,7 @@ x3 첫 번째 껍질에는 전자가 8개까지 들어가요. → 2개까지예�
 @snc1w-d | ⚡ | 전기의 원리와 응용 // Principles and Applications of Electricity
 # 정전기 // Static electricity
 ~rows 🎈 마찰: 문질러서 전자가 옮겨 가요 ; 🤝 접촉: 닿으면 같은 종류의 전하를 띠어요 ; 🧲 유도: 가까이만 가도 전하가 쏠려요 ; ⚡ 방전: 모인 전자가 한꺼번에 이동해요 // 🎈 Friction: rubbing moves electrons ; 🤝 Contact: touching gives the same kind of charge ; 🧲 Induction: being near makes charges shift ; ⚡ Discharge: built-up electrons jump at once
-마찰로 옮겨 가는 것은 언제나 전자예요. 양성자는 핵에 묶여 있어요. 같은 전하끼리는 밀고, 다른 전하끼리는 끌어당겨요. // What moves when you rub things is always electrons; protons are locked in the nucleus. Like charges repel and unlike charges attract.
+물체를 문지르면 주로 전자가 옮겨 가요. 양성자는 핵에 묶여 있어 움직이지 못해요. 같은 전하끼리는 밀고, 다른 전하끼리는 끌어당겨요. // When you rub things together, it is mainly electrons that move; protons are locked in the nucleus. Like charges repel and unlike charges attract.
 * 도체: 전자가 쉽게 움직이는 물질 // conductor: a material electrons move through easily
 * 절연체: 전자가 잘 움직이지 못하는 물질 // insulator: a material electrons cannot move through easily
 # 전류, 전압, 저항 // Current, voltage, resistance

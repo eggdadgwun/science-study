@@ -106,7 +106,7 @@ E mRNA 5′-AUG UUU GGC UAA-3′는 아미노산 몇 개로 번역될까요? (UU
 E 아미노산 120개인 단백질을 만드는 mRNA의 암호 부분은 염기 몇 개일까요? (멈춤 코돈 포함) // How many bases code for a 120-amino-acid protein, including the stop codon?
 > 코돈: 120 + 1 = 121개 ;; 121 × 3 = 363개 // codons: 120 + 1 = 121 ;; 121 × 3 = 363 bases
 #3
-+ lac 오페론은 젖당 분해 유전자를 한꺼번에 켜고 끄는 스위치예요. 젖당이 없으면 억제 단백질이 길을 막아 읽지 못해요. 젖당이 오면 억제 단백질에 붙어 떼어 내므로 읽기가 시작돼요. // The lac operon is one switch for the lactose-digesting genes. Without lactose a repressor blocks the way and they cannot be read. When lactose arrives, it binds the repressor and pulls it off, so reading begins.
++ lac 오페론은 젖당 분해 유전자를 한꺼번에 켜고 끄는 스위치예요. 젖당이 없으면 억제 단백질이 길을 막아 읽지 못해요. 젖당이 들어오면 일부가 알로락토스로 바뀌어 억제 단백질에 붙고, 억제 단백질이 떨어져 나가 읽기가 시작돼요. // The lac operon is one switch for the lactose-digesting genes. Without lactose a repressor blocks the way and they cannot be read. When lactose enters, some of it turns into allolactose, which binds the repressor and makes it let go, so reading begins.
 + 진핵세포는 전사 인자, DNA 메틸화, 인트론 자르기의 차이로 유전자를 조절해요. // Eukaryotes regulate genes with transcription factors, DNA methylation and alternative splicing.
 E 어떤 돌연변이일까요: UAU(Tyr) → UAA(멈춤), UAU → UAC(Tyr). // Name each mutation: UAU (Tyr) → UAA (stop); UAU → UAC (Tyr).
 > 멈춤이 생김: 넌센스 ;; 아미노산이 같음: 침묵 // A stop appears: nonsense ;; Same amino acid: silent
