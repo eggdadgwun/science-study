@@ -70,7 +70,7 @@ for (const u of MS.units) {
     if (same(p => p.short)) bad(w, '단원 시험 1·2회 서술형 겹침'); if (same(p => p.mc) > 2) bad(w, '단원 시험 1·2회 객관식 겹침 ' + same(p => p.mc)); if (same(p => p.match.terms) > Math.max(0, 8 - u.terms.length)) bad(w, '단원 시험 용어 겹침'); forms.push(u.id + ' ' + same(p => p.mc) + '/' + same(p => p.match.terms)); }
   if (leak) bad(w, '빈칸 그림에 다른 문항의 답이 보임 ' + leak + '/6');
   const e = MS.writtenPaper(u.id); if (e.short.length !== 3 || e.short.map(q => q && q.cat).join('') !== 'TCA') bad(w, '서술형 ' + e.short.length);
-  for (const [, f] of MS.gen[u.id] || []) for (let k = 0; k < 400; k++) { const q = f(); q.unit = u.id; item(q, w + ' 생성'); if (k < 40) { const g = MS.gfig(u.id, MS.gen[u.id].findIndex(v => v[1] === f), q); if (!g) bad(w, '숫자 문제 그림 없음'); else pics(g, w + ' ' + q.q.en.slice(0, 30)); } }
+  for (const [, f] of MS.gen[u.id] || []) for (let k = 0; k < 400; k++) { const q = f(); q.unit = u.id; item(q, w + ' 생성'); if (q.explain.ko.length < 45 || /@|\$\d/.test(q.explain.ko + q.explain.en)) bad(w, '숫자 문제 해설에 까닭이 없음: ' + q.explain.ko); if (k < 40) { const g = MS.gfig(u.id, MS.gen[u.id].findIndex(v => v[1] === f), q); if (!g) bad(w, '숫자 문제 그림 없음'); else pics(g, w + ' ' + q.q.en.slice(0, 30)); } }
 }
 for (const id of Object.keys(MS.gen)) if (!MS.unit(id)) bad('생성기', '없는 단원 ' + id);
 for (const c of MS.courses) {

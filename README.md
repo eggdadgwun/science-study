@@ -32,6 +32,7 @@
 
 - `js/content/*.js` 단원 글과 문제. 쓰는 형식은 `js/parse.js` 맨 위에 있습니다.
 - `js/gens.js` 숫자가 바뀌는 계산 문제
+- `js/gens-why.js` 계산 문제 해설에 붙이는 까닭
 - `js/content/first*.js` 주제마다 먼저 알아 둘 말과 기호, `js/first.js` 그 풀이를 읽고 예제에 붙이는 코드
 - `js/content/pic*.js` 만화, 역사 장면, 예제 그림
 - `js/content/test*.js` 그림 시험 문제와 채점 기준, `js/paper.js` 시험지 만들기
