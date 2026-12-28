@@ -129,7 +129,10 @@
   const firstView = (u, i) => { const f = u.topics[i].first; return '<section class="card concept first"><h4><span class="num">' + (i + 1) + '</span>' + fmt(u.topics[i].h) + '</h4><p class="open">' + fmt(f.open) + '</p><h5>🔤 ' + T('먼저 알아 둘 말', 'Words to know first') + '</h5><dl class="lex">' + f.words.map(x => '<div><dt>' + fmt(x.w) + enOf(x.w) + '</dt><dd>' + fmt(x.d) + (x.n ? '<small>' + fmt(x.n) + '</small>' : '') + '</dd></div>').join('') + '</dl>' +
     (f.syms.length ? '<h5>✏️ ' + T('기호는 이 말의 줄임이에요', 'What each symbol is short for') + '</h5><dl class="lex sym">' + f.syms.map(x => '<div><dt>' + fmt(x.k) + '</dt><dd><b>' + fmt(x.name) + '</b>' + (x.why ? '<span>' + fmt(x.why) + '</span>' : '') + (x.note ? '<small>' + fmt(x.note) + '</small>' : '') + '</dd></div>').join('') + '</dl>' : '') +
     (f.forms.length ? '<h5>📐 ' + T('말로 먼저, 그다음 식으로', 'In words first, then as a formula') + '</h5>' + f.forms.map(x => '<div class="say2"><p>' + fmt(x.say) + '</p><div class="ex">' + fmt(x.f) + '</div></div>').join('') : '') + '</section>'; };
-  const topicView = (u, i) => firstView(u, i) + '<section class="card concept"><h4>📖 ' + T('개념 설명', 'The idea') + '</h4>' + picOf(u, i) + body(u.topics[i]) + '</section>';
+  /* 선생님 음성 설명: 대본이 있는 주제에만 단추가 나옴 (js/talk.js) */
+  const talkView = (u, i) => { const t = MS.talk.of(u.id, i); return t ? '<div class="talk"><button class="primary wide" id="talk">🎧 ' + T('선생님 설명 듣기', 'Listen to the lesson') + ' <small>' + T('약 ' + MS.talk.mins(t, 'ko') + '분', 'about ' + MS.talk.mins(t, 'en') + ' min') + '</small></button><div class="tbox" hidden></div></div>' : ''; };
+  const talkOn = (u, i) => { const b = document.getElementById('talk'); if (b) b.onclick = () => { const box = app.querySelector('.tbox'); b.hidden = true; box.hidden = false; MS.talk.open(box, MS.talk.of(u.id, i), picOf(u, i), db.lang, T, fmt); }; };
+  const topicView = (u, i) => talkView(u, i) + firstView(u, i) + '<section class="card concept"><h4>📖 ' + T('개념 설명', 'The idea') + '</h4>' + picOf(u, i) + body(u.topics[i]) + '</section>';
   /* 예제에 나오는 말과 기호, 계산 전에 할 생각 */
   const lexView = (u, e) => { const a = MS.lexOf(u, e, lang()); return a.length ? '<div class="lexrow"><b>🔤 ' + T('이 문제의 말과 기호', 'Words and symbols here') + '</b><ul>' + a.map(x => '<li><b>' + fmt(x.k) + '</b> ' + fmt(x.d) + '</li>').join('') + '</ul></div>' : ''; };
   const thinkView = (u, e, k) => { const t = u.topics[e.topic].first.think[k]; return t ? '<p class="think"><b>💡 ' + T('먼저 생각하기', 'Think first') + '</b>' + fmt(t) + '</p>' : ''; };
@@ -187,7 +190,7 @@
   /* 문제집 흐름: 개념 → 유형 → 서술형 → 단원 시험 */
   let unitTab = 'concept', lastUnit = '', slide = 0, bankLv = null;
   function unitView(id) {
-    const u = unit(id); if (!u) return home();
+    MS.talk.stop(); const u = unit(id); if (!u) return home();
     if (lastUnit !== id) { unitTab = 'concept'; slide = 0; bankLv = null; lastUnit = id; }
     const info = me().unit[id] || {};
     const tabs = [['concept', 'idea', T('개념', 'Concepts')], ['types', 'goal', T('유형', 'Types')], ['essay', 'write', T('서술형', 'Written')], ['final', 'test', T('단원 시험', 'Unit test')]];
@@ -215,7 +218,7 @@
 
     app.innerHTML = '<a href="#/" class="back">← ' + T('단원 목록', 'All units') + '</a><div class="unithead">' + emoji(id) + '<div><small>' + esc(P(course(u.course).name)) + '</small><h2>' + esc(P(u.title)) + '</h2>' + (db.lang === 'ko' ? '<p class="muted small">' + esc(u.title.en) + '</p>' : '') + '<span class="stars">' + stars(id) + '</span></div></div>' +
       '<div class="tabs main">' + tabs.map(([k, i, n]) => '<button data-tab="' + k + '" class="' + (k === unitTab ? 'on' : '') + '">' + LG.nav(i) + n + '</button>').join('') + '</div>' + html;
-    tocOn();
+    tocOn(); if (unitTab === 'concept') talkOn(u, slide);
     app.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => { unitTab = b.dataset.tab; bankLv = null; unitView(id); });
     const back = '#/unit/' + id, on = (e, f) => { const el = document.getElementById(e); if (el) el.onclick = f; };
     app.querySelectorAll('[data-level]').forEach(b => b.onclick = () => { const l = +b.dataset.level; start(makeSet(id, l, 6), { title: TYPES[l][0], back, again: () => makeSet(id, l, 6) }); });

@@ -92,6 +92,16 @@ for (const c of MS.courses) {
     u.topics.forEach((t, i) => { (t.comic || []).forEach(p => look(MS.scene.panel(p.s, 'day'), u.id + ' 만화 ' + i)); if (t.past) look(MS.scene.past(1900, t.past.n.en, t.past.s), u.id + ' 역사 ' + i); pic(t.pic, u.id + ' 개념 ' + i); });
     u.examples.forEach((e, i) => { if (e.scene) look(MS.scene.strip(e.scene), u.id + ' 예제 ' + i); pic(e.pic, u.id + ' 풀이 ' + i); });
     [...u.figs, ...u.tasks].forEach(q => pic(q.fig, u.id + ' 문제 ' + (q.id || ''))); } }
+/* 음성 설명: 대본이 있는 단원은 주제를 모두 갖추고, 말에는 기호를 쓰지 않음 */
+let talks = 0;
+try { const all = MS.talk.load();
+  for (const id in all) { const u = MS.unit(id); if (!u) { bad(id, '음성 설명: 없는 단원'); continue; }
+    const names = all[id].map(p => p.name), want = u.topics.map(t => t.h.ko); if (names.join('|') !== want.join('|')) bad(id, '음성 설명 제목이 주제와 다름: ' + names.filter((n, i) => n !== want[i]).join(', ') + ' / ' + names.length + '개');
+    all[id].forEach(p => { talks++; const w = id + ' 음성 ' + p.name, n = p.lines.length;
+      if (n < 9 || n > 15) bad(w, '줄 수 ' + n); if (p.lines.filter(x => x.ask).length !== 1) bad(w, '생각할 물음은 하나'); if (p.lines[0].f || p.lines[0].ask || p.lines[n - 1].f || p.lines[n - 1].ask) bad(w, '처음과 끝은 말로');
+      p.lines.forEach(x => { both(x.say, w); if (x.f) both(x.f, w); for (const s of [x.say.ko, x.say.en]) { const m = /(?<![a-z])-|-(?![a-z])|[^가-힣a-zA-Z0-9\s.,?!'-]|\d(?:g|kg|mL|cm|m|km|N|J)\b/.exec(s); if (m) bad(w, '말에 기호 ' + m[0] + ': ' + s.slice(0, 60)); if (s.length > 420) bad(w, '한 문장 묶음이 김 ' + s.length); } }); }); }
+} catch (e) { bad('음성 설명', e.message); }
+if (process.argv.includes('-v')) console.log('음성 설명 ' + talks + '개');
 const v = globalThis.APP_VERSION || (globalThis.window && window.APP_VERSION), top = (read('CHANGELOG.md').match(/v(\d+\.\d+\.\d+)/) || [])[1];
 if (v !== top) bad('버전', v + ' ≠ ' + top);
 const list = [...errs.keys()];

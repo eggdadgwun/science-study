@@ -188,3 +188,11 @@ sub{font-size:.7em}.key{border-style:solid;background:#fff}
 /* 실전 시험 화면의 단원 시험 */
 .tabs button{word-break:keep-all}
 .xunits{margin-top:12px;border:2px solid var(--line);border-radius:14px;padding:10px 14px;text-align:left}.xunits summary{cursor:pointer;font-weight:800}.xunits summary small{font-weight:400}.xunit{margin-top:14px}.sets[data-unit]{grid-template-columns:repeat(3,1fr)}.sets[data-unit] button,.sets[data-unit] button:last-child:nth-child(odd){grid-column:auto;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:10px 4px;min-width:0}
+/* 선생님 음성 설명 (js/talk.js) */
+.talk{margin:10px 0 14px}.talk small{font-weight:400;opacity:.9}.tbox{border:3px solid #b98a5a;border-radius:20px;overflow:hidden;background:#fffdf6}
+.board{background:#23473c;color:#fff;padding:12px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:12px;align-items:start}.bfig{background:#fff;color:var(--ink);border-radius:12px;padding:4px}.bfig svg{display:block;width:100%;height:auto;max-height:300px}
+.blines{max-height:300px;overflow:auto;position:relative}.bl{display:block;width:100%;text-align:left;background:none;border:0;border-left:4px solid transparent;box-shadow:none;border-radius:0;color:#d5e6dd;font-size:1.05em;padding:6px 10px;margin:0 0 4px;white-space:normal}.bl.now{color:#fff7c9;border-left-color:#ffd34d;background:rgba(255,255,255,.08);font-weight:700}.bl[hidden]{display:none}
+.tsay{display:flex;gap:10px;align-items:center;padding:12px 12px 6px}.tsay svg{width:74px;height:80px;flex:none}.tsay .bubble{flex:1;min-height:5.2em;margin:0;font-size:1.05em;line-height:1.6}.tbar{height:6px;background:#eee7d8;margin:4px 12px}.tbar i{display:block;height:100%;background:#ff914d;border-radius:4px;transition:width .3s}
+.tctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px 12px 12px}.tctl label{font-size:.85em}.tctl select{max-width:170px}.tn{color:var(--muted);font-size:.85em;min-width:3.4em}.tmsg{padding:0 14px 10px;margin:0}
+@media(max-width:600px){.board{grid-template-columns:1fr}.bfig svg{max-height:190px}.blines{max-height:170px}.tsay svg{width:54px;height:60px}.tsay{align-items:flex-start}}
+@media print{.talk{display:none}}

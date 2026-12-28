@@ -34,6 +34,7 @@
 - `js/gens.js` 숫자가 바뀌는 계산 문제
 - `js/gens-why.js` 계산 문제 해설에 붙이는 까닭
 - `js/content/first*.js` 주제마다 먼저 알아 둘 말과 기호, `js/first.js` 그 풀이를 읽고 예제에 붙이는 코드
+- `js/content/talk*.js` 선생님 음성 설명 대본, `js/talk.js` 칠판과 재생기
 - `js/content/pic*.js` 만화, 역사 장면, 예제 그림
 - `js/content/test*.js` 그림 시험 문제와 채점 기준, `js/paper.js` 시험지 만들기
 - `js/content/write*.js` 성취 평가표에 맞춘 서술형 (탐구 설계·의사소통·적용)
