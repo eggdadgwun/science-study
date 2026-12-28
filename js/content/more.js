@@ -104,7 +104,7 @@
 - 기공은 잎의 작은 구멍으로, 물이 나가고 CO₂가 들어오는 길이에요. 닫으면 물을 아끼지만 CO₂도 못 들어와 광합성이 느려져요. // Stomata are small pores where water leaves and CO₂ enters. Closing them saves water, but CO₂ cannot get in either, so photosynthesis slows.
 ?4 식물의 키가 자라는 곳은? // Where does a plant grow taller?
 > 줄기와 뿌리 끝의 분열 조직 | 줄기 가운데의 오래된 물관 | 다 자란 잎의 울타리 조직 | 나무껍질의 가장 바깥층 // Meristems at the tips of stems and roots | Old xylem in the middle of the stem | Palisade tissue in mature leaves | The outermost layer of bark
-- 분열 조직은 세포가 계속 나뉘는 부분이에요. 줄기 끝과 뿌리 끝에 있어서 키는 끝에서만 자라고, 이미 자란 중간 부분은 길어지지 않아요. // A meristem is tissue whose cells keep dividing. It sits at the tips of stems and roots, so plants lengthen at the tips, not in the older middle parts.
+- 분열 조직은 세포가 계속 나뉘는 부분이에요. 줄기 끝과 뿌리 끝에 있어서 나무는 끝에서만 길어지고, 이미 자란 중간 부분은 길어지지 않아요. // A meristem is tissue whose cells keep dividing. It sits at the tips of stems and roots, so a tree lengthens only at its tips, not in the older middle parts.
 @snc2d-d
 ?1 ‘오늘 오타와에 눈이 온다’와 ‘오타와의 1월은 춥다’는 각각? // “It is snowing in Ottawa today” and “Ottawa is cold in January” describe
 > 날씨, 기후 | 기후, 날씨 | 둘 다 날씨 | 둘 다 기후 // weather, climate | climate, weather | both weather | both climate
@@ -117,7 +117,7 @@
 - 더워지면 언 땅이 녹아 메테인이 나오고, 메테인은 온실 기체라 더 더워지게 해요. 이렇게 결과가 처음의 변화를 더 키우면 양성 되먹임이에요. '양성'은 좋다는 뜻이 아니에요. // Warming thaws frozen ground, which releases methane, a greenhouse gas that causes more warming. When a result strengthens the original change it is positive feedback. "Positive" does not mean good.
 ?4 과학자가 80만 년 전 공기의 CO₂를 알아내는 방법은? // How do scientists know the CO₂ level 800 000 years ago?
 > 얼음 코어 속 공기 방울을 잰다 | 옛 신문을 본다 | 위성 사진을 본다 | 지금의 비를 모은다 // Measuring air bubbles in ice cores | Reading old newspapers | Looking at satellite photos | Collecting rain today
-- 남극에서는 눈이 해마다 쌓이고 눌려 얼음이 되면서 그때의 공기를 방울로 가둬요. 깊은 곳의 얼음일수록 오래되었으니, 깊이마다 방울을 재면 옛 공기를 알 수 있어요. // In Antarctica, snow piles up each year and is pressed into ice, trapping bubbles of that year's air. Deeper ice is older, so measuring bubbles at each depth reveals ancient air.
+- 남극에서는 눈이 쌓이고 눌려 얼음이 되면서 틈의 공기가 방울로 갇혀요. 깊을수록 오래된 공기예요. 틈이 막히는 데 시간이 걸려 공기는 둘레의 얼음보다 조금 젊은데, 과학자는 이 차이도 계산해요. // In Antarctica, snow piles up and is pressed into ice, sealing the air in its gaps as bubbles. Deeper bubbles are older. The gaps take time to close, so the air is somewhat younger than the ice around it, and scientists correct for that.
 ?2 적도가 극지방보다 더운 주된 까닭은? // Why is the equator warmer than the poles?
 > 햇빛이 좁은 넓이에 곧게 들어온다 | 태양에 훨씬 가깝다 | 바다가 없다 | 낮이 늘 24시간이다 // Sunlight strikes more directly on a smaller area | It is much closer to the Sun | It has no ocean | Its days last 24 hours
 - 손전등을 바닥에 똑바로 비추면 작고 밝지만, 비스듬히 비추면 넓게 퍼져 어두워요. 적도는 햇빛이 거의 똑바로, 극지방은 비스듬히 들어와요. // A flashlight pointed straight down makes a small bright spot; tilted, the light spreads out and dims. Sunlight arrives nearly straight at the equator and at a slant near the poles.

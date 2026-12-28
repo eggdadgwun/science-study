@@ -381,7 +381,7 @@ $ 1920년대//1920s | 전자공학의 말//A word from electronics | 🎤 🔊 �
 ~cycle 🥶 추워짐//Too cold > 🔥 난방 켜짐//Heat on > 🥵 따뜻해짐//Too warm > ⏹️ 난방 꺼짐//Heat off
 #4
 ^ :snow 🧊 📏 ❓ | 10만 년 전 공기를 어떻게 알아? 그때 과학자도 없었잖아! // How do we know the air of 100 000 years ago? There were no scientists!
-^ :snow ❄️ ↓ 🫧 🧊 | 눈이 쌓일 때 공기 방울이 갇혀요. 얼음은 옛날 공기의 타임캡슐! // Falling snow traps air bubbles. Ice is a time capsule of old air!
+^ :snow ❄️ ↓ 🫧 🧊 | 쌓인 눈이 눌려 얼음이 될 때 공기가 갇혀요. 얼음은 옛날 공기의 타임캡슐! // Air is sealed in as piled snow is pressed into ice. Ice is a time capsule of old air!
 ^ :lab 🫧 📈 [co2] / 🌡️ 📈 | 깊이 파면 더 옛날이겠네. CO₂랑 온도 그래프가 똑 닮았어! // Deeper means older. And the CO₂ and temperature graphs look alike!
 ^ :lab [co2] 🌡️ 🤝 / 🚌 🏠 ✓ | 함께 오르내려요. 지금 CO₂는 80만 년 중 가장 높아요. 그래서 줄여야 해요. // They rise and fall together. CO₂ is now the highest in 800 000 years, so we must cut it.
 $ 1960년대//1960s | 빌리 단스고르//Willi Dansgaard | 🧊 🔬 🌡️ 📜

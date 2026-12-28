@@ -279,7 +279,7 @@ E 실내 온도 조절기는 어떤 되먹임일까요? // Which kind of feedbac
 E 1960년 CO₂는 317 ppm, 2020년은 414 ppm이었어요. 1년에 평균 얼마씩 늘었나요? // CO₂ was 317 ppm in 1960 and 414 ppm in 2020. Find the average yearly increase.
 > 늘어난 양: 414 − 317 = 97 ppm ;; 1960년부터 2020년까지는 60년이에요: 97 ÷ 60 = 약 1.6 ppm/년 // increase: 414 − 317 = 97 ppm ;; From 1960 to 2020 is 60 years: 97 ÷ 60 = about 1.6 ppm per year
 E 빙하 코어로 수십만 년 전의 CO₂를 어떻게 알 수 있을까요? // How do ice cores reveal CO₂ from hundreds of thousands of years ago?
-> 눈이 쌓이며 그때의 공기를 가둬요. ;; 깊을수록 오래된 얼음이에요. ;; 방울 속 공기를 꺼내 CO₂를 재요. // Snow traps air as it piles up. ;; Deeper ice is older. ;; Scientists measure CO₂ in the trapped bubbles.
+> 쌓인 눈이 눌려 얼음이 되면서 틈의 공기를 가둬요. ;; 깊을수록 오래된 얼음이에요. ;; 방울 속 공기를 꺼내 CO₂를 재요. // As piled snow is pressed into ice, it seals in air. ;; Deeper ice is older. ;; Scientists measure CO₂ in the trapped bubbles.
 E 우리 집이 할 수 있는 일 가운데 효과가 큰 두 가지를 까닭과 함께 말하세요. // Name two effective actions a household can take and explain why.
 > 자동차를 덜 타요: 교통은 캐나다 배출의 큰 부분이에요. ;; 단열과 열펌프를 써요: 캐나다 집에서는 난방이 에너지를 가장 많이 써요. // Drive less: transport is a large share of Canada's emissions. ;; Insulate and use a heat pump: heating is the largest home energy use in Canada.
 @snc2d-e 4

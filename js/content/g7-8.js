@@ -370,7 +370,7 @@ x2 지하수는 써도 바로 다시 채워져요. → 채워지는 데 수십 �
 - 물은 여름에 열을 많이 저장했다가 겨울에 천천히 내놓아요. 밴쿠버는 바다 옆이라 이 열의 덕을 보고, 내륙인 오타와는 빨리 식어요. // Water stores a lot of heat in summer and releases it slowly in winter. Vancouver, beside the ocean, benefits from that heat, while inland Ottawa cools quickly.
 ?4 집에서 물을 가장 많이 아끼는 행동은? // Which habit saves the most water at home?
 > 샤워 시간을 5분 줄여요 | 컵을 하나 덜 써요 | 물을 식혀 마셔요 | 창문을 닦지 않고 둬요 // Shorten showers by 5 minutes | Use one less cup | Drink water cold | Skip one window
-- 샤워기에서는 1분에 약 8~10 L가 나와요. 5분을 줄이면 한 번에 40~50 L를 아끼니 컵이나 접시 하나를 덜 씻는 것보다 훨씬 커요. // A shower uses about 8 to 10 L per minute. Cutting 5 minutes saves 40 to 50 L each time, far more than small savings at the sink.
+- 샤워기에서는 1분에 약 7~10 L가 나와요. 5분을 줄이면 한 번에 35~50 L를 아끼니 컵 하나를 덜 씻는 것보다 훨씬 커요. // A shower uses about 7 to 10 L per minute. Cutting 5 minutes saves 35 to 50 L each time, far more than washing one less cup.
 ?2 우물물이 줄어들 가능성이 가장 큰 경우는? // When is a well most likely to run low?
 > 가뭄에 근처 농장이 지하수를 많이 퍼 올릴 때 | 며칠 동안 비가 천천히 많이 내릴 때 | 봄에 쌓였던 눈이 땅으로 녹아들 때 | 주변 숲이 넓어져 물이 잘 스며들 때 // Farms pump heavily during a drought | Slow rain falls for several days | Spring snow melts into the ground | More forest helps water soak in
 - 지하수는 비나 눈 녹은 물이 스며들어 채워져요. 가뭄에는 채워지는 양이 적은데 퍼 올리는 양까지 늘면 지하수면이 우물 바닥보다 낮아질 수 있어요. // Groundwater is refilled by rain and melted snow soaking in. In a drought little is added, and if a lot is pumped out as well, the water table can drop below the bottom of the well.

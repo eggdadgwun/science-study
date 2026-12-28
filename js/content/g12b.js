@@ -161,7 +161,7 @@ x3 소리도 편광될 수 있어요. → 공기 중 소리는 종파라 편광�
 - 회절은 파동이 틈이나 모서리를 지나며 퍼지는 일로, 파장이 틈의 크기와 비슷할수록 잘 일어나요. 말소리의 파장은 1 m 안팎이라 문과 비슷하고, 가시광선은 1 mm의 천분의 일도 안 돼요. // Diffraction is a wave spreading out as it passes a gap or edge, and it is strongest when the wavelength is close to the gap size. Speech has wavelengths of about 1 m, like a doorway. Visible light is under a thousandth of a millimetre.
 ?3 편광 선글라스를 90° 돌리면 휴대폰 화면이 어두워지는 까닭은? // Why does a phone screen go dark when you rotate polarized sunglasses?
 > 화면의 빛이 이미 편광되어 있어서 | 화면이 햇빛만 반사하고 있어서 | 안경이 빛의 색을 모두 바꾸어서 | 안경이 빛의 진동수를 낮추어서 // Screen light is already polarized | The screen only reflects sunlight | The glasses change every colour | The glasses lower the light's frequency
-- 편광은 빛이 한 방향으로만 떨리는 것이에요. 휴대폰 화면의 빛은 이미 편광되어 있어, 선글라스가 통과시키는 방향과 수직이 되면 지나갈 부분이 없어 어두워져요. // Polarized light vibrates in only one direction. Light from the screen is already polarized, so when the direction your sunglasses let through is at right angles to it, nothing passes and it goes dark.
+- 편광은 빛이 한 방향으로만 떨리는 것이에요. LCD 화면의 빛은 이미 편광되어 있어, 선글라스가 통과시키는 방향과 수직이 되면 거의 막혀 어두워져요. 이를 막는 층을 넣어 덜 어두워지는 휴대폰도 있어요. // Polarized light vibrates in only one direction. Light from an LCD screen is already polarized, so when it is at right angles to the direction your sunglasses let through, almost none passes. Some phones add a layer that keeps this from happening.
 
 @sph4u-f | 🌀 | 현대 물리의 혁명 // Revolutions in Modern Physics
 # 특수 상대성 이론 // Special relativity
@@ -418,5 +418,5 @@ x4 점성이 큰 마그마는 조용히 흘러나와요. → 기체를 가둬 �
 - 섭입은 한 판이 다른 판 아래로 들어가는 일이에요. 두 판이 맞물려 걸린 채 수백 년 동안 힘이 쌓이다가 한꺼번에 미끄러지면 큰 지진이 나요. 이곳이 캐스케이디아 섭입대예요. // Subduction is one plate sliding beneath another. The plates lock together while strain builds for centuries, then slip all at once in a great earthquake. This is the Cascadia subduction zone.
 ?4 오타와 근처 레다 점토가 위험한 까닭은? // Why is Leda clay near Ottawa hazardous?
 > 흔들리거나 젖으면 갑자기 액체처럼 흘러서 | 마르면 돌처럼 굳어 땅을 솟게 해서 | 방사성 물질이 많아 스스로 뜨거워져서 | 화산재로 되어 있어 쉽게 폭발해서 // It can suddenly flow like liquid when disturbed or wet | It dries as hard as rock and lifts the ground | It is radioactive and heats itself | It is volcanic ash and explodes easily
-- 레다 점토는 옛 바다에서 알갱이가 엉성하게 쌓이고 틈에 물이 가득한 흙이에요. 흔들려 그 짜임이 무너지면 갇힌 물과 섞여 흘러요. 1993년 레뮤에서 큰 산사태가 났어요. // Leda clay settled in an ancient sea as a loose framework of grains with water filling the gaps. When it is disturbed the framework collapses and the clay flows with its trapped water. A large landslide struck Lemieux in 1993.
+- 레다 점토는 옛 바다에서 엉성하게 쌓인 흙이에요. 알갱이를 붙잡던 소금기가 민물에 씻겨 나가 약해졌고 틈에는 물이 가득해요. 흔들리면 짜임이 무너져 물처럼 흘러요. 1993년 레뮤에서 큰 산사태가 났어요. // Leda clay settled loosely in an ancient sea. Fresh water has since washed out the salt that helped hold its grains, and water fills the gaps. When disturbed, the framework collapses and it flows like a liquid. A large landslide struck Lemieux in 1993.
 `);

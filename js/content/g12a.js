@@ -174,7 +174,7 @@ x4 건강한 사람의 오줌에는 단백질이 많아요. → 단백질은 커
 x2 탈분극은 K⁺가 나가서 일어나요. → Na⁺가 들어와서 일어나요. // Depolarization is K⁺ leaving. → It is Na⁺ entering.
 ?4 알코올은 ADH 분비를 막아요. 그 결과는? // Alcohol inhibits ADH. The result is
 > 묽은 오줌이 많이 나와 탈수돼요 | 오줌이 거의 안 나와요 | 혈당이 오르기만 해요 | 물이 더 재흡수돼요 // lots of dilute urine and dehydration | almost no urine | only higher blood sugar | more water reabsorbed
-- ADH는 콩팥의 집합관이 물을 몸으로 되돌리게 하는 호르몬이에요. 알코올이 ADH를 줄이면 되돌릴 물이 오줌으로 나가, 마신 양보다 더 잃을 수 있어요. // ADH is the hormone that makes the kidney's collecting ducts return water to the body. Alcohol lowers ADH, so that water leaves in the urine, and you can lose more than you drank.
+- ADH는 콩팥의 집합관이 물을 몸으로 되돌리게 하는 호르몬이에요. 알코올이 ADH를 줄이면 몸으로 돌아갈 물이 오줌으로 나가요. 도수가 높은 술일수록 이 영향이 커요. // ADH is the hormone that makes the kidney's collecting ducts return water to the body. When alcohol lowers ADH, water that would have been kept leaves in the urine. The effect is larger with stronger drinks.
 ?3 제1형 당뇨의 원인은? // What causes type 1 diabetes?
 > 인슐린을 만드는 세포가 파괴돼서 | 인슐린이 너무 많아서 | 콩팥이 하나라서 | 글루카곤이 없어서 // Insulin-making cells are destroyed | Too much insulin | Only one kidney | No glucagon
 - 인슐린은 혈당을 세포 안으로 들여보내는 호르몬이에요. 제1형은 면역계가 이자의 인슐린 세포를 파괴해 인슐린이 모자라고, 제2형은 인슐린이 있어도 세포가 잘 반응하지 않아요. // Insulin lets blood sugar into cells. In type 1, the immune system destroys the pancreas cells that make it. In type 2, insulin is present but the cells respond poorly.
@@ -224,7 +224,7 @@ x4 편리 공생은 두 종 모두 이익이에요. → 한쪽만 이익이고 �
 - 지금의 어린이가 자라 한꺼번에 부모 세대가 돼요. 한 사람이 낳는 수가 줄더라도 부모의 수가 많아서 한동안 인구가 계속 늘어요. // Today's many children will grow up to be parents at about the same time. Even if each has fewer children, the large number of parents keeps the population growing for a while.
 ?2 섬에 사슴을 풀었더니 급증한 뒤 95%가 굶어 죽었어요. 까닭은? // Deer introduced to an island boomed, then 95% starved. Why?
 > 환경 수용력을 넘겨 먹이를 다 없애서 | 포식자가 너무 많아서 | 사슴이 떠나서 | r이 0이라서 // They overshot carrying capacity and destroyed the food | Too many predators | They migrated | r was zero
-- 환경 수용력은 그곳의 먹이와 공간이 오래 먹여 살릴 수 있는 최대 수예요. 천적이 없으면 이 수를 훌쩍 넘고, 먹이가 되살아날 틈도 없이 바닥나요. 세인트매슈섬의 순록이 실제 예예요. // Carrying capacity is the largest number the food and space can support over time. With no predators the herd overshoots it and eats the plants faster than they regrow. The reindeer of St. Matthew Island are a real example.
+- 환경 수용력은 그곳의 먹이와 공간이 오래 먹여 살릴 수 있는 최대 수예요. 천적이 없으면 이 수를 넘고 먹이가 바닥나요. 세인트매슈섬의 순록도 약 6000마리에서 42마리로 줄었는데, 혹독한 겨울까지 겹친 탓으로 봐요. // Carrying capacity is the largest number the food and space can support over time. With no predators the herd overshoots it and runs out of food. On St. Matthew Island reindeer fell from about 6000 to 42, with a severe winter also playing a part.
 
 @sch4u-b | ⚗️ | 유기 화학 // Organic Chemistry
 # 탄화수소 // Hydrocarbons
