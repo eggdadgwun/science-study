@@ -77,7 +77,7 @@ wC 단계 A에서 일어나는 일과, 이런 종 분화의 이름을 쓰세요.
 ~gr [시간~time (h)] ; [세포 하나의 DNA 양~DNA per cell] ; 0,2 2,2 4,4 6,4 6.1,2 8,2 8.1,1 10,1
 ? 6시간에 DNA의 양이 4에서 2로 줄어든 사건은? // What event halves the DNA from 4 to 2 at 6 h?
 > [감수 1분열~meiosis I] | [감수 2분열~meiosis II] | [DNA 복제~DNA replication] | [수정~fertilization]
-- 감수 1분열에서 상동 염색체가 나뉘고, 8시간에 2분열로 다시 절반이 돼요. // Homologous chromosomes separate in meiosis I. Meiosis II halves it again at 8 h.
+- 처음의 4는 DNA를 복제해 두 배가 된 양이에요. 감수 1분열에서 상동 염색체가 나뉘어 2가 되고, 8시간에 2분열에서 염색 분체가 나뉘어 1이 돼요. // The 4 is the doubled amount after DNA was copied. In meiosis I the homologous chromosomes separate, leaving 2. At 8 h, in meiosis II, the chromatids separate, leaving 1.
 wK0 감수분열이 다양성을 만드는 방법 두 가지와, 체세포 분열과 다른 점 하나를 쓰세요. // Give two ways meiosis creates variation and one way it differs from mitosis.
 + 교차 // Crossing over
 + 염색체의 독립적 배열 // Independent assortment
@@ -187,7 +187,7 @@ wA A와 B의 예를 하나씩 쓰고, 줄기 단면에서 관다발이 어떻게
 ~bars [1시간에 잃은 물 (g)~Water lost in 1 h (g)] ; [보통 공기~Still air]=4 ; [선풍기~Fan]=9 ; [비닐을 씌움~Covered with a bag]=1
 ? 비닐을 씌웠을 때 물을 가장 적게 잃은 까닭은? // Why was the least water lost when the plant was covered?
 > [둘레의 습도가 높아졌다~The air around it became humid] | [뿌리가 사라졌다~The roots disappeared] | [기공이 더 많아졌다~It grew more stomata] | [바람이 더 불었다~There was more wind]
-- 안팎의 수증기 차이가 작아져 증산이 느려져요. // The difference in water vapour gets smaller, so transpiration slows.
+- 증산은 잎 안의 수증기가 더 마른 바깥으로 퍼져 나가는 일이에요. 비닐 안에 수증기가 갇혀 둘레가 축축해지면 안팎의 차이가 작아져 느려져요. // Transpiration is water vapour spreading from the leaf to drier air outside. The plastic traps vapour, the air around the leaf becomes humid, and the smaller difference slows it down.
 wC0 물이 뿌리에서 높은 나무 꼭대기까지 올라가는 과정을 설명하세요. // Explain how water rises from the roots to the top of a tall tree.
 + 잎에서 물이 증발하며 끌어당긴다 (증산) // Water evaporating from leaves pulls (transpiration)
 + 물 분자끼리 붙어 있어 끊어지지 않는다 (응집) // Water molecules stick together (cohesion)
@@ -224,7 +224,7 @@ wA 동위원소의 질량이 34.97 u와 36.97 u일 때 평균 원자 질량을 �
 ~gr [원자번호~atomic number] ; [1차 이온화 에너지 (kJ/mol)~first ionization energy (kJ/mol)] ; 3,520 4,899 5,801 6,1086 7,1402 8,1314 9,1681 10,2081 11,496
 ? 원자번호 10에서 11로 갈 때 값이 크게 떨어지는 까닭은? // Why does the value drop sharply from atomic number 10 to 11?
 > [나트륨의 바깥 전자는 새 껍질에 있어 핵에서 멀다~Sodium's outer electron is in a new shell, farther from the nucleus] | [나트륨은 양성자가 더 적다~Sodium has fewer protons] | [네온은 금속이다~Neon is a metal] | [나트륨에는 전자가 없다~Sodium has no electrons]
-- 껍질이 하나 늘고 가려막기도 커져 전자를 떼기 쉬워요. // An extra shell and more shielding make the electron easy to remove.
+- 네온은 바깥 껍질이 꽉 차 있어 전자를 떼기 어려워요. 나트륨의 바깥 전자는 새 껍질에 혼자 있어 핵에서 멀고, 안쪽 전자들이 핵의 힘을 가려 떼기 쉬워요. // Neon has a full outer shell, so its electrons are hard to remove. Sodium's outer electron sits alone in a new shell, farther from the nucleus, with inner electrons shielding the pull, so it comes off easily.
 wC 3번에서 10번까지 값이 대체로 커지는 까닭을 설명하세요. // Explain the general increase from atomic number 3 to 10.
 + 양성자 수가 늘어 핵의 전하가 커진다 // The nuclear charge increases
 + 전자는 같은 껍질에 채워져 가려막기가 비슷하다 // Electrons fill the same shell, so shielding is similar
@@ -390,7 +390,7 @@ wT KNO₃에 섞인 적은 양의 NaCl을 빼내는 방법을 그래프로 설�
 ~jars few [상자 1: 25 °C~box 1: 25 °C] ; many [상자 2: 25 °C~box 2: 25 °C]
 ? 두 상자의 크기와 온도가 같습니다. 상자 2의 압력이 더 큰 까닭은? // The boxes have the same size and temperature. Why is the pressure higher in box 2?
 > [입자가 벽에 더 자주 부딪친다~Particles hit the walls more often] | [입자가 더 빠르다~The particles move faster] | [입자가 더 크다~The particles are larger] | [입자끼리 끌어당긴다~The particles attract each other]
-- 온도가 같으니 평균 빠르기는 같고, 입자 수가 많아 충돌이 잦아요. // The same temperature means the same average energy, but more particles collide more often.
+- 압력은 입자가 벽에 부딪치는 힘에서 생겨요. 온도가 같으니 입자의 평균 빠르기는 같지만, 상자 2에는 입자가 많아 더 자주 부딪쳐요. // Pressure comes from particles hitting the walls. The temperature is the same, so their average speed is the same, but box 2 has more particles and more frequent hits.
 wC 상자 1을 가열하면 압력이 어떻게 되는지 분자 운동론으로 설명하세요. // Use kinetic molecular theory to explain what happens to the pressure if box 1 is heated.
 + 입자의 평균 운동 에너지가 커져 빨라진다 // Average kinetic energy and speed increase
 + 벽에 더 자주, 더 세게 부딪친다 // Collisions are more frequent and harder
@@ -462,7 +462,7 @@ wA 멈출 때까지의 거리를 구하고, 속력이 2배이면 몇 배가 되�
 ~cliff 45 m ; 15 m/s ; g = 9.8 m/s²
 ? 같은 높이에서 공 하나를 그냥 떨어뜨리고 다른 공을 수평으로 던졌습니다. 먼저 땅에 닿는 것은? // One ball is dropped and another is thrown horizontally from the same height. Which lands first?
 > [동시에 닿는다~both at the same time] | [떨어뜨린 공~the dropped ball] | [던진 공~the thrown ball] | [무거운 공~the heavier ball]
-- 수직 운동은 수평 속도와 상관이 없어요 (공기 저항을 무시할 때). // Vertical motion does not depend on horizontal velocity (ignoring air resistance).
+- 떨어지는 시간은 수직 운동만으로 정해져요. 두 공은 높이가 같고, 처음 수직 속도가 0이고, 같은 중력을 받으니 시간이 같아요. 수평 속도는 멀리 가게 할 뿐이에요(공기 저항을 무시할 때). // Only the vertical motion sets the fall time. Both balls start at the same height with zero vertical velocity and the same gravity, so the times are equal. Horizontal velocity only carries the ball farther (ignoring air resistance).
 wA 그림의 공이 땅에 닿는 시간과 수평 거리를 구하세요. // Find the time to land and the horizontal range of the ball shown.
 + 45 = ½(9.8)Δt² // 45 = ½(9.8)Δt²
 + Δt = 3.0 s // Δt = 3.0 s
@@ -544,7 +544,7 @@ wA B와 C에서의 속력을 구하세요. (g = 9.8 m/s²) // Find the speed at 
 ~lab heat
 ? 열을 가해도 온도가 오르지 않는 구간은? // In which sections does the temperature stay constant while heat is added?
 > [2와 4~2 and 4] | [1과 3~1 and 3] | [3과 5~3 and 5] | [1과 5~1 and 5]
-- 녹고 끓는 동안 열은 입자를 떼어 놓는 데 쓰여요 (잠열). // During melting and boiling the heat separates particles (latent heat).
+- 녹거나 끓는 동안 들어온 열은 입자를 빠르게 하는 대신 입자 사이를 떼어 놓는 데 쓰여요. 그래서 온도는 그대로예요. 이 열을 잠열이라고 해요. // While a substance melts or boils, the heat pulls particles apart instead of speeding them up, so the temperature stays the same. This heat is called latent heat.
 wA 0 °C의 얼음 0.50 kg을 모두 녹여 20 °C의 물로 만드는 열을 구하세요. (L = 3.34 × 10^5 J/kg, c = 4180 J/(kg·°C)) // Find the heat needed to turn 0.50 kg of ice at 0 °C into water at 20 °C. (L = 3.34 × 10^5 J/kg, c = 4180 J/(kg·°C))
 + 녹이기: 0.50 × 3.34 × 10^5 = 1.67 × 10^5 J // Melting: 0.50 × 3.34 × 10^5 = 1.67 × 10^5 J
 + 데우기: 0.50 × 4180 × 20 = 4.18 × 10^4 J // Warming: 0.50 × 4180 × 20 = 4.18 × 10^4 J
@@ -636,7 +636,7 @@ wT 표로 전자석을 세게 만드는 방법 세 가지를 쓰고, 오른손�
 ~tab [자석의 움직임~Magnet motion] | [검류계 바늘~Meter needle] ; [천천히 넣는다~pushed in slowly] | +2 ; [빠르게 넣는다~pushed in quickly] | +6 ; [코일 안에 멈춤~held still inside] | 0 ; [빠르게 뺀다~pulled out quickly] | ?
 ? 빈칸에 들어갈 값으로 알맞은 것은? // Which value best fills the blank?
 > −6 | +6 | 0 | +2
-- 방향이 반대라 전류도 반대로 흘러요. // The motion is reversed, so the current reverses.
+- 자석을 반대로 움직이면 자기장의 변화도 반대가 돼요. 유도 전류는 그 변화를 막는 쪽으로 흐르므로 방향이 바뀌고, 부호가 −가 돼요. // Moving the magnet the other way reverses the change in the field. The induced current flows to oppose the change, so it reverses too, and the sign becomes −.
 wC 자석이 코일 안에 멈춰 있을 때 전류가 흐르지 않는 까닭을 쓰고, 이 원리를 쓰는 장치를 하나 쓰세요. // Explain why no current flows when the magnet is still, and name a device that uses this principle.
 + 자기장이 변할 때만 전류가 유도된다 // Current is induced only when the magnetic field changes
 + 발전기, 변압기 가운데 하나 등 // A generator, transformer, etc.

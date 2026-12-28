@@ -36,16 +36,16 @@ x4 촉진 확산에는 ATP가 필요해요. → 단백질 통로를 쓰지만 �
 x1 불포화 지방산에는 이중 결합이 없어요. → 하나 이상 있어요. // Unsaturated fatty acids have no double bonds. → They have at least one.
 ?1 아미노산 100개가 이어진 단백질이 만들어질 때 나온 물 분자는? // How many water molecules form when 100 amino acids join into one chain?
 > 99 | 100 | 101 | 50
-- 결합 수는 100 − 1 = 99개예요. // There are 100 − 1 = 99 bonds.
+- 아미노산 둘이 이어질 때마다 물 분자가 하나 빠져나와요(축합). 구슬 100개를 한 줄로 이으면 이음매가 99개이듯, 결합이 100 − 1 = 99개라 물도 99개예요. // Each time two amino acids join, one water molecule is released (dehydration synthesis). A string of 100 beads has 99 joints, so there are 100 − 1 = 99 bonds and 99 waters.
 ?3 달걀을 삶으면 다시 날달걀로 돌아가지 않는 까닭은? // Why can't a boiled egg become raw again?
 > 단백질이 되돌릴 수 없게 변성돼서 | 물이 모두 없어져서 | DNA가 늘어서 | 지방이 단백질이 돼서 // The proteins are irreversibly denatured | All water is gone | DNA increased | Fat became protein
-- 풀린 사슬끼리 엉겨 붙어요. // The unfolded chains tangle together.
+- 단백질은 사슬이 정해진 모양으로 접힌 것이에요. 열이 접힌 것을 풀면(변성) 풀린 사슬끼리 마구 엉겨 굳어요. 식혀도 엉킨 것이 저절로 풀리지 않아요. // A protein is a chain folded into a set shape. Heat unfolds it (denaturation), and the loose chains tangle and set. Cooling does not untangle them.
 ?4 Na⁺/K⁺ 펌프가 ATP 하나로 옮기는 이온은? // Per ATP, the Na⁺/K⁺ pump moves
 > Na⁺ 3개를 밖으로, K⁺ 2개를 안으로 | Na⁺ 2개를 안으로, K⁺ 3개를 밖으로 | Na⁺ 1개를 밖으로만 | K⁺ 3개를 안으로만 // 3 Na⁺ out and 2 K⁺ in | 2 Na⁺ in and 3 K⁺ out | only 1 Na⁺ out | only 3 K⁺ in
-- 그래서 세포 안이 바깥보다 음전하를 띠어요. // This helps keep the inside negative.
+- 이 펌프는 ATP의 에너지로 이온을 농도가 높은 쪽으로 밀어내요. 양전하가 3개 나가고 2개만 들어오니, 한 번 돌 때마다 세포 안이 바깥보다 조금 더 음전하를 띠어요. // This pump uses ATP energy to push ions toward the side with more of them. Three positive charges leave and only two enter, so each cycle leaves the inside a little more negative.
 ?3 고열(42 °C)이 위험한 까닭은? // Why is a 42 °C fever dangerous?
 > 효소가 모양을 잃기 시작해서 | 효소가 너무 많아져서 | 기질이 없어져서 | pH가 14가 돼서 // Enzymes begin to lose their shape | Too many enzymes form | Substrates vanish | pH becomes 14
-- 최적 온도를 넘으면 반응 속도가 뚝 떨어져요. // Above the optimum, rates drop sharply.
+- 효소는 단백질이라 온도가 너무 높으면 모양이 풀려요. 기질이 들어갈 자리의 모양이 달라지면 일을 못 해, 몸속 반응이 뚝 느려져요. // Enzymes are proteins, so too much heat loosens their shape. When the site that holds the substrate changes shape the enzyme stops working, and the body's reactions slow sharply.
 
 @sbi4u-c | ⚡ | 대사 과정 // Metabolic Processes
 # ATP와 에너지 // ATP
@@ -83,16 +83,16 @@ x4 식물의 산소는 CO₂에서 와요. → 물에서 와요. // The oxygen f
 x3 효모의 발효에서는 젖산이 나와요. → 에탄올과 CO₂가 나와요. // Yeast fermentation makes lactate. → It makes ethanol and CO₂.
 ?2 미토콘드리아 내막이 새서 H⁺가 자유롭게 지나가면? // If the inner mitochondrial membrane leaks H⁺ freely, then
 > ATP는 줄고 열이 늘어요 | ATP가 늘어요 | 산소를 전혀 못 써요 | 포도당이 만들어져요 // less ATP and more heat | more ATP | no oxygen can be used | glucose is made
-- 갈색 지방은 이 방법으로 체온을 만들어요. // Brown fat makes heat this way.
+- ATP 합성 효소는 막 한쪽에 몰린 H⁺가 되돌아오는 힘으로 ATP를 만들어요. 댐에 구멍이 나면 발전을 못 하듯, H⁺가 새면 ATP는 줄고 에너지는 열이 돼요. 갈색 지방은 이 방법으로 체온을 만들어요. // ATP synthase is driven by H⁺ flowing back from the crowded side of the membrane. Like a dam with a hole, a leaky membrane makes less ATP and the energy becomes heat. Brown fat warms the body this way.
 ?3 빵 반죽이 부푸는 까닭은? // Why does bread dough rise?
 > 효모가 낸 CO₂ 때문에 | 효모가 낸 산소 때문에 | 젖산 때문에 | 물이 늘어서 // CO₂ from yeast | Oxygen from yeast | Lactic acid | Extra water
-- 에탄올은 굽는 동안 날아가요. // The ethanol evaporates in the oven.
+- 효모는 산소가 모자란 반죽 속에서 당을 발효시켜 에탄올과 CO₂를 만들어요. CO₂ 기체가 끈기 있는 반죽에 갇혀 부풀리고, 에탄올은 굽는 동안 대부분 날아가요. // In dough, where oxygen is short, yeast ferments sugar into ethanol and CO₂. The gas is trapped in the stretchy dough and makes it rise. Most of the ethanol evaporates during baking.
 ?4 초록색 빛만 비추면 광합성이 느려지는 까닭은? // Why is photosynthesis slow in green light only?
 > 엽록소가 초록빛을 대부분 반사해서 | 초록빛은 에너지가 없어서 | CO₂가 없어져서 | 물이 얼어서 // Chlorophyll reflects most green light | Green light has no energy | CO₂ vanishes | Water freezes
-- 엽록소는 빨강과 파랑을 잘 흡수해요. // Chlorophyll absorbs red and blue best.
+- 잎이 초록색으로 보이는 것은 초록빛을 반사하거나 통과시키기 때문이에요. 빛은 흡수되어야 쓸 수 있는데, 엽록소는 주로 빨강과 파랑을 흡수해요. // Leaves look green because they reflect or let through green light. Light must be absorbed to be used, and chlorophyll absorbs mainly red and blue.
 ?1 지방 1 g이 탄수화물 1 g보다 ATP를 더 많이 내는 까닭은? // Why does 1 g of fat yield more ATP than 1 g of carbohydrate?
 > C−H 결합이 많아 내놓을 전자가 많아서 | 산소 원자가 많아 이미 산화되어 있어서 | 질소가 많아 단백질로 쉽게 바뀌어서 | 물을 많이 품고 있어 빨리 녹아서 // More C−H bonds supply more electrons | It has more oxygen, so it is already oxidized | Its nitrogen turns easily into protein | It holds more water, so it dissolves quickly
-- 더 많이 환원된 상태예요. // It is more reduced.
+- 세포 호흡은 양분에서 전자를 꺼내 ATP를 만들어요. 지방에는 전자를 내놓을 C−H 결합이 많고, 탄수화물은 이미 산소가 많이 붙어 있어 내놓을 전자가 적어요. // Cell respiration makes ATP from electrons taken out of food. Fat is full of C−H bonds that supply electrons. Carbohydrates already hold a lot of oxygen, so they have fewer to give.
 
 @sbi4u-d | 🧬 | 분자 유전학 // Molecular Genetics
 # DNA의 구조와 복제 // DNA and replication
@@ -131,13 +131,13 @@ x3 염기 3개가 한꺼번에 빠지면 틀이 이동해요. → 아미노산 �
 x1 DNA 중합 효소는 3′→5′ 방향으로 새 가닥을 만들어요. → 5′→3′ 방향으로만 만들어요. // DNA polymerase builds 3′→5′. → It builds only 5′→3′.
 ?3 낫 모양 적혈구 빈혈은 아미노산 하나가 바뀌어 생겨요. 어떤 돌연변이인가요? // Sickle cell anemia comes from one changed amino acid. What type of mutation is it?
 > 미스센스 | 침묵 | 넌센스 | 틀 이동 // missense | silent | nonsense | frameshift
-- GAG가 GUG로 바뀌어 글루탐산이 발린이 돼요. // GAG becomes GUG, so glutamate becomes valine.
+- GAG가 GUG로 바뀌어 글루탐산 대신 발린이 들어가요. 이렇게 아미노산이 다른 것으로 바뀌면 미스센스예요. 단백질이 중간에 끝나면 넌센스, 아미노산이 그대로면 침묵 돌연변이예요. // GAG becomes GUG, so valine replaces glutamic acid. A change to a different amino acid is missense. If the protein stops early it is nonsense, and if the amino acid stays the same it is silent.
 ?4 세균이 사람 인슐린을 만들 수 있는 까닭은? // Why can bacteria make human insulin?
 > 유전 암호가 거의 모든 생물에서 같아서 | 세균에 핵이 있어서 | 세균이 당뇨에 걸려서 | 인슐린이 지방이라서 // The genetic code is nearly universal | Bacteria have nuclei | Bacteria get diabetes | Insulin is a fat
-- 플라스미드에 인슐린 유전자를 넣어요. // The insulin gene is inserted in a plasmid.
+- 유전 암호는 코돈마다 어떤 아미노산을 뜻하는지 정한 표예요. 세균과 사람이 같은 표를 쓰므로, 사람 유전자를 플라스미드(작은 고리 DNA)에 넣어 주면 세균도 똑같이 읽어요. // The genetic code is the table that tells which amino acid each codon means. Bacteria and humans use the same table, so bacteria carrying the human gene on a plasmid, a small DNA ring, read it the same way.
 ?3 유전자 앞부분에 염기 하나가 끼어들면 대개 피해가 큰 까닭은? // Why is one inserted base near the start of a gene usually serious?
 > 뒤의 코돈이 모두 달라져서 | DNA가 짧아져서 | 전사가 빨라져서 | 염색체가 늘어서 // Every later codon is changed | DNA gets shorter | Transcription speeds up | Chromosomes increase
-- 읽는 틀이 밀려요. // The reading frame shifts.
+- 염기는 앞에서부터 세 개씩 끊어 읽어요. 하나가 끼어들면 그 뒤로 끊는 자리가 한 칸씩 밀려 코돈이 모두 달라져요. 앞부분일수록 망가지는 부분이 길어요. // Bases are read in threes from the start. One extra base shifts every later group by one, so all the codons after it change. The earlier it happens, the more is ruined.
 
 @sbi4u-e | 🌡️ | 항상성 // Homeostasis
 # 되먹임 // Feedback
@@ -174,16 +174,16 @@ x4 건강한 사람의 오줌에는 단백질이 많아요. → 단백질은 커
 x2 탈분극은 K⁺가 나가서 일어나요. → Na⁺가 들어와서 일어나요. // Depolarization is K⁺ leaving. → It is Na⁺ entering.
 ?4 알코올은 ADH 분비를 막아요. 그 결과는? // Alcohol inhibits ADH. The result is
 > 묽은 오줌이 많이 나와 탈수돼요 | 오줌이 거의 안 나와요 | 혈당이 오르기만 해요 | 물이 더 재흡수돼요 // lots of dilute urine and dehydration | almost no urine | only higher blood sugar | more water reabsorbed
-- 집합관이 물을 덜 되돌려 보내요. // The collecting duct reabsorbs less water.
+- ADH는 콩팥의 집합관이 물을 몸으로 되돌리게 하는 호르몬이에요. 알코올이 ADH를 줄이면 되돌릴 물이 오줌으로 나가, 마신 양보다 더 잃을 수 있어요. // ADH is the hormone that makes the kidney's collecting ducts return water to the body. Alcohol lowers ADH, so that water leaves in the urine, and you can lose more than you drank.
 ?3 제1형 당뇨의 원인은? // What causes type 1 diabetes?
 > 인슐린을 만드는 세포가 파괴돼서 | 인슐린이 너무 많아서 | 콩팥이 하나라서 | 글루카곤이 없어서 // Insulin-making cells are destroyed | Too much insulin | Only one kidney | No glucagon
-- 제2형은 세포가 인슐린에 잘 반응하지 않는 거예요. // In type 2, cells respond poorly to insulin.
+- 인슐린은 혈당을 세포 안으로 들여보내는 호르몬이에요. 제1형은 면역계가 이자의 인슐린 세포를 파괴해 인슐린이 모자라고, 제2형은 인슐린이 있어도 세포가 잘 반응하지 않아요. // Insulin lets blood sugar into cells. In type 1, the immune system destroys the pancreas cells that make it. In type 2, insulin is present but the cells respond poorly.
 ?2 다발성 경화증에서 말이집이 손상되면? // What happens when myelin is damaged in multiple sclerosis?
 > 신호가 느려지거나 끊겨요 | 신호가 빨라져요 | 신호가 커져요 | 호르몬이 늘어요 // Signals slow or fail | Signals speed up | Signals get larger | Hormones increase
-- 캐나다는 이 병의 비율이 세계에서 높은 편이에요. // Canada has one of the highest rates of MS.
+- 말이집은 신경을 감싼 절연층이에요. 신호는 말이집 사이의 틈에서 틈으로 건너뛰며 빨리 가는데, 벗겨지면 신호가 약해지고 느려지거나 끊겨요. // Myelin is the insulating wrap around a nerve fibre. Signals jump quickly from gap to gap in it. Where it is stripped away, they weaken, slow down or stop.
 ?1 다음 중 양성 되먹임은? // Which is positive feedback?
 > 출산 중 옥시토신이 수축을 더 세게 함 | 추울 때 떨기 | 혈당이 오를 때 인슐린 분비 | 더울 때 땀 // Oxytocin strengthening labour contractions | Shivering when cold | Insulin after a meal | Sweating when hot
-- 변화가 점점 커지다가 아기가 나오면 끝나요. // The change grows until the baby is born.
+- 양성 되먹임은 결과가 원인을 더 키우는 것이에요. 수축이 옥시토신을 늘리고, 옥시토신이 수축을 더 세게 하다가 아기가 나오면 끝나요. 나머지는 변화를 원래대로 돌리는 음성 되먹임이에요. // In positive feedback the result strengthens its cause. Contractions raise oxytocin, which makes stronger contractions, until the baby is born. The others bring a change back to normal, so they are negative feedback.
 
 @sbi4u-f | 📈 | 개체군 동태 // Population Dynamics
 # 개체군의 특징 // Describing populations
@@ -221,10 +221,10 @@ x3 코끼리는 r 전략 생물이에요. → 새끼를 적게 낳아 오래 돌
 x4 편리 공생은 두 종 모두 이익이에요. → 한쪽만 이익이고 다른 쪽은 영향이 없어요. // Commensalism benefits both. → One benefits; the other is unaffected.
 ?4 피라미드 모양의 연령 분포(어린이가 많음)를 가진 나라의 미래는? // A country's age pyramid has a very wide base. What will happen?
 > 인구가 빠르게 늘어요 | 인구가 곧 줄어요 | 변화가 없어요 | 노인만 남아요 // Rapid growth | Quick decline | No change | Only seniors remain
-- 많은 어린이가 곧 부모 세대가 돼요. // Many children will soon reach reproductive age.
+- 지금의 어린이가 자라 한꺼번에 부모 세대가 돼요. 한 사람이 낳는 수가 줄더라도 부모의 수가 많아서 한동안 인구가 계속 늘어요. // Today's many children will grow up to be parents at about the same time. Even if each has fewer children, the large number of parents keeps the population growing for a while.
 ?2 섬에 사슴을 풀었더니 급증한 뒤 95%가 굶어 죽었어요. 까닭은? // Deer introduced to an island boomed, then 95% starved. Why?
 > 환경 수용력을 넘겨 먹이를 다 없애서 | 포식자가 너무 많아서 | 사슴이 떠나서 | r이 0이라서 // They overshot carrying capacity and destroyed the food | Too many predators | They migrated | r was zero
-- 세인트매슈섬의 순록이 실제 예예요. // Reindeer on St. Matthew Island are a real example.
+- 환경 수용력은 그곳의 먹이와 공간이 오래 먹여 살릴 수 있는 최대 수예요. 천적이 없으면 이 수를 훌쩍 넘고, 먹이가 되살아날 틈도 없이 바닥나요. 세인트매슈섬의 순록이 실제 예예요. // Carrying capacity is the largest number the food and space can support over time. With no predators the herd overshoots it and eats the plants faster than they regrow. The reindeer of St. Matthew Island are a real example.
 
 @sch4u-b | ⚗️ | 유기 화학 // Organic Chemistry
 # 탄화수소 // Hydrocarbons
@@ -261,16 +261,16 @@ x4 첨가 중합에서는 물이 빠져나와요. → 부산물이 없어요. //
 x1 C₃H₆은 언제나 알케인이에요. → 알케인이라면 C₃H₈이에요. // C₃H₆ is always an alkane. → The alkane would be C₃H₈.
 ?1 CH₃CH₂CH(CH₃)CH₃ 의 이름은? // What is the name of CH₃CH₂CH(CH₃)CH₃?
 > 2-메틸뷰테인 | 3-메틸뷰테인 | 펜테인 | 2-메틸펜테인 // 2-methylbutane | 3-methylbutane | pentane | 2-methylpentane
-- 가지에 가까운 쪽부터 번호를 붙여요. // Number from the end nearer the branch.
+- 가장 긴 사슬은 탄소 4개라 뷰테인이에요. 가지(CH₃, 메틸)에 가까운 쪽 끝에서 번호를 세면 2번 탄소에 붙어 있어 2-메틸뷰테인이에요. // The longest chain has 4 carbons, so it is butane. Numbering from the end nearer the branch puts the CH₃ (methyl) on carbon 2: 2-methylbutane.
 ?3 1차 알코올을 끝까지 산화시키면? // What does complete oxidation of a primary alcohol give?
 > 카복실산 | 케톤 | 에스터 | 알켄 // carboxylic acid | ketone | ester | alkene
-- 알데하이드를 거쳐 카복실산이 돼요. // It passes through the aldehyde.
+- 유기 화합물의 산화는 대개 산소를 얻거나 수소를 잃는 일이에요. 1차 알코올은 수소를 잃어 알데하이드(−CHO)가 되고, 산소를 하나 더 얻어 카복실산(−COOH)이 돼요. // For organic compounds, oxidation usually means gaining oxygen or losing hydrogen. A primary alcohol loses hydrogen to become an aldehyde (−CHO), then gains an oxygen to become a carboxylic acid (−COOH).
 ?2 물에 가장 잘 녹는 것은? // Which is most soluble in water?
 > 메탄올 | 헥세인 | 옥탄올 | 벤젠 // methanol | hexane | octanol | benzene
-- 탄소 사슬이 짧고 −OH가 있어요. // It has a short chain and an −OH group.
+- 비슷한 것끼리 잘 섞여요. −OH는 극성인 물과 수소 결합을 하고, 탄소 사슬은 물과 잘 섞이지 않아요. 메탄올은 사슬이 탄소 하나뿐이라 −OH의 힘이 이겨요. // Like dissolves like. The −OH group hydrogen-bonds with polar water, while carbon chains do not mix well with it. Methanol has just one carbon, so the −OH wins.
 ?4 −CH₂−CHCl− 이 되풀이되는 고분자의 단량체는? // Which monomer gives the repeating unit −CH₂−CHCl−?
 > CH₂=CHCl | CH₃−CH₂Cl | CH₂=CH₂ | CHCl=CHCl
-- PVC예요. 이중 결합이 열리며 이어져요. // It is PVC, formed as double bonds open.
+- 단량체는 고분자를 이루는 작은 분자예요. 되풀이되는 부분의 두 탄소를 다시 이중 결합으로 이으면 CH₂=CHCl이에요. 이중 결합이 열리며 옆과 이어져 PVC가 돼요. // A monomer is the small molecule a polymer is built from. Put the double bond back between the two repeating carbons and you get CH₂=CHCl. The double bonds open and link up to form PVC.
 
 @sch4u-c | 💎 | 물질의 구조와 성질 // Structure and Properties of Matter
 # 양자 모형과 전자 배치 // Electron configuration
@@ -307,16 +307,16 @@ x4 다이아몬드는 분자 고체예요. → 공유 그물 고체예요. // Di
 x1 p 오비탈 하나에는 전자가 6개 들어가요. → 오비탈 하나에는 2개, p 부껍질 전체에 6개예요. // One p orbital holds six electrons. → Each orbital holds two; the p subshell holds six.
 ?1 Cl(원자번호 17)의 전자 배치는? // What is the electron configuration of Cl (Z = 17)?
 > 1s²2s²2p⁶3s²3p⁵ | 1s²2s²2p⁶3s²3p⁶ | 1s²2s²2p⁶3p⁷ | 1s²2s²2p⁶3s¹3p⁶
-- 지수의 합이 17이고 3s를 채운 뒤 3p에 5개예요. // The superscripts total 17, with 3s full and five in 3p.
+- 위첨자는 그 오비탈에 든 전자의 수예요. 1s에 2, 2s에 2, 2p에 6, 3s에 2를 채우면 12개이고, 남은 5개가 3p에 들어가요: 2 + 2 + 6 + 2 + 5 = 17. // Superscripts are the electrons in each orbital. Filling 1s with 2, 2s with 2, 2p with 6 and 3s with 2 uses 12, and the last 5 go into 3p: 2 + 2 + 6 + 2 + 5 = 17.
 ?3 F₂, Cl₂, Br₂, I₂ 로 갈수록 끓는점이 오르는 까닭은? // Why do boiling points rise from F₂ to I₂?
 > 전자가 많아져 분산력이 커져서 | 수소 결합이 생겨서 | 이온이 돼서 | 결합각이 커져서 // More electrons mean stronger dispersion forces | Hydrogen bonds form | They become ions | Bond angles grow
-- I₂는 상온에서 고체예요. // I₂ is a solid at room temperature.
+- 모두 무극성이라 분자끼리 분산력으로만 끌어당겨요. 분산력은 전자가 순간적으로 쏠려 생기는 힘이라 전자가 많을수록 커요. 그래서 F₂는 상온에서 기체이고 I₂는 고체예요. // All are non-polar, so only dispersion forces hold the molecules together. These come from electrons shifting for a moment, so more electrons mean a stronger pull. At room temperature F₂ is a gas and I₂ a solid.
 ?2 극성 결합이 있지만 무극성인 분자는? // Which molecule has polar bonds but is non-polar?
 > CCl₄ | H₂O | NH₃ | HCl
-- 사면체로 대칭이라 쌍극자가 상쇄돼요. // The symmetric tetrahedron cancels the dipoles.
+- C−Cl 결합마다 전자가 Cl 쪽으로 쏠려요. 하지만 네 방향이 사면체로 고르게 퍼져 서로 지워져요. 줄다리기에서 네 사람이 똑같은 힘으로 사방으로 당기는 것과 같아요. // Each C−Cl bond pulls electrons toward Cl, but the four pulls point evenly toward the corners of a tetrahedron and cancel, like four equally strong people pulling a knot in balanced directions.
 ?4 금속을 두드려도 깨지지 않는 까닭은? // Why does metal bend rather than shatter?
 > 이온층이 밀려도 자유 전자가 계속 붙잡아서 | 양이온과 음이온이 번갈아 단단히 묶여서 | 큰 분자끼리 약한 힘으로만 붙어 있어서 | 원자마다 전자를 꼭 붙들고 나누지 않아서 // Free electrons keep holding layers as they slide | Positive and negative ions alternate rigidly | Large molecules are held only by weak forces | Each atom keeps its electrons to itself
-- 이온 결정은 같은 전하끼리 만나 깨져요. // In ionic crystals like charges line up and repel.
+- 금속은 양이온 사이를 자유 전자가 돌아다니며 붙잡고 있어요. 이온층이 밀려도 전자가 따라와 계속 붙여 줘요. 이온 결정은 밀리면 같은 전하끼리 마주 서서 밀어내 깨져요. // In a metal, free electrons move among the positive ions and hold them together, even when a layer slides. In an ionic crystal, a slide brings like charges face to face, and they repel and split the crystal.
 
 @sch4u-d | 🔥 | 에너지 변화와 반응 속도 // Energy Changes and Rates of Reaction
 # 열화학 // Thermochemistry
@@ -356,13 +356,13 @@ x3 온도를 올리면 활성화 에너지가 낮아져요. → 그대로이고 
 x4 가장 빠른 단계가 전체 속도를 정해요. → 가장 느린 단계가 정해요. // The fastest step sets the rate. → The slowest does.
 ?3 가루로 된 철이 철 못보다 빨리 타는 까닭은? // Why does iron powder burn faster than a nail?
 > 겉넓이가 커서 충돌이 많아서 | ΔH가 달라서 | 활성화 에너지가 0이라서 | 다른 원소라서 // More surface area gives more collisions | A different ΔH | Zero activation energy | A different element
-- 같은 물질이라도 닿는 면이 넓어져요. // It is the same substance with more exposed area.
+- 반응은 철의 겉에서 산소와 부딪쳐야 일어나요. 못을 가루로 만들면 속에 있던 철도 겉이 되어 한꺼번에 많이 부딪쳐요. // The reaction happens where oxygen hits the iron's surface. Grinding a nail to powder turns inside iron into surface, so far more collisions happen at once.
 ?1 손난로에서 철이 산화되면 주변이 따뜻해져요. 이 반응의 ΔH는? // Iron oxidizes in a hand warmer. Its ΔH is
 > 음수 | 양수 | 0 | 정할 수 없음 // negative | positive | zero | cannot be decided
-- 열을 내놓으니 발열이에요. // It releases heat.
+- ΔH는 반응하는 물질의 에너지 변화예요. 물질이 열을 내놓으면 그만큼 가진 에너지가 줄어 ΔH는 음수이고, 그 열을 받은 주변이 따뜻해져요. // ΔH is the energy change of the reacting substances. When they give off heat they are left with less energy, so ΔH is negative, and the surroundings that receive the heat warm up.
 ?4 A + B → C 의 속도식이 k[A]일 때 [B]만 3배로 하면 속도는? // The rate law is k[A]. If only [B] is tripled, the rate
 > 그대로예요 | 3배가 돼요 | 9배가 돼요 | {1|3} 이 돼요 // stays the same | triples | becomes 9 times | becomes {1|3}
-- 속도식에 B가 없어요(0차). // B is not in the rate law (zero order).
+- 속도식 k[A]에는 [B]가 없으니 B를 늘려도 속도가 같아요(B에 대해 0차). B가 가장 느린 단계에 끼지 않을 때 이런 일이 생겨요. // The rate law k[A] does not contain [B], so adding B changes nothing (zero order in B). This happens when B takes no part in the slowest step.
 
 @sch4u-e | ⚖️ | 화학계와 평형 // Chemical Systems and Equilibrium
 # 동적 평형 // Dynamic equilibrium
@@ -402,13 +402,13 @@ x1 평형에서는 반응물과 생성물의 농도가 늘 같아요. → 같은
 x4 강산과 그 짝염기로 완충 용액을 만들어요. → 약산과 그 짝염기로 만들어요. // Buffers use a strong acid and its conjugate base. → They use a weak acid and its conjugate base.
 ?2 Q가 K보다 작으면 반응은 어느 쪽으로 진행되나요? // If Q is less than K, the reaction proceeds
 > 정반응(오른쪽) | 역반응(왼쪽) | 이미 평형 | 멈춤 // forward (right) | in reverse (left) | it is at equilibrium | it stops
-- 생성물이 아직 모자라요. // There are too few products yet.
+- Q는 지금의 생성물과 반응물의 비, K는 평형일 때의 비예요. Q가 더 작으면 생성물이 모자라다는 뜻이니, K와 같아질 때까지 생성물을 만드는 쪽으로 가요. // Q is the present ratio of products to reactants, and K is that ratio at equilibrium. A smaller Q means too little product, so the reaction makes more until Q equals K.
 ?4 포화 AgCl 용액에 NaCl을 넣으면? // NaCl is added to a saturated AgCl solution. What happens?
 > AgCl이 더 가라앉아요 | AgCl이 더 녹아요 | Ksp가 커져요 | 아무 변화가 없어요 // More AgCl precipitates | More AgCl dissolves | Ksp increases | Nothing changes
-- 공통 이온 효과예요. // This is the common ion effect.
+- AgCl(s) ⇌ Ag⁺ + Cl⁻에서 NaCl이 Cl⁻을 더해요. 평형은 늘어난 Cl⁻을 줄이는 왼쪽으로 옮겨 가 AgCl이 더 가라앉아요. 같은 이온이 일으켜서 공통 이온 효과라고 해요. // In AgCl(s) ⇌ Ag⁺ + Cl⁻, NaCl adds Cl⁻. The equilibrium shifts left to use up the extra Cl⁻, so more AgCl settles out. A shared ion causes this, hence the common ion effect.
 ?3 약산을 강염기로 적정할 때 당량점의 pH는? // Titrating a weak acid with a strong base, the pH at the equivalence point is
 > 7보다 커요 | 정확히 7이에요 | 7보다 작아요 | 0이에요 // above 7 | exactly 7 | below 7 | zero
-- 짝염기가 물에서 OH⁻를 만들어요. // The conjugate base produces OH⁻ in water.
+- 당량점은 산과 염기가 딱 맞게 반응한 점이에요. 이때 남은 약산의 짝염기가 물에서 H⁺를 빼앗아 OH⁻를 만들므로 염기성이에요. 중성인 7은 강산과 강염기일 때예요. // At the equivalence point the acid and base have exactly reacted. The weak acid's conjugate base remains and takes H⁺ from water, making OH⁻, so the solution is basic. It is 7 only for a strong acid with a strong base.
 
 @sch4u-f | 🔋 | 전기 화학 // Electrochemistry
 # 산화와 환원 // Oxidation and reduction
@@ -448,11 +448,11 @@ x2 갈바니 전지에서 환원전극의 질량은 늘 줄어요. → 금속이
 x1 산화는 산소가 있어야만 일어나요. → 전자를 잃으면 산화예요. // Oxidation always needs oxygen. → Losing electrons is oxidation.
 ?1 2Na + Cl₂ → 2NaCl 에서 산화제는? // In 2Na + Cl₂ → 2NaCl, the oxidizing agent is
 > Cl₂ | Na | NaCl | 없음 // Cl₂ | Na | NaCl | none
-- Cl₂가 전자를 얻어(환원) Na를 산화시켜요. // Cl₂ gains electrons and oxidizes Na.
+- 산화는 전자를 잃는 것, 환원은 얻는 것이에요. Na가 잃은 전자를 Cl₂가 받아요. Cl₂는 자기는 환원되면서 상대를 산화시키므로 산화제라고 불러요. // Oxidation is losing electrons and reduction is gaining them. Cl₂ takes the electrons Na loses. It is itself reduced while it oxidizes the other substance, so it is called the oxidizing agent.
 ?2 염다리를 빼면? // What if the salt bridge is removed?
 > 전하가 쌓여 전류가 곧 멈춰요 | 전압이 2배가 돼요 | 전자가 물을 지나요 | 아무 변화가 없어요 // Charge builds up and current stops | Voltage doubles | Electrons cross the water | Nothing changes
-- 이온이 움직여 전하를 맞춰 줘야 해요. // Ions must move to balance the charge.
+- 한쪽 용액에는 양이온이 늘고 다른 쪽에서는 줄어요. 염다리의 이온이 건너와 전하를 맞춰 주지 않으면, 쌓인 전하가 전자를 막아 전류가 곧 멈춰요. // Positive ions build up in one solution and run down in the other. If ions from the salt bridge do not balance the charge, the build-up blocks the electrons and the current soon stops.
 ?4 땅속 철 파이프에 마그네슘 덩이를 연결하는 까닭은? // Why are magnesium blocks attached to buried iron pipes?
 > 마그네슘이 대신 산화돼서 | 파이프를 무겁게 하려고 | 철을 더 산화시키려고 | 물을 막으려고 // Magnesium oxidizes instead | To add weight | To oxidize the iron more | To block water
-- 활동도가 더 큰 금속이 희생해요. // The more active metal is sacrificed.
+- 마그네슘은 철보다 전자를 쉽게 내놓아요. 둘을 이으면 마그네슘이 먼저 산화되어 전자를 철에 보내 주니 철은 녹슬지 않아요. 대신 닳은 마그네슘은 갈아 줘야 해요. // Magnesium gives up electrons more easily than iron. Connected, it is oxidized first and feeds electrons to the iron, so the iron does not rust. The worn magnesium must be replaced.
 `);

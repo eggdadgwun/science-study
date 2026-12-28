@@ -41,7 +41,7 @@ wC 그래프의 모양을 설명하고, 이런 변화를 무엇이라고 하는�
 ~jars solid A ; liquid B ; gas C
 ? 그림에서 입자끼리 끌어당기는 힘의 효과가 가장 작은 상태는? // In which diagram does attraction between the particles have the least effect?
 > C | B | A | [셋이 모두 같다~All are the same]
-- 기체 입자는 서로 멀리 떨어져 빠르게 움직여요. // Gas particles are far apart and moving fast.
+- 고체와 액체의 입자는 서로 붙어 있을 만큼 끌어당기는 힘이 커요. 기체 입자는 멀리 떨어져 빠르게 움직이니 이 힘의 효과가 거의 없어요. // In solids and liquids the attraction is strong enough to keep particles together. Gas particles are far apart and moving fast, so the attraction has almost no effect.
 wC A를 계속 가열하면 B가 됩니다. 입자의 움직임과 간격을 써서 설명하세요. // Heating A turns it into B. Explain using particle motion and spacing.
 + 입자가 에너지를 얻어 더 빠르게 움직인다 // Particles gain energy and move faster
 + 끌어당기는 힘을 이겨 제자리를 벗어나 서로 미끄러진다 // They overcome attraction, leave their places and slide past each other
@@ -102,7 +102,7 @@ wK0 다리 한가운데에 짐을 올렸을 때 다리의 윗면과 아랫면에
 ~tab [탑~Tower] | [바닥 너비~Base width] | [무게중심 높이~Height of centre of gravity] ; A | 10 cm | 30 cm ; B | 20 cm | 15 cm ; C | 10 cm | 15 cm ; D | 20 cm | 30 cm
 ? 가장 안정적인 탑은? // Which tower is the most stable?
 > B | A | C | D
-- 바닥이 넓고 무게중심이 낮을수록 잘 넘어지지 않아요. // A wide base and a low centre of gravity make a tower stable.
+- 물체는 무게중심이 바닥 면을 벗어나면 넘어져요. 바닥이 넓고 무게중심이 낮으면 많이 기울어야 벗어나므로 안정적이에요. // An object tips when its centre of gravity moves past the edge of its base. With a wide base and a low centre of gravity, it must tilt a long way before that happens.
 wT A를 더 안정적으로 바꾸는 방법 두 가지를 쓰고, 왜 효과가 있는지 설명하세요. // Give two ways to make tower A more stable and explain why they work.
 + 바닥을 넓힌다 // Widen the base
 + 아래쪽에 무게를 더해 무게중심을 낮춘다 // Lower the centre of gravity, e.g. add mass at the bottom
@@ -175,7 +175,7 @@ wT 시든 상추를 맹물에 담그면 다시 아삭해집니다. 물 입자의
 ~tab [현미경~Microscope] | [접안렌즈~Eyepiece] | [대물렌즈~Objective] ; A | 10× | 4× ; B | 10× | 40× ; C | 15× | 10×
 ? C의 전체 배율은? // What is the total magnification of C?
 > 150× | 25× | 15× | 1500×
-- 전체 배율은 두 렌즈 배율의 곱이에요: 15 × 10 = 150. // Multiply the two lenses: 15 × 10 = 150.
+- 대물렌즈가 먼저 크게 만든 상을 접안렌즈가 다시 크게 해요. 그래서 더하지 않고 곱해요: 15 × 10 = 150. // The objective lens makes an enlarged image and the eyepiece enlarges that image again. So multiply, do not add: 15 × 10 = 150.
 wC0 세포, 조직, 기관, 기관계를 작은 것부터 쓰고 사람 몸에서 예를 하나씩 드세요. // List cell, tissue, organ and organ system from smallest to largest, with a human example of each.
 + 순서가 맞다: 세포 → 조직 → 기관 → 기관계 // Correct order: cell → tissue → organ → organ system
 + 세포와 조직의 예가 맞다 (근육 세포, 근육 조직) // Correct cell and tissue examples (muscle cell, muscle tissue)
@@ -185,7 +185,7 @@ wC0 세포, 조직, 기관, 기관계를 작은 것부터 쓰고 사람 몸에�
 ~bars [공이 바닥까지 내려간 시간 (초)~Time for a ball to sink (s)] ; A=1 ; B=6 ; C=24
 ? 점성(viscosity)이 가장 큰 액체는? // Which liquid has the greatest viscosity?
 > C | B | A | [알 수 없다~cannot be determined]
-- 점성이 클수록 흐름을 방해해 공이 천천히 내려가요. // A more viscous liquid resists flow, so the ball sinks more slowly.
+- 점성은 액체가 흐르지 않으려고 버티는 정도예요. 점성이 클수록 공을 더 세게 방해해서 공이 천천히 내려가요. // Viscosity is how strongly a liquid resists flowing. The larger it is, the more it holds back the ball, so the ball falls more slowly.
 wT 액체 C를 데우면 막대의 길이가 어떻게 될지 예측하고 입자로 설명하세요. // Predict how the bar for C would change if C were heated. Explain using particles.
 + 시간이 짧아져 막대가 짧아진다 // The time and the bar get shorter
 + 입자가 빨라져 끌어당김을 이기고 더 쉽게 흐른다 // Faster particles overcome attraction and flow more easily
@@ -202,7 +202,7 @@ wA0 모양이 울퉁불퉁한 돌의 밀도를 재는 방법을 차례로 쓰세
 ~force 🪵 [나무~log] ; U [부력~buoyant] 30 N ; D [무게~weight] 30 N
 ? 그림의 나무토막은 어떻게 될까? // What will the log in the diagram do?
 > [떠 있는다~float at rest] | [가라앉는다~sink] | [위로 점점 빨라진다~speed up upward] | [옆으로 움직인다~move sideways]
-- 위아래 힘의 크기가 같아 균형을 이뤄요. // The upward and downward forces are equal, so they balance.
+- 아래로 당기는 무게와 위로 미는 부력의 크기가 같아요. 힘이 균형을 이루니 가라앉지도 떠오르지도 않고 떠 있어요. // The weight pulling down and the buoyant force pushing up are equal. The forces balance, so the block neither sinks nor rises: it floats.
 wC0 쇠못은 가라앉는데 쇠로 만든 큰 배는 뜹니다. 까닭을 설명하세요. // An iron nail sinks but a large steel ship floats. Explain why.
 + 배 안에 공기가 많아 전체 밀도가 물보다 작다 // The ship holds air, so its average density is less than water
 + 배가 밀어낸 물의 무게만큼 큰 부력을 받는다 // It displaces a lot of water, so the buoyant force equals its weight

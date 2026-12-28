@@ -60,7 +60,7 @@ wA 이 용수철을 0.40 m 눌렀다가 놓아 0.50 kg의 공을 쏘았습니다
 ~gr [시간 (s)~time (s)] ; [위치 (cm)~position (cm)] ; ~0,6 0.5,0 1,-6 1.5,0 2,6 2.5,0 3,-6 3.5,0 4,6
 ? 물체의 속력이 가장 큰 때는? // At which time is the object's speed greatest?
 > 0.5 s | 0 s | 1.0 s | 2.0 s
-- 가운데(위치 0)를 지날 때 가장 빨라요. 끝에서는 순간 멈춰요. // It is fastest at the centre (position 0). At the ends it stops for an instant.
+- 용수철이 달린 물체는 끝에서 순간 멈추고 에너지가 모두 용수철에 있어요. 가운데(위치 0)에서는 용수철이 늘어나지 않아 에너지가 모두 운동 에너지이므로 가장 빨라요. // At the ends the object stops for an instant and all the energy is in the spring. In the middle (position 0) the spring is not stretched, so all of it is kinetic energy and the object is fastest.
 wA 주기와 진폭을 읽고, 질량이 0.50 kg일 때 용수철 상수를 구하세요. // Read the period and amplitude, and find the spring constant for a mass of 0.50 kg.
 + T = 2.0 s, 진폭 6 cm // T = 2.0 s, amplitude 6 cm
 + k = 4π²m ÷ T² // k = 4π²m ÷ T²
@@ -207,7 +207,7 @@ wA 1 u가 931.5 MeV일 때 결합 에너지와 핵자 하나마다의 결합 에
 ~gr [진동수 (×10¹⁴ Hz)~frequency (×10¹⁴ Hz)] ; [광전자의 최대 운동 에너지 (eV)~maximum kinetic energy (eV)] ; 0,0 4.4,0 6,0.66 8,1.49 10,2.32 12,3.14
 ? 이 금속의 문턱 진동수는? // What is the threshold frequency of this metal?
 > 4.4 × 10^14 Hz | 6.0 × 10^14 Hz | 12 × 10^14 Hz | 0 Hz
-- 운동 에너지가 0에서 커지기 시작하는 진동수예요. // It is where the kinetic energy first rises above zero.
+- 문턱 진동수보다 낮은 빛은 광자 하나의 에너지가 모자라 전자를 떼지 못해요. 그래프에서 운동 에너지가 0에서 커지기 시작하는 곳이 그 진동수예요. // Below the threshold frequency, a single photon has too little energy to free an electron. On the graph it is the point where kinetic energy starts to rise from 0.
 wC 문턱보다 낮은 진동수의 빛을 아주 밝게 비춰도 전자가 나오지 않습니다. 까닭과, 그래프의 기울기가 뜻하는 것을 쓰세요. // Very bright light below the threshold frees no electrons. Explain why, and state what the slope of the graph represents.
 + 광자 하나의 에너지는 hf이다 // Each photon has energy hf
 + 밝기는 광자의 수만 늘리고, 광자 하나로는 일함수보다 작다 // Brightness only adds photons, and each has less than the work function
@@ -244,7 +244,7 @@ wC 이 그래프가 빅뱅 이론을 뒷받침하는 까닭과, 다른 증거 �
 ~lab hr
 ? 뜨겁지만 어두운 별들이 있는 곳은? // Which region has stars that are hot but dim?
 > [4 (백색 왜성)~4 (white dwarfs)] | [2 (적색 거성)~2 (red giants)] | [3 (초거성)~3 (supergiants)] | [1 (주계열)~1 (main sequence)]
-- 왼쪽 아래예요. 크기가 작아 뜨거워도 어두워요. // They are at the lower left. Small size makes them dim despite being hot.
+- H-R도의 왼쪽은 뜨겁고 아래쪽은 어두워요. 뜨거운 별은 1 m²에서 빛을 많이 내는데도 전체가 어두우니 아주 작은 별이에요. 이것이 백색 왜성이에요. // On an H-R diagram, left is hot and down is dim. A hot star gives off a lot of light per square metre, so if it is dim overall it must be very small: a white dwarf.
 wT 온도가 비슷한데 2의 별이 주계열의 차가운 별보다 훨씬 밝은 까닭과, 태양이 옮겨 갈 길을 쓰세요. // Stars at 2 are as cool as some main-sequence stars but far brighter. Explain why, and give the Sun's future path.
 + 크기(표면적)가 훨씬 크다 // They are much larger (more surface area)
 + 태양은 1에서 2로 간다 // The Sun will move from 1 to 2
@@ -262,7 +262,7 @@ wC Y가 중성자별이 되거나 블랙홀이 되는 기준과, X가 우리 몸
 ~tab [별~Star] | [연주 시차 (″)~Parallax (″)] | [겉보기 등급~Apparent magnitude] ; A | 0.50 | 1.0 ; B | 0.10 | 1.0 ; C | 0.05 | 4.0
 ? 실제로 더 밝은 별은 A와 B 가운데 어느 것이며 까닭은? // Which star is truly brighter, A or B, and why?
 > [B, 더 먼데 같은 밝기로 보인다~B, it is farther but looks equally bright] | [A, 더 가깝다~A, it is closer] | [둘이 같다~they are equal] | [A, 시차가 크다~A, its parallax is larger]
-- A는 2 pc, B는 10 pc예요. // A is at 2 pc and B is at 10 pc.
+- 빛은 거리가 멀수록 퍼져서 어둡게 보여요. A는 2 pc, B는 10 pc로 5배 먼데도 같은 밝기로 보이니 B가 실제로는 5² = 25배 밝아요. // Light spreads out and looks dimmer with distance. A is at 2 pc and B at 10 pc, 5 times as far, yet they look equally bright. So B is really 5² = 25 times brighter.
 wA C까지의 거리를 pc와 광년으로 구하고, 시차를 멀리 있는 은하에 쓰지 못하는 까닭을 쓰세요. (1 pc = 3.26 광년) // Find the distance to C in parsecs and light-years, and explain why parallax cannot be used for distant galaxies. (1 pc = 3.26 ly)
 + 1 ÷ 0.05 = 20 pc // 1 ÷ 0.05 = 20 pc
 + 약 65광년 // About 65 light-years
@@ -336,7 +336,7 @@ wT 화성암 맥이 셰일, 석회암, 사암을 자르고 이암에서 멈춥�
 ~gr [시간 (백만 년)~time (million years)] ; [모원소 (%)~parent isotope (%)] ; ~0,100 700,50 1400,25 2100,12.5 2800,6.25
 ? 모원소와 딸원소가 1 : 3인 암석의 나이는? // A rock has a parent to daughter ratio of 1 : 3. How old is it?
 > [14억 년~1400 million years] | [7억 년~700 million years] | [21억 년~2100 million years] | [28억 년~2800 million years]
-- 1 : 3이면 모원소가 25%예요. // A ratio of 1 : 3 means 25% parent remains.
+- 1 : 3이면 전체 4 가운데 모원소가 1이라 25%가 남았어요. 100% → 50% → 25%로 반감기가 두 번 지났으니, 그래프에서 25%인 때를 읽으면 14억 년이에요. // A ratio of 1 : 3 means 1 part of 4 is still parent, or 25%. Going 100% → 50% → 25% takes two half-lives, and the graph reaches 25% at 1.4 billion years.
 wA 탄소-14(반감기 5730년)로 공룡 화석의 나이를 잴 수 없는 까닭과, 대신 쓰는 방법을 쓰세요. // Explain why carbon-14 (half-life 5730 years) cannot date dinosaur fossils, and what is used instead.
 + 공룡은 6600만 년보다 오래되었다 // Dinosaur fossils are more than 66 million years old
 + 탄소-14는 약 5만 년이면 거의 남지 않는다 // Almost no carbon-14 is left after about 50 000 years
@@ -409,7 +409,7 @@ wK0 쇄설성, 화학적, 유기적 퇴적암이 만들어지는 방법과 예�
 ~gr [깊이 (km)~depth (km)] ; [지진파 속도 (km/s)~seismic wave speed (km/s)] ; [P파~P wave]= 0,6 1000,11.5 2900,13.7 2901,8 5100,10.3 6300,11.3 | [S파~S wave]= 0,3.5 1000,6.4 2900,7.3 2901,0
 ? S파가 2900 km에서 사라지는 것이 보여 주는 것은? // What does the disappearance of S waves at 2900 km show?
 > [외핵은 액체이다~The outer core is liquid] | [외핵은 고체이다~The outer core is solid] | [외핵은 비어 있다~The outer core is empty] | [맨틀은 액체이다~The mantle is liquid]
-- S파는 액체를 지나지 못해요. // S waves cannot travel through liquids.
+- S파는 물질을 옆으로 흔들며 나아가요. 액체는 옆으로 밀면 그냥 흘러 버려 흔들림을 전하지 못해요. 그래서 2900 km 아래의 외핵은 액체예요. // S waves shake material sideways. A liquid just flows when pushed sideways and cannot pass the shaking on. So the outer core, below 2900 km, must be liquid.
 wK 지구의 네 층을 바깥부터 쓰고, 자기장이 생기는 층과 까닭을 쓰세요. // List Earth's four layers from the outside in, and state which layer produces the magnetic field and why.
 + 지각, 맨틀, 외핵, 내핵 // Crust, mantle, outer core, inner core
 + 외핵 // Outer core
@@ -445,7 +445,7 @@ wK A와 B의 화산 모양과 예를 쓰고, 빙하가 남기는 지형 하나�
 ~tab [물의 속도 (cm/s)~Water speed (cm/s)] | [옮길 수 있는 가장 큰 알갱이~Largest particle moved] ; 1 | [점토~clay] ; 20 | [모래~sand] ; 200 | [자갈~gravel]
 ? 강이 호수로 들어가며 느려질 때 가장 먼저 가라앉는 것은? // As a river slows on entering a lake, which particles settle first?
 > [자갈~gravel] | [점토~clay] | [모래~sand] | [모두 함께~all together]
-- 큰 알갱이일수록 빠른 물이 있어야 떠 있어요. // Larger particles need faster water to keep moving.
+- 물이 빠를수록 큰 알갱이도 실어 갈 수 있어요. 느려지면 무거운 자갈부터 내려놓고, 모래, 진흙의 순서로 점점 멀리 가라앉아요. // Faster water can carry larger grains. As it slows it drops the heavy gravel first, then sand, then mud farther and farther out.
 wC 이 때문에 삼각주에서 알갱이의 크기가 어떻게 나뉘는지와, 사층리로 알 수 있는 것을 쓰세요. // Describe how particle size is sorted in a delta as a result, and what cross-bedding tells us.
 + 강어귀 가까이에 굵은 알갱이가 쌓인다 // Coarse particles settle near the river mouth
 + 멀리 갈수록 고운 알갱이가 쌓인다 // Finer particles settle farther out

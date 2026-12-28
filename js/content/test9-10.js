@@ -66,7 +66,7 @@ wC 원소 X가 이온이 되는 과정을 설명하고 이온의 기호를 쓰�
 ~tab [원소~Element] | [족~Group] | [물과의 반응~Reaction with water] ; Li | 1 | [거품이 천천히 남~bubbles steadily] ; Na | 1 | [빠르게 녹아 움직임~melts and darts around] ; K | 1 | [보라색 불꽃~lilac flame] ; Rb | 1 | ?
 ? 자료의 규칙으로 볼 때 루비듐(Rb)은? // Based on the pattern, how will rubidium (Rb) react?
 > [K보다 더 격렬하게 반응한다~more violently than K] | [Li보다 느리게 반응한다~more slowly than Li] | [반응하지 않는다~it will not react] | [Na와 똑같이 반응한다~exactly like Na]
-- 알칼리 금속은 아래로 갈수록 반응성이 커져요. // Alkali metals become more reactive down the group.
+- 알칼리 금속은 바깥 전자 1개를 내놓으며 반응해요. 아래로 갈수록 껍질이 많아 그 전자가 핵에서 멀고, 멀수록 쉽게 떨어져 나가 더 격렬하게 반응해요. // Alkali metals react by giving away their one outer electron. Farther down the group there are more shells, so that electron is farther from the nucleus, easier to lose, and the reaction is more violent.
 wT 같은 족의 원소가 비슷한 성질을 갖는 까닭과, 아래로 갈수록 더 잘 반응하는 까닭을 전자로 설명하세요. // Use electrons to explain why group 1 elements are similar, and why reactivity increases down the group.
 + 바깥 전자 수가 1개로 같다 // They all have one outer electron
 + 아래로 갈수록 바깥 전자가 핵에서 멀다 // The outer electron is farther from the nucleus lower down
@@ -84,7 +84,7 @@ wA 전선에 A 같은 물질을 쓰는 까닭 두 가지를 표의 성질로 쓰
 ~tab [문지른 두 물체~Objects rubbed] | [전자를 얻은 쪽~Gains electrons] ; [풍선과 머리카락~balloon and hair] | [풍선~balloon] ; [유리와 비단~glass and silk] | [비단~silk]
 ? 문지른 뒤 머리카락의 전하는? // After rubbing, what is the charge on the hair?
 > [양전하 (+)~positive (+)] | [음전하 (−)~negative (−)] | [중성~neutral] | [자석이 된다~it becomes magnetic]
-- 머리카락은 전자를 잃어 양전하를 띠어요. // The hair lost electrons, so it is positive.
+- 전자는 음전하를 띠어요. 머리카락은 전자를 잃어 음전하가 모자라고, 남은 양성자의 양전하가 더 많아져 +를 띠어요. // Electrons are negative. The hair lost some, so it is short of negative charge, and the positive protons left behind outnumber the electrons.
 wC 대전된 풍선이 중성인 벽에 붙는 까닭을 전하의 움직임으로 설명하세요. // Explain, using charges, why a charged balloon sticks to a neutral wall.
 + 풍선의 음전하가 벽의 전자를 밀어낸다 // The negative balloon repels electrons in the wall
 + 벽의 가까운 쪽이 양전하를 띤다 // The near surface of the wall becomes positive
@@ -269,7 +269,7 @@ wT 숲을 베어 눈 덮인 들판이 되면 반사율이 어떻게 바뀌고, �
 ~cycle 🌡️ [기온 상승~Temperature rises] > 🧊 [영구 동토가 녹음~Permafrost thaws] > 💨 [메테인이 나옴~Methane released] > ♨️ [온실 효과 증가~More greenhouse effect]
 ? 이 고리는 어떤 되먹임인가? // What kind of feedback loop is this?
 > [양의 되먹임: 변화를 키운다~positive: it amplifies the change] | [음의 되먹임: 변화를 줄인다~negative: it reduces the change] | [되먹임이 아니다~not a feedback loop] | [물의 순환~the water cycle]
-- 따뜻해진 결과가 다시 더 따뜻하게 만들어요. // The result of warming causes more warming.
+- 되먹임은 결과가 다시 원인에 영향을 주는 고리예요. 여기서는 따뜻해진 결과가 다시 더 따뜻하게 만들어 변화가 커져요. // Feedback is a loop in which a result acts back on its cause. Here warming leads to still more warming, so the change grows.
 wC 양의 되먹임에서 “양”이 좋다는 뜻이 아닌 까닭과, 다른 양의 되먹임을 하나 쓰세요. // Explain why “positive” does not mean “good” here, and give another positive feedback loop.
 + 처음의 변화와 같은 방향으로 더 커진다는 뜻이다 // It means the change grows in the same direction
 + 예: 얼음이 녹음 → 어두운 바다 → 햇빛 흡수 → 더 따뜻함 // e.g. ice melts → dark ocean → absorbs sunlight → more warming
@@ -304,7 +304,7 @@ wA0 자동차의 옆 거울에 볼록 거울을 쓰는 까닭과 주의할 점�
 ~snell [공기 (n = 1.00)~air (n = 1.00)] ; [유리 (n = 1.50)~glass (n = 1.50)] ; 45 ; 28
 ? 빛이 유리로 들어가며 꺾인 방향과 까닭은? // Which way did the light bend as it entered the glass, and why?
 > [느려져서 법선 쪽으로~toward the normal, because it slowed down] | [빨라져서 법선 쪽으로~toward the normal, because it sped up] | [느려져서 법선에서 멀어지게~away from the normal, because it slowed down] | [꺾이지 않았다~it did not bend]
-- 굴절률이 큰 유리에서 빛이 느려져요. // Light slows down in glass, which has a higher index of refraction.
+- 빛은 굴절률이 큰 유리에서 느려져요. 비스듬히 들어가면 먼저 닿은 쪽이 먼저 느려져, 빛의 방향이 법선 쪽으로 돌아가요. // Light slows down in glass, which has a larger refractive index. Entering at a slant, the side that arrives first slows first, and this turns the light toward the normal.
 wT 그림의 각을 스넬의 법칙에 넣어 맞는지 확인하세요. sin 45° = 0.707, sin 28° = 0.469 // Check the angles with Snell's law. sin 45° = 0.707, sin 28° = 0.469
 + 왼쪽: 1.00 × 0.707 = 0.707 // Left side: 1.00 × 0.707 = 0.707
 + 오른쪽: 1.50 × 0.469 = 0.704 // Right side: 1.50 × 0.469 = 0.704

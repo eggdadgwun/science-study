@@ -35,16 +35,16 @@ x4 균류는 광합성을 해요. → 밖에서 분해한 양분을 흡수해요
 x3 모든 바이러스의 유전 물질은 DNA예요. → RNA를 가진 것도 많아요. // All viruses use DNA. → Many use RNA.
 ?1 학명을 바르게 쓴 것은? (이탤릭은 생략) // Which scientific name is written correctly (italics aside)?
 > Acer saccharum | acer Saccharum | Acer Saccharum | ACER saccharum
-- 속명은 대문자로, 종소명은 소문자로 시작해요. // Genus is capitalized; species is lower case.
+- 학명은 속명과 종소명 두 단어예요. 속명은 성처럼 첫 글자를 대문자로, 종소명은 이름처럼 모두 소문자로 써요. Acer는 단풍나무속, saccharum은 설탕단풍이에요. // A scientific name has two words: the genus and the species. The genus starts with a capital and the species is all lower case. Acer is the maple genus and saccharum is the sugar maple.
 ?3 세균이 항생제에 내성을 갖게 되는 까닭은? // How does a bacterial population become antibiotic resistant?
 > 내성이 있는 세균이 살아남아 늘어나서 | 세균이 약을 배워서 | 약이 세균을 바이러스로 바꿔서 | 사람이 내성을 줘서 // Resistant bacteria survive and multiply | Bacteria learn the drug | The drug turns them into viruses | People give them resistance
-- 자연 선택의 한 예예요. // This is natural selection.
+- 세균 가운데 우연히 돌연변이로 약을 견디는 것이 있어요. 항생제가 나머지를 죽이면 견딘 것만 남아 불어나요. 세균 하나하나가 약에 익숙해지는 것이 아니에요. // By chance, a few bacteria carry a mutation that lets them survive the drug. The antibiotic kills the rest, and the survivors multiply. Individual bacteria do not get used to the drug.
 ?4 단일 품종만 심은 밭이 위험한 까닭은? // Why is planting a single crop variety risky?
 > 유전적 다양성이 낮아 한 병에 모두 당할 수 있어서 | 유전적 다양성이 높아 서로 경쟁이 심해져서 | 품종이 하나면 광합성을 할 수 없어서 | 품종이 하나면 벌레가 전혀 오지 않아서 // Low genetic diversity: one disease can kill all | High genetic diversity causes fierce competition | A single variety cannot photosynthesize | A single variety attracts no insects at all
-- 1840년대 아일랜드 감자 역병이 그 예예요. // The Irish potato blight of the 1840s is an example.
+- 유전적 다양성은 한 종 안에서 유전자가 서로 다른 정도예요. 모두 같으면 약점도 같아 병 하나에 다 쓰러질 수 있어요. 1840년대 아일랜드 감자 역병이 그 예예요. // Genetic diversity is how much genes vary within a species. If all plants are alike, they share the same weakness and one disease can take them all, as in the Irish potato blight of the 1840s.
 ?1 두 생물이 가장 가까운 관계임을 보여 주는 가장 좋은 증거는? // Which is the best evidence that two species are closely related?
 > DNA 염기 서열이 매우 비슷해요 | 크기가 같아요 | 색이 같아요 | 같은 숲에 살아요 // Very similar DNA sequences | Same size | Same colour | Same forest
-- 겉모습은 환경 때문에 비슷해질 수도 있어요. // Looks can converge because of the environment.
+- DNA는 조상에게서 물려받고 세대가 지나며 조금씩 달라져요. 그래서 덜 다를수록 갈라진 지 얼마 안 된 사이예요. 겉모습은 비슷한 환경 때문에 닮을 수도 있어요. // DNA is inherited and changes a little over generations, so fewer differences mean a more recent split. Looks can be similar just because the environments are similar.
 
 @sbi3u-c | 🐢 | 진화 // Evolution
 # 자연 선택 // Natural selection
@@ -81,16 +81,16 @@ x2 새의 날개와 곤충의 날개는 상동 기관이에요. → 기원이 �
 x3 유전적 부동은 큰 집단에서 가장 강해요. → 작은 집단에서 가장 강해요. // Genetic drift is strongest in large populations. → It is strongest in small ones.
 ?3 폭풍으로 새 10마리만 살아남아 유전적 다양성이 크게 줄었어요. 이 현상은? // A storm leaves only 10 birds and diversity drops sharply. This is
 > 병목 효과 | 유전자 흐름 | 인위 선택 | 공진화 // the bottleneck effect | gene flow | artificial selection | coevolution
-- 유전적 부동의 한 경우예요. // It is a form of genetic drift.
+- 병목 효과는 재난으로 집단이 갑자기 작아져 유전자의 일부만 남는 일이에요. 누가 살아남는지가 형질이 아니라 우연으로 정해지므로 유전적 부동의 하나예요. // In a bottleneck, a disaster suddenly shrinks a population and only some of its genes remain. Chance, not traits, decides who survives, so it is a kind of genetic drift.
 ?1 개의 품종이 다양한 것은 무엇 때문인가요? // What produced the many dog breeds?
 > 인위 선택 | 자연 선택만 | 유전적 부동만 | 종 분화 // artificial selection | natural selection alone | genetic drift alone | speciation
-- 사람이 원하는 형질을 골라 교배했어요. // People chose which traits to breed.
+- 자연 선택에서는 환경이, 인위 선택에서는 사람이 자손을 남길 개체를 골라요. 사람이 사냥이나 양몰이에 맞는 개를 골라 교배하기를 되풀이해 품종이 갈라졌어요. // In natural selection the environment decides who leaves offspring; in artificial selection people do. By breeding dogs suited to hunting or herding again and again, people produced the breeds.
 ?2 상어와 돌고래의 몸 모양이 비슷한 까닭은? // Why do sharks and dolphins have similar shapes?
 > 비슷한 환경에 따로 적응해서 (수렴 진화) | 둘 다 같은 어류 조상의 자손이라서 | 최근까지 서로 교배해 온 사이라서 | 돌고래가 상어를 보고 따라 해서 // Each adapted to a similar environment (convergent evolution) | Both descend from the same recent fish | They interbred until recently | Dolphins copied the sharks
-- 돌고래는 포유류예요. // Dolphins are mammals.
+- 상어는 어류이고 돌고래는 포유류라 가까운 친척이 아니에요. 물속을 빨리 헤엄치기에 좋은 몸이 양쪽에서 따로 선택되어 닮은 거예요. 이것이 수렴 진화예요. // A shark is a fish and a dolphin is a mammal, so they are not close relatives. A streamlined body for fast swimming was selected separately in each. This is convergent evolution.
 ?4 노새가 새로운 종이 아닌 까닭은? // Why is a mule not a species?
 > 자손을 낳지 못해서 | 너무 작아서 | 풀을 먹어서 | 색이 같아서 // It is sterile | It is too small | It eats grass | It is one colour
-- 종은 생식 능력이 있는 자손을 낳아야 해요. // Species must have fertile offspring.
+- 같은 종이려면 서로 짝짓기해 생식 능력이 있는 자손을 낳아야 해요. 노새는 말과 당나귀의 자손이지만 거의 새끼를 낳지 못해 스스로 이어지는 종이 될 수 없어요. // Members of a species must produce fertile offspring together. A mule, from a horse and a donkey, is almost always sterile, so mules cannot carry on as a species.
 
 @sbi3u-d | 🧬 | 유전 과정 // Genetic Processes
 # 감수 분열 // Meiosis
@@ -126,13 +126,13 @@ x3 아버지는 X 연관 유전자를 아들에게 물려줘요. → 아들에�
 x2 Aa와 AA는 표현형이 늘 달라요. → 완전 우성이면 표현형이 같아요. // Aa and AA always look different. → With complete dominance they look the same.
 ?3 O형 부모 사이에서 태어날 수 있는 아이의 혈액형은? // Two type O parents can have children of which blood type?
 > O형만 | A형과 O형 | AB형 | 모든 형 // only O | A and O | AB | any type
-- 둘 다 ii 이므로 모두 ii예요. // Both are ii, so every child is ii.
+- O형이 되려면 대립유전자가 둘 다 i여야 해요. O형 부모는 모두 ii라서 물려줄 것이 i뿐이고, 아이도 언제나 ii예요. // Type O needs two i alleles. Both parents are ii, so i is all they can pass on, and every child is ii.
 ?3 보인자 어머니와 정상 아버지. 아들이 색각 이상일 확률은? // Carrier mother, unaffected father. What is the chance that a son is colour-blind?
 > 50% | 0% | 25% | 100%
-- 아들은 어머니의 X 두 개 중 하나를 받아요. // A son gets one of his mother's two X chromosomes.
+- 색각 이상 유전자는 X에 있어요. 아들의 X는 어머니에게서만 와요(아버지는 Y를 줘요). 보인자 어머니의 X 두 개 중 하나에만 그 유전자가 있으니 확률은 50%예요. // The gene for colour blindness is on the X. A son gets his only X from his mother, since his father gives the Y. One of a carrier mother's two X chromosomes has the gene, so the chance is 50%.
 ?4 가계도에서 증상 없는 부모가 증상 있는 딸을 낳았어요. 이 형질은? // Unaffected parents have an affected daughter. The trait is
 > 상염색체 열성 | 상염색체 우성 | X 연관 우성 | Y 연관 // autosomal recessive | autosomal dominant | X-linked dominant | Y-linked
-- 부모 모두 보인자이고, X 열성이면 아버지도 증상이 있어야 해요. // Both are carriers; if it were X-linked recessive the father would be affected.
+- 부모에게 없는 증상이 아이에게 나타났으니 숨어 있던 열성이에요. X에 있다면 딸은 아버지의 X도 받으니 아버지에게도 증상이 보여야 해요. 그렇지 않으므로 상염색체예요. // The trait was hidden in both parents, so it is recessive. If it were on the X, the daughter would need an affected X from her father, and he would show the trait. He does not, so it is autosomal.
 
 @sbi3u-e | 🫁 | 동물의 구조와 기능 // Animals: Structure and Function
 # 소화 // Digestion
@@ -169,16 +169,16 @@ x1 단백질 소화는 입에서 시작돼요. → 위에서 시작돼요. // Pr
 x2 숨을 들이쉬면 허파의 압력이 올라가요. → 부피가 늘어 압력이 내려가요. // Inhaling raises lung pressure. → Volume grows and pressure falls.
 ?3 심방과 심실 사이 판막이 새면? // What if the valve between an atrium and ventricle leaks?
 > 피가 심방으로 거꾸로 흘러 효율이 떨어져요 | 피가 폐를 지나지 않고 뇌로만 흘러요 | 적혈구가 만들어지지 않아 피가 묽어져요 | 심장이 더 많은 산소를 몸으로 보내요 // Blood flows back and the heart works less efficiently | Blood skips the lungs and goes only to the brain | Red blood cells stop forming | The heart sends out more oxygen
-- 이때 심잡음이 들릴 수 있어요. // This may be heard as a murmur.
+- 판막은 피가 한쪽으로만 흐르게 하는 문이에요. 이 문이 새면 심실이 짤 때 피의 일부가 심방으로 되돌아가, 온몸으로 가는 피가 줄어요. 이때 심잡음이 들릴 수 있어요. // A valve is a one-way door for blood. If it leaks, some blood goes back into the atrium when the ventricle squeezes, and less reaches the body. This can be heard as a heart murmur.
 ?1 쓸개를 떼어 낸 사람이 줄여야 할 음식은? // After gallbladder removal, which food should be limited?
 > 지방이 많은 음식 | 쌀밥 | 물 | 과일 // fatty food | rice | water | fruit
-- 저장된 쓸개즙이 없어 지방 소화가 어려워요. // Without stored bile, fat is harder to digest.
+- 쓸개즙은 지방을 잘게 나누어 효소가 닿기 쉽게 해요. 만드는 곳은 간이고 쓸개는 모아 두는 곳이에요. 쓸개가 없으면 조금씩만 흘러나와 많은 지방을 한꺼번에 다루기 어려워요. // Bile breaks fat into tiny drops that enzymes can reach. The liver makes it and the gallbladder stores it. Without the store, bile only trickles in and cannot handle much fat at once.
 ?2 일산화 탄소가 위험한 까닭은? // Why is carbon monoxide dangerous?
 > 헤모글로빈에 산소보다 강하게 붙어서 | 허파를 얼려서 | 혈압을 0으로 해서 | 위산을 만들어서 // It binds hemoglobin more strongly than oxygen | It freezes the lungs | It drops blood pressure to zero | It makes stomach acid
-- 혈액이 산소를 나르지 못하게 돼요. // Blood can no longer carry enough oxygen.
+- 헤모글로빈은 적혈구에서 산소를 싣고 가는 단백질이에요. 일산화 탄소(CO)가 그 자리에 산소보다 훨씬 강하게 붙으면, 숨을 쉬어도 몸이 산소를 받지 못해요. // Hemoglobin is the protein in red blood cells that carries oxygen. CO grabs the same spot far more tightly than oxygen does, so the body is starved of oxygen even while breathing.
 ?4 높은 산에서 훈련한 선수의 몸에 생기는 변화는? // What change does high-altitude training cause?
 > 적혈구가 늘어요 | 허파가 하나 더 생겨요 | 혈액이 줄어요 | 심장이 멈춰요 // More red blood cells | An extra lung | Less blood | The heart stops
-- 산소가 적어 더 많이 나르도록 적응해요. // The body adapts to carry more of the scarce oxygen.
+- 높은 곳은 공기가 희박해 숨마다 들어오는 산소가 적어요. 몸은 산소를 나르는 적혈구를 더 만들어 모자란 만큼을 채워요. // Air is thin at high altitude, so each breath brings less oxygen. The body makes up for it by producing more red blood cells to carry oxygen.
 
 @sbi3u-f | 🌱 | 식물의 해부, 생장, 기능 // Plants: Anatomy, Growth and Function
 # 식물의 조직 // Plant tissues
@@ -215,16 +215,16 @@ x4 옥신은 빛을 받는 쪽에 더 많이 모여요. → 그늘진 쪽에 모
 x2 쌍떡잎식물의 관다발은 흩어져 있어요. → 고리 모양으로 늘어서요. // Dicot bundles are scattered. → They form a ring.
 ?1 나무에 박은 못은 나무가 10년 자란 뒤 어디에 있을까요? // A nail is hammered into a tree. After ten years of growth, where is it?
 > 같은 높이 | 훨씬 위 | 땅속 | 꼭대기 // at the same height | much higher | underground | at the top
-- 길이 생장은 가지 끝에서만 일어나요. // Height is added only at the tips.
+- 나무의 키는 줄기 끝의 분열 조직에서만 자라요. 이미 자란 줄기는 굵어질 뿐 길어지지 않으므로 못의 높이는 그대로예요. 다만 나무가 굵어져 못이 파묻힐 수 있어요. // A tree gets taller only at its tips, where the meristems are. The older trunk gets thicker but not longer, so the nail stays at the same height, though the wood may grow over it.
 ?3 옮겨 심은 나무의 잎을 조금 잘라 주는 까닭은? // Why trim some leaves when transplanting a tree?
 > 뿌리가 상해 물이 부족하니 증산을 줄이려고 | 잎이 적을수록 광합성을 더 많이 하니까 | 뿌리가 물을 너무 많이 빨아들이니까 | 잎이 새 흙의 양분을 모두 빼앗으니까 // Damaged roots absorb less, so reduce water loss | Fewer leaves do more photosynthesis | The roots take in too much water | Leaves steal all the nutrients in the soil
-- 잎이 적으면 물을 덜 잃어요. // Fewer leaves lose less water.
+- 옮겨 심을 때 물을 빨아들이는 잔뿌리가 많이 끊겨요. 물은 대부분 잎에서 증산으로 나가므로, 잎을 줄이면 들어오는 물과 나가는 물이 맞아요. // Many of the fine roots that absorb water break during transplanting. Most water leaves through the leaves by transpiration, so fewer leaves bring water loss back in line with uptake.
 ?4 익은 바나나와 함께 둔 덜 익은 과일이 빨리 익는 까닭은? // Why does fruit ripen faster beside a ripe banana?
 > 에틸렌 기체 때문에 | 옥신 때문에 | 빛이 나와서 | 물이 나와서 // ethylene gas | auxin | it gives off light | it gives off water
-- 에틸렌은 기체 상태의 식물 호르몬이에요. // Ethylene is a gaseous plant hormone.
+- 에틸렌은 익은 과일이 내뿜는 기체로, 식물의 호르몬이에요. 공기로 옆 과일에 닿아 녹말을 당으로 바꾸고 껍질을 무르게 하는 변화를 시작시켜요. // Ethylene is a plant hormone that ripe fruit gives off as a gas. It drifts to nearby fruit and starts the changes that turn starch to sugar and soften the skin.
 ?4 벌이 크게 줄면 온타리오 사과 농장에 생길 일은? // What happens to Ontario apple orchards if bees decline?
 > 꽃가루받이가 줄어 열매가 적게 열려요 | 사과가 더 많이 열려요 | 뿌리가 사라져요 | 아무 영향이 없어요 // Less pollination and fewer apples | More apples | Roots vanish | No effect
-- 사과는 대부분 곤충이 꽃가루를 옮겨 줘야 해요. // Apples depend mostly on insect pollinators.
+- 사과는 꽃가루가 암술에 닿아 수정되어야 열매가 자라요. 대부분의 품종은 다른 품종의 꽃가루가 있어야 하는데, 그것을 옮겨 주는 것이 벌이에요. // An apple grows only after pollen reaches the flower's pistil. Most varieties need pollen from another variety, and bees are what carry it.
 
 @sch3u-b | 🧲 | 물질, 화학적 경향, 화학 결합 // Matter, Chemical Trends, and Chemical Bonding
 # 동위 원소 // Isotopes
@@ -261,16 +261,16 @@ x3 CO₂는 극성 결합이 있으니 극성 분자예요. → 직선 모양이
 x1 동위 원소는 양성자 수가 서로 달라요. → 중성자 수가 달라요. // Isotopes differ in protons. → They differ in neutrons.
 ?3 물의 끓는점이 H₂S보다 훨씬 높은 까닭은? // Why does water boil far higher than H₂S?
 > 물 분자 사이의 수소 결합 때문에 | 물이 더 무거워서 | 물이 이온 화합물이라서 | H₂S에 전자가 없어서 // Hydrogen bonds between water molecules | Water is heavier | Water is ionic | H₂S has no electrons
-- 떼어 놓는 데 에너지가 더 들어요. // They take more energy to separate.
+- 끓으려면 분자들이 서로 떨어져야 해요. 물 분자 사이에는 O에 붙은 H가 옆 분자의 O에 끌리는 수소 결합이 있어 떼는 데 에너지가 더 들어요. H₂S에는 이 힘이 없어요. // To boil, molecules must pull apart. In water, an H attached to O is attracted to the O of the next molecule. These hydrogen bonds take extra energy to overcome, and H₂S does not have them.
 ?2 Na, Mg, Cl, K 중 원자 반지름이 가장 큰 것은? // Which has the largest atomic radius: Na, Mg, Cl or K?
 > K | Na | Mg | Cl
-- 껍질이 하나 더 많고 왼쪽에 있어요. // It has one more shell and lies at the far left.
+- 원자의 크기는 전자껍질의 수가 가장 크게 정해요. Na, Mg, Cl은 껍질이 3개, K는 4개라 바깥 전자가 핵에서 더 멀어요. // Atomic size depends mostly on the number of electron shells. Na, Mg and Cl have 3 shells and K has 4, so its outer electron is farther from the nucleus.
 ?4 질산 알루미늄의 화학식은? // What is the formula of aluminum nitrate?
 > Al(NO₃)₃ | AlNO₃ | Al₃NO₃ | Al₂(NO₃)₃
-- Al³⁺ 하나에 NO₃⁻ 세 개가 필요해요. // One Al³⁺ needs three NO₃⁻.
+- 화합물의 전체 전하는 0이어야 해요. Al³⁺의 +3을 지우려면 −1인 NO₃⁻이 세 개 필요해요. 묶음이 세 개라는 뜻으로 괄호를 치고 3을 써요. // The total charge must be 0. To cancel the +3 of Al³⁺ you need three NO₃⁻ ions of −1. The brackets with a 3 show that there are three of the whole group.
 ?3 흰 고체가 800 °C에서 녹고 물에 녹이면 전기가 통해요. 결합은? // A white solid melts at 800 °C and conducts when dissolved. Its bonding is
 > 이온 결합 | 무극성 공유 결합 | 수소 결합만 | 금속 결합 // ionic | non-polar covalent | only hydrogen bonds | metallic
-- 녹아서 움직이는 이온이 전기를 옮겨요. // Free ions carry the current.
+- 전기가 통하려면 전하를 띤 입자가 움직여야 해요. 이온 결합 물질은 고체에서는 이온이 묶여 있지만 물에 녹으면 풀려나 움직여요. 높은 녹는점도 이온끼리 세게 끌어당긴다는 표시예요. // Conducting needs charged particles that can move. In an ionic solid the ions are locked in place, but water sets them free. The high melting point also shows how strongly the ions attract.
 
 @sch3u-c | 🎆 | 화학 반응 (SCH3U) // Chemical Reactions (SCH3U)
 # 다섯 가지 반응 // Five reaction types
@@ -305,16 +305,16 @@ x4 비금속 산화물은 물과 만나 염기가 돼요. → 산이 돼요. // 
 x3 완전 연소의 불꽃은 노란색이고 그을음이 많아요. → 파란 불꽃이에요. // Complete combustion gives a sooty yellow flame. → It gives a blue flame.
 ?2 다음 중 실제로 일어나는 반응은? // Which reaction actually occurs?
 > Mg + CuCl₂ | Cu + MgCl₂ | Ag + FeCl₂ | Cu + ZnCl₂
-- 마그네슘만 상대 금속보다 반응성이 커요. // Only magnesium is more active than the metal in the compound.
+- 활동도 서열은 금속을 전자를 잘 내놓는 순서로 세운 것이에요. 홀로 있는 금속이 화합물 속 금속보다 위에 있어야 밀어낼 수 있어요. Mg는 Cu보다 위라 반응하고, 나머지는 거꾸로예요. // The activity series ranks metals by how easily they give up electrons. The free metal must rank above the one in the compound to push it out. Mg is above Cu, so it reacts; the others are the wrong way round.
 ?1 C₃H₈의 완전 연소 반응식에서 O₂의 계수는? // In the balanced complete combustion of C₃H₈, the coefficient of O₂ is
 > 5 | 3 | 4 | 10
-- C₃H₈ + 5O₂ → 3CO₂ + 4H₂O
+- C 3개는 CO₂ 3개, H 8개는 H₂O 4개가 돼요. 오른쪽의 O는 3 × 2 + 4 = 10개이므로 O₂는 5개 필요해요. C₃H₈ + 5O₂ → 3CO₂ + 4H₂O // The 3 C atoms make 3 CO₂ and the 8 H atoms make 4 H₂O. The right side has 3 × 2 + 4 = 10 O atoms, so 5 O₂ are needed: C₃H₈ + 5O₂ → 3CO₂ + 4H₂O
 ?1 Pb(NO₃)₂ 와 KI 용액을 섞으면 생기는 노란 앙금은? // Mixing Pb(NO₃)₂ and KI solutions gives a yellow solid. What is it?
 > PbI₂ | KNO₃ | K₂Pb | PbNO₃
-- 대부분의 칼륨염과 질산염은 물에 녹아요. // Potassium salts and nitrates are soluble.
+- 두 용액의 이온이 짝을 바꾸면 PbI₂와 KNO₃가 생겨요. 칼륨염과 질산염은 물에 잘 녹으니 KNO₃는 녹아 있고, 녹지 않는 PbI₂가 앙금이 돼요. // When the ions swap partners you get PbI₂ and KNO₃. Potassium salts and nitrates dissolve in water, so KNO₃ stays dissolved and the insoluble PbI₂ settles out.
 ?4 서드베리 제련소의 SO₂ 배출을 줄인 뒤 주변 호수는? // After Sudbury smelters cut SO₂, what happened to nearby lakes?
 > pH가 서서히 올라 생물이 돌아왔어요 | pH가 더 낮아졌어요 | 소금물이 됐어요 | 모두 말랐어요 // pH slowly rose and life returned | pH fell further | They turned salty | They dried up
-- 산성비가 줄면 호수가 천천히 회복돼요. // With less acid rain, lakes recover gradually.
+- SO₂는 공기 중에서 물과 반응해 산성비가 돼요. 배출을 줄이자 산이 덜 들어왔고, 암석과 흙이 남은 산을 천천히 중화해 pH가 올랐어요. 그래서 물고기도 돌아왔어요. // SO₂ reacts with water in the air to form acid rain. With less SO₂, less acid came in, and rock and soil slowly neutralized the rest. The pH rose and fish returned.
 
 @sch3u-d | ⚖️ | 화학 반응의 양적 관계 // Quantities in Chemical Reactions
 # 몰 // The mole
@@ -352,13 +352,13 @@ x3 균형 맞춘 식의 계수는 질량의 비예요. → 몰의 비예요. // 
 x4 젖은 생성물을 재면 수득률이 실제보다 낮게 나와요. → 물 무게 때문에 높게 나와요. // Weighing a wet product makes the yield look low. → The water makes it look high.
 ?3 H₂ 5몰과 O₂ 2몰로 물을 만들면 한계 반응물은? (2H₂ + O₂ → 2H₂O) // 5 mol H₂ and 2 mol O₂ react. Which is limiting? (2H₂ + O₂ → 2H₂O)
 > O₂ | H₂ | H₂O | 둘 다 아님 // O₂ | H₂ | H₂O | neither
-- O₂ 2몰에는 H₂ 4몰만 필요해서 H₂가 남아요. // 2 mol O₂ needs only 4 mol H₂, so H₂ is left over.
+- 식을 보면 O₂ 1몰에 H₂ 2몰이 필요해요. O₂ 2몰은 H₂를 4몰만 쓰고 바닥나므로, 먼저 떨어지는 O₂가 한계 반응물이에요. H₂는 1몰 남아요. // The equation says 1 mol O₂ needs 2 mol H₂. The 2 mol of O₂ use only 4 mol H₂ and then run out, so O₂ is limiting. 1 mol of H₂ is left over.
 ?2 실험식 CH₂O, 몰 질량 180 g/mol인 물질의 분자식은? // Empirical formula CH₂O, molar mass 180 g/mol. What is the molecular formula?
 > C₆H₁₂O₆ | CH₂O | C₃H₆O₃ | C₂H₄O₂
-- 180 ÷ 30 = 6배예요. // 180 ÷ 30 = 6 times.
+- 실험식은 원자 수의 가장 간단한 비예요. CH₂O의 질량은 12 + 2 + 16 = 30이고 180 ÷ 30 = 6이므로, 모든 원자 수를 6배 하면 C₆H₁₂O₆이에요. // The empirical formula is the simplest ratio of atoms. CH₂O has a mass of 12 + 2 + 16 = 30, and 180 ÷ 30 = 6, so multiply every count by 6: C₆H₁₂O₆.
 ?1 다음 중 분자 수가 가장 많은 것은? // Which contains the most molecules?
 > H₂ 10 g | O₂ 10 g | CO₂ 10 g | H₂O 10 g // 10 g H₂ | 10 g O₂ | 10 g CO₂ | 10 g H₂O
-- 몰 질량이 가장 작으면 몰수가 가장 커요. // The smallest molar mass gives the most moles.
+- 분자 수는 몰수에 비례하고, 몰수 = 질량 ÷ 몰 질량이에요. H₂는 1몰이 2 g뿐이라 10 g이면 5몰이나 돼요. 가벼운 분자일수록 같은 질량에 많이 들어 있어요. // The number of molecules follows the moles, and moles = mass ÷ molar mass. One mole of H₂ is only 2 g, so 10 g is 5 mol. The lighter the molecule, the more of them in the same mass.
 
 @sch3u-e | 🥤 | 용액과 용해도 // Solutions and Solubility
 # 물이 녹이는 방법 // How water dissolves things
@@ -396,13 +396,13 @@ x4 구경꾼 이온은 앙금을 만들어요. → 녹은 채 그대로 남아�
 x1 설탕물은 전기가 잘 통해요. → 설탕은 이온이 되지 않아 비전해질이에요. // Sugar water conducts well. → Sugar does not form ions, so it does not conduct.
 ?1 발전소의 더운 물이 강에 흘러들면 물고기가 힘든 까닭은? // Why does warm water from a power plant harm fish?
 > 녹아 있는 산소가 줄어서 | 산소가 너무 많아져서 | 물이 짜져서 | 물이 무거워져서 // Less dissolved oxygen | Too much oxygen | Water turns salty | Water gets heavier
-- 열 오염이라고 해요. // This is thermal pollution.
+- 물고기는 물에 녹아 있는 산소로 숨을 쉬어요. 기체는 물이 따뜻할수록 덜 녹으니 더운 물이 들어오면 산소가 줄어요. 이런 피해를 열 오염이라고 해요. // Fish breathe oxygen dissolved in the water. Gases dissolve less in warmer water, so hot discharge lowers the oxygen. This is called thermal pollution.
 ?4 AgNO₃ 와 NaCl 용액을 섞었을 때 구경꾼 이온은? // Mixing AgNO₃ and NaCl solutions, the spectator ions are
 > Na⁺ 와 NO₃⁻ | Ag⁺ 와 Cl⁻ | Na⁺ 와 Cl⁻ | Ag⁺ 와 NO₃⁻ // Na⁺ and NO₃⁻ | Ag⁺ and Cl⁻ | Na⁺ and Cl⁻ | Ag⁺ and NO₃⁻
-- Ag⁺ 와 Cl⁻ 는 앙금 AgCl이 돼요. // Ag⁺ and Cl⁻ form solid AgCl.
+- 구경꾼 이온은 반응 앞뒤로 물에 그대로 떠 있는 이온이에요. Ag⁺와 Cl⁻은 만나서 앙금 AgCl이 되고, Na⁺와 NO₃⁻은 변하지 않고 남아요. // Spectator ions stay dissolved and unchanged. Ag⁺ and Cl⁻ join to form the solid AgCl, while Na⁺ and NO₃⁻ are left as they were.
 ?1 센물에서 비누 거품이 잘 안 나는 까닭은? // Why does soap lather poorly in hard water?
 > Ca²⁺ 와 Mg²⁺ 가 비누와 앙금을 만들어서 | H⁺ 가 비누와 만나 기체를 만들어서 | Na⁺ 가 너무 많아 비누가 굳어서 | 물속 산소가 비누를 태워 버려서 // Ca²⁺ and Mg²⁺ form a scum with soap | H⁺ turns the soap into a gas | Too much Na⁺ hardens the soap | Dissolved oxygen burns the soap
-- 단물 장치는 이 이온을 Na⁺ 로 바꿔 줘요. // Softeners swap these ions for Na⁺.
+- 센물은 Ca²⁺와 Mg²⁺가 많은 물이에요. 이 이온이 비누와 붙어 녹지 않는 찌꺼기가 되니 거품을 낼 비누가 줄어요. 단물 장치는 이 이온을 Na⁺으로 바꿔 줘요. // Hard water has a lot of Ca²⁺ and Mg²⁺. These ions join with soap to form a scum that does not dissolve, leaving less soap to make bubbles. A water softener swaps them for Na⁺.
 
 @sch3u-f | 🎈 | 기체와 대기 화학 // Gases and Atmospheric Chemistry
 # 분자 운동론 // Kinetic molecular theory
@@ -441,13 +441,13 @@ x3 같은 조건에서 CO₂ 1몰은 H₂ 1몰보다 부피가 훨씬 커요. �
 x2 단단한 통의 기체를 데우면 압력이 줄어요. → 압력이 커져요. // Heating gas in a rigid container lowers its pressure. → It raises it.
 ?2 추운 1월 아침 오타와에서 타이어 압력 경고등이 켜진 까닭은? // Why does a tire-pressure light come on during a cold January morning in Ottawa?
 > 온도가 내려가 압력이 낮아져서 | 공기가 무거워져서 | 타이어가 커져서 | 산소가 얼어서 // Lower temperature means lower pressure | Air got heavier | The tire grew | Oxygen froze
-- 부피가 거의 같을 때 P는 T에 비례해요. // With nearly constant volume, P is proportional to T.
+- 추우면 타이어 속 기체 입자가 느려져 벽을 덜 세게, 덜 자주 때려요. 부피가 거의 같을 때 압력은 절대 온도(K)에 비례하므로 압력이 낮아져요. 공기가 샌 것이 아니에요. // In the cold, gas particles in the tire slow down and hit the walls less hard and less often. At nearly constant volume, pressure is proportional to absolute temperature (K), so it falls. No air has leaked.
 ?2 비행기가 높이 오르면 과자 봉지가 부푸는 까닭은? // Why does a chip bag puff up in a climbing airplane?
 > 바깥 압력이 낮아져서 | 과자가 커져서 | 온도가 크게 올라서 | 봉지에 공기가 들어가서 // The outside pressure drops | The chips expand | It gets much hotter | Air enters the bag
-- 압력이 낮아지면 부피가 커져요(보일). // Lower pressure means larger volume (Boyle).
+- 봉지 속 기체의 양은 그대로예요. 높이 오르면 바깥에서 누르는 압력이 낮아져서 속의 기체가 밀고 나와 부피가 커져요. 압력이 낮으면 부피가 커진다는 보일의 법칙이에요. // The amount of gas in the bag stays the same. Higher up, the outside pressure is lower, so the gas inside pushes outward and expands. Lower pressure, larger volume: Boyle's law.
 ?4 다음 중 CFC가 일으킨 가장 큰 문제는? // What was the main problem caused by CFCs?
 > 성층권 오존 파괴 | 산성비 | 물 부족 | 지진 // destroying stratospheric ozone | acid rain | water shortage | earthquakes
-- 몬트리올 의정서(1987)로 사용을 줄였어요. // The Montreal Protocol (1987) phased them out.
+- CFC는 옛날 냉장고와 스프레이에 쓰던 기체예요. 성층권까지 올라가 자외선에 쪼개지면 염소 원자가 나와 오존을 거듭 파괴해요. 몬트리올 의정서(1987)로 사용을 줄였어요. // CFCs were gases used in old refrigerators and spray cans. In the stratosphere UV light splits them, and the chlorine atoms released destroy ozone again and again. The Montreal Protocol (1987) cut their use.
 
 @sph3u-b | 🏃 | 운동학 // Kinematics
 # 스칼라와 벡터 // Scalars and vectors
@@ -484,10 +484,10 @@ x2 가속도가 음수면 늘 느려져요. → 속도도 음수이면 빨라져
 x4 포물선 운동에서 수평 속도는 계속 줄어요. → 공기 저항을 무시하면 일정해요. // Horizontal velocity keeps decreasing in projectile motion. → Ignoring air resistance it is constant.
 ?1 400 m 트랙을 정확히 한 바퀴 50초에 돌았어요. 평균 속도는? // A runner completes exactly one 400 m lap in 50 s. The average velocity is
 > 0 m/s | 8 m/s | 4 m/s | 50 m/s
-- 출발점으로 돌아와 변위가 0이에요. 평균 속력은 8 m/s예요. // Displacement is zero; the average speed is 8 m/s.
+- 평균 속도는 변위를 시간으로 나눈 값이고, 변위는 출발점에서 도착점까지의 변화예요. 한 바퀴 돌아 제자리로 왔으니 변위가 0이에요. 평균 속력은 400 ÷ 50 = 8 m/s예요. // Average velocity is displacement divided by time, and displacement is the change from start to finish. After a full lap you are back where you began, so it is 0. Average speed is 400 ÷ 50 = 8 m/s.
 ?4 공기 저항이 없을 때 사거리가 가장 긴 각도는? (같은 높이) // Ignoring air resistance, which launch angle gives the longest range on level ground?
 > 45° | 30° | 60° | 90°
-- 수평과 수직 성분이 균형을 이뤄요. // It balances horizontal and vertical components.
+- 멀리 가려면 오래 떠 있고(위쪽 속도) 빨리 나아가야(수평 속도) 해요. 각도가 크면 높이만 뜨고 작으면 금방 떨어지는데, 45°에서 둘이 가장 잘 맞아요. // To go far, a ball needs time in the air (vertical velocity) and forward speed (horizontal velocity). A steep throw goes mostly up and a flat one lands early; 45° gives the best balance.
 
 @sph3u-c | 🥊 | 힘 // Forces
 # 뉴턴의 세 법칙 // Newton's laws
@@ -525,13 +525,13 @@ x3 무게의 단위는 kg이에요. → 뉴턴(N)이에요. // Weight is measure
 x1 움직이는 물체에는 반드시 움직이는 방향의 힘이 있어요. → 알짜힘이 0이어도 계속 움직여요. // A moving object must have a force in its direction. → It keeps moving even with zero net force.
 ?1 급정거한 버스에서 몸이 앞으로 쏠리는 까닭은? // Why do you lurch forward when a bus brakes suddenly?
 > 몸이 관성으로 계속 가려고 해서 | 앞으로 미는 힘이 생겨서 | 중력이 커져서 | 마찰이 없어져서 // Your body keeps moving by inertia | A forward force appears | Gravity increases | Friction vanishes
-- 안전띠가 몸을 멈추는 힘을 줘요. // A seat belt provides the stopping force.
+- 물체는 힘을 받지 않으면 하던 운동을 이어 가요. 이 성질이 관성이에요. 버스는 브레이크로 멈추지만 몸은 가던 대로 가려고 해요. 앞으로 미는 힘이 있는 것이 아니에요. // An object keeps moving as it was unless a force acts on it. This is inertia. The brakes stop the bus, but your body keeps going. No force is pushing you forward.
 ?4 겨울 타이어가 오타와의 추위에서 유리한 까닭은? // Why are winter tires better in Ottawa's cold?
 > 낮은 온도에서도 고무가 부드러워 마찰 계수가 커서 | 타이어가 더 가벼워서 관성이 거의 없어져서 | 바닥에 닿는 넓이가 0이 되어 미끄럽지 않아서 | 고무가 얼어서 도로에 단단히 달라붙어서 // The rubber stays soft, giving a higher coefficient of friction | Lighter tires leave the car with almost no inertia | The contact area becomes zero | The rubber freezes onto the road
-- 제동 거리가 짧아져요. // This shortens stopping distance.
+- 마찰 계수는 두 면이 얼마나 잘 미끄러지지 않는지를 나타내는 수예요. 보통 타이어 고무는 추우면 딱딱해져 이 값이 작아져요. 겨울 타이어는 말랑해서 길을 잘 붙잡아 제동 거리가 짧아요. // The coefficient of friction tells how well two surfaces grip. Ordinary tire rubber hardens in the cold and grips less. Winter tires stay soft, hold the road, and stop in a shorter distance.
 ?2 엘리베이터가 위로 가속할 때 체중계의 눈금은? // What does a scale read in an elevator accelerating upward?
 > 실제 무게보다 커요 | 실제 무게와 같아요 | 실제 무게보다 작아요 | 0이에요 // More than your weight | Equal to your weight | Less than your weight | Zero
-- F_N − mg = ma 이므로 F_N이 mg보다 커요. // F_N − mg = ma, so F_N exceeds mg.
+- 체중계는 몸무게가 아니라 발을 떠받치는 힘 F_N을 재요. 위로 가속하려면 떠받치는 힘이 무게 mg보다 커야 해요: F_N − mg = ma. 그래서 눈금이 커져요. // A scale does not read your weight but the force F_N holding you up. To accelerate upward, that force must be larger than your weight mg: F_N − mg = ma. So the reading goes up.
 
 @sph3u-d | 🔋 | 에너지와 사회 // Energy and Society
 # 일과 일률 // Work and power
@@ -573,10 +573,10 @@ x4 CANDU 원자로는 핵융합을 써요. → 우라늄의 핵분열을 써요.
 x2 마찰이 있으면 에너지가 사라져요. → 열에너지로 바뀌어요. // Friction destroys energy. → It converts it to thermal energy.
 ?3 같은 열을 줄 때 물이 모래보다 천천히 데워지는 까닭은? // Why does water warm more slowly than sand with the same heat?
 > 비열이 커서 | 비열이 작아서 | 투명해서 | 질량이 없어서 // Its specific heat is larger | Its specific heat is smaller | It is clear | It has no mass
-- 물은 4180 J/(kg·°C)로 아주 커요. // Water's is a large 4180 J/(kg·°C).
+- 비열은 1 kg의 온도를 1 °C 올리는 데 드는 열이에요. 물은 4180 J, 모래는 약 800 J이라, 같은 열을 받아도 물의 온도는 5분의 1쯤만 올라요. // Specific heat is the heat needed to warm 1 kg by 1 °C. It is 4180 J for water and about 800 J for sand, so the same heat raises water's temperature only about a fifth as much.
 ?2 운전 속력을 50에서 100 km/h로 올리면 제동 거리는 대략? // Going from 50 to 100 km/h, braking distance becomes about
 > 4배 | 2배 | 같음 | 8배 // 4 times | 2 times | the same | 8 times
-- 운동 에너지가 4배라 같은 힘으로 4배 거리가 필요해요. // Kinetic energy is four times larger, so the same force needs four times the distance.
+- 운동 에너지는 ½mv²이라 속력이 2배면 2² = 4배예요. 브레이크가 힘 × 거리로 이 에너지를 없애야 하는데, 힘이 같으니 거리가 4배여야 해요. // Kinetic energy is ½mv², so doubling the speed gives 2² = 4 times the energy. The brakes must remove it as force × distance. With the same force, the distance must be 4 times as long.
 
 @sph3u-e | 🎸 | 파동과 소리 // Waves and Sound
 # 파동의 성질 // Properties of waves
@@ -614,10 +614,10 @@ x1 진폭이 크면 소리가 높아져요. → 더 커져요. 높낮이는 진�
 x3 두 파동이 만나면 서로 튕겨 나가요. → 겹친 뒤 그대로 지나가요. // Two waves bounce off each other when they meet. → They overlap and pass through.
 ?4 구급차가 지나간 뒤 사이렌이 낮게 들리는 까닭은? // Why does a siren sound lower after the ambulance passes?
 > 멀어지며 파장이 길어져서 | 소리가 느려져서 | 진폭이 커져서 | 사이렌이 바뀌어서 // The waves are stretched as it moves away | Sound slows | Amplitude grows | The siren changes
-- 관측되는 진동수가 줄어요. // The observed frequency drops.
+- 멀어지는 차가 내는 소리는 마루 하나하나가 조금씩 더 먼 곳에서 출발해요. 그래서 마루 사이가 벌어지고, 1초에 귀에 닿는 수(진동수)가 줄어 낮게 들려요. 도플러 효과예요. // As the ambulance moves away, each crest starts from a little farther off. The crests are spread out, so fewer reach your ear each second and the pitch drops. This is the Doppler effect.
 ?3 기타 줄을 더 팽팽하게 하면? // What happens when a guitar string is tightened?
 > 파동 속력이 커져 음이 높아져요 | 음이 낮아져요 | 파장이 0이 돼요 | 변하지 않아요 // The wave speed rises and the pitch goes up | Pitch goes down | Wavelength becomes zero | No change
-- 줄 길이가 같으면 파장은 같고 f = v ÷ λ 가 커져요. // Same length means same wavelength, so f = v ÷ λ increases.
+- 줄이 팽팽하면 흔들림이 더 빨리 전해져요. 줄의 길이가 그대로라 파장은 같고, 진동수 f = 속력 v ÷ 파장 λ이므로 f가 커져 높은 소리가 나요. // A wave travels faster along a tighter string. The length is unchanged, so the wavelength is the same. Frequency f = speed v ÷ wavelength λ, so f goes up and the note is higher.
 
 @sph3u-f | 🧲 | 전기와 자기 // Electricity and Magnetism
 # 회로 분석 // Circuit analysis
@@ -655,8 +655,8 @@ x4 변압기는 직류에서 잘 작동해요. → 교류에서만 작동해요.
 x3 발전기는 전기 에너지를 운동 에너지로 바꿔요. → 그건 전동기예요. 발전기는 반대예요. // A generator turns electricity into motion. → That is a motor; a generator does the reverse.
 ?3 자석을 구리관 속에 떨어뜨리면 천천히 떨어지는 까닭은? // Why does a magnet fall slowly through a copper pipe?
 > 유도 전류가 움직임을 방해해서 | 구리가 자석에 붙어서 | 공기가 없어서 | 중력이 줄어서 // Induced currents oppose its motion | Copper sticks to magnets | There is no air | Gravity weakens
-- 렌츠 법칙의 예예요. // This is Lenz's law.
+- 떨어지는 자석 때문에 관의 자기장이 변하면 구리에 전류가 생겨요. 이 유도 전류는 변화를 막는 방향으로 흐르므로(렌츠 법칙), 자석을 떠받치는 자기장을 만들어요. // The falling magnet changes the magnetic field in the pipe, which creates a current in the copper. That induced current always opposes the change (Lenz's law), so its field holds the magnet back.
 ?4 같은 전력을 보낼 때 전압을 10배로 하면 송전선의 열 손실은? // For the same power, raising voltage 10 times changes line heat loss to
 > {1|100} | {1|10} | 10배 | 같음 // {1|100} | {1|10} | 10 times | the same
-- 전류가 {1|10} 이 되고 손실은 I² 에 비례해요. // Current falls to {1|10} and loss goes as I².
+- 전력 = 전압 × 전류예요. 같은 전력에서 전압이 10배면 전류는 {1|10}이에요. 전선의 열은 I²R이니 전류의 제곱인 {1|10} × {1|10} = {1|100}로 줄어요. // Power = voltage × current. For the same power, 10 times the voltage means {1|10} of the current. Heat in the wire is I²R, so it falls to {1|10} × {1|10} = {1|100}.
 `);

@@ -36,16 +36,16 @@ x4 오늘 눈이 왔으니 기후변화는 거짓이에요. → 날씨는 짧은
 x1 수권은 바닷물만 뜻해요. → 강, 지하수, 얼음, 수증기도 포함해요. // The hydrosphere means only oceans. → It also includes rivers, groundwater, ice and vapour.
 ?3 고기보다 콩을 먹으면 같은 땅으로 더 많은 사람을 먹일 수 있는 까닭은? // Why can the same land feed more people if they eat beans rather than beef?
 > 낮은 영양 단계라 잃는 에너지가 적어서 | 콩이 더 무거워서 | 소가 광합성을 해서 | 콩이 에너지를 만들어 내서 // It is a lower trophic level, so less energy is lost | Beans are heavier | Cows photosynthesize | Beans create energy
-- 단계를 하나 거칠 때마다 약 90%를 잃어요. // Each extra step loses about 90%.
+- 먹이사슬에서 한 단계 올라갈 때마다 에너지의 약 90%가 열과 활동으로 사라져요. 콩을 바로 먹으면 가축을 거치며 잃는 단계가 하나 줄어요. // About 90% of the energy is lost as heat and activity at each step up a food chain. Eating beans directly skips the loss that happens in the animal.
 ?4 다음 중 적응(adaptation)에 해당하는 것은? // Which is an example of adaptation to climate change?
 > 홍수에 대비해 둑을 높여요 | 석탄 발전을 멈춰요 | 자전거로 통학해요 | 나무를 심어 CO₂를 줄여요 // Raise dikes to prepare for floods | Close coal plants | Bike to school | Plant trees to absorb CO₂
-- 나머지는 원인을 줄이는 완화예요. // The others reduce the cause, which is mitigation.
+- 적응은 이미 일어나는 변화의 피해를 줄이는 일이고, 완화는 변화의 원인인 온실 기체를 줄이는 일이에요. 둑은 홍수 피해를 막을 뿐 온실 기체를 줄이지는 않으니 적응이에요. // Adaptation limits the harm from changes already happening. Mitigation cuts the cause, greenhouse gases. A dike protects against floods but cuts no emissions, so it is adaptation.
 ?2 밀폐된 어항에 수초만 있고 빛이 없으면 산소는? // A sealed tank has only water plants and no light. What happens to the oxygen?
 > 호흡 때문에 줄어요 | 광합성으로 늘어요 | 변하지 않아요 | 질소로 바뀌어요 // It falls because of respiration | It rises by photosynthesis | It stays the same | It becomes nitrogen
-- 빛이 없으면 광합성은 멈추고 호흡만 해요. // Without light only respiration continues.
+- 수초도 살아 있으니 호흡하며 늘 산소를 써요. 빛이 있으면 광합성으로 더 많이 만들지만, 빛이 없으면 쓰기만 하고 만들지 못해 산소가 줄어요. // Water plants are alive, so they always use oxygen in respiration. In light, photosynthesis makes more than they use. In the dark they only use it, so oxygen falls.
 ?3 콩과 식물을 번갈아 심으면 밭에 좋은 까닭은? // Why is it good to rotate crops with legumes?
 > 뿌리의 세균이 질소를 고정해서 | 물이 필요 없어서 | 햇빛을 막아서 | 흙의 탄소를 없애서 // Root bacteria fix nitrogen | They need no water | They block sunlight | They remove soil carbon
-- 공기 중 질소가 식물이 쓸 수 있는 꼴로 바뀌어요. // Nitrogen from the air becomes usable by plants.
+- 식물은 공기 중의 질소 기체를 바로 쓰지 못해요. 콩 뿌리의 세균이 이것을 식물이 쓸 수 있는 물질로 바꿔 주고(질소 고정), 일부가 흙에 남아 다음 작물을 도와요. // Plants cannot use nitrogen gas from the air directly. Bacteria in bean roots change it into a usable form (nitrogen fixation), and some stays in the soil for the next crop.
 
 @snc1w-c | ⚛️ | 물질의 본질 // The Nature of Matter
 # 원자 모형의 역사 // Models of the atom
@@ -83,16 +83,16 @@ x4 같은 주기의 원소는 성질이 모두 비슷해요. → 같은 족의 �
 x3 첫 번째 껍질에는 전자가 8개까지 들어가요. → 2개까지예요. // The first shell holds up to 8 electrons. → It holds up to 2.
 ?4 나트륨과 성질이 가장 비슷한 원소는? // Which element behaves most like sodium?
 > 칼륨 | 마그네슘 | 네온 | 염소 // potassium | magnesium | neon | chlorine
-- 둘 다 1족이라 원자가 전자가 1개예요. // Both are in group 1 with one valence electron.
+- 원소의 성질은 가장 바깥 껍질의 전자(원자가 전자) 수가 거의 정해요. 나트륨과 칼륨은 같은 1족이라 그 수가 1개로 같아요. // An element's behaviour depends mostly on the number of electrons in its outer shell (valence electrons). Sodium and potassium are both in Group 1, with one each.
 ?1 금박 실험에서 일부 알파 입자가 크게 튕겨 나온 것은 무엇을 뜻하나요? // In the gold foil experiment a few alpha particles bounced back. What did this show?
 > 작고 무거운 양전하 핵이 있다 | 원자는 속이 꽉 찼다 | 전자가 무겁다 | 금은 화합물이다 // There is a tiny, dense, positive nucleus | Atoms are solid | Electrons are heavy | Gold is a compound
-- 대부분은 통과했으니 나머지는 빈 공간이에요. // Most passed through, so the rest is empty space.
+- 알파 입자는 양전하를 띠어요. 이것을 크게 튕겨 내려면 양전하와 질량이 한곳에 몰려 있어야 해요. 그런 입자가 아주 적었으니 그 핵은 아주 작아요. // Alpha particles are positive. To bounce one back, positive charge and mass must be packed in one place. Very few bounced, so that nucleus must be tiny.
 ?4 광택이 있고 전기가 통하며 두드리면 펴지는 원소는? // An element is shiny, conducts, and can be hammered flat. It is a
 > 금속 | 비금속 | 비활성 기체 | 할로젠 // metal | non-metal | noble gas | halogen
-- 광택, 전도성, 전성은 금속의 특징이에요. // Lustre, conductivity and malleability are metallic.
+- 금속의 전자는 원자 사이를 돌아다닐 수 있어 전기가 잘 통해요. 원자들이 밀려도 서로 붙어 있어서 깨지지 않고 펴져요. 비금속은 대개 광택이 없고 부서져요. // Electrons in a metal can move between atoms, so it conducts. Its atoms can slide and still hold together, so it flattens instead of breaking. Non-metals are usually dull and brittle.
 ?4 물(H₂O)과 과산화 수소(H₂O₂)의 성질이 다른 까닭은? // Why do water (H₂O) and hydrogen peroxide (H₂O₂) behave differently?
 > 원자의 비율이 달라 다른 화합물이라서 | 원소의 종류가 달라서 | 하나는 혼합물이라서 | 온도가 달라서 // Different ratios make different compounds | They contain different elements | One is a mixture | Their temperatures differ
-- 같은 원소라도 비율이 다르면 다른 물질이에요. // The same elements in another ratio form another substance.
+- 화합물의 성질은 어떤 원자가 몇 개씩 붙었는지로 정해져요. 과산화 수소에는 산소가 하나 더 붙어 있어서 물과 전혀 다른 물질이에요. // A compound's properties depend on which atoms are joined and how many of each. Hydrogen peroxide has one more oxygen atom, so it is a completely different substance from water.
 
 @snc1w-d | ⚡ | 전기의 원리와 응용 // Principles and Applications of Electricity
 # 정전기 // Static electricity
@@ -132,13 +132,13 @@ x3 전류계는 병렬로 연결해요. → 전류계는 직렬로 연결해요.
 x3 직렬로 연결한 전구 하나를 빼도 나머지는 켜져 있어요. → 길이 끊겨 모두 꺼져요. // Remove one bulb in series and the rest stay lit. → The only path breaks and all go out.
 ?3 한 콘센트에 기구를 너무 많이 꽂으면 위험한 까닭은? // Why is it dangerous to plug too many devices into one outlet?
 > 전체 전류가 커져 전선이 뜨거워져서 | 전압이 0이 돼서 | 저항이 무한히 커져서 | 전자가 없어져서 // Total current rises and wires overheat | Voltage drops to zero | Resistance becomes infinite | Electrons vanish
-- 병렬 가지가 늘수록 전류의 합이 커져요. // More parallel branches mean more total current.
+- 콘센트에 꽂은 기구들은 병렬로 이어져 저마다 전류를 끌어 써요. 이 전류가 벽 속의 전선 하나에 모두 모여 흐르므로 전선이 뜨거워지고 불이 날 수 있어요. // Devices on one outlet are in parallel, and each draws its own current. All of it flows through the same wire in the wall, which can overheat and start a fire.
 ?1 건조한 겨울에 정전기가 더 잘 생기는 까닭은? // Why is static worse in dry winter air?
 > 습기가 없어 전하가 빠져나가지 못해서 | 전자가 더 많이 만들어져서 | 추우면 전압이 없어서 | 공기가 금속이 돼서 // Without moisture, charge cannot leak away | More electrons are created | Cold removes voltage | Air turns to metal
-- 습한 공기는 전하를 조금씩 흘려보내요. // Humid air lets charge leak off.
+- 공기 중의 물기는 물체의 겉에 얇게 붙어 전하가 빠져나갈 길을 만들어요. 건조하면 이 길이 없어 전하가 쌓였다가 한꺼번에 튀어요. // Moisture in the air forms a thin film on surfaces that lets charge leak away. In dry air there is no such path, so charge builds up and then jumps as a spark.
 ?2 전선의 저항을 줄이려면? // How can you lower a wire's resistance?
 > 더 짧고 굵게 해요 | 더 길고 가늘게 해요 | 더 뜨겁게 해요 | 고무로 만들어요 // Make it shorter and thicker | Longer and thinner | Hotter | Make it of rubber
-- 길수록, 가늘수록, 뜨거울수록 저항이 커요. // Resistance grows with length, thinness and temperature.
+- 저항은 전류가 흐르기 어려운 정도예요. 길이가 짧으면 지나갈 거리가 줄고, 굵으면 전자가 지나갈 길이 넓어져요. 짧고 넓은 복도가 지나가기 쉬운 것과 같아요. // Resistance is how hard it is for current to flow. A shorter wire means less distance, and a thicker one gives electrons more room, just as a short, wide hallway is easier to walk through.
 
 @snc1w-e | 🚀 | 우주 탐사 // Space Exploration
 # 태양계 // The solar system
@@ -174,16 +174,16 @@ x1 태양은 행성이에요. → 태양은 스스로 빛나는 별이에요. //
 x3 별은 산소를 태워 빛나요. → 핵융합으로 빛나요. // Stars shine by burning oxygen. → They shine by nuclear fusion.
 ?2 오타와의 6월 낮이 12월보다 긴 까닭은? // Why are June days longer than December days in Ottawa?
 > 북반구가 태양 쪽으로 기울어서 | 지구가 태양에 더 가까워서 | 지구가 느리게 돌아서 | 달이 빛을 더해서 // The Northern Hemisphere tilts toward the Sun | Earth is closer to the Sun | Earth spins slower | The Moon adds light
-- 기울기 때문에 해가 더 높고 오래 떠 있어요. // The tilt puts the Sun higher and up longer.
+- 지구의 축은 23.5° 기울어진 채로 태양을 돌아요. 6월에는 북반구가 태양 쪽으로 기울어 해가 높이 뜨고 하늘에 오래 머물러요. 태양과의 거리 때문이 아니에요. // Earth orbits with its axis tilted 23.5°. In June the northern hemisphere leans toward the Sun, so the Sun climbs higher and stays up longer. Distance from the Sun is not the reason.
 ?2 일식은 달의 위상이 무엇일 때만 일어날 수 있나요? // A solar eclipse can happen only at which Moon phase?
 > 삭(보이지 않는 달) | 보름달 | 상현달 | 하현달 // new moon | full moon | first quarter | last quarter
-- 달이 태양과 지구 사이에 있어야 해요. // The Moon must be between the Sun and Earth.
+- 일식은 달이 해를 가리는 일이니 달이 태양과 지구 사이에 있어야 해요. 그때 달의 밝은 면은 태양 쪽을 향해 우리에게 보이지 않아요. 이것이 삭이에요. // In a solar eclipse the Moon covers the Sun, so it must be between the Sun and Earth. Then its lit side faces away from us and we cannot see it: a new moon.
 ?4 우주 기술이 일상에 쓰이는 예는? // Which is an everyday benefit of space technology?
 > 위성으로 하는 길 찾기와 날씨 예보 | 자석 나침반과 종이로 된 지도 | 증기 기관과 석탄을 쓰는 기차 | 나무로 만든 톱과 돌로 만든 도끼 // Satellite navigation and weather forecasts | Magnetic compasses and paper maps | Steam engines and coal trains | Wooden saws and stone axes
-- GPS와 기상 위성은 우주 기술이에요. // GPS and weather satellites come from space technology.
+- 휴대폰의 지도는 GPS 위성의 신호로 위치를 알아내요. 일기예보는 기상 위성이 찍은 구름 사진을 써요. 둘 다 우주로 쏘아 올린 위성이 있어야 해요. // Phone maps find your position from GPS satellite signals, and forecasts use cloud images from weather satellites. Both depend on satellites launched into space.
 ?4 태양풍과 지구 자기장이 만나 캐나다 북부 하늘에 생기는 것은? // What appears over northern Canada when solar wind meets Earth's magnetic field?
 > 오로라 | 무지개 | 유성우 | 월식 // aurora | rainbow | meteor shower | lunar eclipse
-- 전기를 띤 입자가 대기와 부딪혀 빛나요. // Charged particles hit the atmosphere and make it glow.
+- 태양풍은 태양이 내뿜는 전기를 띤 입자예요. 지구 자기장이 이 입자를 극지방으로 이끌고, 입자가 대기의 기체와 부딪치면 빛이 나요. // The solar wind is charged particles streaming from the Sun. Earth's magnetic field guides them toward the poles, where they hit gases in the air and make them glow.
 
 @snc2d-b | 🫀 | 생물의 조직, 기관, 기관계 // Tissues, Organs, and Systems of Living Things
 # 세포 주기와 체세포 분열 // The cell cycle and mitosis
@@ -221,16 +221,16 @@ x2 신경 세포와 근육 세포는 DNA가 서로 달라요. → DNA는 같고 
 x4 체관은 물만 위로 옮겨요. → 체관은 당분을 옮기고 물은 물관이 옮겨요. // Phloem moves only water upward. → Phloem moves sugar; xylem moves water.
 ?1 방사선 치료가 암세포를 더 많이 죽이는 까닭은? // Why does radiation therapy kill more cancer cells than normal cells?
 > 빠르게 분열하는 세포의 DNA가 더 쉽게 손상돼서 | 암세포에 DNA가 없어서 | 정상 세포가 분열을 더 많이 해서 | 방사선이 양분이라서 // Fast-dividing cells are hurt more by DNA damage | Cancer cells have no DNA | Normal cells divide more | Radiation is a nutrient
-- 그래서 머리카락 세포처럼 빨리 나뉘는 정상 세포도 영향을 받아요. // That is also why fast-dividing hair cells are affected.
+- 방사선은 DNA를 망가뜨려요. 빨리 나뉘는 세포는 고칠 틈 없이 DNA를 복제하므로 더 많이 죽어요. 머리카락 세포도 빨리 나뉘어서 치료 때 머리카락이 빠지기도 해요. // Radiation damages DNA. Fast-dividing cells copy it before it can be repaired, so more of them die. Hair cells also divide fast, which is why hair may fall out during treatment.
 ?3 흡연으로 폐포 벽이 무너지면(폐기종)? // Smoking destroys alveoli walls (emphysema). What is the result?
 > 겉넓이가 줄어 산소를 적게 받아요 | 겉넓이가 늘어 산소를 많이 받아요 | 폐포가 많아져 숨을 깊이 쉬어요 | 혈액에 이산화탄소가 없어져요 // Less surface area, so less oxygen absorbed | More surface area, so more oxygen | More alveoli, so deeper breaths | No carbon dioxide left in the blood
-- 기체 교환 면적이 줄어 숨이 차요. // Less exchange area leaves you short of breath.
+- 폐포는 산소가 혈액으로 들어가는 작은 공기주머니예요. 벽이 무너져 작은 주머니 여럿이 큰 것 하나가 되면 겉넓이가 줄어 산소가 들어갈 자리가 모자라요. // Alveoli are tiny air sacs where oxygen enters the blood. When their walls break down, many small sacs become one large one with less surface, so less oxygen gets in.
 ?4 나무껍질을 한 바퀴 벗기면 나무가 죽는 까닭은? // Why does removing a ring of bark kill a tree?
 > 체관이 끊겨 뿌리에 당분이 못 가서 | 물관만 남아 물이 넘쳐서 | 광합성이 너무 많아서 | 뿌리가 햇빛을 받아서 // Phloem is cut, so sugar cannot reach the roots | Xylem floods | Too much photosynthesis | Roots get sunlight
-- 체관은 껍질 바로 안쪽에 있어요. // Phloem lies just under the bark.
+- 체관은 잎에서 만든 당분을 뿌리로 나르는 관으로, 껍질 바로 안쪽에 있어요. 껍질을 한 바퀴 벗기면 체관이 모두 끊겨 뿌리가 굶고, 뿌리가 죽으면 나무도 죽어요. // Phloem carries sugar from the leaves to the roots, and it lies just inside the bark. Removing a full ring cuts all of it, so the roots starve, and then the whole tree dies.
 ?3 100 m를 달릴 때 함께 일하는 기관계의 설명으로 알맞은 것은? // Which describes systems cooperating during a 100 m sprint?
 > 호흡계의 산소를 순환계가 근육에 날라요 | 소화계가 산소를 만들어요 | 골격이 혈액을 뿜어요 | 신경계는 쉬어요 // Circulation carries oxygen from lungs to muscles | Digestion makes oxygen | Bones pump blood | The nervous system rests
-- 산소를 받고, 나르고, 쓰는 일을 나누어 해요. // Different systems take in, carry and use oxygen.
+- 허파가 산소를 받아들이면 심장과 혈액이 근육으로 나르고, 근육이 그 산소로 에너지를 내요. 기관계는 이렇게 서로 이어져 일해요. // The lungs take in oxygen, the heart and blood carry it to the muscles, and the muscles use it to release energy. Organ systems depend on one another.
 
 @snc2d-c | 💥 | 화학 반응 // Chemical Reactions
 # 이온과 화합물 이름 // Ions and naming
@@ -269,16 +269,16 @@ x4 염기의 pH는 7보다 작아요. → 7보다 커요. // Bases have a pH bel
 x3 얼음이 녹는 것은 화학 변화예요. → 같은 물질이라 물리 변화예요. // Melting ice is a chemical change. → It is still water, so the change is physical.
 ?1 마그네슘 이온 Mg²⁺ 과 염화 이온 Cl⁻ 이 만든 화합물의 식은? // What is the formula of the compound of Mg²⁺ and Cl⁻?
 > MgCl₂ | MgCl | Mg₂Cl | Mg₂Cl₂
-- +2를 맞추려면 −1이 두 개 필요해요. // Two −1 ions balance +2.
+- 화합물은 전체 전하가 0이어야 해요. Mg²⁺ 하나의 +2를 지우려면 −1인 Cl⁻이 두 개 필요하니 MgCl₂예요. // A compound's total charge must be 0. To cancel the +2 of one Mg²⁺ you need two Cl⁻ ions of −1 each, giving MgCl₂.
 ?3 Zn + CuSO₄ → ZnSO₄ + Cu 는 어떤 반응인가요? // What type of reaction is Zn + CuSO₄ → ZnSO₄ + Cu?
 > 단일 치환 | 이중 치환 | 합성 | 분해 // single displacement | double displacement | synthesis | decomposition
-- 아연이 구리의 자리를 차지해요. // Zinc takes copper's place.
+- 홀로 있던 Zn이 화합물 속 Cu를 밀어내고 그 자리에 들어갔어요. 원소 하나가 화합물의 원소 하나와 자리를 바꾸는 것이 단일 치환이에요. // Zn, alone at first, pushes Cu out of its compound and takes its place. One element swapping with one element in a compound is single displacement.
 ?2 열린 비커에서 탄산수소 나트륨과 식초를 섞었더니 질량이 줄었어요. 까닭은? // Baking soda and vinegar react in an open beaker and the mass drops. Why?
 > 생긴 CO₂가 빠져나가서 | 원자가 없어져서 | 법칙이 틀려서 | 비커가 가벼워져서 // The CO₂ produced escaped | Atoms were destroyed | The law is wrong | The beaker lost mass
-- 뚜껑을 닫으면 질량은 그대로예요. // In a sealed container the mass stays the same.
+- 반응에서 원자는 새로 생기거나 사라지지 않아요. 다만 생긴 CO₂가 기체라 비커 밖으로 나가 저울에 재어지지 않을 뿐이에요. 뚜껑을 닫으면 질량은 그대로예요. // Atoms are neither made nor destroyed in a reaction. The CO₂ formed is a gas that leaves the beaker, so the balance no longer weighs it. In a closed container the mass stays the same.
 ?4 산성화된 호수에 석회석 가루를 뿌리는 까닭은? // Why is powdered limestone added to acidified lakes?
 > 염기성이라 산을 중화해서 | 산을 더 강하게 하려고 | 물을 얼리려고 | 물고기 먹이라서 // It is basic and neutralizes the acid | To make it more acidic | To freeze it | It feeds fish
-- 온타리오 서드베리 지역에서도 쓴 방법이에요. // This was used around Sudbury, Ontario.
+- 석회석(탄산 칼슘)은 염기성이라 산의 H⁺와 반응해 없애요. 그래서 pH가 7 쪽으로 올라가요. 온타리오 서드베리 지역에서도 쓴 방법이에요. // Limestone (calcium carbonate) is basic, so it reacts with the acid's H⁺ and removes it. The pH rises toward 7. This was done around Sudbury, Ontario.
 
 @snc2d-d | 🌡️ | 기후변화 // Climate Change
 # 날씨와 기후 // Weather and climate
@@ -315,16 +315,16 @@ x3 영구 동토가 녹으면 메테인이 줄어요. → 갇혀 있던 메테�
 x4 최근 온난화의 주된 원인은 화산이에요. → 사람이 내보낸 온실 기체예요. // Volcanoes are the main cause of recent warming. → Human greenhouse gases are.
 ?2 도시의 지붕을 흰색으로 칠하면 시원해지는 까닭은? // Why does painting city roofs white cool a city?
 > 알베도가 커져 햇빛을 더 반사해서 | 적외선을 더 흡수해서 | CO₂를 흡수해서 | 지붕이 얇아져서 // Higher albedo reflects more sunlight | It absorbs more infrared | It absorbs CO₂ | The roof gets thinner
-- 밝은 색은 흡수하는 에너지가 적어요. // Light colours absorb less energy.
+- 알베도는 받은 빛 가운데 반사하는 비율이에요. 흰 지붕은 알베도가 커서 햇빛을 많이 돌려보내고, 적게 흡수하니 덜 뜨거워져요. // Albedo is the fraction of light a surface reflects. A white roof has a high albedo: it sends more sunlight back, absorbs less, and stays cooler.
 ?4 같은 양이라면 CO₂보다 열을 훨씬 더 잘 붙잡는 기체는? // Which gas traps far more heat than the same mass of CO₂?
 > 메테인 | 산소 | 질소 | 아르곤 // methane | oxygen | nitrogen | argon
-- 메테인은 100년 기준으로 약 28배예요. 소와 매립지에서 나와요. // Over 100 years it is about 28 times stronger; it comes from cattle and landfills.
+- 메테인은 같은 질량의 CO₂보다 100년 동안 약 28배 많은 열을 붙잡아요. 양은 훨씬 적지만 그래서 중요해요. 소와 매립지, 천연가스에서 나와요. // Over 100 years, methane traps about 28 times as much heat as the same mass of CO₂. There is much less of it, but it still matters. It comes from cattle, landfills and natural gas.
 ?1 같은 위도인데 바닷가가 내륙보다 연교차가 작은 까닭은? // Why does a coast have a smaller yearly temperature range than inland at the same latitude?
 > 물은 열을 많이 저장해 천천히 변해서 | 바다가 태양에 가까워서 | 내륙에 공기가 없어서 | 바람이 불지 않아서 // Water stores much heat and changes slowly | Oceans are nearer the Sun | There is no air inland | There is no wind
-- 물의 비열이 커요. // Water has a high heat capacity.
+- 비열은 물질의 온도를 올리는 데 드는 열의 양이에요. 물은 비열이 커서 여름에는 천천히 데워지고 겨울에는 천천히 식어요. 그래서 바닷가는 여름과 겨울의 차이가 작아요. // Specific heat is how much heat it takes to warm a substance. Water's is large, so it warms slowly in summer and cools slowly in winter. That keeps the seasons closer together on the coast.
 ?4 개인의 탄소 발자국을 가장 크게 줄이는 선택은? // Which choice cuts a personal carbon footprint the most?
 > 비행기 여행을 한 번 줄여요 | 이메일을 하나 지워요 | 종이컵을 하나 아껴요 | 휴대폰을 어둡게 써요 // Take one fewer long flight | Delete one email | Save one paper cup | Dim your phone
-- 장거리 왕복 비행 한 번은 CO₂를 1톤 넘게 내보낼 수 있어요. // One long return flight can emit over a tonne of CO₂.
+- 비행기는 연료를 많이 태워요. 장거리 왕복 한 번에 한 사람 몫으로 CO₂가 1톤 넘게 나올 수 있어서, 전등 끄기 같은 작은 절약 여러 번보다 효과가 커요. // Planes burn a lot of fuel. One long return flight can release more than a tonne of CO₂ per person, so skipping it does more than many small savings like switching off lights.
 
 @snc2d-e | 🔦 | 빛과 기하 광학 // Light and Geometric Optics
 # 빛의 성질 // What is light?
@@ -365,14 +365,14 @@ x4 오목렌즈는 빛을 한 점에 모아요. → 오목렌즈는 빛을 퍼�
 x2 입사각이 30°면 반사각은 60°예요. → 반사각도 30°예요. // If incidence is 30°, reflection is 60°. → It is also 30°.
 ?3 물속의 물고기가 실제보다 얕게 보이는 까닭은? // Why does a fish look shallower than it really is?
 > 빛이 물에서 나오며 꺾여서 | 물이 물고기를 키워서 | 빛이 반사만 해서 | 물이 빛을 만들어서 // Light bends as it leaves the water | Water enlarges fish | Light only reflects | Water makes light
-- 눈은 빛이 곧게 온 것으로 여겨요. // Your brain assumes light travelled straight.
+- 물고기에서 온 빛은 물을 나오며 꺾여요. 그런데 우리 뇌는 빛이 곧게 왔다고 여겨, 들어온 빛을 똑바로 늘인 곳에 물고기가 있다고 봐요. 그곳이 실제보다 얕아요. // Light from the fish bends as it leaves the water. Your brain assumes light travels straight, so it places the fish along the straight line back, which is shallower than the real position.
 ?3 광섬유가 빛을 먼 곳까지 보내는 원리는? // How do optical fibres carry light so far?
 > 전반사 | 확산 | 분산 | 흡수 // total internal reflection | diffusion | dispersion | absorption
-- 빛이 벽에 부딪힐 때마다 모두 되돌아와요. // Light reflects completely at every wall.
+- 빛이 유리 같은 빽빽한 물질에서 덜 빽빽한 쪽으로 나갈 때, 충분히 비스듬하면 전혀 나가지 못하고 모두 반사돼요. 빛은 이 전반사를 되풀이하며 섬유 속을 따라가요. // When light in a dense material like glass hits the edge at a large enough slant, none gets out and all of it reflects. Light repeats this total internal reflection all along the fibre.
 ?2 자동차 옆거울을 볼록거울로 만드는 까닭은? // Why are passenger-side car mirrors convex?
 > 더 넓은 곳을 볼 수 있어서 | 물체가 크게 보여서 | 실상이 생겨서 | 빛을 모아서 // They show a wider view | Objects look larger | They form real images | They focus light
-- 대신 작게, 멀리 있는 것처럼 보여요. // The trade-off is that objects look smaller and farther.
+- 볼록거울은 빛을 바깥으로 퍼뜨려 반사하므로 평면거울보다 넓은 곳이 담겨요. 대신 작게 보여서 뒤차가 실제보다 멀리 있는 것 같으니 조심해야 해요. // A convex mirror spreads the light it reflects, so it shows a wider area than a flat one. Everything looks smaller, so cars seem farther away than they are. Take care.
 ?4 돋보기로 글자를 크게 보려면 글자를 어디에 두나요? // To magnify print, where should it be relative to a converging lens?
 > 초점보다 가까이 | 초점 위 | 초점거리의 두 배 | 아주 멀리 // Closer than the focus | At the focus | At twice the focal length | Very far away
-- 그러면 크고 똑바른 허상이 생겨요. // This gives an enlarged upright virtual image.
+- 볼록 렌즈는 초점보다 먼 물체에는 거꾸로 된 상을 만들어요. 초점보다 가까이 두면 빛이 모이지 못하고 퍼져 나가, 크고 똑바로 선 허상이 보여요. // For objects beyond the focus a convex lens makes an upside-down image. Closer than the focus, the rays spread apart instead of meeting, and you see a large, upright virtual image.
 `);

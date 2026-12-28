@@ -87,7 +87,7 @@ wC 명반응과 캘빈 회로가 일어나는 곳과, 서로 주고받는 물질
 ~gr [반응의 진행~reaction progress] ; [자유 에너지~free energy] ; [반응 1~reaction 1]= ~0,8 2,8 4,11 6,3 8,2 10,2 | [반응 2~reaction 2]= ~0,2 2,2 4,8 6,10 8,7 10,7
 ? 스스로 일어날 수 있는 반응과 ΔG의 부호는? // Which reaction can occur spontaneously, and what is the sign of ΔG?
 > [반응 1, 음수~reaction 1, negative] | [반응 2, 양수~reaction 2, positive] | [반응 1, 양수~reaction 1, positive] | [반응 2, 음수~reaction 2, negative]
-- 반응 1은 자유 에너지가 줄어드는 에너지 방출(exergonic) 반응이에요. // Reaction 1 loses free energy, so it is exergonic.
+- ΔG가 음수면 반응 뒤에 자유 에너지(일에 쓸 수 있는 에너지)가 줄어요. 남는 에너지를 내놓는 내리막길이라 밖에서 에너지를 넣지 않아도 갈 수 있어요. // A negative ΔG means free energy, the energy available to do work, is lower afterwards. The reaction runs downhill and releases energy, so none has to be supplied from outside.
 wC 세포는 반응 2 같은 반응을 어떻게 일으키는지, 열역학 제2법칙과 어긋나지 않는 까닭도 쓰세요. // Explain how cells drive a reaction like 2, and why this does not break the second law of thermodynamics.
 + ATP 분해 같은 에너지 방출 반응과 짝짓는다 // It is coupled to an exergonic reaction such as ATP hydrolysis
 + 전체 ΔG가 음수가 된다 // The overall ΔG is negative
@@ -161,7 +161,7 @@ wC 자극이 더 세어도 꼭대기의 높이가 같은 까닭과, 말이집이
 ~tab [호르몬~Hormone] | [나오는 곳~Source] | [효과~Effect] ; P | [이자~pancreas] | [혈당을 올림~raises blood glucose] ; Q | [부신~adrenal gland] | [심장 박동을 올림~raises heart rate] ; R | [뇌하수체~pituitary] | [콩팥의 물 재흡수를 늘림~more water reabsorbed in kidneys]
 ? 물을 오래 마시지 못했을 때 늘어나는 호르몬은? // Which hormone increases after a long time without water?
 > R (ADH) | [P (글루카곤)~P (glucagon)] | [Q (에피네프린)~Q (epinephrine)] | [P와 Q~P and Q]
-- 피가 진해지면 ADH가 늘어 물을 아껴요. // Concentrated blood triggers ADH, which saves water.
+- 물이 모자라면 피가 진해지고, 뇌가 이를 알아채 ADH를 더 내보내요. ADH는 콩팥이 물을 몸으로 더 되돌리게 해 오줌을 줄여요. // Without water the blood becomes more concentrated. The brain detects this and releases more ADH, which makes the kidneys return more water to the body and produce less urine.
 wK P, Q의 이름과, 스테로이드 호르몬과 단백질 호르몬이 작용하는 방법의 차이를 쓰세요. // Name P and Q, and compare how steroid and protein hormones act.
 + P 글루카곤, Q 에피네프린 // P glucagon, Q epinephrine
 + 스테로이드는 막을 지나 세포 안의 수용체와 결합한다 // Steroids cross the membrane and bind receptors inside
@@ -179,7 +179,7 @@ wT 단백질과 요소의 자료를 설명하고, 오줌에 포도당이 나오�
 ~gr [주기의 날~day of cycle] ; [호르몬의 상대적인 양~relative hormone level] ; LH= ~1,8 7,9 12,15 14,90 16,12 21,8 28,8 | [프로게스테론~progesterone]= ~1,3 7,3 12,5 14,8 21,70 25,45 28,4
 ? 배란은 언제쯤 일어나는가? // When does ovulation occur?
 > [14일쯤~about day 14] | [1일쯤~about day 1] | [21일쯤~about day 21] | [28일쯤~about day 28]
-- LH가 갑자기 치솟으면 배란이 일어나요. // The LH surge triggers ovulation.
+- LH는 뇌하수체에서 나오는 호르몬이에요. 갑자기 치솟으면 다 자란 난포가 터지며 하루나 이틀 안에 난자가 나와요. 이것이 배란이에요. // LH is a hormone from the pituitary gland. When it surges, the mature follicle bursts and releases an egg within a day or two. This is ovulation.
 wC 21일에 프로게스테론이 높은 까닭과, 28일에 줄면 일어나는 일을 쓰세요. // Explain why progesterone is high on day 21 and what happens when it falls by day 28.
 + 황체가 프로게스테론을 만든다 // The corpus luteum makes it
 + 자궁 안벽을 유지한다 // It maintains the uterine lining
@@ -316,7 +316,7 @@ wC W, X, Z의 고체 종류를 쓰고, W가 고체에서는 전기가 통하지 
 ~gr [전이~transition number] ; [빛의 파장 (nm)~wavelength of light (nm)] ; [수소의 선~hydrogen lines]= 1,656 2,486 3,434 4,410
 ? 수소가 띄엄띄엄한 몇 가지 파장의 빛만 내는 것이 뒷받침하는 생각은? // Hydrogen gives off only certain wavelengths of light. Which idea does this support?
 > [전자의 에너지 준위는 정해져 있다~Electrons have fixed energy levels] | [원자는 속이 꽉 찬 공이다~Atoms are solid balls] | [전자는 핵 안에 있다~Electrons are in the nucleus] | [원자에는 전자가 없다~Atoms have no electrons]
-- 보어는 준위 사이를 옮길 때만 빛이 나온다고 설명했어요. // Bohr explained that light is emitted only when electrons move between levels.
+- 전자가 높은 준위에서 낮은 준위로 내려올 때 그 차이만큼의 에너지가 빛이 돼요. 준위가 정해져 있으니 차이도 몇 가지뿐이고, 빛의 색도 몇 가지뿐이에요. // When an electron drops to a lower level, the energy difference leaves as light. The levels are fixed, so only certain differences, and only certain colours, are possible.
 wC 보어의 모형이 설명하지 못한 것 하나와, 양자 역학 모형에서 전자를 나타내는 방법을 쓰세요. // Give one thing Bohr's model could not explain, and describe how the quantum mechanical model represents electrons.
 + 전자가 둘 이상인 원자의 스펙트럼을 설명하지 못했다 // It failed for the spectra of atoms with more than one electron
 + 오비탈은 전자를 발견할 확률이 큰 공간이다 // Orbitals are regions where an electron is likely to be found
@@ -381,7 +381,7 @@ wA K 값을 구하고, 평형에서 반응이 멈추었는지 답하세요. // C
 ~gr [압력 (atm)~pressure (atm)] ; [NH₃ 수득률 (%)~NH₃ yield (%)] ; 400 °C= ~0,0 100,25 200,39 300,48 400,55 | 500 °C= ~0,0 100,11 200,18 300,26 400,32
 ? N₂ + 3H₂ ⇌ 2NH₃ 에서 정반응이 발열임을 보여 주는 것은? // For N₂ + 3H₂ ⇌ 2NH₃, which evidence shows the forward reaction is exothermic?
 > [온도가 높을수록 수득률이 낮다~The yield is lower at higher temperature] | [압력이 클수록 수득률이 높다~The yield is higher at higher pressure] | [압력이 0이면 수득률이 0이다~The yield is zero at zero pressure] | [두 곡선이 모두 오른다~Both curves rise]
-- 온도를 올리면 흡열인 역반응 쪽으로 옮겨 가요. // Raising the temperature shifts the system in the endothermic, reverse direction.
+- 발열이면 열을 생성물처럼 볼 수 있어요. 온도를 올리면 평형은 더해진 열을 쓰는 역반응 쪽으로 옮겨 가 NH₃가 줄어요. 자료가 그대로이니 정반응은 발열이에요. // For an exothermic reaction, treat heat as a product. Raising the temperature shifts the equilibrium in reverse, which uses up the heat, so there is less NH₃. The data show exactly this.
 wC 압력이 클수록 수득률이 커지는 까닭과, 공장에서 너무 낮은 온도를 쓰지 않는 까닭을 쓰세요. // Explain why higher pressure raises the yield, and why factories do not use a very low temperature.
 + 기체 분자가 4에서 2로 줄어드는 쪽으로 옮겨 간다 // It shifts toward fewer gas moles (4 → 2)
 + 온도가 낮으면 반응이 너무 느리다 // At low temperature the reaction is too slow

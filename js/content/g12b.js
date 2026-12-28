@@ -34,10 +34,10 @@ x3 속력을 2배로 하면 구심력도 2배예요. → v²에 비례해 4배�
 x4 원심력은 관성 기준틀에서 보이는 실제 힘이에요. → 회전하는 기준틀에서만 나타나는 겉보기 힘이에요. // Centrifugal force is real in an inertial frame. → It appears only in a rotating frame.
 ?3 롤러코스터 고리 꼭대기에서 떨어지지 않을 최소 속력은? // The minimum speed at the top of a roller-coaster loop of radius r is
 > √(gr) | gr | √(2gr) | {g|r}
-- 이때 중력만으로 구심력이 돼요: mg = mv² ÷ r // Gravity alone provides the force: mg = mv² ÷ r
+- 가장 느릴 때는 레일이 미는 힘이 0이고 중력만으로 원을 돌아요. mg = mv² ÷ r에서 m을 지우면 v² = gr이므로 v = √(gr)이에요. 이보다 느리면 떨어져요. // At the slowest speed the track pushes with zero force and gravity alone keeps you in the circle. In mg = mv² ÷ r the m cancels, so v² = gr and v = √(gr). Any slower and you fall.
 ?3 고속도로 커브를 안쪽으로 기울이는 까닭은? // Why are highway curves banked?
 > 수직 항력의 일부가 구심력이 돼서 | 차를 가볍게 하려고 | 마찰을 없애려고 | 속력을 자동으로 올리려고 // Part of the normal force supplies centripetal force | To make cars lighter | To remove friction | To speed cars up
-- 빙판길에서도 덜 미끄러져요. // It helps even on icy roads.
+- 커브를 돌려면 안쪽으로 향하는 구심력이 있어야 해요. 길을 기울이면 길이 차를 떠받치는 힘(수직 항력)도 안쪽으로 기울어, 마찰이 적은 빙판에서도 덜 미끄러져요. // Turning needs a force toward the inside of the curve. On a banked road the supporting push on the car (normal force) also leans inward, so the car depends less on friction, even on ice.
 
 @sph4u-c | 🎱 | 에너지와 운동량 // Energy and Momentum
 # 일-에너지 정리 // Work–energy theorem
@@ -77,10 +77,10 @@ x2 진폭을 크게 하면 용수철의 주기가 길어져요. → 주기는 �
 x4 폭발하면 전체 운동량이 늘어나요. → 벡터 합은 그대로예요. // An explosion increases total momentum. → The vector total is unchanged.
 ?3 얼음 위에 선 사람이 공을 앞으로 던지면? // A skater at rest throws a ball forward. The skater
 > 뒤로 밀려나요 | 가만히 있어요 | 앞으로 가요 | 위로 떠요 // moves backward | stays still | moves forward | rises
-- 전체 운동량은 0으로 유지돼요. // Total momentum stays zero.
+- 처음에는 사람도 공도 멈춰 있어 운동량의 합이 0이에요. 얼음은 마찰이 거의 없어 이 합이 지켜져요. 공이 앞으로 운동량을 얻으면 사람은 뒤로 같은 크기를 얻어야 해요. // At first both the person and the ball are still, so total momentum is 0. With almost no friction on ice, that total is kept. If the ball gains momentum forward, the person gains the same amount backward.
 ?3 같은 속도로 벽에 부딪힌 공이 붙는 경우와 튕기는 경우, 충격량은? // Two identical balls hit a wall; one sticks, one bounces back. Which has the larger impulse?
 > 튕기는 쪽이 커요 | 붙는 쪽이 커요 | 같아요 | 둘 다 0이에요 // the one that bounces | the one that sticks | equal | both zero
-- 튕기면 운동량이 거의 두 배로 변해요. // Bouncing nearly doubles the momentum change.
+- 충격량은 운동량의 변화예요. 들어온 운동량이 p일 때, 붙으면 p에서 0으로 p만큼 변해요. 튕기면 p에서 거의 −p가 되니 변화가 거의 2p예요. // Impulse is the change in momentum. If the ball arrives with momentum p, sticking takes it from p to 0, a change of p. Bouncing takes it from p to nearly −p, a change of almost 2p.
 
 @sph4u-d | 🧲 | 중력장, 전기장, 자기장 // Gravitational, Electric, and Magnetic Fields
 # 중력장 // Gravitational fields
@@ -119,10 +119,10 @@ x1 위성은 높이 있을수록 빨리 돌아요. → 높을수록 느려요. /
 x2 중력은 밀기도 해요. → 중력은 당기기만 해요. // Gravity can also repel. → It only attracts.
 ?1 위성의 궤도 속력은 무엇과 관계없나요? // A satellite's orbital speed does not depend on
 > 위성의 질량 | 행성의 질량 | 궤도 반지름 | 중력 상수 // the satellite's mass | the planet's mass | the orbital radius | the gravitational constant
-- v = √(GM/r)에서 위성의 질량은 약분돼요. // In v = √(GM/r) the satellite's mass cancels.
+- 중력이 구심력이 되어요: GMm ÷ r² = mv² ÷ r. 양쪽에 위성의 질량 m이 있어 지워지고 v = √(GM ÷ r)만 남아요. 무거우면 더 세게 당겨지지만 그만큼 휘게 하기도 어려워요. // Gravity supplies the centripetal force: GMm ÷ r² = mv² ÷ r. The satellite's mass m is on both sides and cancels, leaving v = √(GM ÷ r). A heavier one is pulled harder but is just as much harder to turn.
 ?4 지구 자기장이 우리를 지켜 주는 방법은? // How does Earth's magnetic field protect us?
 > 태양풍의 전하를 띤 입자를 휘게 해서 | 태양에서 오는 자외선을 모두 흡수해서 | 떨어지는 운석을 끌어당겨 멈추어서 | 대기의 산소를 새로 만들어 내서 // It deflects charged particles in the solar wind | It absorbs all UV light from the Sun | It attracts and stops falling meteorites | It makes new oxygen for the atmosphere
-- 일부는 극지방으로 끌려가 오로라가 돼요. // Some are guided to the poles and make aurora.
+- 자기장은 움직이는 전하를 옆으로 미는 힘을 줘요. 태양풍 입자는 전하를 띠어 지구를 비켜 가요. 일부는 자기장을 따라 극지방으로 들어와 오로라를 만들어요. // A magnetic field pushes moving charges sideways. Solar wind particles are charged, so most are steered around Earth. Some follow the field to the polar regions and make auroras.
 
 @sph4u-e | 🌈 | 빛의 파동성 // The Wave Nature of Light
 # 회절과 간섭 // Diffraction and interference
@@ -158,10 +158,10 @@ x2 경로 차가 반 파장이면 밝아요. → 상쇄되어 어두워요. // H
 x3 소리도 편광될 수 있어요. → 공기 중 소리는 종파라 편광되지 않아요. // Sound in air can be polarized. → It is longitudinal, so it cannot.
 ?1 문 뒤의 소리는 들리는데 모습은 안 보이는 까닭은? // You can hear someone around a corner but not see them. Why?
 > 소리의 파장이 문 크기와 비슷해 잘 회절해서 | 소리의 파장이 문보다 훨씬 짧아 곧게 가서 | 빛은 파동이 아니라서 회절하지 못해서 | 소리는 횡파이고 빛은 종파라서 // Sound's wavelength is close to the doorway size, so it diffracts well | Sound's wavelength is far shorter than the door | Light is not a wave, so it cannot diffract | Sound is transverse and light is longitudinal
-- 가시광선의 파장은 너무 짧아요. // Visible wavelengths are far too short.
+- 회절은 파동이 틈이나 모서리를 지나며 퍼지는 일로, 파장이 틈의 크기와 비슷할수록 잘 일어나요. 말소리의 파장은 1 m 안팎이라 문과 비슷하고, 가시광선은 1 mm의 천분의 일도 안 돼요. // Diffraction is a wave spreading out as it passes a gap or edge, and it is strongest when the wavelength is close to the gap size. Speech has wavelengths of about 1 m, like a doorway. Visible light is under a thousandth of a millimetre.
 ?3 편광 선글라스를 90° 돌리면 휴대폰 화면이 어두워지는 까닭은? // Why does a phone screen go dark when you rotate polarized sunglasses?
 > 화면의 빛이 이미 편광되어 있어서 | 화면이 햇빛만 반사하고 있어서 | 안경이 빛의 색을 모두 바꾸어서 | 안경이 빛의 진동수를 낮추어서 // Screen light is already polarized | The screen only reflects sunlight | The glasses change every colour | The glasses lower the light's frequency
-- 두 편광 방향이 수직이면 빛이 막혀요. // Crossed polarizers block the light.
+- 편광은 빛이 한 방향으로만 떨리는 것이에요. 휴대폰 화면의 빛은 이미 편광되어 있어, 선글라스가 통과시키는 방향과 수직이 되면 지나갈 부분이 없어 어두워져요. // Polarized light vibrates in only one direction. Light from the screen is already polarized, so when the direction your sunglasses let through is at right angles to it, nothing passes and it goes dark.
 
 @sph4u-f | 🌀 | 현대 물리의 혁명 // Revolutions in Modern Physics
 # 특수 상대성 이론 // Special relativity
@@ -201,10 +201,10 @@ x3 빛을 더 밝게 하면 언제나 전자가 나와요. → 문턱 진동수�
 x4 야구공은 파장이 없어요. → 너무 짧아 관찰할 수 없을 뿐이에요. // A baseball has no wavelength. → It is just too small to detect.
 ?1 대기 위에서 생긴 뮤온이 수명이 짧은데도 땅에 닿는 까닭은? // Why do short-lived muons made high in the atmosphere reach the ground?
 > 매우 빨라 시간 팽창이 일어나서 | 뮤온은 안 없어져서 | 중력이 밀어서 | 빛보다 빨라서 // They move so fast that time dilation occurs | Muons never decay | Gravity pushes them | They exceed light speed
-- 뮤온 쪽에서 보면 대기의 두께가 수축해요. // From the muon's view, the atmosphere is contracted.
+- 움직이는 것의 시간은 우리가 보기에 느리게 흘러요. 뮤온은 빛에 가까운 빠르기라 우리가 볼 때 훨씬 오래 살아 땅까지 와요. 뮤온 쪽에서는 수명은 그대로이고 대기가 얇아 보여요. // We see time run slow for moving things. Muons travel at nearly the speed of light, so by our clocks they live much longer and reach the ground. From the muon's view its lifetime is normal, but the atmosphere is thinner.
 ?3 일함수 2.3 eV인 금속에 3.0 eV 광자를 비추면 전자의 최대 운동 에너지는? // 3.0 eV photons hit a metal with work function 2.3 eV. Maximum electron kinetic energy is
 > 0.7 eV | 5.3 eV | 2.3 eV | 3.0 eV
-- 3.0 − 2.3 = 0.7 eV
+- 일함수는 전자를 금속에서 떼어 내는 데 드는 최소 에너지예요. 광자가 준 3.0 eV에서 2.3 eV를 쓰고 남은 3.0 − 2.3 = 0.7 eV가 전자의 운동 에너지예요. // The work function is the least energy needed to free an electron from the metal. The photon gives 3.0 eV, 2.3 eV is spent getting out, and 3.0 − 2.3 = 0.7 eV is left as kinetic energy.
 
 @ses4u-b | 🔭 | 천문학: 우주의 과학 // Astronomy: Science of the Universe
 # 우주의 시작 // The Big Bang
@@ -243,13 +243,13 @@ x2 겉보기에 밝은 별은 언제나 광도가 커요. → 가까워서 밝�
 x1 우주의 팽창은 느려지다 멈췄어요. → 관측에 따르면 팽창이 빨라지고 있어요. // Expansion has stopped. → Observations show it is accelerating.
 ?2 H-R도 오른쪽 위에 있는 별은? // A star at the upper right of the H–R diagram is
 > 차지만 아주 큰 적색 거성 | 뜨겁고 작은 백색 왜성 | 태양 | 블랙홀 // a cool but huge red giant | a hot small white dwarf | the Sun | a black hole
-- 온도가 낮아도 크기가 커서 밝아요. // It is luminous because it is so large.
+- H-R도는 오른쪽일수록 차고 위쪽일수록 밝아요. 차면 1 m²에서 나오는 빛이 적은데도 전체가 밝으니, 겉넓이가 아주 큰 별이에요. 차서 붉고 크니 적색 거성이에요. // On an H-R diagram, right means cooler and up means brighter. A cool star gives little light per square metre, so to be bright overall it must have a huge surface. Cool and red, and very large: a red giant.
 ?1 은하의 회전이 너무 빠른 것을 설명하려고 제안된 것은? // What was proposed to explain galaxies rotating too fast?
 > 암흑 물질 | 오존 | 태양풍 | 소행성 // dark matter | ozone | solar wind | asteroids
-- 보이는 물질만으로는 중력이 모자라요. // Visible matter cannot supply enough gravity.
+- 은하의 바깥쪽 별이 아주 빨리 도는데, 보이는 별과 가스의 중력만으로는 붙잡아 둘 수 없어요. 빛을 내지 않으면서 중력을 주는 물질이 더 있다고 본 것이 암흑 물질이에요. // Stars at the edge of a galaxy orbit so fast that the gravity of its visible stars and gas could not hold them. Dark matter is the idea that extra matter is there, giving gravity but no light.
 ?3 철이 별의 중심에서 핵융합의 끝인 까닭은? // Why does fusion in a star's core stop at iron?
 > 철을 융합하면 에너지를 흡수해서 | 철이 너무 차가워서 | 철이 기체라서 | 철이 없어서 // Fusing iron absorbs energy | Iron is too cold | Iron is a gas | There is no iron
-- 버틸 압력이 없어져 무너지고 초신성이 돼요. // Support is lost, the core collapses and a supernova follows.
+- 가벼운 원소는 융합하며 에너지를 내놓아 별이 무너지지 않게 버텨 줘요. 철은 핵이 가장 안정한 편이라 융합하면 오히려 에너지를 써요. 버팀이 사라진 중심이 무너지고 초신성이 돼요. // Fusing light elements releases energy that holds the star up. Iron nuclei are among the most stable, so fusing them uses energy instead. The support is gone, the core collapses, and a supernova follows.
 
 @ses4u-c | 🪐 | 행성 과학 // Planetary Science
 # 태양계의 탄생 // Birth of the solar system
@@ -285,13 +285,13 @@ x4 생명 가능 지대에 있으면 반드시 생명이 있어요. → 물이 �
 x1 목성형 행성은 태양 가까이에서 생겼어요. → 얼음이 얼 수 있는 먼 곳에서 생겼어요. // The giant planets formed close to the Sun. → They formed farther out, where ice could freeze.
 ?4 별빛이 주기적으로 조금씩 어두워지면 무엇을 짐작할 수 있나요? // A star dims slightly at regular intervals. What does this suggest?
 > 행성이 별 앞을 지나가요 | 별이 폭발해요 | 달이 가려요 | 망원경이 고장 났어요 // A planet passes in front of it | The star is exploding | Our Moon blocks it | A broken telescope
-- 통과법으로 외계 행성을 많이 찾았어요. // The transit method has found many exoplanets.
+- 행성이 별 앞을 지나는 동안 별빛을 조금 가려요. 행성은 같은 시간마다 한 바퀴를 도니 어두워지는 일도 주기적이에요. 그 간격이 공전 주기예요. // While a planet passes in front of its star it blocks a little light. It orbits in a fixed time, so the dimming repeats regularly, and the interval is the planet's year.
 ?3 달에는 충돌구가 많은데 지구에는 적은 까닭은? // Why does the Moon have many craters but Earth few?
 > 지구에서는 침식과 판 운동이 흔적을 지워서 | 지구의 중력이 약해 운석이 피해 가서 | 지구에는 운석이 한 번도 떨어지지 않아서 | 달의 두꺼운 공기가 운석을 끌어당겨서 // Erosion and plate tectonics erase them on Earth | Earth's weak gravity lets meteorites miss | No meteorite has ever hit Earth | The Moon's thick air attracts meteorites
-- 대기도 작은 것을 태워 없애요. // Our atmosphere also burns up small ones.
+- 지구도 달만큼 부딪혔지만, 비와 바람이 깎고 판이 움직이며 옛 땅을 바꿔 흔적이 사라졌어요. 달에는 공기도 물도 판 운동도 없어 수십억 년 전 충돌구가 그대로 남아요. // Earth was hit too, but rain and wind wear craters away and moving plates recycle old ground. The Moon has no air, flowing water or plate motion, so craters billions of years old remain.
 ?1 태양 가까운 행성이 암석으로 된 까닭은? // Why are the inner planets rocky?
 > 뜨거워서 얼음과 가스가 뭉치지 못해서 | 추워서 | 태양이 밀어내지 않아서 | 나중에 생겨서 // It was too hot for ice and gas to condense | It was cold | The Sun did not push | They formed last
-- 녹는점이 높은 물질만 고체로 남았어요. // Only materials with high melting points stayed solid.
+- 태양 가까이는 뜨거워서 물 같은 물질이 얼지 못하고 기체로 남았어요. 높은 온도에서도 고체인 암석과 금속만 뭉쳐 작고 단단한 행성이 되었어요. // Close to the Sun it was too hot for substances like water to freeze, so they stayed gases. Only rock and metal, solid even at high temperatures, clumped together into small, dense planets.
 
 @ses4u-d | 🦕 | 지구 역사의 기록 // Recording Earth's Geological History
 # 상대 연대 // Relative dating
@@ -327,13 +327,13 @@ x3 좋은 표준 화석은 오랜 시간 좁은 곳에 살았어요. → 짧은 
 x1 지층은 처음부터 기울어져 쌓여요. → 수평으로 쌓인 뒤 힘을 받아 기울어요. // Layers are laid down tilted. → They form flat and tilt later.
 ?3 백악기 말 지층에서 이리듐이 많이 나오는 것은 무엇의 증거인가요? // What does the iridium layer at the end of the Cretaceous suggest?
 > 거대한 소행성 충돌 | 긴 빙하기 | 바다의 증발 | 사람의 활동 // a giant asteroid impact | a long ice age | an evaporated ocean | human activity
-- 이리듐은 지표에 드물고 소행성에 많아요. // Iridium is rare on Earth's surface but common in asteroids.
+- 이리듐은 지구가 녹아 있을 때 대부분 가운데로 가라앉아 지표에는 드물고, 소행성에는 많아요. 세계 곳곳의 같은 층에서 많이 나오니, 소행성이 부딪쳐 먼지가 온 지구에 퍼졌다고 봐요. // Most of Earth's iridium sank to the core when the planet was molten, so it is rare at the surface but common in asteroids. Finding a lot in the same layer worldwide suggests an impact spread dust over the globe.
 ?1 단층이 A, B층은 자르고 C층은 자르지 않았어요. 가장 젊은 것은? (C가 맨 위) // A fault cuts layers A and B but not C on top. Which is youngest?
 > C층 | 단층 | A층 | B층 // layer C | the fault | layer A | layer B
-- 단층이 생긴 뒤에 C가 쌓였어요. // C was deposited after the fault.
+- 잘린 것은 자른 것보다 먼저 있어야 해요. 단층이 A, B를 잘랐으니 둘은 단층보다 오래되었고, C는 잘리지 않았으니 단층이 생긴 뒤에 쌓였어요. // Something must exist before it can be cut. The fault cuts A and B, so both are older than the fault. C is not cut, so it was laid down afterwards.
 ?4 산꼭대기 석회암에서 조개 화석이 나왔어요. 가장 알맞은 설명은? // Seashell fossils are found in mountaintop limestone. The best explanation is that
 > 바다 밑에서 쌓인 암석이 솟아올랐어요 | 새가 조개를 옮겼어요 | 바다가 산을 덮고 있어요 | 조개가 산에 살았어요 // sea-floor rock was uplifted | birds carried shells | the sea covers the peak now | clams lived on land
-- 판의 충돌이 해저를 들어 올렸어요. // Plate collisions raise the sea floor.
+- 조개는 바다에 살고 석회암도 주로 바다 밑에서 쌓여요. 그 암석이 산꼭대기에 있으니, 판끼리 부딪치며 해저를 밀어 올린 거예요. 바닷물이 산꼭대기까지 찼던 것이 아니에요. // Clams live in the sea, and limestone forms mostly on the sea floor. For that rock to be on a peak, colliding plates must have pushed the sea floor up. The sea was never as high as the mountain.
 
 @ses4u-e | 🪨 | 지구의 물질 // Earth Materials
 # 광물 // Minerals
@@ -370,13 +370,13 @@ x1 색은 광물을 구별하는 가장 믿을 만한 성질이에요. → 불�
 x3 암석의 순환은 늘 같은 순서로 일어나요. → 여러 길이 있어요. // The rock cycle always follows one order. → There are many paths.
 ?1 손톱(2.5)에는 안 긁히고 구리 동전(3.5)에는 긁히는 광물의 굳기는? // A mineral is not scratched by a fingernail (2.5) but is by copper (3.5). Its hardness is about
 > 3 | 1 | 5 | 7
-- 2.5와 3.5 사이이고 방해석이 3이에요. // It lies between 2.5 and 3.5; calcite is 3.
+- 긁히는 쪽이 더 무른 거예요. 손톱에 안 긁히니 2.5보다 굳고, 구리 동전에 긁히니 3.5보다 물러요. 그 사이의 값은 3이고, 방해석이 3이에요. // The one that gets scratched is softer. A fingernail does not scratch it, so it is harder than 2.5. A copper coin does, so it is softer than 3.5. That leaves 3, the hardness of calcite.
 ?4 좋은 대수층이 될 암석은? // Which rock makes a good aquifer?
 > 구멍이 많고 서로 이어진 사암 | 틈 없는 화강암 | 셰일 | 흑요석 // porous, permeable sandstone | solid granite | shale | obsidian
-- 물이 들어갈 틈과 지나갈 길이 모두 필요해요. // Water needs spaces and connected paths.
+- 대수층은 지하수를 담고 흘려보내는 암석층이에요. 물이 들어갈 틈이 많아야 하고(공극률), 틈이 서로 이어져 물이 지나갈 수 있어야 해요(투수성). 사암은 둘 다 갖췄어요. // An aquifer is a rock layer that stores and passes groundwater. It needs many spaces to hold water (porosity) and links between them so water can move (permeability). Sandstone has both.
 ?2 줄무늬가 있고 결정이 다시 배열된 암석은? // A rock with bands of aligned crystals is
 > 편마암 | 사암 | 현무암 | 석회암 // gneiss | sandstone | basalt | limestone
-- 큰 압력에서 생긴 엽리예요. 캐나다 순상지에 많아요. // This is foliation from pressure, common in the Canadian Shield.
+- 암석이 높은 열과 큰 압력을 받으면 녹지 않은 채 광물이 한 방향으로 다시 늘어서요. 밝고 어두운 광물이 띠로 나뉜 것이 편마암이에요. 캐나다 순상지에 많아요. // Under great heat and pressure, minerals line up in one direction without the rock melting. When light and dark minerals separate into bands, the rock is gneiss, common in the Canadian Shield.
 
 @ses4u-f | 🌋 | 지질 과정 // Geological Processes
 # 지구 내부 // Inside Earth
@@ -412,11 +412,11 @@ x3 S파가 P파보다 먼저 도착해요. → P파가 먼저예요. // S waves 
 x4 점성이 큰 마그마는 조용히 흘러나와요. → 기체를 가둬 폭발하기 쉬워요. // Sticky magma flows quietly. → It traps gas and tends to explode.
 ?2 남아메리카와 아프리카에서 같은 육상 동물 화석이 나오는 까닭은? // Why are fossils of the same land animal found in South America and Africa?
 > 두 대륙이 한때 붙어 있어서 | 동물이 바다를 헤엄쳐서 | 우연히 같아서 | 사람이 옮겨서 // The continents were once joined | They swam the ocean | Coincidence | People moved them
-- 판게아의 증거예요. // This is evidence for Pangaea.
+- 육상 동물은 넓은 대서양을 헤엄쳐 건널 수 없어요. 두 대륙이 판게아라는 한 땅이었다면 걸어서 퍼질 수 있었겠지요. 해안선과 암석층이 서로 맞는 것도 같은 증거예요. // Land animals could not swim across the wide Atlantic. If the continents were once joined in Pangaea, the animals could simply have walked. Matching coastlines and rock layers point the same way.
 ?2 밴쿠버섬 앞바다에서 큰 지진이 날 수 있는 까닭은? // Why could a great earthquake strike off Vancouver Island?
 > 후안데푸카판이 북아메리카판 아래로 섭입해서 | 북아메리카판과 태평양판이 서로 멀어져서 | 하와이와 같은 열점이 바로 아래에 있어서 | 두 대륙판이 부딪쳐 히말라야처럼 솟아서 // The Juan de Fuca Plate subducts under North America | The North American and Pacific plates pull apart | A hotspot like Hawaii's lies below | Two continents collide, as in the Himalayas
-- 캐스케이디아 섭입대예요. // This is the Cascadia subduction zone.
+- 섭입은 한 판이 다른 판 아래로 들어가는 일이에요. 두 판이 맞물려 걸린 채 수백 년 동안 힘이 쌓이다가 한꺼번에 미끄러지면 큰 지진이 나요. 이곳이 캐스케이디아 섭입대예요. // Subduction is one plate sliding beneath another. The plates lock together while strain builds for centuries, then slip all at once in a great earthquake. This is the Cascadia subduction zone.
 ?4 오타와 근처 레다 점토가 위험한 까닭은? // Why is Leda clay near Ottawa hazardous?
 > 흔들리거나 젖으면 갑자기 액체처럼 흘러서 | 마르면 돌처럼 굳어 땅을 솟게 해서 | 방사성 물질이 많아 스스로 뜨거워져서 | 화산재로 되어 있어 쉽게 폭발해서 // It can suddenly flow like liquid when disturbed or wet | It dries as hard as rock and lifts the ground | It is radioactive and heats itself | It is volcanic ash and explodes easily
-- 1993년 레뮤에서 큰 산사태가 났어요. // A large landslide struck Lemieux in 1993.
+- 레다 점토는 옛 바다에서 알갱이가 엉성하게 쌓이고 틈에 물이 가득한 흙이에요. 흔들려 그 짜임이 무너지면 갇힌 물과 섞여 흘러요. 1993년 레뮤에서 큰 산사태가 났어요. // Leda clay settled in an ancient sea as a loose framework of grains with water filling the gaps. When it is disturbed the framework collapses and the clay flows with its trapped water. A large landslide struck Lemieux in 1993.
 `);

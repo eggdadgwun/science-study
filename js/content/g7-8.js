@@ -35,19 +35,19 @@ x2 버섯은 햇빛으로 양분을 만드는 생산자예요. → 버섯은 분
 x4 외래종은 언제나 생태계를 튼튼하게 해요. → 외래 침입종은 토종 생물의 먹이와 자리를 빼앗아요. // Introduced species always make an ecosystem stronger. → Invasive species take food and space from native ones.
 ?4 얼룩말홍합이 오타와강에 퍼지면 가장 먼저 일어날 일은? // Zebra mussels spread in the Ottawa River. What is the most likely first effect?
 > 토종 조개와 물고기의 먹이인 플랑크톤이 줄어요 | 강물이 짜져요 | 햇빛이 사라져요 | 토종 조개가 크게 늘어요 // Plankton that native mussels and fish eat decreases | The river turns salty | Sunlight disappears | Native mussels increase greatly
-- 얼룩말홍합은 물을 걸러 플랑크톤을 많이 먹어 토종 생물과 경쟁해요. // They filter huge amounts of plankton and compete with native species.
+- 얼룩말홍합은 물을 걸러 플랑크톤(물에 떠다니는 아주 작은 생물)을 먹어요. 토종 조개와 어린 물고기도 같은 먹이를 먹으므로, 홍합이 늘면 이들의 먹이가 먼저 줄어요. // Zebra mussels filter the water for plankton, tiny drifting organisms. Native clams and young fish eat the same food, so their food runs short first.
 ?2 풀 → 토끼 → 여우에서 여우가 얻는 에너지가 토끼보다 적은 까닭은? // In grass → rabbit → fox, why is less energy available to the fox than to the rabbit?
 > 토끼가 생활하며 에너지를 열로 써 버려서 | 여우가 풀을 못 봐서 | 태양이 여우를 비추지 않아서 | 토끼가 에너지를 새로 만들어서 // The rabbit uses energy and loses heat | The fox cannot see grass | The Sun does not shine on the fox | The rabbit creates new energy
-- 각 단계의 생물은 움직이고 체온을 유지하며 에너지를 써요. // Organisms at every step spend energy moving and keeping warm.
+- 토끼는 먹은 에너지의 대부분을 움직이고 체온을 지키는 데 써요. 이 에너지는 열로 흩어지고, 몸에 남은 일부만 여우에게 넘어가요. // A rabbit uses most of its food energy to move and keep warm. That energy is lost as heat, and only the small part stored in its body passes to the fox.
 ?3 통나무에서 분해자를 모두 없애면? // What if all decomposers were removed from a rotting log?
 > 통나무가 거의 썩지 않고 양분이 갇혀요 | 통나무가 더 빨리 썩어요 | 식물이 더 잘 자라요 | 아무 변화가 없어요 // The log barely rots and nutrients stay locked in | It rots faster | Plants grow better | Nothing changes
-- 분해자가 있어야 양분이 흙으로 돌아가요. // Decomposers are what release the nutrients.
+- 분해자는 죽은 나무를 잘게 나누어 속에 든 양분을 흙으로 돌려보내요. 분해자가 없으면 통나무가 거의 그대로 남고, 양분도 그 안에 갇혀요. // Decomposers break down dead wood and return its nutrients to the soil. Without them the log hardly rots, and the nutrients stay locked inside.
 ?1 다음 중 비생물 요소의 변화는? // Which is a change in an abiotic factor?
 > 호수 수온이 올라요 | 늑대가 늘어요 | 이끼가 퍼져요 | 세균이 죽어요 // The lake gets warmer | Wolves increase | Moss spreads | Bacteria die
-- 온도는 살아 있지 않은 환경 요소예요. // Temperature is a non-living factor.
+- 비생물 요소는 물, 빛, 온도처럼 살아 있지 않은 환경이에요. 수온은 온도이므로 비생물 요소이고, 나머지는 생물의 변화예요. // Abiotic factors are the non-living parts of the environment, such as water, light and temperature. Water temperature is one; the other choices are changes in living things.
 ?4 환경 영향을 줄이는 방법으로 가장 알맞은 것은? // Which action best reduces human impact on an ecosystem?
 > 강가에 토종 나무를 심어 흙이 쓸려 가지 않게 해요 | 습지를 메워 주차장을 만들어요 | 남은 물고기를 다른 호수에 풀어요 | 비료를 두 배로 뿌려요 // Plant native trees along the river to hold the soil | Fill a wetland for parking | Release aquarium fish into a lake | Double the fertilizer
-- 토종 식물은 흙을 잡아 주고 서식지가 돼요. // Native plants hold soil and provide habitat.
+- 나무뿌리가 흙을 붙잡아 비가 와도 흙이 강으로 덜 쓸려 가요. 토종 나무는 그 지역 동물의 먹이와 집도 되어 줘요. // Tree roots hold the soil, so less of it washes into the river. Native trees also give food and shelter to local animals.
 
 @g7-c | 🧪 | 순물질과 혼합물 // Pure Substances and Mixtures
 # 입자 이론 // The particle theory
@@ -84,16 +84,16 @@ x3 소금물에서 물은 용질이에요. → 물은 녹이는 물질이니 용
 x4 소금물은 거름종이로 소금을 걸러 낼 수 있어요. → 녹은 입자는 종이를 통과하므로 증발시켜야 해요. // Filter paper can take the salt out of salt water. → Dissolved particles pass through; you must evaporate the water.
 ?3 같은 양의 설탕이 가장 빨리 녹는 경우는? // In which case does the same amount of sugar dissolve fastest?
 > 뜨거운 물에 가루설탕을 넣고 저어요 | 찬물에 각설탕을 넣어요 | 찬물에 가루설탕을 넣어요 | 뜨거운 물에 각설탕을 그냥 둬요 // Powder in hot water, stirred | Cube in cold water | Powder in cold water | Cube in hot water, not stirred
-- 온도, 젓기, 작은 알갱이가 모두 녹는 속도를 높여요. // Heat, stirring and small pieces all speed up dissolving.
+- 뜨거우면 입자가 빨리 움직이고, 저으면 새 물이 계속 설탕에 닿아요. 가루는 물과 닿는 넓이가 넓어요. 세 가지가 모두 녹는 속도를 높여요. // In hot water particles move faster, stirring keeps bringing fresh water to the sugar, and powder touches more water. All three speed up dissolving.
 ?1 물 50 mL와 알코올 50 mL를 섞으면 100 mL보다 조금 적어요. 까닭은? // Mixing 50 mL of water and 50 mL of alcohol gives slightly less than 100 mL. Why?
 > 입자 사이의 빈 공간에 다른 입자가 들어가서 | 섞을 때 입자 일부가 사라져 버려서 | 알코올이 물속에서 얼어붙어서 | 섞이면서 입자 하나하나가 작아져서 // Particles fit into the spaces between others | Some particles vanish during mixing | The alcohol freezes inside the water | Each particle shrinks as they mix
-- 입자 사이에 빈 공간이 있다는 증거예요. // This is evidence for empty space between particles.
+- 콩이 든 통에 모래를 부으면 모래가 콩 사이로 들어가요. 물과 알코올도 서로의 빈틈에 들어가 전체 부피가 조금 줄어요. 입자 사이에 빈 공간이 있다는 증거예요. // Pour sand into a jar of beans and it slips between them. Water and alcohol particles fit into each other's gaps too, so the total volume shrinks a little. This is evidence for empty space between particles.
 ?4 사해의 물에서 마실 물을 얻으려면? // How would you get drinking water from the Dead Sea?
 > 끓인 수증기를 식혀 모아요 | 체로 걸러요 | 자석을 넣어요 | 오래 저어요 // Boil it and condense the steam | Use a sieve | Add a magnet | Stir for a long time
-- 증류하면 소금은 남고 물만 얻어요. // Distillation leaves the salt behind.
+- 바닷물을 끓이면 물만 수증기가 되어 날아가고 소금은 남아요. 그 수증기를 식히면 소금기 없는 물이 돼요. 이 방법이 증류예요. // When salt water boils, only the water leaves as vapour and the salt stays behind. Cooling the vapour gives fresh water. This is distillation.
 ?2 다음 중 순물질은? // Which one is a pure substance?
 > 증류수 | 수돗물 | 우유 | 공기 // distilled water | tap water | milk | air
-- 수돗물에는 광물질과 염소가 녹아 있어요. // Tap water contains dissolved minerals and chlorine.
+- 순물질은 한 가지 물질로만 된 것이에요. 증류수에는 물만 있어요. 수돗물만 해도 광물질과 염소가 녹아 있어 혼합물이에요. // A pure substance contains only one kind of matter. Distilled water is just water. Even tap water is a mixture, because it holds dissolved minerals and chlorine.
 
 @g7-d | 🌉 | 구조물의 형태와 기능 // Form, Function, and Design of Structures
 # 구조물의 세 종류 // Three kinds of structures
@@ -130,19 +130,19 @@ x4 무게중심이 높을수록 안정돼요. → 낮을수록 안정돼요. // 
 x1 달걀은 덩어리 구조예요. → 얇은 겉면이 힘을 받는 껍데기 구조예요. // An egg is a solid structure. → It is a shell structure.
 ?3 다리 기둥이 주로 받는 힘은? // Which force do bridge columns mainly carry?
 > 압축력 | 인장력 | 비틀림 | 자기력 // compression | tension | torsion | magnetism
-- 위의 무게가 기둥을 아래로 눌러요. // The weight above squeezes the columns.
+- 기둥은 위에서 다리의 무게가 누르고 아래에서 땅이 받쳐요. 양쪽에서 눌려 짧아지려는 힘이므로 압축력이에요. // The bridge pushes down on the pillar and the ground pushes up. Being squeezed from both ends is compression.
 ?4 버스가 잘 안 넘어지게 하려면 무거운 엔진과 연료는 어디에 두어야 할까요? // To stop a bus tipping, where should the heavy engine and fuel go?
 > 바닥 가까이 | 지붕 위 | 한쪽 옆 | 창문 높이 // near the floor | on the roof | along one side | at window height
-- 무게중심을 낮추어요. // This lowers the centre of gravity.
+- 무거운 것을 바닥 가까이 두면 무게중심이 낮아져요. 무게중심이 낮으면 버스가 꽤 기울어도 무게중심이 바퀴 안쪽에 남아 넘어지지 않아요. // Heavy parts near the floor lower the centre of gravity. Then the bus can tilt quite far with its centre of gravity still between the wheels, so it does not tip.
 ?4 흔들리는 네모난 책장을 가장 쉽게 고치는 방법은? // What is the easiest fix for a wobbly rectangular shelf?
 > 대각선으로 막대를 대요 | 더 높게 만들어요 | 맨 위에 책을 쌓아요 | 다리를 하나 빼요 // Add a diagonal brace | Make it taller | Stack books on top | Remove a leg
-- 대각선이 삼각형을 만들어요. // The diagonal creates triangles.
+- 네모는 변의 길이가 그대로여도 옆으로 찌그러질 수 있어요. 대각선 막대를 대면 네모가 삼각형 둘로 나뉘고, 삼각형은 모양이 바뀌지 않아요. // A rectangle can lean over even though its sides keep their lengths. A diagonal brace turns it into two triangles, and a triangle cannot change shape.
 ?1 빙판 위에 쉽게 짓고 바람에 강하며 재료가 적게 드는 이글루의 구조는? // An igloo uses little material and resists wind. What type of structure is it?
 > 껍데기 구조 | 덩어리 구조 | 뼈대 구조 | 평면 구조 // shell | solid | frame | flat
-- 둥근 겉면이 힘을 바닥으로 고르게 전해요. // The curved surface passes the load evenly to the ground.
+- 껍데기 구조는 얇고 둥근 겉면이 힘을 받아 바닥으로 고르게 나눠요. 속이 비어 재료가 적게 들고, 둥글어서 바람도 비켜 가요. // In a shell structure a thin curved surface carries the load and spreads it to the ground. It is hollow, so it needs little material, and wind slides around its curve.
 ?2 다리를 새로 설계할 때 꼭 생각할 것이 아닌 것은? // Which is NOT an important factor when designing a bridge?
 > 페인트 회사의 이름 | 차의 무게 | 강한 바람 | 만드는 비용과 환경 영향 // the paint company's name | the weight of traffic | strong winds | cost and environmental impact
-- 하중, 안전, 비용, 환경을 함께 따져요. // Designers weigh loads, safety, cost and environment.
+- 설계할 때는 얼마나 무거운 것을 버틸지, 안전한지, 비용과 환경은 어떤지 따져요. 페인트 회사의 이름은 다리가 버티는 힘과 상관이 없어요. // Designers weigh the load, safety, cost and environment. The name of the paint company has no effect on how well the bridge works.
 
 @g7-e | 🔥 | 환경 속의 열 // Heat in the Environment
 # 열과 온도 // Heat and temperature
@@ -179,19 +179,19 @@ x2 대류는 고체에서 가장 잘 일어나요. → 액체와 기체에서만
 x4 천연가스는 재생 가능 에너지예요. → 화석 연료이므로 재생되지 않아요. // Natural gas is renewable. → It is a fossil fuel, so it is non-renewable.
 ?2 이중창이 겨울에 집을 따뜻하게 하는 까닭은? // Why do double-glazed windows keep a house warm in winter?
 > 유리 사이의 기체가 전도를 줄여서 | 유리가 열을 만들어서 | 햇빛을 모두 막아서 | 찬 공기를 만들어서 // The gas between panes reduces conduction | Glass makes heat | They block all sunlight | They make cold air
-- 갇힌 기체는 열을 잘 전하지 않아요. // Trapped gas is a poor conductor.
+- 기체는 입자가 드문드문 떨어져 있어 옆으로 열을 잘 전하지 못해요. 유리 사이에 갇힌 기체층이 집 안의 열이 밖으로 나가는 것을 늦춰요. // Gas particles are far apart, so they pass heat along poorly. The layer of gas trapped between the panes slows the escape of heat from the house.
 ?2 난방기를 방 아래쪽에 두는 까닭은? // Why are heaters placed low in a room?
 > 더운 공기가 올라가며 방 전체가 돌아서 | 바닥이 더 예뻐서 | 더운 공기는 내려가서 | 복사가 바닥에서만 생겨서 // Warm air rises and circulates around the room | It looks nicer | Warm air sinks | Radiation only starts at floors
-- 데워진 공기는 밀도가 작아 올라가요. // Warmed air is less dense and rises.
+- 데워진 공기는 부풀어 밀도가 작아지므로 위로 올라가요. 그 자리에 찬 공기가 내려와 다시 데워지면서 방 전체의 공기가 돌아요. 이것이 대류예요. // Warmed air expands, becomes less dense and rises. Cool air sinks into its place and is warmed in turn, so air circulates through the whole room. This is convection.
 ?1 20 °C 방에 오래 둔 금속 숟가락과 나무 숟가락의 온도는? // A metal and a wooden spoon sit in a 20 °C room for hours. What are their temperatures?
 > 둘 다 20 °C | 금속만 10 °C | 나무만 30 °C | 금속이 0 °C // both 20 °C | only metal at 10 °C | only wood at 30 °C | metal at 0 °C
-- 오래 두면 방과 온도가 같아져요. // Both reach room temperature.
+- 열은 온도가 같아질 때까지 옮겨 가므로 오래 두면 둘 다 방과 같은 20 °C예요. 금속이 더 차게 느껴지는 것은 손의 열을 빨리 빼앗기 때문이에요. // Heat flows until temperatures are equal, so after a long time both are at 20 °C. Metal only feels colder because it draws heat from your hand faster.
 ?3 찬 음료수 병 바깥에 물방울이 생기는 까닭은? // Why do drops form on the outside of a cold bottle?
 > 공기 중 수증기가 식어 응결해서 | 음료가 새어 나와서 | 유리가 녹아서 | 물이 증발해서 // Water vapour in the air cools and condenses | The drink leaks | The glass melts | Water evaporates
-- 차가운 겉면에서 수증기가 액체가 돼요. // Vapour turns to liquid on the cold surface.
+- 물방울은 병 속에서 새어 나온 것이 아니에요. 공기 중의 수증기가 차가운 겉면에 닿아 식으면서 액체로 바뀐 거예요. 기체가 액체가 되는 것이 응결이에요. // The drops did not leak out of the bottle. Water vapour in the air touches the cold surface, cools and turns to liquid. Gas changing to liquid is condensation.
 ?4 집의 열 손실을 줄이는 방법은? // Which reduces heat loss from a house?
 > 다락에 단열재를 넣어요 | 창문을 열어 둬요 | 지붕을 금속판만으로 해요 | 문틈을 넓혀요 // Insulate the attic | Leave windows open | Use only a metal sheet roof | Widen door gaps
-- 더운 공기가 올라가므로 다락 단열이 효과가 커요. // Warm air rises, so attic insulation helps a lot.
+- 더운 공기는 위로 올라가 천장에 모여요. 다락에 단열재를 넣으면 그 열이 지붕으로 빠져나가는 것을 늦출 수 있어요. // Warm air rises and gathers under the ceiling. Insulation in the attic slows that heat from escaping through the roof.
 
 @g8-b | 🔬 | 세포 // Cells
 # 세포설 // The cell theory
@@ -229,16 +229,16 @@ x3 확산에는 세포의 에너지가 꼭 필요해요. → 확산은 에너지
 x4 기관이 모이면 조직이 돼요. → 조직이 모여 기관이 돼요. // Organs join to form tissues. → Tissues join to form organs.
 ?3 적혈구를 증류수에 넣으면? // What happens to red blood cells in distilled water?
 > 물이 들어와 부풀어 터져요 | 물이 나가 쪼그라들어요 | 변화가 없어요 | 세포벽이 막아 줘요 // Water enters and they swell and burst | Water leaves and they shrink | No change | The cell wall protects them
-- 세포 안의 용질이 더 많아 물이 들어와요. // There is more solute inside, so water moves in.
+- 물은 녹아 있는 물질이 적은 쪽에서 많은 쪽으로 막을 지나가요(삼투). 증류수에는 녹은 것이 없으니 물이 적혈구 안으로 들어가고, 적혈구에는 세포벽이 없어 부풀다가 터져요. // Water crosses a membrane from the side with less dissolved material to the side with more (osmosis). Distilled water has none, so water moves into the red blood cell. With no cell wall, the cell swells and bursts.
 ?2 근육 세포에 미토콘드리아가 많은 까닭은? // Why do muscle cells have many mitochondria?
 > 움직이는 데 에너지가 많이 필요해서 | 햇빛으로 양분을 직접 만들어서 | 세포 모양을 단단하게 유지해야 해서 | 물을 많이 저장해 두어야 해서 // They need lots of energy to move | They make their own food from sunlight | They must keep a stiff shape | They must store a lot of water
-- 미토콘드리아가 에너지를 꺼내 줘요. // Mitochondria release the energy.
+- 미토콘드리아는 양분에서 세포가 쓸 에너지를 꺼내는 곳이에요. 근육은 늘 움직이며 에너지를 많이 쓰므로 미토콘드리아도 많이 필요해요. // Mitochondria release usable energy from food. Muscles use a lot of energy to move, so their cells need many mitochondria.
 ?2 현미경으로 본 세포에 세포벽과 엽록체가 있어요. 어디서 왔을까요? // A cell has a wall and chloroplasts. Where is it from?
 > 시금치 잎 | 볼 안쪽 | 닭 근육 | 사람 혈액 // spinach leaf | inside of a cheek | chicken muscle | human blood
-- 두 가지 모두 있으면 식물 세포예요. // Both together mean a plant cell.
+- 세포벽은 동물 세포에 없으니 식물 쪽이에요. 게다가 엽록체는 빛을 받아 광합성을 하는 부분에 있으니 뿌리보다 잎이 맞아요. // Animal cells have no cell wall, so this is a plant. Chloroplasts are found where light allows photosynthesis, so it came from a leaf.
 ?3 눈길에 뿌린 소금이 길가 식물을 죽이는 까닭은? // Why does road salt kill roadside plants?
 > 흙의 소금이 뿌리에서 물을 빼내서 | 소금이 햇빛을 막아서 | 소금이 산소를 만들어서 | 뿌리에 물이 넘쳐서 // Salty soil draws water out of the roots | Salt blocks sunlight | Salt makes oxygen | Roots overfill with water
-- 삼투로 물이 소금이 많은 흙 쪽으로 나가요. // By osmosis, water moves toward the saltier soil.
+- 물은 녹아 있는 물질이 많은 쪽으로 이동해요. 소금이 녹은 흙이 뿌리 속보다 진해지면 물이 뿌리에서 흙으로 빠져나가 식물이 말라요. // Water moves toward the side with more dissolved material. When salty soil is more concentrated than the root cells, water leaves the roots and the plant dries out.
 
 @g8-c | 💧 | 유체 // Fluids
 # 유체와 점성 // Fluids and viscosity
@@ -276,13 +276,13 @@ x3 부력은 아래로 작용해요. → 위로 작용해요. // Buoyant force a
 x4 넓이가 넓을수록 압력이 커져요. → 같은 힘이면 넓을수록 압력이 작아요. // A larger area gives more pressure. → For the same force it gives less.
 ?4 눈신을 신으면 눈에 덜 빠지는 까닭은? // Why do snowshoes stop you sinking into snow?
 > 무게를 넓게 나누어 압력이 작아져서 | 스노슈가 몸무게를 줄여 주어서 | 넓은 바닥이 압력을 더 크게 해서 | 눈이 바닥에 닿자마자 얼음이 되어서 // They spread your weight so pressure drops | Snowshoes reduce your weight | The wide base raises the pressure | The snow turns to ice on contact
-- 힘은 같지만 넓이가 커져요. // Same force, larger area.
+- 압력은 힘을 넓이로 나눈 값이에요. 몸무게는 그대로인데 눈신이 닿는 넓이가 넓으니, 눈 1 cm²가 받는 힘이 작아져 덜 빠져요. // Pressure is force divided by area. Your weight is the same, but a snowshoe covers more area, so each square centimetre of snow carries less and you sink less.
 ?3 강철 배가 물에 뜨는 까닭은? // Why does a steel ship float?
 > 속의 공기까지 합친 평균 밀도가 물보다 작아서 | 강철의 밀도가 원래 물보다 작아서 | 배가 크면 부력을 받지 않아서 | 바닷물이 끈적해서 배를 붙잡아 주어서 // Its average density, including air inside, is less than water's | Steel is naturally less dense than water | Large ships feel no buoyant force | Sticky sea water holds the ship up
-- 속이 빈 모양이 많은 물을 밀어내요. // The hollow hull displaces a lot of water.
+- 물에 뜨는지는 물체 전체의 밀도로 정해져요. 강철은 물보다 밀도가 크지만, 배 속은 대부분 공기라 배 전체의 평균 밀도는 물보다 작아요. // Whether something floats depends on the density of the whole object. Steel is denser than water, but a ship is mostly air inside, so its average density is less than water's.
 ?4 자동차 브레이크에 공기 대신 액체를 쓰는 까닭은? // Why do car brakes use liquid instead of air?
 > 액체는 거의 압축되지 않아 힘이 바로 전해져서 | 액체는 쉽게 압축되어 힘을 저장해서 | 기체에는 압력이 생기지 않아서 | 액체가 압력을 줄여 안전하게 해서 // Liquid barely compresses, so force passes at once | Liquids compress easily and store the force | Gases cannot have pressure | Liquids lower the pressure to keep it safe
-- 공기가 들어가면 페달이 푹 꺼져요. // Air in the line makes the pedal spongy.
+- 액체는 입자가 이미 붙어 있어 눌러도 거의 줄지 않아요. 그래서 페달을 민 힘이 바로 바퀴로 가요. 공기는 눌리면 줄어들어 힘이 전해지지 않고 페달만 푹 꺼져요. // Liquid particles are already touching, so a liquid barely shrinks when pressed and the push on the pedal reaches the wheels at once. Air would simply squash, and the pedal would sink.
 
 @g8-d | ⚙️ | 작동하는 시스템 // Systems in Action
 # 시스템의 구성 // What is a system?
@@ -321,13 +321,13 @@ x4 마찰은 효율을 높여요. → 마찰은 에너지를 열로 바꿔 효�
 x2 일의 단위는 뉴턴이에요. → 일의 단위는 줄(J)이에요. // The unit of work is the newton. → It is the joule (J).
 ?3 경사로를 더 길고 완만하게 만들면? // What if a ramp is made longer and gentler?
 > 힘은 적게 들지만 더 멀리 밀어요 | 힘도 거리도 줄어요 | 힘이 더 들어요 | 일이 0이 돼요 // Less force but a longer push | Less force and less distance | More force | Work becomes zero
-- 일은 비슷하고 힘과 거리를 맞바꿔요. // You trade force for distance.
+- 물건을 같은 높이까지 올리는 데 필요한 일은 거의 같아요. 일 = 힘 × 거리이므로, 거리가 길어지면 필요한 힘은 작아져요. // Raising an object to the same height takes about the same work. Work = force × distance, so a longer distance means a smaller force.
 ?4 자전거 체인에 기름을 칠하는 까닭은? // Why oil a bicycle chain?
 > 마찰을 줄여 효율을 높이려고 | 무게를 늘리려고 | 마찰을 키우려고 | 색을 바꾸려고 // To cut friction and raise efficiency | To add weight | To increase friction | To change its colour
-- 열로 빠지는 에너지가 줄어요. // Less energy is lost as heat.
+- 효율은 넣은 에너지 가운데 쓸모 있게 나온 비율이에요. 마찰은 에너지의 일부를 열로 바꾸는데, 기름이 마찰을 줄이니 더 많은 에너지가 바퀴로 가요. // Efficiency is the share of input energy that comes out as useful energy. Friction turns some of it into heat. Oil reduces friction, so more energy reaches the wheel.
 ?1 시내버스에 전용차로를 만드는 것은 무엇을 개선하는 일인가요? // Adding bus-only lanes improves what?
 > 사회 시스템의 효율 | 지렛대의 받침점 | 물의 밀도 | 버스의 질량 // efficiency of a social system | a lever's fulcrum | water's density | the bus's mass
-- 대중교통은 사람을 옮기는 사회 시스템이에요. // Transit is a social system that moves people.
+- 사회 시스템은 사람들이 함께 일해 어떤 목적을 이루는 체계예요. 대중교통도 그 하나예요. 전용차로가 생기면 같은 버스와 기사로 더 많은 사람을 제시간에 옮길 수 있어요. // A social system is people working together toward a goal, and public transit is one. With its own lane, the same buses and drivers can move more people on time.
 
 @g8-e | 🌊 | 물 시스템 // Water Systems
 # 지구의 물 // Earth's water
@@ -364,14 +364,14 @@ x4 빗물 하수구로 버린 페인트는 언제나 처리장에서 걸러져�
 x2 지하수는 써도 바로 다시 채워져요. → 채워지는 데 수십 년 넘게 걸리기도 해요. // Groundwater refills at once. → It can take decades or longer.
 ?2 밭의 비료가 호수로 흘러들면? // What happens when fertilizer runs into a lake?
 > 조류가 크게 늘고 나중에 산소가 부족해져요 | 조류가 줄고 물속 산소가 크게 늘어요 | 비료가 물을 걸러 호수가 맑아져요 | 물고기가 비료를 먹고 계속 늘어나요 // Algae bloom, then oxygen runs low | Algae decline and oxygen rises | Fertilizer filters the water clear | Fish eat the fertilizer and keep increasing
-- 죽은 조류를 분해하며 산소를 써 버려요. // Decomposing dead algae uses up the oxygen.
+- 비료 속 양분이 조류를 갑자기 늘려요. 조류가 죽으면 세균이 분해하면서 물속 산소를 써 버려 물고기가 숨 쉬기 어려워져요. // Nutrients in the fertilizer make algae grow rapidly. When the algae die, bacteria use up the water's oxygen as they decompose them, and fish struggle to breathe.
 ?3 밴쿠버의 겨울이 오타와보다 따뜻한 주된 까닭은? // Why are Vancouver's winters milder than Ottawa's?
 > 바다가 열을 저장했다 내보내서 | 태양에 더 가까워서 | 비가 안 와서 | 산이 열을 만들어서 // The ocean stores and releases heat | It is closer to the Sun | It never rains | Mountains make heat
-- 바다는 천천히 데워지고 천천히 식어요. // Oceans warm and cool slowly.
+- 물은 여름에 열을 많이 저장했다가 겨울에 천천히 내놓아요. 밴쿠버는 바다 옆이라 이 열의 덕을 보고, 내륙인 오타와는 빨리 식어요. // Water stores a lot of heat in summer and releases it slowly in winter. Vancouver, beside the ocean, benefits from that heat, while inland Ottawa cools quickly.
 ?4 집에서 물을 가장 많이 아끼는 행동은? // Which habit saves the most water at home?
 > 샤워 시간을 5분 줄여요 | 컵을 하나 덜 써요 | 물을 식혀 마셔요 | 창문을 닦지 않고 둬요 // Shorten showers by 5 minutes | Use one less cup | Drink water cold | Skip one window
-- 샤워는 1분에 약 8~10 L를 써요. // A shower uses about 8–10 L each minute.
+- 샤워기에서는 1분에 약 8~10 L가 나와요. 5분을 줄이면 한 번에 40~50 L를 아끼니 컵이나 접시 하나를 덜 씻는 것보다 훨씬 커요. // A shower uses about 8 to 10 L per minute. Cutting 5 minutes saves 40 to 50 L each time, far more than small savings at the sink.
 ?2 우물물이 줄어들 가능성이 가장 큰 경우는? // When is a well most likely to run low?
 > 가뭄에 근처 농장이 지하수를 많이 퍼 올릴 때 | 며칠 동안 비가 천천히 많이 내릴 때 | 봄에 쌓였던 눈이 땅으로 녹아들 때 | 주변 숲이 넓어져 물이 잘 스며들 때 // Farms pump heavily during a drought | Slow rain falls for several days | Spring snow melts into the ground | More forest helps water soak in
-- 채워지는 양보다 많이 쓰면 지하수면이 내려가요. // Using more than is refilled lowers the water table.
+- 지하수는 비나 눈 녹은 물이 스며들어 채워져요. 가뭄에는 채워지는 양이 적은데 퍼 올리는 양까지 늘면 지하수면이 우물 바닥보다 낮아질 수 있어요. // Groundwater is refilled by rain and melted snow soaking in. In a drought little is added, and if a lot is pumped out as well, the water table can drop below the bottom of the well.
 `);
