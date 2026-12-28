@@ -24,7 +24,7 @@
   const fmt = v => {
     let s = esc(P(v));
     s = s.replace(/√\(([^()]*)\)/g, '√<span class="ov">$1</span>');
-    s = s.replace(/\^\(([^()]*)\)/g, '<sup>$1</sup>').replace(/\^(-?\d+|[A-Za-z])/g, '<sup>$1</sup>').replace(/_\(([^()]*)\)/g, '<sub>$1</sub>').replace(/([A-Za-zλ])_(max|[가-힣]+|[⊥∥]|[A-Za-z0-9])/g, '$1<sub>$2</sub>');
+    s = s.replace(/\^\(([^()]*)\)/g, '<sup>$1</sup>').replace(/\^(-?\d+|[A-Za-z])/g, '<sup>$1</sup>').replace(/_\(([^()]*)\)/g, '<sub>$1</sub>').replace(/([A-Za-zλμ])_([a-z]{3,}|[가-힣]+|[⊥∥]|[A-Za-z0-9])/g, '$1<sub>$2</sub>');
     s = s.replace(/\{([^{}|]+)\|([^{}|]+)\}/g, '<span class="fr"><span>$1</span><span>$2</span></span>');
     return s.replace(/(^|[\s(=,|>±])-(?=[\d√(<])/g, '$1−').replace(/<sup>-/g, '<sup>−').replace(/ - /g, ' − ').replace(/\n/g, '<br>');
   };
