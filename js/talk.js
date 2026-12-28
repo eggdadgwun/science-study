@@ -4,6 +4,12 @@
 (function (G) {
   const MS = G.MS, L = MS.L;
   const two = s => { const p = s.split(' // '); if (p.length !== 2) throw new Error('talk: ' + s); return L(p[0].trim(), p[1].trim()); };
+  /* 대본 한 줄 → { say, f, ask }. 응용 카드(js/apply.js)도 함께 씀 */
+  const parse = line => { const c = line[0], s = line.slice(1).trim();
+    if (c === ':') return { say: two(s) };
+    if (c === '?') return { say: two(s), ask: true };
+    if (c === '$') { const k = s.indexOf(' :: '); if (k < 0) throw new Error('talk: ' + s); const f = s.slice(0, k).split(' || '); return { f: L(f[0].trim(), (f[1] || f[0]).trim()), say: two(s.slice(k + 4)) }; }
+    return null; };
   /* 처음 필요할 때 한 번만 읽음: { 단원: [{ name, lines }] } */
   let all = null;
   const load = () => { if (all) return all; all = {}; let out = null; (G.TALK || []).join('\n').split('\n').forEach(line => {
@@ -11,13 +17,10 @@
     if (c === '@') { if (all[s]) throw new Error('talk: 단원 두 번 ' + s); out = all[s] = []; return; }
     if (c === '#') { out.push({ name: s, lines: [] }); return; }
     const p = out[out.length - 1];
-    if (c === ':') p.lines.push({ say: two(s) });
-    else if (c === '?') p.lines.push({ say: two(s), ask: true });
-    else if (c === '$') { const k = s.indexOf(' :: '); if (k < 0) throw new Error('talk: ' + s); const f = s.slice(0, k).split(' || '); p.lines.push({ f: L(f[0].trim(), (f[1] || f[0]).trim()), say: two(s.slice(k + 4)) }); }
-    else throw new Error('talk: 모르는 줄 ' + line);
+    const x = parse(line); if (!x) throw new Error('talk: 모르는 줄 ' + line); p.lines.push(x);
   }); return all; };
   const of = (id, i) => { const u = MS.unit(id), t = u.topics[i]; return (t && (load()[id] || []).find(x => x.name === t.h.ko)) || null; };
-  MS.talk = { load, of, stop: () => {} };
+  MS.talk = { load, of, line: parse, stop: () => {} };
   if (typeof document === 'undefined') return;
 
   const synth = G.speechSynthesis, KEY = 'sciencestudy.voice';

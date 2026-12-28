@@ -91,16 +91,29 @@ for (const c of MS.courses) {
   for (const u of MS.units) { look(A.icon(u.id), u.id);
     u.topics.forEach((t, i) => { (t.comic || []).forEach(p => look(MS.scene.panel(p.s, 'day'), u.id + ' 만화 ' + i)); if (t.past) look(MS.scene.past(1900, t.past.n.en, t.past.s), u.id + ' 역사 ' + i); pic(t.pic, u.id + ' 개념 ' + i); });
     u.examples.forEach((e, i) => { if (e.scene) look(MS.scene.strip(e.scene), u.id + ' 예제 ' + i); pic(e.pic, u.id + ' 풀이 ' + i); });
-    [...u.figs, ...u.tasks].forEach(q => pic(q.fig, u.id + ' 문제 ' + (q.id || ''))); } }
+    u.apply.forEach((c, i) => pic(c.fig, u.id + ' 응용 ' + i)); [...u.figs, ...u.tasks, ...u.essays].forEach(q => pic(q.fig, u.id + ' 문제 ' + (q.id || ''))); } }
 /* 음성 설명: 대본이 있는 단원은 주제를 모두 갖추고, 말에는 기호를 쓰지 않음 */
 let talks = 0;
+const sayOk = (x, w) => { both(x.say, w); if (x.f) both(x.f, w); for (const s of [x.say.ko, x.say.en]) { const m = /(?<![a-z])-|-(?![a-z])|[^가-힣a-zA-Z0-9\s.,?!'-]|\d(?:g|kg|mL|cm|m|km|N|J)\b/.exec(s); if (m) bad(w, '말에 기호 ' + m[0] + ': ' + s.slice(0, 60)); if (s.length > 420) bad(w, '한 문장 묶음이 김 ' + s.length); } };
 try { const all = MS.talk.load();
   for (const id in all) { const u = MS.unit(id); if (!u) { bad(id, '음성 설명: 없는 단원'); continue; }
     const names = all[id].map(p => p.name), want = u.topics.map(t => t.h.ko); if (names.join('|') !== want.join('|')) bad(id, '음성 설명 제목이 주제와 다름: ' + names.filter((n, i) => n !== want[i]).join(', ') + ' / ' + names.length + '개');
     all[id].forEach(p => { talks++; const w = id + ' 음성 ' + p.name, n = p.lines.length;
       if (n < 9 || n > 15) bad(w, '줄 수 ' + n); if (p.lines.filter(x => x.ask).length !== 1) bad(w, '생각할 물음은 하나'); if (p.lines[0].f || p.lines[0].ask || p.lines[n - 1].f || p.lines[n - 1].ask) bad(w, '처음과 끝은 말로');
-      p.lines.forEach(x => { both(x.say, w); if (x.f) both(x.f, w); for (const s of [x.say.ko, x.say.en]) { const m = /(?<![a-z])-|-(?![a-z])|[^가-힣a-zA-Z0-9\s.,?!'-]|\d(?:g|kg|mL|cm|m|km|N|J)\b/.exec(s); if (m) bad(w, '말에 기호 ' + m[0] + ': ' + s.slice(0, 60)); if (s.length > 420) bad(w, '한 문장 묶음이 김 ' + s.length); } }); }); }
+      p.lines.forEach(x => sayOk(x, w)); }); }
 } catch (e) { bad('음성 설명', e.message); }
+/* 응용 카드와 새 서술형: 넣은 단원은 카드 3장과 서술형 10문제를 모두 갖춤 */
+for (const u of MS.units) {
+  if (u.apply.length && u.apply.length !== 3) bad(u.id, '응용 카드 ' + u.apply.length + '장');
+  if (u.essays.length !== (u.apply.length ? 10 : 0)) bad(u.id, '새 서술형 ' + u.essays.length + '개');
+  u.apply.forEach(c => { const w = u.id + ' 응용 ' + c.name.ko, n = c.talk.lines.length;
+    if (!c.use.length || c.use.some(i => !u.topics[i])) bad(w, '쓰는 개념 번호'); if (!c.fig) bad(w, '그림 없음'); else pics(c.fig, w);
+    if (c.ex.length !== 3 || c.ex.some(e => e.steps.length < 2)) bad(w, '문제 3개와 풀이 두 줄 이상'); if (c.plan.length < 2) bad(w, '계획');
+    [c.name, c.hook, c.check, c.sum, c.bad && c.bad.bad, c.bad && c.bad.good, ...c.plan].forEach(t => both(t, w)); c.ex.forEach(e => { both(e.q, w); e.steps.forEach(s => { both(s.t, w); if (s.f) both(s.f, w); }); });
+    if (n < 7 || n > 11) bad(w, '음성 줄 수 ' + n); if (c.talk.lines.filter(x => x.ask).length !== 1) bad(w, '생각할 물음은 하나'); if (c.talk.lines[0].f || c.talk.lines[0].ask || c.talk.lines[n - 1].f || c.talk.lines[n - 1].ask) bad(w, '처음과 끝은 말로'); c.talk.lines.forEach(x => sayOk(x, w)); });
+  u.essays.forEach(q => { both(q.q, q.id); if (q.fig) pics(q.fig, q.id); if (q.pts.length < 3 || q.pts.length > 4) bad(q.id, '채점 기준 ' + q.pts.length); q.pts.forEach(p => both(p, q.id)); if (!q.model) return bad(q.id, '모범 답안 없음'); both(q.model, q.id); if (q.model.ko.length < 120 || q.model.en.length < 200) bad(q.id, '모범 답안이 짧음'); if (u.tasks.some(t => t.q.en === q.q.en)) bad(q.id, '서술형 중복'); });
+  if (u.essays.length) { if ('TCA'.split('').some(c => u.essays.filter(q => q.cat === c).length < 3)) bad(u.id, '새 서술형 영역 치우침'); if (u.topics.some((t, i) => !u.essays.some(q => q.topic === i))) bad(u.id, '새 서술형 없는 주제'); }
+}
 if (process.argv.includes('-v')) console.log('음성 설명 ' + talks + '개');
 const v = globalThis.APP_VERSION || (globalThis.window && window.APP_VERSION), top = (read('CHANGELOG.md').match(/v(\d+\.\d+\.\d+)/) || [])[1];
 if (v !== top) bad('버전', v + ' ≠ ' + top);

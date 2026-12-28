@@ -187,6 +187,7 @@ sub{font-size:.7em}.key{border-style:solid;background:#fff}
 @media print{.toc{display:none}}
 /* 실전 시험 화면의 단원 시험 */
 .tabs button{word-break:keep-all}
+.elist{padding:0;list-style:none}.elist button{display:block;width:100%;text-align:left;margin:8px 0;padding:12px 14px;font-weight:500;line-height:1.6}.apply .sol,.concept .sol{margin:10px 0}
 .xunits{margin-top:12px;border:2px solid var(--line);border-radius:14px;padding:10px 14px;text-align:left}.xunits summary{cursor:pointer;font-weight:800}.xunits summary small{font-weight:400}.xunit{margin-top:14px}.sets[data-unit]{grid-template-columns:repeat(3,1fr)}.sets[data-unit] button,.sets[data-unit] button:last-child:nth-child(odd){grid-column:auto;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:10px 4px;min-width:0}
 /* 선생님 음성 설명 (js/talk.js) */
 .talk{margin:10px 0 14px}.talk small{font-weight:400;opacity:.9}.tbox{border:3px solid #b98a5a;border-radius:20px;overflow:hidden;background:#fffdf6}

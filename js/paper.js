@@ -6,6 +6,7 @@
   const side = (s, i) => s.replace(/\[([^\[\]~]*)~([^\[\]]*)\]/g, (_, a, b) => (i ? b : a));
   const two = s => { const p = s.split(' // '); return p.length > 1 ? L(side(p[0], 0).trim(), side(p[1], 1).trim()) : L(side(s, 0).trim(), side(s, 1).trim()); };
   const figOf = s => { const i = s.indexOf(' '), v = two(s.slice(i + 1)); return { kind: s.slice(0, i), ko: v.ko, en: v.en }; };
+  MS.paperText = { two, figOf };
   MS.units.forEach(u => { u.figs = []; u.tasks = []; });
 
   /* 손으로 쓴 그림 문제 */
@@ -193,7 +194,7 @@
   MS.examPaper = (course, kind, n) => { const k = (kind === 'fin' ? '' : kind) + course, c = cache[k] || (cache[k] = series(course, kind, k)); return JSON.parse(JSON.stringify(c[n])); };
   MS.randomPaper = (course, kind) => sets(course, kind, 1)[0];
   /* 서술형 연습: 탐구·의사소통·적용 하나씩 + 계산 1 */
-  MS.writtenPaper = id => { const u = unit(id), W = shuffle(u.tasks), g = nums([u], 2).slice(0, 1), short = 'TCA'.split('').map(c => W.find(w => w.cat === c)); return { mc: [], match: null, short, calc: g.map(v => draw(v, new Set())).filter(Boolean) }; };
+  MS.writtenPaper = id => { const u = unit(id), W = shuffle(u.tasks.concat(u.essays || [])), g = nums([u], 2).slice(0, 1), short = 'TCA'.split('').map(c => W.find(w => w.cat === c)); return { mc: [], match: null, short, calc: g.map(v => draw(v, new Set())).filter(Boolean) }; };
   /* 배점: 객관식·짝 1점, 서술형은 기준 수, 계산 4점(적용 3 + 기호·단위·표현의 의사소통 1) */
   MS.CATS = { K: L('지식과 이해', 'Knowledge / Understanding'), T: L('사고와 탐구', 'Thinking / Investigation'), C: L('의사소통', 'Communication'), A: L('적용', 'Application') };
   MS.paperMarks = p => { const o = { K: 0, T: 0, C: 0, A: 0 }; p.mc.forEach(q => { o[q.cat]++; }); if (p.match) o.K += p.match.terms.length; p.short.forEach(q => { o[q.cat] += q.pts.length; }); o.A += p.calc.length * 3; o.C += p.calc.length; return o; };
