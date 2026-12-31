@@ -5,7 +5,7 @@ header{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px 14px;b
 #brand{display:flex;align-items:center;gap:6px;font-weight:800;font-size:1.2em;text-decoration:none;color:#fff;margin-right:auto}
 .logo{width:44px;height:44px;flex:none}
 #me .ava{width:48px;height:50px;display:block}#user{max-width:120px}
-#update{width:100%;background:#ffc83d;color:#27304a;font-weight:800}#update[hidden]{display:none}
+#update,#install{width:100%;background:#ffc83d;color:#27304a;font-weight:800}#install{background:#fff}#update[hidden],#install[hidden]{display:none}
 nav{display:flex;gap:6px;width:100%}
 nav a{flex:1;text-align:center;color:#fff;text-decoration:none;font-size:.82em;border-radius:14px;padding:4px}
 nav a i{display:block;font-style:normal;font-size:1.5em}nav a.on{background:#fff;color:var(--accent);font-weight:800}

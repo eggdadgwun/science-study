@@ -29,6 +29,13 @@
 
 기록은 이 기기의 브라우저에만 저장됩니다.
 
+## 앱으로 설치
+
+- 안드로이드 Chrome, 컴퓨터 Chrome·Edge: 홈 화면의 "📲 앱으로 설치하기" 단추, 또는 브라우저 메뉴의 설치
+- 아이폰: Safari의 공유 단추 → 홈 화면에 추가 (기록은 Safari와 따로 저장됨)
+
+한 번 열면 모든 파일이 기기에 저장되어 인터넷 없이도 열립니다.
+
 ## 파일
 
 - `js/content/*.js` 단원 글과 문제. 쓰는 형식은 `js/parse.js` 맨 위에 있습니다.
@@ -45,9 +52,10 @@
 - `js/content/formula.js` 시험지 공식표 (계산 문제를 넣으면 필요한 공식도 여기에)
 - `js/pics3.js` 시험 그림(그래프, 표, 번호 붙은 그림), `js/pics.js` 개념 그림, `js/pics2.js` 풀이 그림, `js/scene.js` 만화와 장면
 - `js/app.js` 화면
+- `manifest.webmanifest` 앱 이름과 아이콘, `sw.js` 오프라인 저장, `js/install.js` 설치 단추, `js/update.js` 새 버전으로 바꾸기
 - `tests/test.mjs` 검사: `node tests/test.mjs`
 
-새 버전을 낼 때는 `js/version.js`와 `CHANGELOG.md`의 숫자를 함께 올립니다.
+새 버전을 낼 때는 `js/version.js`와 `CHANGELOG.md`의 숫자를 함께 올립니다. 숫자를 올리지 않으면 이미 연 기기에는 바뀐 내용이 가지 않습니다.
 
 ## 교육과정 근거
 

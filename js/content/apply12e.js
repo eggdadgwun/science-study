@@ -16,9 +16,9 @@ S 겨울 밤하늘에서 시리우스는 가장 밝은 별이고, 리겔은 그�
 ? 두 별은 모두 푸른 흰색이고 표면 온도도 비슷해요. 그런데도 리겔이 훨씬 센 까닭은 무엇일까요? // Both stars are blue-white with similar surface temperatures. Why is Rigel so much more powerful?
 > L ∝ R²T⁴ → T가 비슷하면 R 차이 || L ∝ R²T⁴ → similar T, so R differs :: 같은 온도라면 겉넓이가 넓을수록 빛을 많이 내요. // At the same temperature, more surface gives more light.
 > √2300 ≈ 48배 || √2300 ≈ 48 times :: 리겔은 시리우스보다 수십 배 큰 초거성이에요. // Rigel is a supergiant, tens of times larger than Sirius.
-? 리겔의 시차는 오차가 ±0.0005″예요. 시리우스보다 거리를 믿기 어려운 까닭을 숫자로 보이세요. // Rigel's parallax has an uncertainty of ±0.0005″. Show with numbers why its distance is less certain than that of Sirius.
-> 0.0005 ÷ 0.0038 = 13% :: 거리도 13%쯤, 곧 ±35 pc가 불확실해요. // The distance is uncertain by about 13%, or ±35 pc.
-> 0.0005 ÷ 0.379 = 0.1% :: 같은 오차라도 시차가 크면 거의 문제가 안 돼요. 그래서 먼 별에는 다른 방법을 함께 써요. // The same error hardly matters when the parallax is large. So distant stars need other methods too.
+? 리겔의 시차는 오차가 ±0.0003″예요. 시리우스보다 거리를 믿기 어려운 까닭을 숫자로 보이세요. // Rigel's parallax has an uncertainty of ±0.0003″. Show with numbers why its distance is less certain than that of Sirius.
+> 0.0003 ÷ 0.0038 = 8% :: 거리도 8%쯤, 곧 ±21 pc가 불확실해요. // The distance is uncertain by about 8%, or ±21 pc.
+> 0.0003 ÷ 0.379 = 0.08% :: 같은 오차라도 시차가 크면 거의 문제가 안 돼요. 그래서 먼 별에는 다른 방법을 함께 써요. // The same error hardly matters when the parallax is large. So distant stars need other methods too.
 ! 등급이 클수록 밝다고 하기 → 등급은 작을수록 밝아요. −6.97이 1.43보다 훨씬 밝아요 // A larger magnitude is brighter → Smaller is brighter, so −6.97 far outshines 1.43
 * 별의 진짜 밝기를 알려면 거리부터 알아야 해요. // To know a star's true brightness, first find its distance.
 ---
@@ -122,14 +122,14 @@ $ M = 1.90×10²⁷ kg :: 숫자를 넣으면 지구의 318배예요! // Put in 
 : 정리할게요. 주기를 초로 바꾸고, 거리는 세제곱, 주기는 제곱이에요. // To sum up, change the period to seconds, cube the distance, and square the period.
 # 소행성을 살짝 밀어 지구 구하기 // Saving Earth with a gentle push
 k 3
-~tab [무엇~What] | [값~Value] ; [우주선의 질량~Mass of spacecraft] | 570 kg ; [부딪히는 속력~Impact speed] | 6.1 km/s ; [소행성의 질량~Mass of asteroid] | 4.3×10⁹ kg ; [잰 속도 변화~Measured change in velocity] | 2.7 mm/s
-S 2022년에 DART 우주선이 지름 160 m쯤인 소행성 디모르포스에 일부러 부딪혔어요. 위험한 소행성을 비켜 가게 할 수 있는지 알아본 시험이에요. 값은 어림한 것이에요. // In 2022 the DART spacecraft crashed on purpose into Dimorphos, an asteroid about 160 m wide. It tested whether a dangerous asteroid could be nudged aside. The values are approximate.
+~tab [무엇~What] | [값~Value] ; [우주선의 질량~Mass of spacecraft] | 580 kg ; [부딪히는 속력~Impact speed] | 6.1 km/s ; [소행성의 질량~Mass of asteroid] | 4.3×10⁹ kg ; [잰 속도 변화~Measured change in velocity] | 2.7 mm/s
+S 2022년에 DART 우주선이 지름 150 m쯤인 소행성 디모르포스에 일부러 부딪혔어요. 위험한 소행성을 비켜 가게 할 수 있는지 알아본 시험이에요. 값은 어림한 것이에요. // In 2022 the DART spacecraft crashed on purpose into Dimorphos, an asteroid about 150 m wide. It tested whether a dangerous asteroid could be nudged aside. The values are approximate.
 ? 우주선이 박히기만 했다면 속도가 얼마나 변했을지 구하고, 잰 값과 견주어 무엇이 더 일어났는지 추론해 보세요. // Find the velocity change if the craft had simply stuck in, compare it with the measured value, and infer what else happened.
 - 운동량 보존을 쓴다 // Use conservation of momentum
 - 예측과 측정을 견준다 // Compare prediction and measurement
-> 570 × 6100 = 3.5×10⁶ kg·m/s :: 우주선이 가져온 운동량이에요. // This is the momentum the craft brought.
-> Δv = 3.5×10⁶ ÷ 4.3×10⁹ = 0.81 mm/s :: 소행성의 질량이 훨씬 커서 변화는 작아요. // The asteroid is so massive that the change is tiny.
-> 2.7 ÷ 0.81 = 3.3배 || 2.7 ÷ 0.81 = 3.3 times :: 충돌로 튀어나간 돌조각이 로켓의 기체처럼 뒤로 날아가며 더 밀었어요. // Rock blasted backward acted like rocket exhaust and pushed even more.
+> 580 × 6100 = 3.54×10⁶ kg·m/s :: 우주선이 가져온 운동량이에요. // This is the momentum the craft brought.
+> Δv = 3.54×10⁶ ÷ 4.3×10⁹ = 0.82 mm/s :: 소행성의 질량이 훨씬 커서 변화는 작아요. // The asteroid is so massive that the change is tiny.
+> 2.7 ÷ 0.82 = 3.3배 || 2.7 ÷ 0.82 = 3.3 times :: 충돌로 튀어나간 돌조각이 로켓의 기체처럼 뒤로 날아가며 더 밀었어요. // Rock blasted backward acted like rocket exhaust and pushed even more.
 ^ 정말 튀어나온 먼지 꼬리가 수천 km나 뻗은 것을 망원경으로 봤어요. 더 밀린 까닭과 맞아요. // Telescopes really saw a tail of dust thousands of kilometres long, which fits the extra push.
 ? 겨우 2.7 mm/s로 지구를 구할 수 있을까요? 지구에 닿기 10년 전에 밀었다고 하고 비켜 간 거리를 어림해 보세요. // Can a mere 2.7 mm/s save Earth? Estimate the miss distance if the push comes 10 years before impact.
 > 0.0027 × 3.16×10⁸ = 8.5×10⁵ m = 850 km :: 10년은 3.16×10⁸초예요. 단순하게 속도와 시간을 곱한 값이에요. // Ten years is 3.16×10⁸ s. This simply multiplies speed by time.
@@ -141,11 +141,11 @@ S 2022년에 DART 우주선이 지름 160 m쯤인 소행성 디모르포스에 �
 * 작은 밀기에 긴 시간을 곱하면 큰 거리가 돼요. // A small push times a long time makes a large distance.
 ---
 : 2022년, 인류는 처음으로 천체의 길을 일부러 바꿨어요. 자동판매기만 한 우주선으로 축구장보다 큰 소행성을 들이받은 거예요. // In 2022, humans changed the path of a space rock on purpose for the first time. A craft the size of a vending machine hit an asteroid larger than a football field.
-$ Δv = 0.81 mm/s :: 그냥 박히기만 했다면 속도는 1초에 0.81밀리미터 변해요. 개미보다 느리죠. // If it had simply stuck in, the change would be 0.81 millimetres per second, slower than an ant.
+$ Δv = 0.82 mm/s :: 그냥 박히기만 했다면 속도는 1초에 0.82밀리미터 변해요. 개미보다 느리죠. // If it had simply stuck in, the change would be 0.82 millimetres per second, slower than an ant.
 ? 그런데 실제로는 2.7이 변했어요. 나머지는 어디에서 왔을까요? // But the real change was 2.7. Where did the rest come from?
 : 충돌로 돌조각이 뒤로 뿜어져 나갔어요. 로켓이 기체를 뿜고 나아가는 것과 같아요. // The crash blasted rock backward, just as a rocket moves forward by throwing out gas.
 $ 2.7 mm/s × 10 y = 850 km :: 이렇게 작은 변화도 10년이 지나면 850킬로미터가 돼요. // Even this tiny change becomes 850 kilometres after ten years.
-: 지구를 완전히 비켜 가려면 조금 더 필요해요. 더 일찍 하거나 여러 번 하면 되죠. // To miss Earth completely we need a bit more, so we go earlier or hit it several times.
+: 지구를 완전히 비켜 가려면 일곱 배 넘게 더 필요해요. 더 일찍 하거나 여러 번 하면 되죠. // To miss Earth completely we need more than seven times that, so we go earlier or hit it several times.
 : 그래서 지구를 지키는 첫 번째 일은 폭탄이 아니라, 하늘을 살피며 소행성을 일찍 찾는 거예요. // So the first job in protecting Earth is not building bombs. It is searching the sky and finding asteroids early.
 : 정리할게요. 운동량 보존으로 작은 변화를 구하고, 시간을 곱하세요. 시간이 가장 센 무기예요. // To sum up, use momentum to find the small change, then multiply by time. Time is our strongest weapon.
 # 붉은 별 곁의 따뜻한 행성 // A warm planet beside a red star
@@ -207,19 +207,19 @@ $ 92.88% → 75.0,  92.75% → 76.4 :: 위쪽 재는 7500만 년, 아래쪽 재�
 : 정리할게요. 재는 나이를 알려 주고, 층의 순서는 화석의 자리를 알려 줘요. 둘을 함께 써야 해요. // To sum up, ash gives the ages, and the order of layers gives the fossil's place. You need both.
 # 얇은 진흙층이 말한 충돌의 크기 // What a thin clay layer says about an impact
 k 3,1
-~tab [무엇~What] | [값~Value] ; [진흙층의 이리듐~Iridium in the clay] | 8.0×10⁻⁴ g/m² ; [지구의 겉넓이~Earth's surface area] | 5.1×10¹⁴ m² ; [운석 속 이리듐~Iridium in meteorites] | [100만분의 0.50~0.50 parts per million] ; [운석의 밀도~Density of meteorites] | 3000 kg/m³
+~tab [무엇~What] | [값~Value] ; [진흙층의 이리듐~Iridium in the clay] | 5.5×10⁻⁴ g/m² ; [지구의 겉넓이~Earth's surface area] | 5.1×10¹⁴ m² ; [운석 속 이리듐~Iridium in meteorites] | [100만분의 0.50~0.50 parts per million] ; [운석의 밀도~Density of meteorites] | 3000 kg/m³
 S 6600만 년 전의 지층에는 세계 어디에나 얇은 진흙층이 있어요. 이 층에는 땅에 드문 금속 이리듐이 많아요. 이 층 위로는 공룡의 화석이 나오지 않아요. // All over the world, rocks from 66 million years ago contain a thin layer of clay. It is rich in iridium, a metal rare in Earth's crust. Above it, no dinosaur fossils are found.
 ? 이리듐이 모두 소행성에서 왔다고 하고, 소행성의 지름을 어림해 보세요. // Assume all the iridium came from an asteroid, and estimate its diameter.
 - 온 지구에 쌓인 이리듐의 질량을 구한다 // Find the total mass of iridium around the world
 - 운석 속의 비율로 소행성의 질량을 구한다 // Use the share in meteorites to get the asteroid's mass
-> 8.0×10⁻⁴ × 5.1×10¹⁴ = 4.1×10¹¹ g :: 넓이마다의 양에 지구의 겉넓이를 곱해요. // Multiply the amount per area by Earth's surface.
-> 4.1×10¹¹ ÷ 5.0×10⁻⁷ = 8.2×10¹⁷ g = 8.2×10¹⁴ kg :: 이리듐은 100만분의 0.50뿐이니 전체는 200만 배예요. // Iridium is only 0.50 parts per million, so the whole is 2 million times more.
-> V = 8.2×10¹⁴ ÷ 3000 = 2.7×10¹¹ m³ :: 질량을 밀도로 나눠요. // Divide mass by density.
-> r = ∛(3V÷4π) = 4.0×10³ m → 지름 약 8 km || r = ∛(3V÷4π) = 4.0×10³ m → about 8 km across :: 에베레스트산만 한 돌이에요. // A rock the size of Mount Everest.
-^ 멕시코 칙술루브에서 찾은 같은 나이의 구덩이는 지름이 180 km쯤이에요. 보통 구덩이는 10~20배 크니 8~18 km인 소행성과 맞아요. // The crater of the same age at Chicxulub, Mexico, is about 180 km wide. Craters are usually 10 to 20 times wider than the object, so this fits an asteroid of 8 to 18 km.
+> 5.5×10⁻⁴ × 5.1×10¹⁴ = 2.8×10¹¹ g :: 넓이마다의 양에 지구의 겉넓이를 곱해요. // Multiply the amount per area by Earth's surface.
+> 2.8×10¹¹ ÷ 5.0×10⁻⁷ = 5.6×10¹⁷ g = 5.6×10¹⁴ kg :: 이리듐은 100만분의 0.50뿐이니 전체는 200만 배예요. // Iridium is only 0.50 parts per million, so the whole is 2 million times more.
+> V = 5.6×10¹⁴ ÷ 3000 = 1.9×10¹¹ m³ :: 질량을 밀도로 나눠요. // Divide mass by density.
+> r = ∛(3V÷4π) = 3.6×10³ m → 지름 약 7 km || r = ∛(3V÷4π) = 3.6×10³ m → about 7 km across :: 높은 산 하나만 한 돌이에요. // A rock the size of a high mountain.
+^ 멕시코 칙술루브에서 찾은 같은 나이의 구덩이는 지름이 180 km쯤이에요. 보통 구덩이는 10~20배 크니 소행성은 9~18 km예요. 우리 값이 조금 작은 것은 이리듐이 모두 이 층에 쌓이지는 않았기 때문일 수 있어요. // The crater of the same age at Chicxulub, Mexico, is about 180 km wide. Craters are usually 10 to 20 times wider than the object, so the asteroid was 9 to 18 km. Our value may be a little small because not all the iridium settled in this layer.
 ? 이리듐이 두 배 넓게가 아니라 두 배 많이 쌓였다면 지름도 두 배일까요? // If there were twice as much iridium, would the diameter be twice as large?
 > 질량 × 2 → 지름 × ∛2 = 1.26 || mass × 2 → diameter × ∛2 = 1.26 :: 부피는 지름의 세제곱에 비례해요. // Volume grows with the cube of the diameter.
-> 8 km → 10 km :: 그래서 이리듐의 양이 조금 틀려도 지름은 크게 틀리지 않아요. // So even if the iridium amount is somewhat off, the diameter is not far wrong.
+> 7 km → 9 km :: 그래서 이리듐의 양이 조금 틀려도 지름은 크게 틀리지 않아요. // So even if the iridium amount is somewhat off, the diameter is not far wrong.
 ? “화산이 이리듐을 뿜었을 수도 있다”는 반론이 있어요. 충돌을 뒷받침할 다른 증거를 들어 보세요. // Some object, “Volcanoes could also release iridium.” What other evidence supports an impact?
 > 충격 석영과 유리 알갱이 || shocked quartz and glass beads :: 화산에서는 볼 수 없는 아주 큰 압력의 흔적이에요. // They record pressures far beyond any volcano.
 > 같은 나이의 큰 구덩이 || a large crater of the same age :: 증거 여럿이 한곳을 가리켜요. 같은 때 인도의 큰 화산도 환경을 나쁘게 했을 수 있어요. // Several lines of evidence point the same way. Huge eruptions in India may also have harmed the environment at that time.
@@ -229,10 +229,10 @@ S 6600만 년 전의 지층에는 세계 어디에나 얇은 진흙층이 있어
 : 손가락 너비의 진흙층이 있어요. 그 아래에는 공룡이 있고, 그 위에는 한 마리도 없어요. // There is a layer of clay no thicker than a finger. Below it are dinosaurs. Above it, not one.
 : 이 진흙에는 이리듐이 많아요. 땅에는 드물지만 운석에는 흔한 금속이죠. // This clay is full of iridium, a metal that is rare on Earth but common in meteorites.
 ? 이 조금의 금속으로 소행성의 크기를 알 수 있을까요? // Can this trace of metal tell us how big the asteroid was?
-$ 4.1×10¹¹ g :: 온 세계에 쌓인 양을 더하면 이리듐만 41만 톤이에요. // Add up what fell all over the world, and it is 410 thousand tonnes of iridium alone.
-$ 8.2×10¹⁴ kg :: 운석에는 이리듐이 100만분의 0.5뿐이니, 소행성 전체는 그 200만 배예요. // Meteorites are only half a millionth iridium, so the whole asteroid had 2 million times more mass.
-$ 지름 ≈ 8 km || diameter ≈ 8 km :: 밀도로 나누어 공으로 만들면 지름이 8킬로미터예요. 산 하나가 날아온 거예요! // Divide by the density and shape it into a ball. It is 8 kilometres across. A mountain fell from the sky!
-: 나중에 멕시코에서 꼭 맞는 구덩이가 발견되었어요. 예측이 맞은 거예요. // Later, a crater of the right size and age was found in Mexico. The prediction was right.
+$ 2.8×10¹¹ g :: 온 세계에 쌓인 양을 더하면 이리듐만 28만 톤이에요. // Add up what fell all over the world, and it is 280 thousand tonnes of iridium alone.
+$ 5.6×10¹⁴ kg :: 운석에는 이리듐이 100만분의 0.5뿐이니, 소행성 전체는 그 200만 배예요. // Meteorites are only half a millionth iridium, so the whole asteroid had 2 million times more mass.
+$ 지름 ≈ 7 km || diameter ≈ 7 km :: 밀도로 나누어 공으로 만들면 지름이 7킬로미터예요. 산 하나가 날아온 거예요! // Divide by the density and shape it into a ball. It is 7 kilometres across. A mountain fell from the sky!
+: 나중에 멕시코에서 나이가 같은 큰 구덩이가 발견되었어요. 정말 충돌이 있었던 거예요. // Later, a huge crater of the same age was found in Mexico. There really was an impact.
 : 공룡은 돌에 맞아 죽은 것이 아니에요. 먼지가 햇빛을 가려 먹을 것이 사라졌어요. // The dinosaurs were not all struck by rock. Dust blocked the sunlight, and their food disappeared.
 : 정리할게요. 작은 것을 정확하게 재고 지구만큼 키우면, 아무도 보지 못한 일을 알 수 있어요. // To sum up, measure something small with care, scale it up to the size of Earth, and you can learn what no one ever saw.
 # 호수 바닥의 꽃가루 달력 // The pollen calendar at the bottom of a lake
@@ -388,7 +388,7 @@ $ 40 − 7.5 = 32.5 s :: 40초예요. 그러니 32초의 시간이 생겨요. �
 : 정리할게요. 경보가 울리는 때와 S파가 닿는 때를 따로 구하고, 빼세요. // To sum up, find when the alarm rings and when the S waves arrive, then subtract.
 # 섬들이 적어 놓은 판의 속력 // The speed of a plate, written in islands
 k 2,4
-~gr [활화산에서의 거리 (km)~distance from active volcano (km)] ; [섬의 나이 (백만 년)~age of island (million years)] ; [하와이의 섬들~Hawaiian islands]= 0,0.4 180,1.6 350,3.2 520,5.1
+~gr [활화산에서의 거리 (km)~distance from active volcano (km)] ; [섬의 나이 (백만 년)~age of island (million years)] ; [하와이의 섬들~Hawaiian islands]= 0,0.4 220,1.3 350,3.2 520,5.1
 S 하와이의 섬들은 한 줄로 늘어서 있어요. 남동쪽 끝의 섬에서만 화산이 타오르고, 북서쪽으로 갈수록 섬은 늙고 낮아요. 자료는 어림한 값이에요. // The Hawaiian islands lie in a line. Only the island at the southeast end has active volcanoes, and the islands get older and lower toward the northwest. The data are approximate.
 ? 그래프로 태평양판이 해마다 몇 cm씩 어느 쪽으로 움직이는지 구해 보세요. // Use the graph to find how many centimetres a year the Pacific plate moves, and in which direction.
 - 마그마가 솟는 곳은 제자리이고 판이 움직인다고 본다 // Assume the magma source stays put while the plate moves

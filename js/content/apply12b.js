@@ -333,9 +333,9 @@ S 표류하는 사람이 목이 말라 바닷물 1.0 L를 마셨어요. 몸은 �
 ? 이때 ADH는 늘까요, 줄까요? 집합관에서 일어나는 일을 써 보세요. // Does ADH rise or fall now? Describe what happens in the collecting duct.
 > 피가 진해짐 → ADH 늘어남 || blood more concentrated → more ADH :: 시상 하부가 농도를 알아채고 뇌하수체가 ADH를 내보내요. // The hypothalamus senses it, and the pituitary releases ADH.
 > 집합관의 물 통로 늘어남 → 진하고 적은 오줌 || more water channels → little, concentrated urine :: 물을 가장 많이 거두어들여도 소금이 끌고 나가는 물은 막지 못해요. // Even at its best, this cannot stop the water that the salt drags out.
-? 바다에 사는 어떤 고래는 1 L에 소금이 45 g 넘게 든 오줌을 만들 수 있어요. 헨레 고리의 어떤 점이 다를까요? // Some whales can make urine with over 45 g of salt per litre. How might their loops of Henle differ?
+? 사막에 사는 캥거루쥐는 사람보다 4배쯤 진한 오줌을 만들어요. 소금도 1 L에 80 g까지 담는다고 보면 바닷물을 마셔도 될까요? 헨레 고리의 어떤 점이 다를까요? // Desert kangaroo rats make urine about 4 times as concentrated as ours. If it could hold 80 g of salt per litre, could they drink seawater? How might their loops of Henle differ?
 > 긴 고리 → 속질이 더 진함 || long loops → saltier medulla :: 고리가 길수록 콩팥 속에 소금이 진하게 쌓여요. // The longer the loop, the more salt builds up inside the kidney.
-> 35 ÷ 45 ≈ 0.78 L < 1.0 L → 물을 얻음 || 35 ÷ 45 ≈ 0.78 L < 1.0 L → gains water :: 집합관을 지나며 물이 더 많이 빠져나와 오줌이 진해져요. // More water leaves the collecting duct on the way, making stronger urine.
+> 35 ÷ 80 ≈ 0.44 L < 1.0 L → 물을 얻음 || 35 ÷ 80 ≈ 0.44 L < 1.0 L → gains water :: 집합관을 지나며 물이 더 많이 빠져나와 오줌이 진해져요. // More water leaves the collecting duct on the way, making stronger urine.
 ! 물이니까 조금은 도움이 된다고 하기 → 오줌보다 짠 물은 마실수록 몸의 물을 줄여요 // It is water, so a little must help → Water saltier than your urine leaves you with less
 * 오줌을 얼마나 진하게 만들 수 있느냐가 마실 수 있는 물을 정해요. // How concentrated your urine can be decides what water you can drink.
 ---
