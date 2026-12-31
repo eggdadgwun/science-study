@@ -80,6 +80,7 @@ details.good{background:var(--good)}details.bad{background:var(--bad)}summary{cu
 .fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.25;margin:0 3px;font-size:.92em}
 .fr>span:first-child{border-bottom:2px solid currentColor}.fr>span{padding:0 4px}
 .ov{border-top:2px solid currentColor;padding:0 2px}
+.ov:has(.fr){display:inline-block;padding-top:3px;vertical-align:middle}
 @media(max-width:480px){.hero .mascot{width:70px;height:76px}.ring{width:64px;height:64px}.ring span{width:48px;height:48px;font-size:1em}.choices{grid-template-columns:1fr}.badges,.tiles{grid-template-columns:repeat(2,1fr)}.garden{gap:1px;padding:8px 2px 6px}.garden small{font-size:.68em}.cal{gap:3px}.tabs button{font-size:.85em}}
 
 .say{display:flex;gap:8px;align-items:center}.say .mascot{width:64px;height:70px}.say .bubble{flex:1;background:#eef1ff;font-size:1.08em;line-height:1.7;margin:0}
@@ -133,7 +134,7 @@ sub{font-size:.7em}.key{border-style:solid;background:#fff}
 .exam1+.exam1{margin-top:18px;padding-top:14px;border-top:2px dashed #e3e6f5}
 .tabs.parts{display:grid;grid-template-columns:repeat(3,1fr)}.tabs.parts button{min-width:0}
 .steps-why{list-style:none;margin:10px 0;padding:0}.steps-why li{position:relative;padding:0 0 22px;text-align:center}.steps-why li:not(:last-child)::after{content:'↓';position:absolute;left:0;right:0;bottom:0;line-height:20px;color:#8d99b8;font-weight:700}.steps-why li:last-child{padding-bottom:4px}
-.steps-why small{display:block;color:#b34700;font-size:.92em;line-height:1.5;margin-bottom:4px}.steps-why div{background:#fff;border:2px solid #d5def2;border-radius:14px;padding:8px 10px;font-weight:700;line-height:1.9;overflow-x:auto}.steps-why .say{font-weight:600;line-height:1.7}
+.steps-why small{display:block;color:#b34700;font-size:.92em;line-height:1.5;margin-bottom:4px}.steps-why div{background:#fff;border:2px solid #d5def2;border-radius:14px;padding:8px 10px;font-weight:700;line-height:1.9;overflow-x:auto}.steps-why .say{display:block;font-weight:600;line-height:1.7}
 .from{background:#fff7e0;border-radius:14px;padding:10px 14px}.from p{margin:4px 0 0}
 /* 먼저 알아 둘 말과 기호 */
 .first .open{background:#eef6ff;border-radius:14px;padding:10px 14px;margin:8px 0}.first h5{font-size:1.02em;margin:16px 0 6px}
@@ -200,3 +201,10 @@ sub{font-size:.7em}.key{border-style:solid;background:#fff}
 /* 시험지의 응용·심화 표시 */
 .tier{display:inline-block;border:1px solid #111;border-radius:4px;padding:0 6px;font-size:.78em;font-weight:700;vertical-align:.08em}
 @media(max-width:480px){:lang(en) .tabs:has([data-tab="deep"]){display:grid;grid-template-columns:repeat(3,1fr)}}
+
+/* 개념 더 깊이, 수식 완전 풀이 (js/prove.js) */
+.qa{border-top:1px solid #d5def2;padding:10px 0 4px}.qa:first-of-type{border-top:0;padding-top:0}.qa h5{margin:0 0 4px;font-size:1.04em;line-height:1.5;color:#0b6b52}.qa p{margin:0 0 6px;line-height:1.8}
+.proof>.ex{text-align:center;font-weight:700;font-size:1.12em;overflow-x:auto}.proof h5{margin:16px 0 6px;font-size:1.04em}
+.psteps{list-style:none;counter-reset:p;margin:0;padding:0}.psteps li{counter-increment:p;position:relative;padding:0 0 14px 40px;min-height:30px}.psteps li::before{content:counter(p);position:absolute;left:0;top:4px;width:26px;height:26px;border-radius:50%;background:#0f8a6a;color:#fff;font-weight:800;font-size:.86em;line-height:26px;text-align:center}.psteps li:not(:last-child)::after{content:'';position:absolute;left:12px;top:34px;bottom:0;width:2px;background:#cfe9df}
+.pf{background:#fff;border:2px solid #d5def2;border-radius:12px;padding:6px 12px;font-weight:700;line-height:2.1;overflow-x:auto;overflow-wrap:anywhere}.psteps p{margin:6px 0 0;line-height:1.75}
+.pnote{border-radius:12px;padding:8px 14px;margin:8px 0;background:#eef1ff}.pnote p{margin:2px 0 0;line-height:1.75;overflow-wrap:anywhere}.pn-unit{background:#eaf7f1}.pn-scale{background:#fff6d6}.pn-warn{background:#ffeef0}
