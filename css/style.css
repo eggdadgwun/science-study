@@ -199,3 +199,4 @@ sub{font-size:.7em}.key{border-style:solid;background:#fff}
 @media print{.talk{display:none}}
 /* 시험지의 응용·심화 표시 */
 .tier{display:inline-block;border:1px solid #111;border-radius:4px;padding:0 6px;font-size:.78em;font-weight:700;vertical-align:.08em}
+@media(max-width:480px){:lang(en) .tabs:has([data-tab="deep"]){display:grid;grid-template-columns:repeat(3,1fr)}}
