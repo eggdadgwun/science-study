@@ -189,7 +189,7 @@ sub{font-size:.7em}.key{border-style:solid;background:#fff}
 /* 실전 시험 화면의 단원 시험 */
 .tabs button{word-break:keep-all}
 .elist{padding:0;list-style:none}.elist button{display:block;width:100%;text-align:left;margin:8px 0;padding:12px 14px;font-weight:500;line-height:1.6}.apply .sol,.concept .sol{margin:10px 0}
-.xunits{margin-top:12px;border:2px solid var(--line);border-radius:14px;padding:10px 14px;text-align:left}.xunits summary{cursor:pointer;font-weight:800}.xunits summary small{font-weight:400}.xunit{margin-top:14px}.sets[data-unit]{grid-template-columns:repeat(3,1fr)}.sets[data-unit] button,.sets[data-unit] button:last-child:nth-child(odd){grid-column:auto;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:10px 4px;min-width:0}
+.xunits{margin-top:12px;border:2px solid var(--line);border-radius:14px;padding:10px 14px;text-align:left}.xunits summary{cursor:pointer;font-weight:800}.xunits summary small{font-weight:400}.xunit{margin-top:14px}
 /* 선생님 음성 설명 (js/talk.js) */
 .talk{margin:10px 0 14px}.talk small{font-weight:400;opacity:.9}.tbox{border:3px solid #b98a5a;border-radius:20px;overflow:hidden;background:#fffdf6}
 .board{background:#23473c;color:#fff;padding:12px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:12px;align-items:start}.bfig{background:#fff;color:var(--ink);border-radius:12px;padding:4px}.bfig svg{display:block;width:100%;height:auto;max-height:300px}
@@ -208,3 +208,4 @@ sub{font-size:.7em}.key{border-style:solid;background:#fff}
 .psteps{list-style:none;counter-reset:p;margin:0;padding:0}.psteps li{counter-increment:p;position:relative;padding:0 0 14px 40px;min-height:30px}.psteps li::before{content:counter(p);position:absolute;left:0;top:4px;width:26px;height:26px;border-radius:50%;background:#0f8a6a;color:#fff;font-weight:800;font-size:.86em;line-height:26px;text-align:center}.psteps li:not(:last-child)::after{content:'';position:absolute;left:12px;top:34px;bottom:0;width:2px;background:#cfe9df}
 .pf{background:#fff;border:2px solid #d5def2;border-radius:12px;padding:6px 12px;font-weight:700;line-height:2.1;overflow-x:auto;overflow-wrap:anywhere}.psteps p{margin:6px 0 0;line-height:1.75}
 .pnote{border-radius:12px;padding:8px 14px;margin:8px 0;background:#eef1ff}.pnote p{margin:2px 0 0;line-height:1.75;overflow-wrap:anywhere}.pn-unit{background:#eaf7f1}.pn-scale{background:#fff6d6}.pn-warn{background:#ffeef0}
+@media(max-width:560px){.ptop{gap:6px;flex-wrap:nowrap}.ptop button{padding:8px 6px;font-size:.8rem;flex:0 0 auto;min-width:36px}.ptop #clock{white-space:nowrap;font-size:.85rem;padding:6px 8px}}

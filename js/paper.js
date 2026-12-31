@@ -126,15 +126,19 @@
   /* 문항 묶음 → 차례로 놓기: 같은 그림을 쓰는 문항은 붙여 둠 */
   const build = (o, seen) => {
     const mc = [], add = f => { if (f && !seen.has(f.id)) { seen.add(f.id); mc.push([MS.deal(f)]); } };
-    o.pics.forEach(add);
     o.labels.forEach(a => { const p = fresh(shuffle(a)).filter(f => !seen.has(f.id)).slice(0, 2); p.forEach(f => seen.add(f.id)); if (p.length) mc.push(p.sort((x, y) => (x.id < y.id ? -1 : 1)).map(MS.deal)); });
     const num = o.nums.map(g => draw(g, seen)).filter(Boolean).map(q => [q]);
+    const hard = (o.hard || []).map(f => { seen.add(f.id); return MS.deal(f); });
+    o.pics.slice(0, Math.max(0, o.size - mc.flat().length - num.length - hard.length)).forEach(add);
     const calc = o.calc.map(g => draw(g, seen)).filter(Boolean);
     /* 글 문항은 주제마다 하나. 빈칸 그림을 쓴 주제의 짝 문항은 그림에 답이 보이므로 뺌 */
     const at = f => f.unit + ':' + f.topic, shown = new Set(mc.filter(g => g[0].grp || /:[lp]\d*/.test(g[0].id)).map(g => at(g[0]))), busy = new Set(shown);
-    while (mc.flat().length + num.length < o.size && o.text.length) { const free = f => !seen.has(f.id), j = o.text.findIndex(f => free(f) && !busy.has(at(f))), i = j >= 0 ? j : o.text.findIndex(f => free(f) && !(/:r/.test(f.id) && shown.has(at(f)))), f = o.text.splice(Math.max(0, i), 1)[0]; busy.add(at(f)); add(f); }
-    return { mc: shuffle(mc).concat(num).flat().map(q => Object.assign(q, { q: L(q.q.ko.replace(/ \([^()]* \d+\)$/, ''), q.q.en.replace(/ \([^()]* \d+\)$/, '')) }, { cat: q.cat || (q.gen !== undefined ? 'A' : 'K') })), match: match(o.terms), short: o.short, calc, minutes: o.minutes };
+    while (mc.flat().length + num.length + hard.length < o.size && o.text.length) { const free = f => !seen.has(f.id), j = o.text.findIndex(f => free(f) && !busy.has(at(f))), i = j >= 0 ? j : o.text.findIndex(f => free(f) && !(/:r/.test(f.id) && shown.has(at(f)))), f = o.text.splice(Math.max(0, i), 1)[0]; busy.add(at(f)); add(f); }
+    return { mc: shuffle(mc).concat(num).flat().concat(hard).map(q => Object.assign(q, { q: L(q.q.ko.replace(/ \([^()]* \d+\)$/, ''), q.q.en.replace(/ \([^()]* \d+\)$/, '')) }, { cat: q.cat || (q.gen !== undefined ? 'A' : 'K') })), match: match(o.terms), short: o.short, calc, minutes: o.minutes };
   };
+  /* 응용·심화 객관식: 덜 나온 것부터, 같은 시험지에서는 단원과 주제가 되도록 겹치지 않게. 여러 회차를 한꺼번에 뽑을 때는 pool에서 꺼내 묶음 안에서 겹치지 않음 */
+  const HARD = us => ({ apply: fresh(shuffle(us.flatMap(u => u.hard.filter(q => q.tier === 'apply')))), deep: fresh(shuffle(us.flatMap(u => u.hard.filter(q => q.tier === 'deep')))) });
+  const hardOf = (H, a, d) => { const got = [], pick = (W, n) => { for (; n > 0 && W.length; n--) { const cost = f => times(f) * 100 + got.filter(g => g.unit === f.unit).length * 10 + got.filter(g => g.unit === f.unit && g.topic === f.topic).length * 5; let b = 0; W.forEach((f, i) => { if (cost(f) < cost(W[b])) b = i; }); got.push(W.splice(b, 1)[0]); } }; pick(H.apply, a); pick(H.deep, d); return got; };
   const texts = us => shuffle(us.flatMap(u => u.fixed.filter(f => f.level > 0)));
   /* 온타리오 성취 평가표처럼 네 영역(K·T·C·A)을 고르게. 서술형을 뺀 부분의 점수를 먼저 세고, T·C·A 하나씩 넣은 뒤 가장 모자란 영역의 서술형부터 채움.
      지식(K)은 객관식과 짝짓기로 넉넉하므로 다른 영역이 다 떨어졌을 때만. 여러 회차는 한 문항씩 번갈아 뽑아 고르게 나눔 */
@@ -156,37 +160,41 @@
     dear = 20000; rest = 0; const hard = pick('essays', K.apply, pick('deepq', K.deep));
     dear = d0; rest = r0; return deal(shuffle(us.flatMap(u => u.tasks)), count, K.short - hard[0].length, base, hard).map(a => a.sort((x, y) => tier(x) - tier(y)));
   };
-  const base = (pics, nums, calc) => ({ T: pics, C: calc, A: nums + calc * 3 });
+  const base = (pics, nums, calc, a = 0, d = 0) => ({ T: pics + d, C: calc, A: nums + calc * 3 + a });
   /* 그림 문항: 서술형에 안 쓴 주제부터 */
   const spare = (P, short) => { const used = f => short.some(w => w.unit === f.unit && w.topic === f.topic); return P.filter(f => !used(f)).concat(P.filter(used)); };
-  MS.unitPaper = id => { const u = unit(id), N = nums([u]), c = N.findIndex(g => g[2] === 2), calc = c < 0 ? [] : N.splice(c, 1), num = N.slice(0, 1), short = deal(shuffle(u.tasks), 1, 4, base(3, num.length, calc.length))[0];
-    return build({ pics: spare(shuffle(u.figs.filter(f => !f.grp)), short).slice(0, 3), labels: groups([u]).slice(0, 1), nums: num, calc, text: texts([u]), size: 8, terms: take(terms([u]), 4), short, minutes: 45 }, new Set()); };
-  /* 단원 시험 고정 회차: 1회와 2회는 서술형이 하나도 겹치지 않고, 객관식과 용어도 되도록 겹치지 않음. 후보 가운데 가장 덜 겹치는 짝을 고름 */
-  MS.UNIT_FORMS = 2;
-  const twoForms = (id, np) => { const u = unit(id), figs = u.figs.filter(f => !f.grp), N = nums([u]), X = texts([u]), B = groups([u]), T = terms([u]), P = shuffle(figs), W = deal(shuffle(u.tasks), 2, 4, base(2, N.some(g => g[2] !== 2) || N.length > 1 ? 1 : 0, N.some(g => g[2] === 2) ? 1 : 0)), ok = p => p.mc.length === 8 && p.mc.filter(q => q.fig).length >= 5;
-    const one = (i, seen, n) => { const M = N.slice(i % (N.length || 1)).concat(N.slice(0, i % (N.length || 1))), c = M.findIndex(g => g[2] === 2), calc = c < 0 ? [] : M.splice(c, 1), rest = P.filter(f => !seen.has(f.id)), pics = spare(rest, W[i]).slice(0, n);
-      return build({ pics, labels: i ? B.slice().reverse().slice(0, 2) : B.slice(0, n > 2 ? 1 : 2), nums: M.slice(0, 1), calc, text: X.slice(), size: 8, terms: i ? T.slice(4, 8).concat(T.slice(0, Math.max(0, 8 - T.length))) : T.slice(0, 4), short: W[i], minutes: 45 }, seen); };
-    let a = one(0, new Set(), np); if (!ok(a)) a = one(0, new Set(), np + 1);
-    const used = a.mc.concat(a.calc).map(q => q.id), isPic = new Set(figs.map(f => f.id));
-    let b; for (const s of [used, used.filter(x => !isPic.has(x)), []]) for (const n of np > 3 ? [1, 2, 3] : [2, 3]) if (!b || !ok(b)) b = one(1, new Set(s), n);
-    return [a, b]; };
-  const pairCost = ([a, b]) => { const ids = p => p.mc.concat(p.calc, p.match.terms).map(q => q.id), A = new Set(ids(a));
-    return ids(b).filter(x => A.has(x)).length * 10 + [a, b].reduce((t, p) => { const m = Object.values(MS.paperMarks(p)), all = m.reduce((x, y) => x + y, 0), L = new Set(p.mc.filter(q => /:[lp]/.test(q.id)).map(q => q.topic)); return t + (p.mc.length !== 8 || p.mc.filter(q => q.fig).length < 5 ? 1e6 : 0) + (m.some(v => v < all * 0.1) ? 1e5 : 0) + Math.max(0, Math.max(...m) / all - 0.45) * 100 + (p.mc.some(q => !q.fig && /:r/.test(q.id) && L.has(q.topic)) ? 1e5 : 0); }, 0); };
-  const pairs = {};
-  MS.unitForm = (id, n) => { if (!pairs[id]) { let low = Infinity; for (let v = 0; v < 120 && low; v++) { const s = MS.seeded('unit' + id + '.' + v, () => twoForms(id, 2 + v % 3)), z = pairCost(s); if (z < low) { low = z; pairs[id] = s; } } } return JSON.parse(JSON.stringify(pairs[id][n])); };
+  /* 단원 시험: 고정 10회와 랜덤. 객관식 8 가운데 응용 1 · 심화 1, 서술형 4 가운데 응용 2.
+     둘씩 한 묶음: 묶음 안(1·2회, 3·4회 …)에서는 서술형이 겹치지 않고, 다음 묶음은 덜 나온 문항부터 씀 */
+  const UNIT = MS.UNIT = { n: 10, block: 2, size: 8, short: 4, apply: 2, deep: 0, hardA: 1, hardD: 1, terms: 4, minutes: 45 };
+  MS.UNIT_FORMS = UNIT.n;
+  const unitForms = (id, count, np) => { const u = unit(id), P = fresh(shuffle(u.figs.filter(f => !f.grp))), many = g => g.reduce((s, f) => s + times(f), 0) / g.length, B = groups([u]).sort((x, y) => many(x) - many(y)), N = nums([u]), X = fresh(texts([u])), T = fresh(terms([u])), H = HARD([u]), two = N.some(g => g[2] === 2), W = written([u], UNIT, count, base(2, N.length > (two ? 1 : 0) ? 1 : 0, two ? 1 : 0, UNIT.hardA, UNIT.hardD)), used = new Set();
+    return W.map((short, i) => { const M = N.slice(i % (N.length || 1)).concat(N.slice(0, i % (N.length || 1))), c = M.findIndex(g => g[2] === 2), calc = c < 0 ? [] : M.splice(c, 1), hard = hardOf(H, UNIT.hardA, UNIT.hardD), left = T.filter(t => !used.has(t.id)), Z = left.concat(T.filter(t => used.has(t.id))).slice(0, UNIT.terms);
+      Z.forEach(t => used.add(t.id)); const free = P.filter(f => !used.has(f.id)), pics = spare(free.length >= np ? free : free.concat(P.filter(f => used.has(f.id))), short).slice(0, np); pics.forEach(f => used.add(f.id));
+      return build({ pics, labels: (i % 2 ? B.slice().reverse() : B).slice(0, np > 2 ? 1 : 2), nums: M.slice(0, 1), calc, hard, text: X.filter(f => !used.has(f.id)).concat(X.filter(f => used.has(f.id))), size: UNIT.size, terms: Z, short, minutes: UNIT.minutes }, new Set()); }).map((p, i) => { p.mc.forEach(q => used.add(q.id)); return p; }); };
+  const ids = p => p.mc.concat(p.calc, p.match.terms).map(q => q.id), common = (a, b, f) => { const I = new Set(f(b)); return f(a).filter(x => I.has(x)).length; };
+  const flaw = p => { const m = Object.values(MS.paperMarks(p)), all = m.reduce((x, y) => x + y, 0), L = new Set(p.mc.filter(q => /:[lp]/.test(q.id)).map(q => q.topic)); return (p.mc.length !== UNIT.size || p.mc.filter(q => q.fig).length < 5 ? 1e6 : 0) + (m.some(v => v < all * 0.1 || v > all * 0.5) ? 1e5 : 0) + (p.mc.some(q => !q.fig && /:r/.test(q.id) && L.has(q.topic)) ? 1e5 : 0); };
+  /* 아무 단원이나 되도록 흠 없는 시험지를 고름 */
+  MS.unitPaper = id => { let best, low = Infinity; for (let v = 0; v < 12 && low; v++) { const p = unitForms(id, 1, 2 + v % 2)[0], z = flaw(p); if (z < low) { low = z; best = p; } } return best; };
+  const forms = {};
+  const unitSeries = id => { const all = [];
+    try { while (all.length < UNIT.n) { let S, low = Infinity;
+      for (let v = 0; v < 150 && low; v++) { const s = MS.seeded('unit' + id + '#' + all.length + '.' + v, () => unitForms(id, UNIT.block, 2 + v % 2)), z = s.reduce((t, x) => t + flaw(x) + all.reduce((r, y) => r + common(x, y, ids) ** 2 / 20 + common(x, y, p => p.short.map(q => q.id)) ** 3 * 4, 0), 0) + common(s[0], s[1], ids) ** 2 * 10; if (z < low) { low = z; S = s; } }
+      all.push(...S); S.forEach(p => p.mc.concat(p.short, p.calc, p.match.terms).forEach(q => { past[q.id] = times(q) + 1; })); } } finally { past = {}; }
+    return all; };
+  MS.unitForm = (id, n) => JSON.parse(JSON.stringify((forms[id] || (forms[id] = unitSeries(id)))[n]));
   /* 기말고사는 과목 전체, 중간고사는 앞쪽 절반 단원. 고정 10회씩. 다섯 단원이면 앞의 둘: 아직 안 배운 단원이 나오지 않게.
      block회씩 한 묶음: 묶음 안에서는 서술형·그림·용어가 겹치지 않고, 다음 묶음은 덜 나온 문항부터 씀. dear = 이미 나온 서술형을 다시 쓰는 값. 중간고사는 크게 잡아 10회 내내 서술형이 겹치지 않음. 7·8학년은 시험 기간이 없는 학년이라 이름만 '종합 평가' */
   const KIND = MS.KIND = {
-    mid: { n: 10, block: 2, dear: 4000, size: 12, short: 5, apply: 2, deep: 1, terms: 5, pics: 4, labels: 2, nums: 2, calc: 2, minutes: 60, name: L('중간고사', 'Midterm Exam'), name78: L('중간 종합 평가', 'Mid-Year Review') },
-    fin: { n: 10, block: 4, dear: 150, size: 18, short: 7, apply: 2, deep: 2, terms: 6, pics: 6, labels: 3, nums: 3, calc: 2, minutes: 90, name: L('기말고사', 'Final Exam'), name78: L('학년말 종합 평가', 'Year-End Review') }
+    mid: { n: 10, block: 2, dear: 4000, size: 12, short: 5, apply: 2, deep: 1, hardA: 2, hardD: 1, terms: 5, pics: 4, labels: 2, nums: 2, calc: 2, minutes: 60, name: L('중간고사', 'Midterm Exam'), name78: L('중간 종합 평가', 'Mid-Year Review') },
+    fin: { n: 10, block: 4, dear: 150, size: 18, short: 7, apply: 2, deep: 2, hardA: 3, hardD: 2, terms: 6, pics: 6, labels: 3, nums: 3, calc: 2, minutes: 90, name: L('기말고사', 'Final Exam'), name78: L('학년말 종합 평가', 'Year-End Review') }
   };
   MS.kindName = (course, kind) => KIND[kind][/^g[78]$/.test(course) ? 'name78' : 'name'];
   MS.examUnits = (course, kind) => { const us = MS.units.filter(u => u.course === course); return kind === 'mid' ? us.slice(0, Math.floor(us.length / 2)) : us; };
   /* 한 문항도 안 나온 단원이 있으면 글 문항 하나를 그 단원 것으로 바꿈 */
-  const cover = (p, us, X, seen) => { us.forEach(u => { if (p.mc.concat(p.short, p.calc, p.match.terms).some(q => q.unit === u.id)) return; const f = X.find(x => x.unit === u.id && !seen.has(x.id)), i = p.mc.findIndex(q => !q.fig && p.mc.filter(z => z.unit === q.unit).length > 1); if (f && i >= 0) { seen.add(f.id); p.mc[i] = Object.assign(MS.deal(f), { cat: 'K' }); } }); return p; };
-  const sets = (course, kind, count) => { const K = KIND[kind], us = MS.examUnits(course, kind), P = fresh(shuffle(us.flatMap(u => u.figs.filter(f => !f.grp)))), many = g => g.reduce((s, f) => s + times(f), 0) / g.length, B = groups(us).sort((x, y) => many(x) - many(y)), T = fresh(terms(us)), X = fresh(texts(us)), A = nums(us), C = nums(us, 2), seen = new Set(), roll = (a, n) => Array.from({ length: Math.min(n, a.length) }, () => { const v = a.shift(); a.push(v); return v; });
-    const np = Math.min(K.pics, Math.floor(P.length / count)), S = written(us, K, count, base(np, Math.min(K.nums, A.length), Math.min(K.calc, C.length)));
-    return S.map(short => { const pics = spare(P, short).slice(0, np); pics.forEach(f => P.splice(P.indexOf(f), 1)); return cover(build({ pics, labels: roll(B, K.labels), nums: roll(A, K.nums), calc: roll(C, K.calc), text: X, size: K.size, terms: take(T, K.terms), short, minutes: K.minutes }, seen), us, X, seen); }); };
+  const cover = (p, us, X, seen) => { us.forEach(u => { if (p.mc.concat(p.short, p.calc, p.match.terms).some(q => q.unit === u.id)) return; const f = X.find(x => x.unit === u.id && !seen.has(x.id)), i = p.mc.findIndex(q => !q.fig && !q.tier && p.mc.filter(z => z.unit === q.unit).length > 1); if (f && i >= 0) { seen.add(f.id); p.mc[i] = Object.assign(MS.deal(f), { cat: 'K' }); } }); return p; };
+  const sets = (course, kind, count) => { const K = KIND[kind], us = MS.examUnits(course, kind), P = fresh(shuffle(us.flatMap(u => u.figs.filter(f => !f.grp)))), many = g => g.reduce((s, f) => s + times(f), 0) / g.length, B = groups(us).sort((x, y) => many(x) - many(y)), T = fresh(terms(us)), X = fresh(texts(us)), A = nums(us), C = nums(us, 2), H = HARD(us), seen = new Set(), roll = (a, n) => Array.from({ length: Math.min(n, a.length) }, () => { const v = a.shift(); a.push(v); return v; });
+    const np = Math.min(K.pics, Math.floor(P.length / count)), S = written(us, K, count, base(np, Math.min(K.nums, A.length), Math.min(K.calc, C.length), K.hardA, K.hardD));
+    return S.map(short => { const pics = spare(P, short).slice(0, np); pics.forEach(f => P.splice(P.indexOf(f), 1)); return cover(build({ pics, labels: roll(B, K.labels), nums: roll(A, K.nums), calc: roll(C, K.calc), hard: hardOf(H, K.hardA, K.hardD), text: X, size: K.size, terms: take(T, K.terms), short, minutes: K.minutes }, seen), us, X, seen); }); };
   /* 두 회차가 얼마나 겹치는지: 많이 겹칠수록 훨씬 크게 셈 */
   const alike = (x, y) => [[x.short, y.short, 4], [x.match.terms, y.match.terms, 1.5], [x.mc, y.mc, 0.7]].reduce((t, [a, b, w]) => t + w * a.filter(q => b.some(z => z.id === q.id)).length ** 3, 0);
   /* 네 영역 가운데 하나라도 15%보다 적거나 45%보다 많으면 고르지 않은 시험지 */

@@ -91,7 +91,7 @@
   };
   MS.units.forEach(u => { u.fixed = build(u); });
   /* 보기 네 개를 골라 섞음 */
-  const deal = f => { const c = [f.pool[0]].concat(MS.shuffle(f.pool.slice(1)).slice(0, 3)), m = MS.shuffle(c); return { id: f.id, unit: f.unit, level: f.level, topic: f.topic, q: f.q, choices: m, answer: m.indexOf(c[0]), explain: f.explain, fig: f.fig, cat: f.cat }; };
+  const deal = f => { const c = [f.pool[0]].concat(MS.shuffle(f.pool.slice(1)).slice(0, 3)), m = MS.shuffle(c); return { id: f.id, unit: f.unit, level: f.level, topic: f.topic, q: f.q, choices: m, answer: m.indexOf(c[0]), explain: f.explain, fig: f.fig, cat: f.cat, tier: f.tier }; };
   const make = (u, g) => { const [level, f, topic] = u.gens[g], q = f(); return Object.assign(q, { id: u.id + ':g' + g + ':' + q.q.en, unit: u.id, level, topic, gen: g, fig: MS.gfig && MS.gfig(u.id, g, q) }); };
   MS.deal = deal; MS.makeGen = make;
   /* 연습 문제 n개: 고정 문제와 숫자 문제를 섞음 */
@@ -122,7 +122,7 @@
     const u = unit(it.unit), src = it.src || it.id; let q;
     if (it.gen !== undefined) for (let n = 0; n < 60; n++) { q = make(u, it.gen); if (q.id !== it.id && !avoid.has(q.id)) break; }
     else {
-      const all = (it.fig ? u.figs : u.fixed).filter(f => f.level === it.level && f.id !== it.id), free = all.filter(f => !avoid.has(f.id)), pool = free.length ? free : all, close = pool.filter(f => f.topic !== undefined && f.topic === it.topic);
+      const all = (it.tier ? u.hard : it.fig ? u.figs : u.fixed).filter(f => f.level === it.level && f.id !== it.id), free = all.filter(f => !avoid.has(f.id)), pool = free.length ? free : all, close = pool.filter(f => f.topic !== undefined && f.topic === it.topic);
       q = deal(MS.pick(close.length ? close : pool));
     }
     return Object.assign(q, { src });
