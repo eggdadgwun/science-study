@@ -197,7 +197,7 @@ $ v = 512 × 0.670 = 343 m/s :: 파장에 진동수를 곱하면 소리의 속�
 : 정리할게요. 한 번 재지 말고 두 번 재서 빼세요. 관 끝에서 생기는 오차가 사라져요. // To sum up, do not measure once. Measure twice and subtract, and the error at the end of the tube disappears.
 # 지진파 두 개로 거리 재기 // Using two seismic waves to find distance
 k 1,2,5
-~gr [거리 (km)~Distance (km)] ; [도착 시간 (s)~arrival time (s)] ; P: 0,0 120,20 240,40 360,60 480,80 | S: 0,0 120,34.3 240,68.6 360,102.9 480,137.1
+~gr [거리 (km)~Distance (km)] ; [도착 시간 (s)~arrival time (s)] ; P= 0,0 120,20 240,40 360,60 480,80 | S= 0,0 120,34.3 240,68.6 360,102.9 480,137.1
 S P파는 6.0 km/s로 가는 종파, S파는 3.5 km/s로 가는 횡파예요. // P waves are longitudinal and travel at 6.0 km/s. S waves are transverse and travel at 3.5 km/s.
 ? 어느 관측소에서 S파가 P파보다 30초 늦게 왔어요. 진원까지의 거리를 구해 보세요. // At one station, the S wave arrived 30 s after the P wave. Find the distance to the source.
 - 두 파동이 같은 거리를 갔다고 놓는다 // Both waves travelled the same distance
@@ -281,7 +281,7 @@ $ 0.45 s → 5.0 s :: 그냥 떨어지면 영 점 사오 초인데, 구리관에
 (window.DXQ = window.DXQ || []).push(String.raw`
 @sph3u-b
 T2,5 두 전기차가 같은 곳에서 동시에 출발했어요. 속력-시간 그래프로 저마다의 가속도와 8초 동안 간 거리를 구하고, 8초일 때 누가 얼마나 앞서는지 구하세요. 8초 뒤 두 차가 그 속력을 유지한다면 B가 A를 언제 따라잡는지도 구하세요. // Two electric cars start together from the same line. Use the speed–time graph to find each car's acceleration and the distance each travels in 8 s. Who leads at 8 s, and by how much? If both keep their speed after 8 s, when does B catch A?
-~gr [시간 (s)~Time (s)] ; [속력 (m/s)~speed (m/s)] ; A: 0,0 4,20 8,20 | B: 0,0 2,6 4,12 6,18 8,24
+~gr [시간 (s)~Time (s)] ; [속력 (m/s)~speed (m/s)] ; A= 0,0 4,20 8,20 | B= 0,0 2,6 4,12 6,18 8,24
 + A는 5.0 m/s² 뒤 0, B는 3.0 m/s²을 구한다 // Finds 5.0 m/s² then 0 for A, and 3.0 m/s² for B
 + 넓이로 A 120 m, B 96 m를 구한다 // Uses area to find 120 m for A and 96 m for B
 + A가 24 m 앞선다고 구한다 // Finds that A leads by 24 m
