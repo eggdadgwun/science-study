@@ -197,3 +197,5 @@ sub{font-size:.7em}.key{border-style:solid;background:#fff}
 .tctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px 12px 12px}.tctl label{font-size:.85em}.tctl select{max-width:170px}.tn{color:var(--muted);font-size:.85em;min-width:3.4em}.tmsg{padding:0 14px 10px;margin:0}
 @media(max-width:600px){.board{grid-template-columns:1fr}.bfig svg{max-height:190px}.blines{max-height:170px}.tsay svg{width:54px;height:60px}.tsay{align-items:flex-start}}
 @media print{.talk{display:none}}
+/* 시험지의 응용·심화 표시 */
+.tier{display:inline-block;border:1px solid #111;border-radius:4px;padding:0 6px;font-size:.78em;font-weight:700;vertical-align:.08em}

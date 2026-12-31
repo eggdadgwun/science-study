@@ -78,7 +78,7 @@ for (const c of MS.courses) {
     const K = MS.KIND[k], us = MS.examUnits(c.id, k).map(u => u.id), all = MS.units.filter(u => u.course === c.id).map(u => u.id), used = [], shared = (x, y, f) => { const I = new Set(f(y).map(q => q.id)); return f(x).filter(q => I.has(q.id)).length; };
     if (K.n !== 10) bad(c.id, k + ' 회차 수 ' + K.n);
     if (k === 'mid' && (us.length < 2 || us.length > all.length / 2 || us.some((id, i) => id !== all[i]))) bad(c.id, '중간고사 범위 ' + us);
-    const check = (a, W) => { even(a, W); if (a.mc.length !== K.size) bad(W, '객관식 ' + a.mc.length); if (a.mc.filter(q => q.fig).length < K.size * 0.6) bad(W, '그림 부족 ' + a.mc.filter(q => q.fig).length); if (a.short.length !== K.short || a.match.terms.length !== K.terms || a.minutes !== K.minutes) bad(W, '구성'); a.mc.concat(a.calc).forEach(q => item(q, W)); const ids = a.mc.concat(a.short, a.calc, a.match.terms); if (ids.some(q => !us.includes(q.unit))) bad(W, '범위 밖 문제'); if (us.some(id => !ids.some(q => q.unit === id))) bad(W, '빠진 단원'); if (new Set(a.mc.map(q => q.id)).size !== a.mc.length) bad(W, '객관식 중복'); };
+    const check = (a, W) => { even(a, W); if (a.mc.length !== K.size) bad(W, '객관식 ' + a.mc.length); if (a.mc.filter(q => q.fig).length < K.size * 0.6) bad(W, '그림 부족 ' + a.mc.filter(q => q.fig).length); if (a.short.length !== K.short || a.match.terms.length !== K.terms || a.minutes !== K.minutes) bad(W, '구성'); for (const t of ['apply', 'deep']) if (a.short.filter(q => q.tier === t).length !== K[t]) bad(W, t + ' 문제 ' + a.short.filter(q => q.tier === t).length); if (a.short.some((q, i) => i && (q.tier === 'deep' ? 2 : q.tier ? 1 : 0) < (a.short[i - 1].tier === 'deep' ? 2 : a.short[i - 1].tier ? 1 : 0))) bad(W, '기본·응용·심화 차례'); a.mc.concat(a.calc).forEach(q => item(q, W)); const ids = a.mc.concat(a.short, a.calc, a.match.terms); if (ids.some(q => !us.includes(q.unit))) bad(W, '범위 밖 문제'); if (us.some(id => !ids.some(q => q.unit === id))) bad(W, '빠진 단원'); if (new Set(a.mc.map(q => q.id)).size !== a.mc.length) bad(W, '객관식 중복'); };
     for (let n = 0; n < K.n; n++) { const a = MS.examPaper(c.id, k, n), W = c.id + ' ' + k + ' ' + (n + 1) + '회'; if (JSON.stringify(a) !== JSON.stringify(MS.examPaper(c.id, k, n))) bad(W, '매번 다름'); check(a, W); used.forEach((b, j) => { const every = shared(a, b, p => p.mc.concat(p.short, p.calc, p.match.terms)); if (Math.floor(j / K.block) === Math.floor(n / K.block) && every) bad(W, (j + 1) + '회와 겹침 ' + every); if (shared(a, b, p => p.short) > (k === 'mid' ? 0 : Math.ceil(K.short / 2)) || shared(a, b, p => p.mc) > K.size / 2) bad(W, (j + 1) + '회와 너무 비슷함 ' + shared(a, b, p => p.short) + ' ' + shared(a, b, p => p.mc)); }); used.push(a); if (a.calc.length !== Math.min(K.calc, us.reduce((t, id) => t + MS.unit(id).gens.filter(g => g[0] === 2).length, 0))) bad(W, '계산 문제 ' + a.calc.length); const pool = MS.units.filter(u => us.includes(u.id)).flatMap(u => u.tasks); if (k === 'mid' && 'TCA'.split('').some(c => pool.filter(q => q.cat === c).length >= K.block && !a.short.some(q => q.cat === c))) bad(W, '서술형 영역 ' + a.short.map(q => q.cat)); }
     for (let r = 0; r < 20; r++) check(MS.randomPaper(c.id, k), c.id + ' ' + k + ' 랜덤');
   }
@@ -91,7 +91,7 @@ for (const c of MS.courses) {
   for (const u of MS.units) { look(A.icon(u.id), u.id);
     u.topics.forEach((t, i) => { (t.comic || []).forEach(p => look(MS.scene.panel(p.s, 'day'), u.id + ' 만화 ' + i)); if (t.past) look(MS.scene.past(1900, t.past.n.en, t.past.s), u.id + ' 역사 ' + i); pic(t.pic, u.id + ' 개념 ' + i); });
     u.examples.forEach((e, i) => { if (e.scene) look(MS.scene.strip(e.scene), u.id + ' 예제 ' + i); pic(e.pic, u.id + ' 풀이 ' + i); });
-    u.apply.forEach((c, i) => pic(c.fig, u.id + ' 응용 ' + i)); [...u.figs, ...u.tasks, ...u.essays].forEach(q => pic(q.fig, u.id + ' 문제 ' + (q.id || ''))); } }
+    [...u.apply, ...u.deep].forEach((c, i) => pic(c.fig, u.id + ' 응용·심화 ' + i)); [...u.figs, ...u.tasks, ...u.essays, ...u.deepq].forEach(q => pic(q.fig, u.id + ' 문제 ' + (q.id || ''))); } }
 /* 음성 설명: 대본이 있는 단원은 주제를 모두 갖추고, 말에는 기호를 쓰지 않음 */
 let talks = 0;
 const sayOk = (x, w) => { both(x.say, w); if (x.f) both(x.f, w); for (const s of [x.say.ko, x.say.en]) { const m = /(?<![a-z])-|-(?![a-z])|[^가-힣a-zA-Z0-9\s.,?!'-]|\d(?:g|kg|mL|cm|m|km|N|J)\b/.exec(s); if (m) bad(w, '말에 기호 ' + m[0] + ': ' + s.slice(0, 60)); if (s.length > 420) bad(w, '한 문장 묶음이 김 ' + s.length); } };
@@ -106,12 +106,17 @@ try { const all = MS.talk.load();
 for (const u of MS.units) {
   if (u.apply.length && u.apply.length !== 3) bad(u.id, '응용 카드 ' + u.apply.length + '장');
   if (u.essays.length !== (u.apply.length ? 10 : 0)) bad(u.id, '새 서술형 ' + u.essays.length + '개');
-  u.apply.forEach(c => { const w = u.id + ' 응용 ' + c.name.ko, n = c.talk.lines.length;
+  /* 심화: 카드 2장(개념 둘 이상)과 시험 심화 문제. 중간고사 단원은 5문제라 10회 내내 겹치지 않음 */
+  const nd = MS.examUnits(u.course, 'mid').includes(u) ? 5 : 3;
+  if (u.deep.length !== 2) bad(u.id, '심화 카드 ' + u.deep.length + '장'); if (u.deepq.length !== nd) bad(u.id, '시험 심화 문제 ' + u.deepq.length + '개');
+  u.deep.forEach(c => { if (c.use.length < 2) bad(u.id, '심화 카드는 개념 둘 이상: ' + c.name.ko); });
+  u.deepq.forEach(q => { if (q.topics.length < 2 || q.pts.length < 4 || q.pts.length > 5) bad(q.id, '심화 문제는 개념 둘 이상, 4~5점'); });
+  [...u.apply, ...u.deep].forEach(c => { const w = u.id + (u.deep.includes(c) ? ' 심화 ' : ' 응용 ') + c.name.ko, n = c.talk.lines.length;
     if (!c.use.length || c.use.some(i => !u.topics[i])) bad(w, '쓰는 개념 번호'); if (!c.fig) bad(w, '그림 없음'); else pics(c.fig, w);
     if (c.ex.length !== 3 || c.ex.some(e => e.steps.length < 2)) bad(w, '문제 3개와 풀이 두 줄 이상'); if (c.plan.length < 2) bad(w, '계획');
     [c.name, c.hook, c.check, c.sum, c.bad && c.bad.bad, c.bad && c.bad.good, ...c.plan].forEach(t => both(t, w)); c.ex.forEach(e => { both(e.q, w); e.steps.forEach(s => { both(s.t, w); if (s.f) both(s.f, w); }); });
     if (n < 7 || n > 11) bad(w, '음성 줄 수 ' + n); if (c.talk.lines.filter(x => x.ask).length !== 1) bad(w, '생각할 물음은 하나'); if (c.talk.lines[0].f || c.talk.lines[0].ask || c.talk.lines[n - 1].f || c.talk.lines[n - 1].ask) bad(w, '처음과 끝은 말로'); c.talk.lines.forEach(x => sayOk(x, w)); });
-  u.essays.forEach(q => { both(q.q, q.id); if (q.fig) pics(q.fig, q.id); if (q.pts.length < 3 || q.pts.length > 4) bad(q.id, '채점 기준 ' + q.pts.length); q.pts.forEach(p => both(p, q.id)); if (!q.model) return bad(q.id, '모범 답안 없음'); both(q.model, q.id); if (q.model.ko.length < 120 || q.model.en.length < 200) bad(q.id, '모범 답안이 짧음'); if (u.tasks.some(t => t.q.en === q.q.en)) bad(q.id, '서술형 중복'); });
+  [...u.essays, ...u.deepq].forEach(q => { both(q.q, q.id); if (q.fig) pics(q.fig, q.id); if (q.pts.length < 3 || q.pts.length > 5) bad(q.id, '채점 기준 ' + q.pts.length); q.pts.forEach(p => both(p, q.id)); if (!q.model) return bad(q.id, '모범 답안 없음'); both(q.model, q.id); if (q.model.ko.length < 120 || q.model.en.length < 200) bad(q.id, '모범 답안이 짧음'); if (u.tasks.some(t => t.q.en === q.q.en)) bad(q.id, '서술형 중복'); });
   if (u.essays.length) { if ('TCA'.split('').some(c => u.essays.filter(q => q.cat === c).length < 3)) bad(u.id, '새 서술형 영역 치우침'); if (u.topics.some((t, i) => !u.essays.some(q => q.topic === i))) bad(u.id, '새 서술형 없는 주제'); }
 }
 if (process.argv.includes('-v')) console.log('음성 설명 ' + talks + '개');
