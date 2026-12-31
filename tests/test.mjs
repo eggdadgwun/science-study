@@ -119,6 +119,17 @@ for (const u of MS.units) {
   [...u.essays, ...u.deepq].forEach(q => { both(q.q, q.id); if (q.fig) pics(q.fig, q.id); if (q.pts.length < 3 || q.pts.length > 5) bad(q.id, '채점 기준 ' + q.pts.length); q.pts.forEach(p => both(p, q.id)); if (!q.model) return bad(q.id, '모범 답안 없음'); both(q.model, q.id); if (q.model.ko.length < 120 || q.model.en.length < 200) bad(q.id, '모범 답안이 짧음'); if (u.tasks.some(t => t.q.en === q.q.en)) bad(q.id, '서술형 중복'); });
   if (u.essays.length) { if ('TCA'.split('').some(c => u.essays.filter(q => q.cat === c).length < 3)) bad(u.id, '새 서술형 영역 치우침'); if (u.topics.some((t, i) => !u.essays.some(q => q.topic === i))) bad(u.id, '새 서술형 없는 주제'); }
 }
+/* 개념 더 깊이와 수식 풀이: 주제마다 물음 하나 이상, 식마다 뜻과 유도 두 줄 이상. 수식 표시가 풀리지 않고 남지 않는지도 봄 */
+for (const u of MS.units) u.topics.forEach((t, i) => {
+  const P = t.prove, w = u.id + ' #' + (i + 1) + ' 수식 풀이'; if (!P) return bad(w, '없음');
+  if (P.qa.length < 1 || P.qa.length + P.forms.length < 2) bad(w, '설명이 적음');
+  if (t.body.some(b => b.f) && !P.forms.length) bad(w, '식은 있는데 풀이가 없음');
+  const eq = (o, w) => { both(o, w); for (const s of [o.ko, o.en]) if ((s.match(/\{/g) || []).length !== (s.match(/\}/g) || []).length || (s.match(/\(/g) || []).length !== (s.match(/\)/g) || []).length) bad(w, '괄호 짝이 안 맞음: ' + s.slice(0, 80)); };
+  P.qa.forEach(x => { both(x.q, w); both(x.a, w); });
+  P.syms.forEach(x => { both(x.k, w); both(x.d, w); });
+  P.forms.forEach(f => { eq(f.f, w); both(f.name, w); if (f.say) both(f.say, w); else bad(w, '말로 읽기 없음: ' + f.name.ko); if (f.steps.length < 2) bad(w, '유도 한 줄뿐: ' + f.name.ko);
+    f.steps.forEach(x => { both(x.t, w); if (x.f) eq(x.f, w); }); [...f.nums, ...f.units, ...f.scale, ...f.warn].forEach(x => both(x, w)); if (f.fig) pics(f.fig, w); });
+});
 if (process.argv.includes('-v')) console.log('음성 설명 ' + talks + '개');
 const v = globalThis.APP_VERSION || (globalThis.window && window.APP_VERSION), top = (read('CHANGELOG.md').match(/v(\d+\.\d+\.\d+)/) || [])[1];
 if (v !== top) bad('버전', v + ' ≠ ' + top);

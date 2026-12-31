@@ -24,7 +24,7 @@
   const fmt = v => {
     let s = esc(P(v));
     s = s.replace(/√\(([^()]*)\)/g, '√<span class="ov">$1</span>');
-    s = s.replace(/\^\(([^()]*)\)/g, '<sup>$1</sup>').replace(/\^(-?\d+|[A-Za-z])/g, '<sup>$1</sup>').replace(/_\(([^()]*)\)/g, '<sub>$1</sub>').replace(/([A-Za-zλμ])_([a-z]{3,}|[가-힣]+|[⊥∥]|[A-Za-z0-9])/g, '$1<sub>$2</sub>');
+    s = s.replace(/\^\(([^()]*)\)/g, '<sup>$1</sup>').replace(/\^(-?\d+|[A-Za-z])/g, '<sup>$1</sup>').replace(/_\(([^()]*)\)/g, '<sub>$1</sub>').replace(/([A-Za-zλμθσ])_([a-z]{3,}|[가-힣]+|[⊥∥☉]|[A-Za-z0-9])/g, '$1<sub>$2</sub>');
     s = s.replace(/\{([^{}|]+)\|([^{}|]+)\}/g, '<span class="fr"><span>$1</span><span>$2</span></span>');
     return s.replace(/(^|[\s(=,|>±])-(?=[\d√(<])/g, '$1−').replace(/<sup>-/g, '<sup>−').replace(/ - /g, ' − ').replace(/\n/g, '<br>');
   };
@@ -133,6 +133,14 @@
   const talkView = (u, i) => { const t = MS.talk.of(u.id, i); return t ? '<div class="talk"><button class="primary wide" id="talk">🎧 ' + T('선생님 설명 듣기', 'Listen to the lesson') + ' <small>' + T('약 ' + MS.talk.mins(t, 'ko') + '분', 'about ' + MS.talk.mins(t, 'en') + ' min') + '</small></button><div class="tbox" hidden></div></div>' : ''; };
   const talkOn = (u, i) => { const b = document.getElementById('talk'); if (b) b.onclick = () => { const box = app.querySelector('.tbox'); b.hidden = true; box.hidden = false; MS.talk.open(box, MS.talk.of(u.id, i), picOf(u, i), db.lang, T, fmt); }; };
   const topicView = (u, i) => talkView(u, i) + firstView(u, i) + '<section class="card concept"><h4>📖 ' + T('개념 설명', 'The idea') + '</h4>' + picOf(u, i) + body(u.topics[i]) + '</section>';
+  /* 개념 더 깊이(물음과 답) + 수식 완전 풀이: 한 줄마다 무엇을 왜 했는지 (js/prove.js) */
+  const proveView = t => { const p = t.prove; if (!p) return '';
+    const notes = (c, head, a) => a.map(x => '<div class="pnote pn-' + c + '"><b>' + head + '</b><p>' + fmt(x) + '</p></div>').join('');
+    return (p.qa.length ? '<section class="card concept deepqa"><h4>🔍 ' + T('개념 더 깊이', 'Going deeper') + '</h4>' + p.qa.map(x => '<div class="qa"><h5>' + fmt(x.q) + '</h5><p>' + fmt(x.a) + '</p></div>').join('') + '</section>' : '') +
+      p.forms.map((f, i) => '<section class="card concept proof"><h4>📐 ' + T('수식 풀이', 'Formula') + ': ' + fmt(f.name) + '</h4><div class="ex">' + fmt(f.f) + '</div>' + (f.say ? '<p class="open">' + fmt(f.say) + '</p>' : '') +
+        (!i && p.syms.length ? '<div class="lexrow"><b>🔤 ' + T('유도에 새로 나오는 기호', 'New symbols in this derivation') + '</b><ul>' + p.syms.map(x => '<li><b>' + fmt(x.k) + '</b> ' + fmt(x.d) + '</li>').join('') + '</ul></div>' : '') + (f.fig ? MS.picFig(f.fig, db.lang) : '') +
+        '<h5>🪜 ' + T('한 줄씩 유도하기', 'Derive it line by line') + '</h5><ol class="psteps">' + f.steps.map(x => '<li>' + (x.f ? '<div class="pf">' + fmt(x.f) + '</div>' : '') + '<p>' + fmt(x.t) + '</p></li>').join('') + '</ol>' +
+        notes('num', '🔢 ' + T('숫자로 확인', 'Check with numbers'), f.nums) + notes('unit', '📏 ' + T('단위로 확인', 'Check the units'), f.units) + notes('scale', '🔍 ' + T('식 읽기', 'Read the formula'), f.scale) + notes('warn', '⚠️ ' + T('조심할 점', 'Be careful'), f.warn) + '</section>').join(''); };
   /* 예제에 나오는 말과 기호, 계산 전에 할 생각 */
   const lexView = (u, e) => { const a = MS.lexOf(u, e, lang()); return a.length ? '<div class="lexrow"><b>🔤 ' + T('이 문제의 말과 기호', 'Words and symbols here') + '</b><ul>' + a.map(x => '<li><b>' + fmt(x.k) + '</b> ' + fmt(x.d) + '</li>').join('') + '</ul></div>' : ''; };
   const thinkView = (u, e, k) => { const t = u.topics[e.topic].first.think[k]; return t ? '<p class="think"><b>💡 ' + T('먼저 생각하기', 'Think first') + '</b>' + fmt(t) + '</p>' : ''; };
@@ -210,7 +218,7 @@
       const parts = [[0, 'idea', T('개념·예제', 'Ideas')], [n, 'cards', T('용어', 'Words')], [n + 1, 'again', T('실수·OX', 'Mistakes')]];
       const at = parts.filter(p => p[0] <= slide).length - 1;
       html = '<div class="tabs parts">' + parts.map(([s, i, t], k) => '<button data-slide="' + s + '" class="' + (k === at ? 'on' : '') + '">' + LG.nav(i) + t + '</button>').join('') + '</div><div class="dots">' + Array.from({ length: total }, (_, i) => '<i class="' + (i <= slide ? 'sel' : '') + '"></i>').join('') + '</div>' +
-        (slide < n ? topicView(u, slide) + whyView(u.topics[slide]) + exView(u, slide) : slide === n ? wordView(u) : checkView(u)) +
+        (slide < n ? topicView(u, slide) + proveView(u.topics[slide]) + whyView(u.topics[slide]) + exView(u, slide) : slide === n ? wordView(u) : checkView(u)) +
         '<div class="actions">' + (slide ? '<button id="cprev">← ' + T('이전', 'Back') + '</button>' : '') + (last ? '<button class="primary grow" id="check">✅ ' + T('알겠어요! 확인 문제 3개', 'Got it! 3 quick questions') + '</button>' + (u.apply.length ? '<button data-tab="apply">🚀 ' + T('응용하러 가기', 'Apply it') + '</button>' : '') : '<button class="primary grow" id="cnext">' + T('다음', 'Next') + ' →</button>') + '</div>' + tocOf(u, parts, at);
     }
     if (unitTab === 'apply') html = applyView(u, applyAt); if (unitTab === 'deep') html = applyView(u, deepAt, true);
