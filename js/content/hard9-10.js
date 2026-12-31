@@ -55,9 +55,9 @@ d2,3 12 V 전지에 6.0 Ω 전구 두 개를 직렬로 이었을 때와 병렬�
 > 1.0 A, 4.0 A | 4.0 A, 1.0 A | 2.0 A, 2.0 A | 1.0 A, 2.0 A
 - 직렬은 12 ÷ 12 = 1.0 A예요. 병렬은 전구마다 12 ÷ 6.0 = 2.0 A씩, 모두 4.0 A예요. // In series, 12 ÷ 12 = 1.0 A. In parallel, each lamp draws 12 ÷ 6.0 = 2.0 A, for a total of 4.0 A.
 d4,5 전구 세 개의 자료예요. 하루 5시간씩 1년(365일) 쓸 때, LED로 바꾸면 백열전구보다 아끼는 에너지는? // This compares three bulbs. Used 5 h a day for a year (365 days), how much energy does the LED save over the incandescent bulb?
-~tab [전구~Bulb] | [전력 (W)~Power (W)] | [빛 에너지의 비율~Share that becomes light] ; [백열~Incandescent] | 60 | 5% ; [형광~Fluorescent] | 14 | 20% ; LED | 9 | 35%
+~tab [전구~Bulb] | [전력 (W)~Power (W)] | [빛 에너지의 비율~Share that becomes light] ; [백열~Incandescent] | 60 | 5% ; [형광~Fluorescent] | 14 | 20% ; LED | 9 | 30%
 > 약 93 kWh // about 93 kWh | 약 110 kWh // about 110 kWh | 약 16 kWh // about 16 kWh | 약 9 kWh // about 9 kWh
-- 차이는 60 − 9 = 51 W, 시간은 5 × 365 = 1825 h예요. 0.051 × 1825 = 93 kWh이고, 빛은 60 × 0.05와 9 × 0.35로 둘 다 약 3 W예요. // The difference is 51 W for 5 × 365 = 1825 h, so 0.051 × 1825 = 93 kWh. Both give about 3 W of light: 60 × 0.05 and 9 × 0.35.
+- 차이는 60 − 9 = 51 W, 시간은 5 × 365 = 1825 h예요. 0.051 × 1825 = 93 kWh이고, 빛은 60 × 0.05와 9 × 0.30으로 둘 다 약 3 W예요. // The difference is 51 W for 5 × 365 = 1825 h, so 0.051 × 1825 = 93 kWh. Both give about 3 W of light: 60 × 0.05 and 9 × 0.30.
 d1,3 집의 전기 회로는 병렬이에요. 한 콘센트에 여러 전열기를 꽂으면 불이 날 수 있는 까닭은? // Household circuits are parallel. Why can plugging several heaters into one outlet start a fire?
 > 전체 저항이 줄어 벽 속 전선의 전류가 커진다 // total resistance drops and the current in the wall wires grows | 전체 저항이 늘어 전선의 전류가 준다 // total resistance rises and the current in the wires drops | 전압이 기구마다 나뉘어 낮아진다 // the voltage is shared and becomes lower | 전하가 콘센트에 쌓여 정전기가 된다 // charge collects at the outlet as static electricity
 - 병렬로 더 이을수록 길이 늘어 전체 저항이 작아져요. 전류가 모두 모이는 벽 속 전선이 뜨거워져요. // Each parallel branch adds a path, lowering the total resistance. The wall wires carry the combined current and heat up.

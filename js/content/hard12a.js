@@ -127,7 +127,7 @@ a2 SF₄, CF₄, XeF₄ 가운데 극성인 것은? // Which of SF₄, CF₄ and
 > SF₄만 // SF₄ only | CF₄만 // CF₄ only | SF₄와 XeF₄ // SF₄ and XeF₄ | 셋 모두 // all three
 - CF₄는 사면체, XeF₄는 평면 사각형이라 쌍극자가 비겨요. SF₄는 고립 전자쌍 하나로 시소 모양이 되어 비기지 않아요. // CF₄ is tetrahedral and XeF₄ square planar, so dipoles cancel. SF₄ has one lone pair and a seesaw shape, so they do not.
 a4 고체 네 가지의 자료예요. 공유 결합 그물 고체는? // Which of these four solids is a covalent network solid?
-~tab [고체~Solid] | [녹는점 (°C)~Melting point (°C)] | [고체의 전도~Conducts as solid] | [액체의 전도~Conducts as liquid] ; P | 1610 | [아니요~no] | [아니요~no] ; Q | 996 | [아니요~no] | [예~yes] ; R | 1455 | [예~yes] | [예~yes] ; S | 80 | [아니요~no] | [아니요~no]
+~tab [고체~Solid] | [녹는점 (°C)~Melting point (°C)] | [고체의 전도~Conducts as solid] | [액체의 전도~Conducts as liquid] ; P | 1713 | [아니요~no] | [아니요~no] ; Q | 993 | [아니요~no] | [예~yes] ; R | 1455 | [예~yes] | [예~yes] ; S | 80 | [아니요~no] | [아니요~no]
 > P | Q | R | S
 - 녹는점이 아주 높은데 녹아도 전기가 안 통하면 이온이 없는 그물 고체예요. Q는 이온, R은 금속, S는 분자 고체예요. // A very high melting point with no conduction even when molten means a network without ions. Q is ionic, R metallic and S molecular.
 d3,2 CH₃CH₂OH, CH₃OCH₃, CH₃CH₂CH₃는 몰 질량이 44~46이에요. 끓는점이 높은 차례와 까닭은? // CH₃CH₂OH, CH₃OCH₃ and CH₃CH₂CH₃ have molar masses of 44 to 46. What is the order from highest to lowest boiling point, and why?

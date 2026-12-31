@@ -166,9 +166,9 @@ d1,3 자동차 에어백은 2NaN₃ → 2Na + 3N₂로 부풀어요. NaN₃ 130 
 > 3.00 mol, 1.81 × 10²⁴ | 2.00 mol, 1.20 × 10²⁴ | 1.33 mol, 8.0 × 10²³ | 3.00 mol, 6.02 × 10²³
 - 130 ÷ 65.0 = 2.00 mol, × 3/2 = 3.00 mol, × 6.02 × 10²³ = 1.81 × 10²⁴개예요. // 130 ÷ 65.0 = 2.00 mol, × 3/2 = 3.00 mol, and × 6.02 × 10²³ = 1.81 × 10²⁴.
 @sch3u-e
-a2 바닷물 1 kg에 수은이 0.030 μg, 참치 1 kg에 0.30 mg 있어요. 참치의 수은은 몇 ppm이며 바닷물의 몇 배일까요? // Seawater has 0.030 μg of mercury per kg, and tuna has 0.30 mg per kg. What is the level in tuna in ppm, and how many times that in seawater?
-> 0.30 ppm, 10 000배 // 0.30 ppm, 10 000 times | 0.30 ppm, 10배 // 0.30 ppm, 10 times | 300 ppm, 10 000배 // 300 ppm, 10 000 times | 0.030 ppm, 1000배 // 0.030 ppm, 1000 times
-- mg/kg이 ppm이에요. 0.30 mg = 300 μg이고 300 ÷ 0.030 = 10 000배예요. // One mg/kg is 1 ppm. 0.30 mg = 300 μg, and 300 ÷ 0.030 = 10 000.
+a2 바닷물 1 kg에 수은이 0.00030 μg, 참치 1 kg에 0.30 mg 있어요. 참치의 수은은 몇 ppm이며 바닷물의 몇 배일까요? // Seawater has 0.00030 μg of mercury per kg, and tuna has 0.30 mg per kg. What is the level in tuna in ppm, and how many times that in seawater?
+> 0.30 ppm, 100만 배 // 0.30 ppm, 1 000 000 times | 0.30 ppm, 1000배 // 0.30 ppm, 1000 times | 300 ppm, 100만 배 // 300 ppm, 1 000 000 times | 0.030 ppm, 10만 배 // 0.030 ppm, 100 000 times
+- mg/kg이 ppm이에요. 0.30 mg = 300 μg이고 300 ÷ 0.00030 = 1 000 000, 100만 배예요. 먹이 사슬을 오르며 쌓인 거예요. // One mg/kg is 1 ppm. 0.30 mg = 300 μg, and 300 ÷ 0.00030 = 1 000 000. It builds up along the food chain.
 a3 6.0 mol/L 염산으로 0.50 mol/L 염산 300 mL를 만들어요. 필요한 진한 산과 안전한 방법은? // You make 300 mL of 0.50 mol/L HCl from 6.0 mol/L HCl. How much is needed, and what is the safe way?
 > 25 mL, 물에 산을 천천히 넣는다 // 25 mL, add the acid slowly to water | 25 mL, 산에 물을 한꺼번에 넣는다 // 25 mL, pour the water into the acid at once | 36 mL, 물에 산을 천천히 넣는다 // 36 mL, add the acid slowly to water | 3600 mL, 산에 물을 넣는다 // 3600 mL, add water to the acid
 - 0.50 × 300 ÷ 6.0 = 25 mL예요. 산을 물에 넣어야 열이 많은 물로 퍼져 튀지 않아요. // 0.50 × 300 ÷ 6.0 = 25 mL. Adding acid to water spreads the heat through plenty of water, so it does not splash.
