@@ -215,10 +215,10 @@ S 6600만 년 전의 지층에는 세계 어디에나 얇은 진흙층이 있어
 > 8.0×10⁻⁴ × 5.1×10¹⁴ = 4.1×10¹¹ g :: 넓이마다의 양에 지구의 겉넓이를 곱해요. // Multiply the amount per area by Earth's surface.
 > 4.1×10¹¹ ÷ 5.0×10⁻⁷ = 8.2×10¹⁷ g = 8.2×10¹⁴ kg :: 이리듐은 100만분의 0.50뿐이니 전체는 200만 배예요. // Iridium is only 0.50 parts per million, so the whole is 2 million times more.
 > V = 8.2×10¹⁴ ÷ 3000 = 2.7×10¹¹ m³ :: 질량을 밀도로 나눠요. // Divide mass by density.
-> r = (3V/4π)^⅓ = 4.0×10³ m → 지름 약 8 km || r = (3V/4π)^⅓ = 4.0×10³ m → about 8 km across :: 에베레스트산만 한 돌이에요. // A rock the size of Mount Everest.
+> r = ∛(3V÷4π) = 4.0×10³ m → 지름 약 8 km || r = ∛(3V÷4π) = 4.0×10³ m → about 8 km across :: 에베레스트산만 한 돌이에요. // A rock the size of Mount Everest.
 ^ 멕시코 칙술루브에서 찾은 같은 나이의 구덩이는 지름이 180 km쯤이에요. 보통 구덩이는 10~20배 크니 8~18 km인 소행성과 맞아요. // The crater of the same age at Chicxulub, Mexico, is about 180 km wide. Craters are usually 10 to 20 times wider than the object, so this fits an asteroid of 8 to 18 km.
 ? 이리듐이 두 배 넓게가 아니라 두 배 많이 쌓였다면 지름도 두 배일까요? // If there were twice as much iridium, would the diameter be twice as large?
-> 질량 × 2 → 지름 × 2^⅓ = 1.26 || mass × 2 → diameter × 2^⅓ = 1.26 :: 부피는 지름의 세제곱에 비례해요. // Volume grows with the cube of the diameter.
+> 질량 × 2 → 지름 × ∛2 = 1.26 || mass × 2 → diameter × ∛2 = 1.26 :: 부피는 지름의 세제곱에 비례해요. // Volume grows with the cube of the diameter.
 > 8 km → 10 km :: 그래서 이리듐의 양이 조금 틀려도 지름은 크게 틀리지 않아요. // So even if the iridium amount is somewhat off, the diameter is not far wrong.
 ? “화산이 이리듐을 뿜었을 수도 있다”는 반론이 있어요. 충돌을 뒷받침할 다른 증거를 들어 보세요. // Some object, “Volcanoes could also release iridium.” What other evidence supports an impact?
 > 충격 석영과 유리 알갱이 || shocked quartz and glass beads :: 화산에서는 볼 수 없는 아주 큰 압력의 흔적이에요. // They record pressures far beyond any volcano.
@@ -237,7 +237,7 @@ $ 지름 ≈ 8 km || diameter ≈ 8 km :: 밀도로 나누어 공으로 만들�
 : 정리할게요. 작은 것을 정확하게 재고 지구만큼 키우면, 아무도 보지 못한 일을 알 수 있어요. // To sum up, measure something small with care, scale it up to the size of Earth, and you can learn what no one ever saw.
 # 호수 바닥의 꽃가루 달력 // The pollen calendar at the bottom of a lake
 k 4,2
-~bars [가문비나무 꽃가루의 비율 (%)~Spruce pollen (%)] ; [0 m]=5 ; [2 m]=8 ; [4 m]=20 ; [5 m]=65
+~bars [가문비나무 꽃가루의 비율 (%)~Spruce pollen (%)] ; 0 m=5 ; 2 m=8 ; 4 m=20 ; 5 m=65
 S 온타리오의 한 호수 바닥에서 5 m 길이의 진흙 기둥을 뽑았어요. 탄소-14(반감기 5730년)로 재니 2.0 m에는 처음의 61.6%, 4.0 m에는 38.0%가 남아 있었어요. 가문비나무는 추운 곳에서 잘 자라요. // A 5 m core of mud was taken from the bottom of an Ontario lake. Carbon-14, with a half-life of 5730 years, was 61.6% of the original at 2.0 m and 38.0% at 4.0 m. Spruce trees thrive in cold places.
 ? 두 깊이의 나이로 진흙이 쌓이는 빠르기를 구하고, 5.0 m의 나이를 어림해 보세요. // Use the ages at the two depths to find how fast the mud builds up, and estimate the age at 5.0 m.
 - 남은 비율에서 나이를 구한다 // Get ages from the fraction left

@@ -61,7 +61,7 @@ $ a = 0.19 m/s²,  v = 4.4 m/s :: 가속도는 작지만 50미터를 내려가�
 : 정리할게요. 비탈에서는 중력을 나누고, 탄젠트와 마찰 계수를 견주면 답이 나와요. // To sum up, on a slope, split gravity into parts, then compare the tangent with the friction coefficient.
 # 바닥이 사라져도 떨어지지 않는 방 // The room with no floor
 k 3,4,5
-~tab [무엇~What] | [값~Value] ; [통의 반지름~Radius of drum] | 3.0 m ; [등과 벽의 마찰 계수~Friction, back and wall] | 0.40 ; [g] | 9.8 m/s²
+~tab [무엇~What] | [값~Value] ; [통의 반지름~Radius of drum] | 3.0 m ; [등과 벽의 마찰 계수~Friction, back and wall] | 0.40 ; [중력 가속도~Gravity, g] | 9.8 m/s²
 S 놀이공원의 둥근 통이 빠르게 돌면 사람들이 벽에 붙어요. 그때 바닥이 내려가는데도 아무도 떨어지지 않아요. // At a fair, a round drum spins fast and riders stick to the wall. Then the floor drops away, and no one falls.
 ? 바닥을 내려도 안전한 가장 느린 속력과, 그때 1분에 몇 바퀴 도는지 구해 보세요. // Find the slowest safe speed for dropping the floor, and the number of turns per minute.
 - 가로로는 벽이 미는 힘이 구심력이다 // Horizontally, the wall's push is the centripetal force
