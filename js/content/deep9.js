@@ -30,7 +30,7 @@ $ 105 − 108 = −3 t :: 삼 도 오르면 내놓는 양이 더 많아져요. �
 : 정리할게요. 들어오는 것과 나가는 것을 함께 보고, 그 차이가 어떻게 바뀌는지 살펴보세요. // To sum up, look at both what comes in and what goes out, and watch how the difference changes.
 # 살충제가 물수리에게 모이는 까닭 // Why a pesticide builds up in ospreys
 k 1,3
-~tab [영양 단계~Trophic level] | [1년에 쓰는 먹이~Food eaten in a year] | [살충제 농도~Pesticide concentration] ; 🌿 [물풀~Water plants] | - | 0.04 ppm ; 🐟 [작은 물고기~Small fish] | 10 kg | 0.4 ppm ; 🐠 [큰 물고기~Large fish] | 10 kg | 4 ppm ; 🦅 [물수리~Osprey] | 10 kg | ?
+~tab [영양 단계~Trophic level] | [1년에 쓰는 먹이~Food eaten in a year] | [살충제 농도~Pesticide concentration] ; 🌿 [물풀~Water plants] | - | 0.04 ppm ; 🐟 [작은 물고기~Small fish] | 10 kg | 0.4 ppm ; 🐟 [큰 물고기~Large fish] | 10 kg | 4 ppm ; 🦅 [물수리~Osprey] | 10 kg | ?
 S 어느 호수의 살충제는 잘 분해되지 않고 몸의 지방에 남아요. 물고기와 새는 몸무게 1 kg을 유지하고 키우는 데 1년에 먹이 10 kg쯤을 먹는다고 단순하게 봐요. 숨 쉬는 데 쓴 먹이는 사라지지만 살충제는 몸에 남아요. // A pesticide in a lake hardly breaks down and stays in body fat. For simplicity, say that each kilogram of fish or bird eats about 10 kg of food in a year. Food used for respiration is gone, but the pesticide stays.
 ? 물수리의 농도를 예측하고, 에너지는 위로 갈수록 줄어드는데 살충제는 왜 늘어나는지 설명해 보세요. // Predict the concentration in the osprey. Why does the pesticide increase up the chain while energy decreases?
 - 한 단계마다 몇 배가 되는지 찾는다 // Find the factor from one level to the next
