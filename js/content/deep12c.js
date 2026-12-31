@@ -212,7 +212,7 @@ S N₂O₄(g, 무색) ⇌ 2NO₂(g, 갈색), 25 °C에서 K = 4.6 × 10⁻³이�
 ^ 0.0292² ÷ 0.185 = 4.6 × 10⁻³으로 K와 같아요. // 0.0292² ÷ 0.185 = 4.6 × 10⁻³, equal to K.
 ? "르샤틀리에의 원리에 따라 처음보다 옅어진다"는 답은 왜 틀렸을까요? // Why is it wrong to say, "By Le Chatelier's principle, it ends up lighter than at the start"?
 > 변화를 줄일 뿐 없애지 못함 || it reduces the change but does not cancel it :: 0.0203 → 0.0406 → 0.0292로, 늘어난 것의 절반쯤만 되돌렸어요. // From 0.0203 to 0.0406 to 0.0292, only about half the increase was undone.
-> NO₂의 몰은 줄어듦: 농도 1.44배 × 부피 0.5배 = 0.72배 || moles of NO₂ fall: 1.44 × concentration, 0.5 × volume = 0.72 × :: 분자의 수는 줄었지만 좁은 곳에 모여 더 진해 보여요. // There are fewer molecules, but they are packed into less space, so the colour is darker.
+> NO₂의 몰은 줄어듦: 농도 1.44배 × 부피 0.5배 = 0.72배 || moles of NO₂ fall: 1.44 × concentration, 0.5 × volume = 0.72 times :: 분자의 수는 줄었지만 좁은 곳에 모여 더 진해 보여요. // There are fewer molecules, but they are packed into less space, so the colour is darker.
 ? 100 °C에서는 K = 0.36이에요. 이 반응은 흡열일까요, 발열일까요? 데우면 색은 어떻게 될까요? // At 100 °C, K = 0.36. Is the reaction endothermic or exothermic? What happens to the colour on heating?
 > K가 커짐 → 흡열, 갈색이 진해짐 || K grows → endothermic, brown deepens :: 결합을 끊는 쪽은 열을 받아요. // Breaking a bond takes in heat.
 > K를 바꾸는 것은 온도뿐 || only temperature changes K :: 누를 때는 K가 그대로이고 Q만 바뀌었어요. // Squeezing changed Q, but K stayed the same.
