@@ -8,7 +8,7 @@ const read = f => fs.readFileSync(path.join(root, f), 'utf8');
 globalThis.window = globalThis;
 const html = read('index.html');
 const scripts = [...html.matchAll(/<script src="([^"]+)"/g)].map(m => m[1]);
-for (const f of scripts) if (!/\/(app|update)\.js$/.test(f)) vm.runInThisContext(read(f), { filename: f });
+for (const f of scripts) if (!/\/(app|update|install)\.js$/.test(f)) vm.runInThisContext(read(f), { filename: f });
 const MS = globalThis.MS, errs = new Map(), KO = /[가-힣]/;
 if (new Set(scripts).size !== scripts.length) errs.set('index.html :: 같은 스크립트를 두 번 읽음', 1);
 const bad = (where, what) => errs.set(where + ' :: ' + what, 1);
@@ -117,6 +117,10 @@ for (const u of MS.units) {
 if (process.argv.includes('-v')) console.log('음성 설명 ' + talks + '개');
 const v = globalThis.APP_VERSION || (globalThis.window && window.APP_VERSION), top = (read('CHANGELOG.md').match(/v(\d+\.\d+\.\d+)/) || [])[1];
 if (v !== top) bad('버전', v + ' ≠ ' + top);
+/* 앱 설치: 하나라도 없으면 설치나 오프라인 저장이 통째로 실패함 */
+const app = JSON.parse(read('manifest.webmanifest')), size = f => { const b = fs.readFileSync(path.join(root, f)); return b.readUInt32BE(16) + 'x' + b.readUInt32BE(20); };
+for (const f of [...html.matchAll(/(?:src|href)="([^"#:]+)"/g)].map(m => m[1]).concat(app.icons.map(i => i.src))) if (!fs.existsSync(path.join(root, f))) bad('앱 설치', '없는 파일 ' + f);
+for (const i of app.icons) if (size(i.src) !== i.sizes) bad('앱 설치', '아이콘 크기 ' + i.src);
 const list = [...errs.keys()];
 if (process.argv.includes('-v')) console.log('그림 문제 ' + MS.units.reduce((s, u) => s + u.figs.length, 0) + '개, 그림 서술형 ' + MS.units.reduce((s, u) => s + u.tasks.length, 0) + '개');
 if (process.argv.includes('-v')) console.log(counts.join('\n'));
