@@ -106,9 +106,9 @@ try { const all = MS.talk.load();
 for (const u of MS.units) {
   if (u.apply.length && u.apply.length !== 3) bad(u.id, '응용 카드 ' + u.apply.length + '장');
   if (u.essays.length !== (u.apply.length ? 10 : 0)) bad(u.id, '새 서술형 ' + u.essays.length + '개');
-  /* 심화: 카드 2장(개념 둘 이상)과 시험 심화 문제. 중간고사 단원은 5문제라 10회 내내 겹치지 않음 */
+  /* 심화: 카드 2장(개념 둘 이상)과 시험 심화 문제. 중간고사 단원은 5문제 넘게 있어 10회 내내 겹치지 않음 */
   const nd = MS.examUnits(u.course, 'mid').includes(u) ? 5 : 3;
-  if (u.deep.length !== 2) bad(u.id, '심화 카드 ' + u.deep.length + '장'); if (u.deepq.length !== nd) bad(u.id, '시험 심화 문제 ' + u.deepq.length + '개');
+  if (u.deep.length !== 2) bad(u.id, '심화 카드 ' + u.deep.length + '장'); if (u.deepq.length < nd) bad(u.id, '시험 심화 문제 ' + u.deepq.length + '개');
   u.deep.forEach(c => { if (c.use.length < 2) bad(u.id, '심화 카드는 개념 둘 이상: ' + c.name.ko); });
   u.deepq.forEach(q => { if (q.topics.length < 2 || q.pts.length < 4 || q.pts.length > 5) bad(q.id, '심화 문제는 개념 둘 이상, 4~5점'); });
   [...u.apply, ...u.deep].forEach(c => { const w = u.id + (u.deep.includes(c) ? ' 심화 ' : ' 응용 ') + c.name.ko, n = c.talk.lines.length;
