@@ -52,9 +52,9 @@ a4 높이가 같은 화분 받침을 비교했어요. 옆에서 밀 때 넘어�
 ~tab [받침~Stand] | [바닥 너비~Base width] | [무게중심의 높이~Height of centre of gravity] ; P | 20 cm | 50 cm ; Q | 40 cm | 20 cm ; R | 40 cm | 50 cm
 > Q | P | R | 셋이 같다 // all the same
 - 바닥이 넓고 무게중심이 낮을수록 무게중심이 바닥 바깥으로 나가기 어려워요. // With a wide base and a low centre of gravity, it is harder for the centre of gravity to move outside the base.
-d2,3 눈이 쌓인 평평한 지붕이 기둥 네 개로 버티고 있어요. 눈의 무게와 기둥에 생기는 안쪽 힘을 바르게 나눈 것은? // A flat roof covered in snow stands on four columns. Which correctly describes the weight of the snow and the internal force in the columns?
-> 눈은 활하중, 기둥은 압축 // snow is a live load, columns are in compression | 눈은 고정 하중, 기둥은 압축 // snow is a dead load, columns are in compression | 눈은 활하중, 기둥은 인장 // snow is a live load, columns are in tension | 눈은 고정 하중, 기둥은 인장 // snow is a dead load, columns are in tension
-- 눈은 쌓였다 녹으니 바뀌는 하중, 곧 활하중이에요. 위에서 누르는 무게를 받치는 기둥은 압축돼요. // Snow comes and goes, so it is a live load. Columns holding up a weight from above are squeezed.
+d2,3 사람이 가득 올라선 전망대가 기둥 네 개로 버티고 있어요. 사람들의 무게와 기둥에 생기는 안쪽 힘을 바르게 나눈 것은? // A viewing platform full of people stands on four columns. Which correctly describes the weight of the people and the internal force in the columns?
+> 사람은 활하중, 기둥은 압축 // the people are a live load, columns are in compression | 사람은 사하중, 기둥은 압축 // the people are a dead load, columns are in compression | 사람은 활하중, 기둥은 인장 // the people are a live load, columns are in tension | 사람은 사하중, 기둥은 인장 // the people are a dead load, columns are in tension
+- 사람은 왔다 가니 바뀌는 하중, 곧 활하중이에요. 늘 그대로인 전망대 자신의 무게가 사하중이에요. 위에서 누르는 무게를 받치는 기둥은 압축돼요. // People come and go, so they are a live load. The platform's own weight never changes, so it is the dead load. Columns holding up a weight from above are squeezed.
 d1,4 네모난 막대 틀을 옆으로 미니 찌그러졌어요. 재료를 가장 적게 더해 튼튼하게 하는 방법과 까닭은? // A square frame of rods collapses sideways when pushed. Which change strengthens it with the least extra material, and why?
 > 대각선 막대 하나: 삼각형은 모양이 바뀌지 않는다 // one diagonal rod: a triangle cannot change shape | 막대를 두 배로 굵게: 사각형이 삼각형이 된다 // rods twice as thick: the square becomes a triangle | 위에 돌 올리기: 무게중심이 높아진다 // a stone on top: the centre of gravity rises | 바닥 막대 빼기: 하중이 줄어든다 // removing the bottom rod: the load is reduced
 - 대각선을 넣으면 삼각형 두 개가 돼요. 삼각형은 변의 길이가 정해지면 각도 정해져 찌그러지지 않아요. // A diagonal makes two triangles. Once the sides of a triangle are fixed, its angles are fixed too, so it cannot be pushed out of shape.
