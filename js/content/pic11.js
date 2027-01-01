@@ -576,10 +576,10 @@ $ 1801 | 존 돌턴//John Dalton | 🌦️ 📔 57y 🫧
 ~pie 🔵 N₂ (3 mol)=150 kPa ; 🎈 He (1 mol)=50 kPa
 @sph3u-b
 #1
-^ :day 🏃 → 3km ↑ 4km | 동쪽으로 3 km, 북쪽으로 4 km 갔어. 집에서 7 km 떨어진 거지? // I went 3 km east and 4 km north. So I am 7 km from home?
-^ :day 🐦 ↗️ 📏 | 걸은 거리는 7 km지만 새가 날아가면 더 짧죠! // You walked 7 km, but a bird would fly less!
-^ :lab 📐 3 4 5 | 아, 직각삼각형! 빗변이면 5 km네. // Oh, a right triangle! The hypotenuse is 5 km.
-^ :lab 5km ↗️ ✓ | 방향까지 말해야 하는 양이 벡터예요. 그래서 그냥 더하면 안 돼요. // Quantities that need a direction are vectors, so you can't just add them.
+^ @vec1 | 동쪽으로 3 km, 북쪽으로 4 km 갔어. 집에서 7 km 떨어진 거지? // I went 3 km east and 4 km north. So I am 7 km from home?
+^ @vec2 | 걸은 거리는 7 km지만 새가 날아가면 더 짧죠! // You walked 7 km, but a bird would fly less!
+^ @vec3 | 아, 직각삼각형! 빗변이면 5 km네. // Oh, a right triangle! The hypotenuse is 5 km.
+^ @vec4 | 방향까지 말해야 하는 양이 벡터예요. 그래서 그냥 더하면 안 돼요. // Quantities that need a direction are vectors, so you can't just add them.
 $ 1840년대//1840s | 윌리엄 로언 해밀턴//William Rowan Hamilton | 🌉 ✏️ ↗️ 📐
 : :day 🚶 40m → 30m ↑ ❓
 ~vec 40 0 동쪽 40 m//40 m east ; 0 30 북쪽 30 m//30 m north ; = 변위 50 m, 동에서 북으로 37°//displacement 50 m, 37° north of east
