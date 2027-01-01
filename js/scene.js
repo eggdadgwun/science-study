@@ -1,4 +1,4 @@
-/* 만화 칸과 장면. 토큰을 빈칸으로 나눔: 이모지, 짧은 글, / 는 다음 줄, [이름] 은 아래 SP 의 작은 그림 */
+/* 예제와 역사 장면. 4칸 만화는 js/comic.js. 토큰을 빈칸으로 나눔: 이모지, 짧은 글, / 는 다음 줄, [이름] 은 아래 SP 의 작은 그림 */
 (function (G) {
   const MS = G.MS, A = MS.art, { C, mascot, avatar } = A, X = MS.keyLib, { st, l, o, k, a, el, I, sk, pk, yl, mn, lv, pc } = X;
   const EMO = /^[\p{Extended_Pictographic}\u{1F1E6}-\u{1F1FF}]/u, xml = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
@@ -60,10 +60,6 @@
     spectrum: () => ['#ef5466', '#ff914d', '#ffc83d', '#35c28f', '#4f7cff', '#8b6cf6'].map((c, i) => k(-21 + i * 7, -14, 7, 28, c, 'none', 0)).join(''),
     lines: () => k(-22, -14, 44, 28, I, 'none', 3) + [[-14, '#ef5466'], [-2, '#35c28f'], [8, '#4f7cff'], [14, '#8b6cf6']].map(([x, c]) => l(x, -12, x, 12, c, 3)).join('')
   };
-  const BG = {
-    day: ['#d8f0ff', '#bfe8b0'], night: ['#2f3a66', '#46548c'], lab: ['#eef2ff', '#d5dcf0'], room: ['#fff3dc', '#f0d3a8'], sea: ['#c9ecff', '#6db9ec'], space: ['#1f2547', '#1f2547'], land: ['#ffeccb', '#d9a868'], snow: ['#dff1ff', '#ffffff'], old: ['#f7e8c8', '#d8b888'], body: ['#ffe9ee', '#ffd0da']
-  };
-  const deco = (bg, w, h) => ({ day: '<g opacity=".8">' + A.glyphAt('☁', w - 16, 12, 18) + '</g>', night: [[14, 14], [w * 0.4, 9], [w - 16, 18], [w * 0.7, 12]].map(([x, y]) => o(x, y, 1.6, '#fff')).join(''), space: [[10, 14], [w * 0.3, 8], [w - 14, 20], [w * 0.75, h - 12], [20, h - 16], [w * 0.5, h - 8]].map(([x, y]) => o(x, y, 1.5, '#fff')).join(''), lab: l(8, 14, 34, 14, '#c3cde8', 3) + k(12, 4, 6, 10, '#b8c8f5', 'none', 2) + k(22, 2, 7, 12, '#f5c0cf', 'none', 2), room: k(w - 32, 6, 24, 18, '#cfeaff', '#e0b880', 3), sea: st('M0 ' + (h - 24) + 'q8 -7 16 0' + 't16 0'.repeat(Math.ceil(w / 16)), '#6db9ec', 'none', 3), snow: [[14, 12], [w - 18, 16], [w * 0.5, 8]].map(([x, y]) => o(x, y, 2.4, '#fff')).join('') }[bg] || '');
   /* 이모지가 여럿이거나 글자가 섞인 토큰은 낱낱의 너비를 더함 */
   const seg = typeof Intl !== 'undefined' && Intl.Segmenter ? new Intl.Segmenter() : null, parts = v => seg ? Array.from(seg.segment(v), g => g.segment) : Array.from(v).filter(c => !/[\u200d\ufe0f]/.test(c));
   const pics = v => v[0] !== '[' && parts(v).some(c => EMO.test(c));
@@ -75,18 +71,15 @@
     const W = wide(v) * z, op = wide(v) === 28; return (op ? '' : k(x - W / 2 + 1, y - 15 * z, W - 2, 30 * z, '#fff', I, 8)) + '<text x="' + x.toFixed(1) + '" y="' + (y + 8 * z).toFixed(1) + '" font-size="' + ((op ? 26 : 20) * z).toFixed(1) + '" font-weight="800" text-anchor="middle" fill="' + (op ? (dark ? '#ffd76a' : C.orange) : I) + '"' + (op ? '' : ' textLength="' + (W - 12 * z).toFixed(1) + '" lengthAdjust="spacingAndGlyphs"') + '>' + xml(v.replace(/_/g, ' ')) + '</text>'; };
   /* 토큰들을 w×h 안에 줄 맞춰 놓음 */
   const place = (s, w, h, top, dark) => { const R = s.split(' / ').map(r => r.trim().split(/\s+/)), rh = (h - top) / R.length; return R.map((r, i) => { const T = r.reduce((m, v) => m + wide(v), 0), z = Math.min(1.35, (w - 12) / T, rh / 48); let x = w / 2 - T * z / 2; return r.map((v, j) => { const q = wide(v) * z, pic = pics(v) || v[0] === '[', g = one(v, x + q / 2, top + rh * (i + 0.5) + (pic && R.length === 1 ? (j % 2 ? 5 : -4) * z : 0), z, dark); x += q; return pic ? '<g class="bob" style="animation-delay:' + (-0.37 * j).toFixed(2) + 's">' + g + '</g>' : g; }).join(''); }).join(''); };
-  const stage = (...a) => A.calm(stage0(...a)), stage0 = (s, w, h, bg, cls) => { const m = /^:(\w+) /.exec(s); if (m) { bg = m[1]; s = s.slice(m[0].length); } const c = BG[bg]; if (!c) throw new Error('no bg ' + bg); return '<svg viewBox="0 0 ' + w + ' ' + h + '" class="' + cls + '" aria-hidden="true"><rect width="' + w + '" height="' + h + '" fill="' + c[0] + '"/><rect y="' + (h - 20) + '" width="' + w + '" height="20" fill="' + c[1] + '"/>' + deco(bg, w, h) + place(s, w, h - 8, 18, bg === 'space' || bg === 'night') + '</svg>'; };
+  const stage = (s, w, h, bg, cls) => { const m = /^:(\w+) /.exec(s), Q = MS.comic; if (m) { bg = m[1]; s = s.slice(m[0].length); } return '<svg viewBox="0 0 ' + w + ' ' + h + '" class="' + cls + '" aria-hidden="true">' + Q.wideBack(bg, s, w, h) + Q.shade(Q.fine(A.calm(place(s, w, h - 8, 14, bg === 'space' || bg === 'night')))) + '</svg>'; };
   /* 역사 장면의 과학자: 이름마다 머리·옷이 다른 상상 그림 */
   const person = nm => { let h = 7; for (const c of nm) h = (h * 31 + c.charCodeAt(0)) % 9973; const hair = ['#5b4636', '#aab3c5', '#2d2a33', '#b8621b', '#e8e8ee'][h % 5], coat = ['#4f7cff', '#8b6cf6', '#35a07c', '#c0563f', '#27304a'][(h >> 2) % 5], skin = ['#ffe0cb', '#f1c9a5', '#d9a679'][(h >> 4) % 3], cut = (h >> 3) % 4, gl = h % 3 === 0;
     return st('M12 118Q14 82 44 80Q74 82 76 118Z', I, coat) + st('M34 81L44 98L54 81', I, '#fff', 2) + (cut === 0 ? st('M20 50Q14 84 26 84H62Q74 84 68 50Z', I, hair, 2) : '') + el(44, 53, 22.5, 26, skin, I) + [() => st('M20 50Q20 24 44 25Q68 24 68 50Q58 36 44 38Q30 36 20 50Z', I, hair, 2), () => st('M20 48Q18 26 44 27Q70 26 68 48Q60 40 54 34Q36 42 20 48Z', I, hair, 2), () => st('M16 56Q8 40 20 36Q22 22 38 26Q50 18 60 28Q76 32 70 46Q78 54 68 60Q68 42 44 38Q22 42 16 56Z', I, hair, 2), () => st('M18 40H70L62 34Q60 18 44 18Q28 18 26 34Z', I, coat, 2)][cut]() + o(36, 53, 2.1, I) + o(53, 53, 2.1, I) + st('M32 47q4 -2.500 8 -.5M49 46.500q4 -2 8 .5', hair, 'none', 2) + (gl ? o(36, 53, 6.5, 'none', I, 1.8) + o(53, 53, 6.5, 'none', I, 1.8) + l(42.5, 53, 46.5, 53, I, 1.8) : '') + st('M39 67q5 2.500 10 0', I, 'none', 2); };
   MS.scene = {
-    SP, BG,
-    /* 만화 한 칸 그림 */
-    panel: (s, bg) => stage(s, 180, 112, bg, 'panel'),
+    SP,
     /* 문제 옆 장면 */
-    strip: (s, bg = 'lab') => stage(s, 360, 104, bg, 'strip'),
+    strip: (s, bg = 'lab') => stage(s, 360, 120, bg, 'strip'),
     /* 역사 한 장면: 액자, 인물, 소품, 연도 */
-    past: (year, name, s) => A.calm('<svg viewBox="0 0 360 150" class="strip past" aria-hidden="true"><rect width="360" height="150" fill="#f7e8c8"/><rect y="118" width="360" height="32" fill="#c99b64"/>' + '<rect x="5" y="5" width="350" height="140" rx="3" fill="none" stroke="#a98253" stroke-width="1.500"/>' + '<g transform="translate(14 14) scale(.98)">' + person(name) + '</g>' + '<svg x="100" y="14" width="256" height="98" viewBox="0 0 256 98">' + place(s, 256, 98, 8) + '</svg>' + '</svg>'),
-    face: (who, av) => who === 'mascot' ? mascot('happy', 'face') : who === 'cheer' ? mascot('cheer', 'face') : who === 'think' ? mascot('think', 'face') : avatar(av, 'face')
+    past: (year, name, s) => { const Q = MS.comic, lit = v => Q.shade(Q.fine(A.calm(v))); return '<svg viewBox="0 0 360 150" class="strip past" aria-hidden="true"><rect width="360" height="150" fill="' + Q.lin('#f6e6c4', '#ecd2a0') + '"/><rect y="116" width="360" height="34" fill="' + Q.lin('#c8935f', '#a06a40') + '"/><rect y="114" width="360" height="3" fill="#fff3dc"/>' + '<ellipse cx="57" cy="130" rx="42" ry="6" fill="#3a2f2b" opacity=".22"/><g transform="translate(14 14) scale(.98)">' + lit(person(name)) + '</g>' + '<svg x="100" y="14" width="256" height="98" viewBox="0 0 256 98">' + lit(place(s, 256, 98, 8)) + '</svg></svg>'; }
   };
 })(typeof window !== 'undefined' ? window : globalThis);
