@@ -28,7 +28,7 @@ T 비명이 멈춘 수술실 // The operating room where the screaming stopped
 = 분자 하나가 아픔의 역사를 둘로 나누었어요. // One molecule split the history of pain in two.
 @sch4u-c
 #1
-T 말솜씨가 무서운 스물다섯 살의 금지령 // A strict rule from a sharp-tongued 25-year-old
+T 말솜씨가 무서운 스물네 살의 금지령 // A strict rule from a sharp-tongued 24-year-old
 왜 모든 전자가 가장 낮은 자리에 몰려 앉지 않을까? 그러면 모든 원소가 비슷해질 텐데 말이에요. 1925년 볼프강 파울리는 금지령을 내렸어요. 한 원자에서 어떤 두 전자도 똑같은 상태일 수 없다! 그는 날카로운 비판으로 유명했고, 그가 가까이 가면 실험 기계가 고장 난다는 '파울리 효과' 농담까지 있었어요. 1926년에는 슈뢰딩거가 겨울 휴가지의 산장에서 전자를 파동으로 다루는 식을 얻었어요. 전자의 자리가 구름 같은 오비탈로 그려졌죠. // Why don't all electrons crowd into the lowest place? Then all elements would be much alike. In 1925 Wolfgang Pauli issued a ban: no two electrons in an atom may be in exactly the same state! He was famous for biting criticism, and people joked about a "Pauli effect" that broke equipment whenever he came near. In 1926 Schrödinger, on a winter holiday in the mountains, found an equation treating the electron as a wave. Electron places were now drawn as cloud-like orbitals.
 > 주기율표의 줄 길이가 왜 2, 8, 18인지 설명됐어요. 손이 책상을 뚫고 지나가지 않는 데에도 이 금지령이 한몫해요. 반도체와 레이저도 이 이론으로 설계하고요. // It explained row lengths such as 2, 8 and 18 in the periodic table. The ban is also part of why your hand does not pass through a desk, and semiconductors and lasers are designed with this theory.
 = "안 된다"는 규칙 하나가 세상의 다양함을 만들었어요. // One rule saying "not allowed" created the variety of the world.
