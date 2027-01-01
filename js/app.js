@@ -168,6 +168,10 @@
   const exView = (u, i) => { const list = u.examples.filter(e => e.topic === i); return '<section class="card concept"><h4>✏️ ' + T('이 개념의 예제', 'Examples for this idea') + ' <small class="muted">' + list.length + T('개', '') + '</small></h4><p class="muted">' + T('먼저 스스로 생각해 본 뒤 풀이를 열어 보세요.', 'Think first, then open the solution.') + '</p>' + list.map((e, k) => '<div class="exam1"><p class="ask"><span class="num">' + (k + 1) + '</span> ' + fmt(e.q) + '</p>' + (MS.comic.exam(u.id + '/' + i, k, { av: ava(db.cur), en: db.lang === 'en' }) || (e.scene ? MS.scene.strip(e.scene) : '')) + lexView(u, e) + thinkView(u, e, k) + '<details class="sol"><summary>👀 ' + T('그림으로 풀이 보기', 'See the solution in pictures') + '</summary>' + (e.pic ? MS.picFig(e.pic, db.lang) : '') + '<ol>' + e.steps.map(s => '<li>' + fmt(s) + '</li>').join('') + '</ol></details></div>').join('') + '</section>'; };
   const checkView = u => '<section class="card concept"><h4>⚠️ ' + T('자주 하는 실수', 'Common mistakes') + '</h4>' + u.traps.map(t => '<div class="duo"><p class="no">❌ ' + fmt(t.bad) + '</p><p class="yes">⭕ ' + fmt(t.good) + '</p></div>').join('') + '</section><section class="card concept"><h4>⭕❌ ' + T('맞을까, 틀릴까?', 'True or false?') + '</h4>' + MS.shuffle(u.ox).map(q => '<div class="ox" data-ok="' + (q.ok ? 1 : 0) + '"><p>' + fmt(q.t) + '</p><button data-ox="1" aria-label="' + T('맞아요', 'True') + '">⭕</button><button data-ox="0" aria-label="' + T('틀려요', 'False') + '">❌</button><div class="why" hidden><p>' + (q.ok ? '⭕ ' + T('맞는 말이에요.', 'True.') : '❌ ' + T('틀린 말이에요.', 'False.') + ' ' + fmt(q.why)) + '</p></div></div>').join('') + '</section>';
 
+  /* 마인드맵 요약: 주제마다 하나(개념 화면 맨 아래), 단원 전체는 '요약'에 모음 (js/mind.js) */
+  const mindView = (u, i, all) => '<section class="card mcard" data-map="' + i + '"><h4>' + (all ? '<span class="num">' + (i + 1) + '</span>' + fmt(u.topics[i].h) : '🧠 ' + T('마인드맵으로 정리', 'Mind map summary')) + '</h4>' + MS.mind.topic(u.topics[i], T, fmt) + '</section>';
+  const sumView = u => '<section class="card mcard"><h4>🧠 ' + T('단원 한눈에 보기', 'The whole unit at a glance') + '</h4><p class="muted">' + T('가지를 누르면 그 개념의 마인드맵으로 가요.', 'Tap a branch to jump to its mind map.') + '</p>' + MS.mind.unit(u, emoji(u.id), fmt) + '</section>' + u.topics.map((_, i) => mindView(u, i, true)).join('');
+
   /* 페이지 목차: 넓은 화면은 오른쪽에 늘 보이고, 좁은 화면은 📑 단추로 엶. 지금 보는 개념만 펼치고, 그 안의 차례는 그려진 화면에서 읽음 */
   const tocOf = (u, parts, at) => {
     const subs = at ? [] : u.topics.map(t => t.h), now = ' aria-current="page"';
@@ -187,13 +191,14 @@
     toc.onclick = e => { if (e.target === toc) open(false); };
     toc.onkeydown = e => { if (e.key === 'Escape') { open(false); btn.focus(); } };
     toc.querySelector('[data-top]').onclick = () => { open(false); window.scrollTo(0, 0); };
-    app.querySelectorAll('.concept>h4, .concept details.more>summary, .concept .from>b, .exam1, .word').forEach(el => {
+    app.querySelectorAll('.concept>h4, .mcard>h4, .concept details.more>summary, .concept .from>b, .exam1, .word').forEach(el => {
       const ex = el.matches('.exam1'), word = el.matches('.word'), b = document.createElement('button');
       if (el.matches('h4') && app.querySelector('.words')) return;
       b.className = 't3' + (ex || word ? ' ex' : '');
       if (ex) { b.textContent = el.querySelector('.num').textContent; b.setAttribute('aria-label', T('예제 ', 'Example ') + b.textContent); }
       else if (word) b.innerHTML = el.querySelector('summary span').firstChild.textContent.replace(/</g, '&lt;');
-      else if (el.querySelector('.num')) b.textContent = '🔤 ' + T('말과 기호 먼저', 'Words first');
+      else if (el.matches('.first>h4')) b.textContent = '🔤 ' + T('말과 기호 먼저', 'Words first');
+      else if (el.parentNode.matches('.mcard') && el.querySelector('.num')) b.textContent = el.textContent.replace(/^\d+/, '$& ');
       else { const c = el.cloneNode(true); c.querySelectorAll('small').forEach(x => x.remove()); b.innerHTML = c.innerHTML; }
       b.onclick = () => { open(false); if (word) el.open = true; el.scrollIntoView({ block: 'start' }); spy(); };
       box.appendChild(b); spots.push([el, b]);
@@ -218,11 +223,11 @@
     const tabs = [['concept', 'idea', T('개념', 'Concepts')], ...(u.apply.length ? [['apply', 'apply', T('응용', 'Apply')]] : []), ...(u.deep.length ? [['deep', 'deep', T('심화', 'Advanced')]] : []), ['types', 'goal', T('유형', 'Types')], ['essay', 'write', T('서술형', 'Written')], ['final', 'test', T('단원 시험', 'Unit test')]];
     let html = '';
     if (unitTab === 'concept') {
-      const n = u.topics.length, total = n + 2, last = slide === total - 1;
-      const parts = [[0, 'idea', T('개념·예제', 'Ideas')], [n, 'cards', T('용어', 'Words')], [n + 1, 'again', T('실수·OX', 'Mistakes')]];
+      const n = u.topics.length, total = n + 3, last = slide === total - 1;
+      const parts = [[0, 'idea', T('개념·예제', 'Ideas')], [n, 'cards', T('용어', 'Words')], [n + 1, 'again', T('실수·OX', 'Mistakes')], [n + 2, 'mind', T('요약', 'Summary')]];
       const at = parts.filter(p => p[0] <= slide).length - 1;
       html = '<div class="tabs parts">' + parts.map(([s, i, t], k) => '<button data-slide="' + s + '" class="' + (k === at ? 'on' : '') + '">' + LG.nav(i) + t + '</button>').join('') + '</div><div class="dots">' + Array.from({ length: total }, (_, i) => '<i class="' + (i <= slide ? 'sel' : '') + '"></i>').join('') + '</div>' +
-        (slide < n ? topicView(u, slide) + proveView(u.topics[slide]) + whyView(u.topics[slide], u.id + '/' + slide) + exView(u, slide) : slide === n ? wordView(u) : checkView(u)) +
+        (slide < n ? topicView(u, slide) + proveView(u.topics[slide]) + whyView(u.topics[slide], u.id + '/' + slide) + exView(u, slide) + mindView(u, slide) : slide === n ? wordView(u) : slide === n + 1 ? checkView(u) : sumView(u)) +
         '<div class="actions">' + (slide ? '<button id="cprev">← ' + T('이전', 'Back') + '</button>' : '') + (last ? '<button class="primary grow" id="check">✅ ' + T('알겠어요! 확인 문제 3개', 'Got it! 3 quick questions') + '</button>' + (u.apply.length ? '<button data-tab="apply">🚀 ' + T('응용하러 가기', 'Apply it') + '</button>' : '') : '<button class="primary grow" id="cnext">' + T('다음', 'Next') + ' →</button>') + '</div>' + tocOf(u, parts, at);
     }
     if (unitTab === 'apply') html = applyView(u, applyAt); if (unitTab === 'deep') html = applyView(u, deepAt, true);
@@ -241,7 +246,8 @@
 
     app.innerHTML = '<a href="#/" class="back">← ' + T('단원 목록', 'All units') + '</a><div class="unithead">' + emoji(id) + '<div><small>' + esc(P(course(u.course).name)) + '</small><h2>' + esc(P(u.title)) + '</h2>' + (db.lang === 'ko' ? '<p class="muted small">' + esc(u.title.en) + '</p>' : '') + '<span class="stars">' + stars(id) + '</span></div></div>' +
       '<div class="tabs main">' + tabs.map(([k, i, n]) => '<button data-tab="' + k + '" class="' + (k === unitTab ? 'on' : '') + '">' + LG.nav(i) + n + '</button>').join('') + '</div>' + html;
-    tocOn(); if (unitTab === 'concept') talkOn(u, slide);
+    tocOn(); MS.mind.lines(app); if (unitTab === 'concept') talkOn(u, slide);
+    app.querySelectorAll('[data-mind]').forEach(b => b.onclick = () => app.querySelector('[data-map="' + b.dataset.mind + '"]').scrollIntoView({ block: 'start' }));
     if (unitTab === 'apply' || unitTab === 'deep') { const c = unitTab === 'deep' ? u.deep[deepAt] : u.apply[applyAt], b = document.getElementById('talk'); b.onclick = () => { const box = app.querySelector('.tbox'); b.hidden = true; box.hidden = false; MS.talk.open(box, c.talk, MS.picFig(c.fig, db.lang), db.lang, T, fmt); }; }
     app.querySelectorAll('[data-apply]').forEach(b => b.onclick = () => { if (unitTab === 'deep') deepAt = +b.dataset.apply; else applyAt = +b.dataset.apply; unitView(id); window.scrollTo(0, 0); });
     app.querySelectorAll('[data-essay]').forEach(b => b.onclick = () => { const [x, y] = b.dataset.essay.split('.').map(Number), n = y - x > 1 ? (x + 1) + '–' + y : x + 1; startPaper(() => MS.essayPaper(id, x, y), { title: MS.L('서술형 ' + n + ' · ' + u.title.ko, 'Written Question' + (y - x > 1 ? 's ' : ' ') + n + ': ' + u.title.en), back: '#/unit/' + id, essay: id, same: true }); });
