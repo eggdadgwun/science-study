@@ -519,17 +519,23 @@
   }
 
   /* 자료실: 실제 표와 상수를 과목별로 모아 둔 곳 */
-  const SHELVES = [[['sch', 'snc2d-c', 'snc1w-c', 'g7-c'], T => T('화학', 'Chemistry'), '🧪'], [['sbi', 'snc2d-b', 'snc1w-b', 'g7-b', 'g8-b'], T => T('생물과 생태계', 'Biology and ecosystems'), '🧬'], [['sph', 'snc2d-e', 'snc1w-d', 'g7-d', 'g7-e', 'g8-c', 'g8-d'], T => T('물리와 공학', 'Physics and engineering'), '⚙️'], [['ses', 'snc2d-d', 'snc1w-e', 'g8-e'], T => T('지구와 우주', 'Earth and space'), '🌍']];
+  let refBy = 'topic', refAt = { topic: 'chem', grade: 0 };
   function refs(id) {
     const s = MS.ref.sheet(id);
     if (s) { const us = [...new Set(s.at.map(x => x.split('/')[0]))].map(unit); app.innerHTML = '<p><a class="back" href="#/ref">← ' + T('자료실', 'All data') + '</a></p><section class="card concept sheetpage"><h3>' + s.emo + ' ' + fmt(s.name) + '</h3>' + MS.ref.html(s, refKit()) + '</section><section class="card"><h4>📖 ' + T('이 자료를 쓰는 단원', 'Units that use this') + '</h4><p class="uselist">' + us.map(u => '<a class="btn" href="#/unit/' + u.id + '">' + esc(P(u.title)) + '</a>').join('') + '</p></section>'; MS.ref.on(app, refKit()); return; }
-    const shelf = s => { const n = SHELVES.map(([k]) => s.at.filter(x => k.some(p => x.startsWith(p))).length); return n.indexOf(Math.max(...n)); };
-    app.innerHTML = '<h3>📊 ' + T('자료실', 'Data library') + '</h3><p class="muted">' + T('문제를 풀 때 필요한 표와 상수를 모두 모았어요. 각 단원의 개념과 응용·심화 화면에서도 바로 열 수 있어요.', 'Every table and constant you need, in one place. You can also open them inside each unit.') + '</p>' +
-      '<a class="card bigref" href="#/ref/ptable"><b>🧪 ' + T('주기율표', 'Periodic table') + '</b><small>' + T('118개 원소를 모두 보고, 눌러서 자세히 알아봐요.', 'All 118 elements. Tap one to learn more.') + '</small></a>' +
-      '<input type="search" id="refq" class="wide" maxlength="30" placeholder="🔍 ' + T('자료 찾기: 굴절률, 호르몬…', 'Find: refraction, hormones…') + '" aria-label="' + T('자료 찾기', 'Find data') + '">' +
-      SHELVES.map(([, name, e], k) => '<section class="shelf"><h3 class="ribbon">' + e + ' ' + name(T) + '</h3><div class="reflist">' + MS.ref.sheets.filter(s => s.id !== 'ptable' && shelf(s) === k).map(s => '<a class="btn" href="#/ref/' + s.id + '"">' + s.emo + ' ' + fmt(s.name) + '</a>').join('') + '</div></section>').join('');
-    const seen = {}, text = k => seen[k] || (seen[k] = JSON.stringify(MS.ref.sheet(k)).toLowerCase());
-    document.getElementById('refq').oninput = e => { const v = e.target.value.trim().toLowerCase(); app.querySelectorAll('.shelf').forEach(x => { let n = 0; x.querySelectorAll('a').forEach(a => { a.hidden = !text(a.hash.slice(6)).includes(v); n += !a.hidden; }); x.hidden = !n; }); };
+    const R = MS.ref, tile = s => '<a class="rtile s-' + s.shelf + '" href="#/ref/' + s.id + '"><i>' + s.emo + '</i><span><b>' + fmt(s.short) + '</b><small>' + T('', 'Grade ') + (s.grades.length > 2 ? s.grades[0] + '–' + s.grades[s.grades.length - 1] : s.grades.join('·')) + T('학년', '') + '</small></span></a>';
+    const block = (name, a) => (a.length ? '<section class="rgroup"><h4>' + name + ' <small>' + a.length + '</small></h4><div class="rgrid">' + a.map(tile).join('') + '</div></section>' : ''), ordered = R.shelves.map(f => [f, f.groups.flatMap(g => g.ids).map(R.sheet)]);
+    const abc = () => { const key = s => { const c = P(s.short)[0], n = c.charCodeAt(0) - 0xAC00; return n >= 0 && n < 11172 ? 'ㄱㄱㄴㄷㄷㄹㅁㅂㅂㅅㅅㅇㅈㅈㅊㅋㅌㅍㅎ'[Math.floor(n / 588)] : /\d/.test(c) ? '0–9' : T('A–Z', c.toUpperCase()); }, m = new Map();
+      [...R.sheets].sort((a, b) => P(a.short).localeCompare(P(b.short), lang())).forEach(s => { const k = key(s); m.set(k, (m.get(k) || []).concat(s)); }); return [...m].map(([k, a]) => block(k, a)).join(''); };
+    const find = v => block(T('찾은 자료', 'Found'), R.sheets.filter(s => JSON.stringify(s).toLowerCase().includes(v)).sort((a, b) => JSON.stringify([b.short, b.name]).toLowerCase().includes(v) - JSON.stringify([a.short, a.name]).toLowerCase().includes(v))) || '<p class="muted center">' + T('찾은 자료가 없어요. 다른 말로 찾아보세요.', 'Nothing found. Try another word.') + '</p>';
+    const draw = () => { const g = refAt.grade || (refAt.grade = gradeTab + 6), sub = refBy === 'topic' ? R.shelves.map(f => [f.id, f.emo + ' ' + esc(P(f.name)), f.id === refAt.topic]) : refBy === 'grade' ? GRADES.map(x => [x + 6, T(x + 6 + '학년', 'Gr ' + (x + 6)), x + 6 === g]) : [];
+      const f = R.shelves.find(x => x.id === refAt.topic), box = app.querySelector('.refbox');
+      box.innerHTML = '<div class="tabs refby">' + [['topic', T('주제별', 'By topic')], ['grade', T('학년별', 'By grade')], ['abc', T('가나다순', 'A to Z')]].map(([k, n]) => '<button data-by="' + k + '" class="' + (k === refBy ? 'on' : '') + '">' + n + '</button>').join('') + '</div>' +
+        (sub.length ? '<div class="refsub n' + sub.length + '">' + sub.map(([k, n, on]) => '<button data-at="' + k + '" class="' + (on ? 'on' : '') + '">' + n + '</button>').join('') + '</div>' : '') +
+        (refBy === 'topic' ? f.groups.map(x => block(fmt(x.name), x.ids.map(R.sheet))).join('') : refBy === 'grade' ? ordered.map(([x, a]) => block(x.emo + ' ' + fmt(x.name), a.filter(s => s.grades.includes(g)))).join('') : abc());
+      box.querySelectorAll('[data-by]').forEach(b => b.onclick = () => { refBy = b.dataset.by; draw(); }); box.querySelectorAll('[data-at]').forEach(b => b.onclick = () => { refAt[refBy] = refBy === 'grade' ? +b.dataset.at : b.dataset.at; draw(); }); };
+    app.innerHTML = '<div class="refhead"><h3>📊 ' + T('자료실', 'Data library') + '</h3><input type="search" id="refq" maxlength="30" placeholder="🔍 ' + T('굴절률, 호르몬…', 'refraction, hormones…') + '" aria-label="' + T('자료 찾기', 'Find data') + '"></div><div class="refbox"></div>';
+    draw(); document.getElementById('refq').oninput = e => { const v = e.target.value.trim().toLowerCase(); if (v) app.querySelector('.refbox').innerHTML = find(v); else draw(); };
   }
 
   function route() {

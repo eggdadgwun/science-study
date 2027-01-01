@@ -142,7 +142,8 @@ for (const u of MS.units) {
   for (const u of MS.units) { u.apply.forEach((c, i) => st(c.steps, u.id + ' 응용 계단 ' + (i + 1))); u.deep.forEach((c, i) => st(c.steps, u.id + ' 심화 계단 ' + (i + 1))); u.topics.forEach((t, i) => t.steps && st(t.steps, u.id + ' 개념 계단 ' + (i + 1), 2)); } }
 /* 자료실: 두 말이 모두 있고, 그림이 그려지고, 원소 118개의 전자 수가 원자번호와 같음 */
 { const R = MS.ref, H = l => ({ T: (k, e) => (l === 'ko' ? k : e), P: o => o[l], fmt: o => (typeof o === 'string' ? o : o[l]), lang: l });
-  R.sheets.forEach(s => { const w = '자료 ' + s.id; both(s.name, w); if (!s.at.length) bad(w, '쓰는 단원 없음'); if (!s.parts.some(p => p.k !== 'how' && p.k !== 'note' && p.k !== 'sub')) bad(w, '표 없음');
+  R.shelves.forEach(f => { both(f.name, '자료실'); f.groups.forEach(g => { both(g.name, '자료실'); if (!g.ids.length) bad('자료실', '빈 묶음 ' + g.name.ko); }); });
+  R.sheets.forEach(s => { const w = '자료 ' + s.id; both(s.name, w); if (!s.short) bad(w, '자료실 차례에 없음 (js/content/ref-order.js)'); else { both(s.short, w); if (s.short.ko.length > 15) bad(w, '짧은 이름이 김'); } if (!s.at.length) bad(w, '쓰는 단원 없음'); if (!s.parts.some(p => p.k !== 'how' && p.k !== 'note' && p.k !== 'sub')) bad(w, '표 없음');
     s.parts.forEach(p => { if (p.t) both(p.t, w); if (p.fig) pics(p.fig, w); if (p.k === 'table') { if (!p.rows.length) bad(w, '빈 표'); [p.head, ...p.rows].forEach(r => r.forEach(c => { if (c.ko || c.en) both(c, w); for (const v of [c.ko, c.en]) { const m = /^%(\w*)/.exec(v); if (m && !R.WH.includes(m[1])) bad(w, '없는 그림 ' + v); } })); } });
     for (const l of ['ko', 'en']) { const h = R.html(s, H(l)); if (/NaN|undefined/.test(h)) bad(w, '깨진 화면'); if (l === 'en' && KO.test(h)) bad(w, '영어 화면에 한글 ' + h.match(/[^>]*[가-힣][^<]*/)[0].slice(0, 40)); } });
   if (R.els.length !== 118 || ['sym', 'ko', 'en'].some(k => new Set(R.els.map(e => e[k])).size !== 118)) bad('주기율표', '118개가 아님'); if (new Set(R.els.map(e => [e.f, e.row, e.col].join())).size !== 118) bad('주기율표', '자리 겹침');
