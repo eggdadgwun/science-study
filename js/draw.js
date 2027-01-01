@@ -58,6 +58,7 @@
   const CMD = {
     /* 인물: me 학생, t 너구리, fr 번호 친구 | x y 키 표정(hmm wow glad sad / point cheer think sad happy) */
     me: (a, o) => Kt.who('me', N(a[0], 46), N(a[1], 196), N(a[2], 100), o.bg, a[3] && a[3] !== '-' ? a[3] : '', o.av), t: (a, o) => Kt.who('teacher', N(a[0], 272), N(a[1], 196), N(a[2], 100), o.bg, a[3] || 'point'),
+    /* av 표정 x : 문제 그림의 학생(왼쪽 아래 작은 자리) */ av: (a, o) => Kt.who('me', N(a[1], 38), 194, 86, o.bg, a[0] && a[0] !== '-' ? a[0] : '', o.av),
     fr: (a, o) => Kt.who('me', N(a[1]), N(a[2], 196), N(a[3], 80), o.bg, a[4] && a[4] !== '-' ? a[4] : '', (o.av + N(a[0], 1)) % A.AVATARS.length),
     /* 삽화: i 가운데 놓기, s 바닥에 세우기(그림자) | 이모지 x y 크기 기울기. 크기가 음수면 좌우 뒤집기 */
     i: a => { const z = N(a[3], 40), x = N(a[1]), y = N(a[2]); return g('translate(' + x + ' ' + y + ')' + (a[4] ? ' rotate(' + N(a[4]) + ')' : '') + (z < 0 ? ' scale(-1 1)' : ''), Kt.pic(a[0], 0, 0, Math.abs(z))); },
@@ -128,8 +129,10 @@
     return { sky: skyOf(two[0]), sky2: two[1] && skyOf(two[1]), svg: Kt.svg(320, 200, 'panel', s) };
   };
   /* 파일 읽기: MS.drawn['g7-b/0'] = 네 줄 */
-  const drawn = {}; G.DRAW = { push: src => { let u = '', k = ''; for (const raw of src.split('\n')) { const l = raw.trim(); if (!l || l.startsWith('//')) continue; if (l[0] === '@') { u = l.slice(1); continue; } if (l[0] === '#') { k = u + '/' + l.slice(1); if (drawn[k]) throw new Error('두 번 그림 ' + k); drawn[k] = []; continue; } drawn[k].push(l); } } };
+  const drawn = {}, asked = {}; const reader = into => src => { let u = '', k = ''; for (const raw of src.split('\n')) { const l = raw.trim(); if (!l || l.startsWith('//')) continue; if (l[0] === '@') { u = l.slice(1); continue; } if (l[0] === '#') { k = u + '/' + l.slice(1); if (into[k]) throw new Error('두 번 그림 ' + k); into[k] = []; continue; } into[k].push(l); } }; G.DRAW = { push: reader(drawn), ex: reader(asked) };
+  /* 문제 그림: MS.comic.exam('g7-b/0', 첫째 문제면 0) 가로로 긴 장면(y 62~196 만 보임). 답은 그리지 않음 */
+  M.exam = (id, i, o = {}) => { const l = asked[id] && asked[id][i]; return l ? draw(l, o).svg.replace('viewBox="0 0 320 200"', 'viewBox="0 62 320 134"').replace('class="panel"', 'class="strip"') : ''; };
   const old = M.panel;
   M.panel = (s, o) => { const L = o.id && drawn[o.id]; return L && L[o.i] ? draw(L[o.i], o) : old(s, o); };
-  Object.assign(M, { draw, drawn, CMD });
+  Object.assign(M, { draw, drawn, asked, CMD });
 })(typeof window !== 'undefined' ? window : globalThis);
