@@ -56,7 +56,7 @@
 - `js/content/model*.js` 그 서술형의 수준 4 모범 답안
 - `js/content/write2-*.js` 중간고사 단원에 더 쓴 서술형 (채점 기준과 모범 답안을 함께 적음)
 - `js/content/formula.js` 시험지 공식표 (계산 문제를 넣으면 필요한 공식도 여기에)
-- `js/pics3.js` 시험 그림(그래프, 표, 번호 붙은 그림), `js/pics.js` 개념 그림, `js/pics2.js` 풀이 그림, `js/scene.js` 만화와 장면
+- `js/pics3.js` 시험 그림(그래프, 표, 번호 붙은 그림), `js/pics.js` 개념 그림, `js/pics2.js` 풀이 그림, `js/comic.js` 4칸 만화의 배경·인물·소품 배치(따로 그린 장면은 `SETS`), `js/draw.js` 장면을 글로 적어 그리는 도구와 풀이 그림의 작은 장면, `js/content/draw*.js` 주제마다 4칸 만화 장면, `js/content/ask*.js` 예제마다 문제 그림, `js/scene.js` 예제와 역사 장면
 - `js/app.js` 화면
 - `manifest.webmanifest` 앱 이름과 아이콘, `sw.js` 오프라인 저장, `js/install.js` 설치 단추, `js/update.js` 새 버전으로 바꾸기
 - `tests/test.mjs` 검사: `node tests/test.mjs`

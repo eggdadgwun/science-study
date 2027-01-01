@@ -16,7 +16,7 @@
 
   /* 너구리 마스코트. 얼굴은 img/logo.svg와 같음 / raccoon mascot, same face as the logo */
   const mascot = (mood = 'happy', cls = 'mascot') => {
-    const dark = '#37424b', fur = '#7b8a96', teal = '#1e7f74', mint = '#4db6ac', black = '#1b2329', cheer = mood === 'cheer', sad = mood === 'sad', think = mood === 'think';
+    const point = mood === 'point', dark = '#37424b', fur = '#7b8a96', teal = '#1e7f74', mint = '#4db6ac', black = '#1b2329', cheer = mood === 'cheer', sad = mood === 'sad', think = mood === 'think';
     const fill = (d, f) => '<path d="' + d + '" fill="' + f + '"/>', edge = d => path(d, dark, C.white, 6);
     const fluff = 'M24 62L12 75L21 78L16 90L28 90L30 101L48 104H80L98 101L100 90L112 90L107 78L116 75L104 62Z', muzzle = 'M64 66C54 72 43 84 43 93C43 104 53 110 64 110C75 110 85 104 85 93C85 84 74 72 64 66Z';
     const dx = think ? 2 : 0, dy = think ? -3 : sad ? 3 : 0;
@@ -25,7 +25,7 @@
     const body = path('M88 116Q114 118 110 92', dark, 'none', 17) + path('M88 116Q114 118 110 92', fur, 'none', 12) + path('M88 116Q114 118 110 92', dark, 'none', 12, { 'stroke-dasharray': '6 8', 'stroke-linecap': 'butt' }) +
       (cheer ? arm('M36 106Q10 100 9 72M84 106Q110 100 111 72') : '') +
       path('M48 125h1M71 125h1', dark, 'none', 9) + path('M34 122Q32 88 60 86Q88 88 86 122Z', dark, C.white, 3) + path('M50 88L60 104L70 88M60 104V121', dark, mint, 2.5) + circ(66, 111, 2, teal) +
-      (cheer ? '' : arm('M36 99Q29 107 32 116M84 99Q91 107 88 116'));
+      (cheer ? '' : point ? path('M8 76L-16 44', '#8a5f3e', 'none', 4) + circ(-16, 44, 3.5, '#d9534a') + arm('M38 104Q18 100 8 77M84 99Q91 107 88 116') : arm('M36 99Q29 107 32 116M84 99Q91 107 88 116'));
     const head = fill('M25 53L27 24Q28 17 35 20L58 33Z', dark) + fill('M103 53L101 24Q100 17 93 20L70 33Z', dark) + fill('M33 43L34 29L46 35Z', mint) + fill('M95 43L94 29L82 35Z', mint) +
       edge(fluff) + edge(muzzle) + fill(fluff, C.white) +
       fill('M64 27C38 27 22 43 22 65C22 74 27 80 35 84H93C101 80 106 74 106 65C106 43 90 27 64 27Z', fur) + fill('M57 28L61 54H67L71 28Q64 26 57 28Z', dark) +
@@ -42,15 +42,17 @@
   /* 학생 아바타 / avatars. 순서를 바꾸면 이미 고른 그림이 바뀌므로 새 동물은 뒤에 추가 */
   const AVATARS = [['cat', '고양이', 'Cat'], ['rabbit', '토끼', 'Rabbit'], ['fox', '여우', 'Fox'], ['panda', '판다', 'Panda'], ['turtle', '거북이', 'Turtle'], ['dog', '강아지', 'Dog'], ['bear', '곰', 'Bear'], ['frog', '개구리', 'Frog'], ['penguin', '펭귄', 'Penguin'], ['lion', '사자', 'Lion'], ['koala', '코알라', 'Koala'], ['chick', '병아리', 'Chick']];
   /* 모두 같은 몸(큰 머리, 작은 몸, 반짝이는 눈)에 동물마다 귀, 무늬, 소품을 붙임. o 는 그 동물 색의 진한 테두리 */
-  const avatar = (i, cls = 'ava') => {
+  /* mood: 만화에서 쓰는 표정. wow 놀람, glad 웃음, sad 걱정. up 은 한 팔 들기 */
+  const avatar = (i, cls = 'ava', mood = '', up = false) => {
     const K = '#3b2c35', P = '#ff8fa8', W = '#ffffff', g = (t, s) => '<g transform="' + t + '">' + s + '</g>';
     const p = (d, f, o, w = 2.6) => path(d, o || 'none', f, o ? w : 0), e = (x, y, rx, ry, f, o, r) => '<ellipse cx="' + x + '" cy="' + y + '" rx="' + rx + '" ry="' + ry + '" fill="' + f + '"' + (o ? ' stroke="' + o + '" stroke-width="2.6"' : '') + (r ? ' transform="rotate(' + r + ' ' + x + ' ' + y + ')"' : '') + '/>';
     const two = f => f + g('translate(120 0) scale(-1 1)', f), line = (d, o, w = 2.6) => path(d, o, 'none', w);
     const HEAD = 'M60 20C87 20 102 36 102 57C102 79 85 89 60 89C35 89 18 79 18 57C18 36 33 20 60 20Z';
     const head = (f, o) => p(HEAD, f, o) + e(41, 32, 9, 4.5, W, '', -28).replace('/>', ' opacity=".4"/>');
-    const eye = x => e(x, 58, 7.6, 9.2, K) + circ(x - 2.4, 54.2, 3.2, W) + circ(x + 2.6, 62, 1.7, W), eyes = eye(42) + eye(78);
-    const blush = two(e(28, 70, 7, 4.6, P).replace('/>', ' opacity=".6"/>')), nose = (c = P, y = 67) => p('M55.5 ' + (y - 2.5) + 'Q60 ' + (y - 5) + ' 64.5 ' + (y - 2.5) + 'Q64 ' + (y + 2.5) + ' 60 ' + (y + 3) + 'Q56 ' + (y + 2.5) + ' 55.5 ' + (y - 2.5) + 'Z', c), smile = (y = 71) => line('M52.5 ' + y + 'q3.7 5 7.5 .5q3.8 4.5 7.5 -.5', K, 2.4);
-    const body = (f, o, b, foot = f, arm = f) => two(e(47, 116, 9.5, 5.5, foot, o)) + e(60, 101, 22, 17.5, f, o) + e(60, 105, 13, 12, b) + two(e(38, 98, 6, 9.5, arm, o, 32));
+    const eye = x => mood === 'glad' ? line('M' + (x - 8) + ' 60q8 -11 16 0', K, 3.6) : mood === 'wow' ? e(x, 57, 9, 10.6, K) + circ(x - 2.8, 52.6, 3.8, W) + circ(x + 3, 61.6, 2, W) : mood === 'sad' ? e(x, 59, 7.2, 8, K) + circ(x - 2.2, 56, 2.8, W) + circ(x + 2.2, 62.4, 1.6, W) : e(x, 58, 7.6, 9.2, K) + circ(x - 2.4, 54.2, 3.2, W) + circ(x + 2.6, 62, 1.7, W);
+    const brow = mood === 'sad' ? two(line('M33 46L46 40', K, 2.6)) : mood === 'wow' ? two(line('M34 41Q41 36 48 40', K, 2.4)) : mood === 'hmm' ? line('M34 46Q41 42 48 45M72 40Q79 35 87 40', K, 2.6) : '', eyes = eye(42) + eye(78) + brow;
+    const blush = two(e(28, 70, 7, 4.6, P).replace('/>', ' opacity=".6"/>')), nose = (c = P, y = 67) => p('M55.5 ' + (y - 2.5) + 'Q60 ' + (y - 5) + ' 64.5 ' + (y - 2.5) + 'Q64 ' + (y + 2.5) + ' 60 ' + (y + 3) + 'Q56 ' + (y + 2.5) + ' 55.5 ' + (y - 2.5) + 'Z', c), smile = (y = 71) => mood === 'wow' ? e(60, y + 4.5, 4.4, 5.4, '#a8324a', K) : mood === 'glad' ? p('M50 ' + y + 'Q60 ' + (y + 3) + ' 70 ' + y + 'Q69 ' + (y + 11) + ' 60 ' + (y + 11) + 'Q51 ' + (y + 11) + ' 50 ' + y + 'Z', '#a8324a', K, 2.2) + e(60, y + 8.4, 4.6, 2.2, P) : mood === 'sad' ? line('M53 ' + (y + 5) + 'q7 -6 14 0', K, 2.4) : mood === 'hmm' ? line('M55 ' + (y + 2) + 'q5 -2.5 10 .5', K, 2.4) : line('M52.5 ' + y + 'q3.7 5 7.5 .5q3.8 4.5 7.5 -.5', K, 2.4);
+    const body = (f, o, b, foot = f, arm = f) => two(e(47, 116, 9.5, 5.5, foot, o)) + e(60, 101, 22, 17.5, f, o) + e(60, 105, 13, 12, b) + (up ? e(38, 98, 6, 9.5, arm, o, 32) + e(88, 92, 6, 12, arm, o, 48) : two(e(38, 98, 6, 9.5, arm, o, 32)));
     const face = blush + eyes + nose() + smile();
     const bow = (x, y, c, o, k = 1) => g('translate(' + x + ' ' + y + ') scale(' + k + ')', p('M0 0Q-13 -11 -15 -2Q-16 9 0 0ZM0 0Q13 -11 15 -2Q16 9 0 0Z', c, o) + circ(0, 0, 4, c, { stroke: o, 'stroke-width': 2.4 }));
     const leaf = (x, y, r, k = 1) => g('translate(' + x + ' ' + y + ') rotate(' + r + ') scale(' + k + ')', p('M0 0Q-9 -9 0 -21Q9 -9 0 0Z', '#7fd68a', '#3f9a58', 2.2) + line('M0 -2V-14', '#3f9a58', 1.6));
