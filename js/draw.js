@@ -8,8 +8,9 @@
   const col = c => { if (c === undefined) return INK; if (c[0] === '#') return c; if (!(c in COL)) throw new Error('색 ' + c); return COL[c]; };
   const N = (v, d) => { if (v === undefined || v === '') return d; const n = +v; if (Number.isNaN(n)) throw new Error('숫자 아님 ' + v); return n; };
   let EN = false; const say = s => { const q = String(s).split('//'); return (EN && q[1] !== undefined ? q[1] : q[0]).replace(/_/g, ' '); }, xml = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-  const wid = (s, z) => [...s].reduce((a, c) => a + (c > '\u2fff' ? 0.95 : /[⁰¹²³⁴-⁹⁺⁻₀-₉₊₋.,:;'|ilI!() ]/.test(c) ? 0.38 : /[mwMW→=+−×]/.test(c) ? 0.85 : 0.6), 0) * z;
-  const text = (s, x, y, z, c, more = '') => '<text x="' + f1(x) + '" y="' + f1(y + z * 0.36) + '" font-size="' + f1(z) + '" font-weight="800" text-anchor="middle" fill="' + c + '"' + more + '>' + xml(s) + '</text>', halo = ' stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"';
+  const wid = (s, z) => [...s.replace(/¬/g, '')].reduce((a, c) => a + (c > '\u2fff' ? 0.95 : /[⁰¹²³⁴-⁹⁺⁻₀-₉₊₋.,:;'|ilI!() ]/.test(c) ? 0.38 : /[mwMW→=+−×]/.test(c) ? 0.85 : 0.6), 0) * z;
+  /* ¬f 는 아래 첨자(글자표에 없는 첨자용): F¬f */ const subs = s => s.replace(/¬(\w+)/g, '<tspan dy=".3em" font-size=".68em">$1</tspan><tspan dy="-.2em">\u200b</tspan>');
+  const text = (s, x, y, z, c, more = '') => '<text x="' + f1(x) + '" y="' + f1(y + z * 0.36) + '" font-size="' + f1(z) + '" font-weight="800" text-anchor="middle" fill="' + c + '"' + more + '>' + subs(xml(s)) + '</text>', halo = ' stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"';
   const ink = (w = 1.7) => edge(INK, w), box = (f, s) => shade(s);
 
   /* ---------- 배경 더하기 ---------- */
@@ -64,7 +65,7 @@
     /* 글: w 알약 이름표, x 흰 테두리 글자, m 수식(분수 {a|b}, √(…)), ml 밝은 수식 */
     w: a => { const s = say(a[0]), z = N(a[3], 12), w = wid(s, z) + z * 1.2, x = N(a[1]), y = N(a[2]), c = a[4] ? col(a[4]) : '#ffffff'; return R(x - w / 2 + 1, y - z * 0.75 + 2, w, z * 1.5, '#1d2450', z * 0.7, op(0.16)) + R(x - w / 2, y - z * 0.78, w, z * 1.5, c, z * 0.7, ink(1.4)) + text(s, x, y, z, ['r', 'b', 'v', 't', 'n', 'd', 'g', 'm'].includes(a[4]) ? '#ffffff' : INK); },
     x: a => text(say(a[0]), N(a[1]), N(a[2]), N(a[3], 14), col(a[4]), a[4] === 'w' ? ' stroke="' + INK + '" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round"' : halo),
-    m: a => Kt.math(say(a[0]), N(a[1]), N(a[2]) + N(a[3], 20) * 0.34, N(a[3], 20), col(a[4])), ml: a => Kt.math(say(a[0]), N(a[1]), N(a[2]) + N(a[3], 20) * 0.34, N(a[3], 20), a[4] ? col(a[4]) : '#ffffff'),
+    m: a => subs(Kt.math(say(a[0]), N(a[1]), N(a[2]) + N(a[3], 20) * 0.34, N(a[3], 20), col(a[4]))), ml: a => CMD.m([a[0], a[1], a[2], a[3], a[4] || 'w']),
     /* 도형: 소문자는 테두리 있음, 대문자는 없음 */
     c: a => shade(C(N(a[0]), N(a[1]), N(a[2]), col(a[3]), ink(1.6))), C: a => C(N(a[0]), N(a[1]), N(a[2]), col(a[3]), a[4] ? op(a[4]) : ''), e: a => shade(E(N(a[0]), N(a[1]), N(a[2]), N(a[3]), col(a[4]), ink(1.6))), E: a => E(N(a[0]), N(a[1]), N(a[2]), N(a[3]), col(a[4]), a[5] ? op(a[5]) : ''),
     r: a => shade(R(N(a[0]), N(a[1]), N(a[2]), N(a[3]), col(a[4]), N(a[5], 2), ink(1.6))), R: a => R(N(a[0]), N(a[1]), N(a[2]), N(a[3]), col(a[4]), N(a[5], 0), a[6] ? op(a[6]) : ''),
