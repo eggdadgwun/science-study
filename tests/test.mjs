@@ -133,6 +133,16 @@ for (const u of MS.units) {
   [...u.essays, ...u.deepq].forEach(q => { both(q.q, q.id); if (q.fig) pics(q.fig, q.id); if (q.pts.length < 3 || q.pts.length > 5) bad(q.id, '채점 기준 ' + q.pts.length); q.pts.forEach(p => both(p, q.id)); if (!q.model) return bad(q.id, '모범 답안 없음'); both(q.model, q.id); if (q.model.ko.length < 120 || q.model.en.length < 200) bad(q.id, '모범 답안이 짧음'); if (u.tasks.some(t => t.q.en === q.q.en)) bad(q.id, '서술형 중복'); });
   if (u.essays.length) { if ('TCA'.split('').some(c => u.essays.filter(q => q.cat === c).length < 3)) bad(u.id, '새 서술형 영역 치우침'); if (u.topics.some((t, i) => !u.essays.some(q => q.topic === i))) bad(u.id, '새 서술형 없는 주제'); }
 }
+/* 작은 질문 계단: 응용·심화 카드마다 물음 셋 이상, 그림은 두 말 모두 */
+{ const st = (x, w, n = 3) => { if (!x || x.qs.length < n) return bad(w, '작은 질문 ' + (x ? x.qs.length : 0) + '개'); if (x.fig) pics(x.fig, w); x.qs.forEach(q => { both(q.q, w); both(q.a, w); both(q.why, w); }); };
+  for (const u of MS.units) { u.apply.forEach((c, i) => st(c.steps, u.id + ' 응용 계단 ' + (i + 1))); u.deep.forEach((c, i) => st(c.steps, u.id + ' 심화 계단 ' + (i + 1))); u.topics.forEach((t, i) => t.steps && st(t.steps, u.id + ' 개념 계단 ' + (i + 1), 2)); } }
+/* 자료실: 두 말이 모두 있고, 그림이 그려지고, 원소 118개의 전자 수가 원자번호와 같음 */
+{ const R = MS.ref, H = l => ({ T: (k, e) => (l === 'ko' ? k : e), P: o => o[l], fmt: o => (typeof o === 'string' ? o : o[l]), lang: l });
+  R.sheets.forEach(s => { const w = '자료 ' + s.id; both(s.name, w); if (!s.at.length) bad(w, '쓰는 단원 없음'); if (!s.parts.some(p => p.k !== 'how' && p.k !== 'note' && p.k !== 'sub')) bad(w, '표 없음');
+    s.parts.forEach(p => { if (p.t) both(p.t, w); if (p.fig) pics(p.fig, w); if (p.k === 'table') { if (!p.rows.length) bad(w, '빈 표'); [p.head, ...p.rows].forEach(r => r.forEach(c => { if (c.ko || c.en) both(c, w); for (const v of [c.ko, c.en]) { const m = /^%(\w*)/.exec(v); if (m && !R.WH.includes(m[1])) bad(w, '없는 그림 ' + v); } })); } });
+    for (const l of ['ko', 'en']) { const h = R.html(s, H(l)); if (/NaN|undefined/.test(h)) bad(w, '깨진 화면'); if (l === 'en' && KO.test(h)) bad(w, '영어 화면에 한글 ' + h.match(/[^>]*[가-힣][^<]*/)[0].slice(0, 40)); } });
+  if (R.els.length !== 118 || ['sym', 'ko', 'en'].some(k => new Set(R.els.map(e => e[k])).size !== 118)) bad('주기율표', '118개가 아님'); if (new Set(R.els.map(e => [e.f, e.row, e.col].join())).size !== 118) bad('주기율표', '자리 겹침');
+  R.els.forEach(e => { if (e.shell.reduce((a, b) => a + b, 0) !== e.z) bad('주기율표 ' + e.sym, '전자 수'); const core = { He: 2, Ne: 10, Ar: 18, Kr: 36, Xe: 54, Rn: 86 }[(/\[(\w+)\]/.exec(e.conf) || [])[1]] || 0; if (core + [...e.conf.matchAll(/[spdf](\d+)/g)].reduce((a, m) => a + +m[1], 0) !== e.z) bad('주기율표 ' + e.sym, '전자 배치 ' + e.conf); if (!(parseFloat(e.mass.replace('[', '')) >= e.z)) bad('주기율표 ' + e.sym, '원자량'); }); }
 /* 개념 더 깊이와 수식 풀이: 주제마다 물음 하나 이상, 식마다 뜻과 유도 두 줄 이상. 수식 표시가 풀리지 않고 남지 않는지도 봄 */
 for (const u of MS.units) u.topics.forEach((t, i) => {
   const P = t.prove, w = u.id + ' #' + (i + 1) + ' 수식 풀이'; if (!P) return bad(w, '없음');
