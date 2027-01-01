@@ -97,8 +97,14 @@
     else fail('모르는 줄'); });
   const sheet = id => sheets.find(x => x.id === id);
 
+  /* 자료실 첫 화면의 차례 (js/content/ref-order.js) */
+  const shelves = [];
+  (G.REFORDER || '').split('\n').forEach(x => { x = x.trim(); if (!x) return; const v = x.slice(1).trim(), i = v.indexOf(' | '), sf = shelves[shelves.length - 1];
+    if (x[0] === '@') { const [id, emo] = v.slice(0, i).split(' '); shelves.push({ id, emo, name: two(v.slice(i + 3)), groups: [] }); } else if (x[0] === '#') sf.groups.push({ name: two(v), ids: [] });
+    else { const y = sheet(v.slice(0, i)); if (!y || y.short) throw new Error('ref 차례: ' + x); y.short = two(v.slice(i + 3)); y.shelf = sf.id; y.grades = [...new Set(y.at.map(a => MS.courses.find(c => c.id === MS.unit(a.split('/')[0]).course).g + 6))].sort((a, b) => a - b); sf.groups[sf.groups.length - 1].ids.push(y.id); } });
+
   const html = (sh, H) => { const { T, P, fmt } = H, td = (c, i) => { const v = P(c), m = /^%(\w+) /.exec(v); return '<' + (i ? 'td' : 'th scope="row"') + '>' + (m ? sign(m[1]) + fmt(v.slice(m[0].length)) : fmt(c)) + '</' + (i ? 'td' : 'th') + '>'; };
     return sh.parts.map(p => (p.k === 'how' ? '<p class="how">👀 ' + fmt(p.t) + '</p>' : p.k === 'note' ? '<p class="rnote">⚠️ ' + fmt(p.t) + '</p>' : p.k === 'sub' ? '<h5>' + fmt(p.t) + '</h5>' : p.k === 'pic' ? MS.picFig(p.fig, H.lang) : p.k === 'ptable' ? ptable(H) :
       '<div class="rt" tabindex="0" role="group" aria-label="' + T('표', 'Table') + '"><table>' + (p.head.length ? '<thead><tr>' + p.head.map(c => '<th scope="col">' + fmt(c) + '</th>').join('') + '</tr></thead>' : '') + '<tbody>' + p.rows.map(r => '<tr>' + r.map(td).join('') + '</tr>').join('') + '</tbody></table></div>')).join(''); };
-  MS.ref = { sheets, sheet, els, html, on: ptOn, codon, WH: Object.keys(WH), of: (id, tops) => sheets.filter(x => tops.some(i => x.at.includes(id + '/' + i))) };
+  MS.ref = { shelves, sheets, sheet, els, html, on: ptOn, codon, WH: Object.keys(WH), of: (id, tops) => sheets.filter(x => tops.some(i => x.at.includes(id + '/' + i))) };
 })(typeof window !== 'undefined' ? window : globalThis);
