@@ -138,6 +138,16 @@ for (const u of MS.units) u.topics.forEach((t, i) => {
   P.forms.forEach(f => { eq(f.f, w); both(f.name, w); if (f.say) both(f.say, w); else bad(w, '말로 읽기 없음: ' + f.name.ko); if (f.steps.length < 2) bad(w, '유도 한 줄뿐: ' + f.name.ko);
     f.steps.forEach(x => { both(x.t, w); if (x.f) eq(x.f, w); }); [...f.nums, ...f.units, ...f.scale, ...f.warn].forEach(x => both(x, w)); if (f.fig) pics(f.fig, w); });
 });
+/* 역사 이야기: 주제마다 제목, 이야기, 달라진 것, 뜻. 그림은 파일이 있고 출처와 이용 조건이 적혀 있어야 함 */
+const storyPics = new Set();
+for (const u of MS.units) u.topics.forEach((t, i) => {
+  const S = t.story, w = u.id + ' #' + (i + 1) + ' 역사 이야기'; if (!S || !S.title || !S.after || !S.mean || !S.body.length) return bad(w, '빠진 칸');
+  [S.title, S.after, S.mean, ...S.body].forEach(x => both(x, w)); if (S.body.reduce((n, x) => n + x.ko.length, 0) < 150) bad(w, '이야기가 짧음');
+  const p = S.pic; if (!p) return; both(p.cap, w); storyPics.add(p.file.split('/').pop());
+  if (!fs.existsSync(path.join(root, p.file))) return bad(w, '그림 파일 없음 ' + p.file); if (fs.statSync(path.join(root, p.file)).size > 120000) bad(w, '그림이 큼 ' + p.file);
+  if (!p.by || !p.lic || !/^https:\/\//.test(p.url) || !(p.w > 0 && p.h > 0)) bad(w, '그림 출처');
+});
+if (fs.existsSync(path.join(root, 'img/story'))) for (const f of fs.readdirSync(path.join(root, 'img/story'))) if (!storyPics.has(f)) bad('역사 이야기', '안 쓰는 그림 ' + f);
 if (process.argv.includes('-v')) console.log('음성 설명 ' + talks + '개');
 const v = globalThis.APP_VERSION || (globalThis.window && window.APP_VERSION), top = (read('CHANGELOG.md').match(/v(\d+\.\d+\.\d+)/) || [])[1];
 if (v !== top) bad('버전', v + ' ≠ ' + top);
