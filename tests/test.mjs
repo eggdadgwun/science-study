@@ -93,6 +93,12 @@ for (const c of MS.courses) {
   for (const k of A.glyphKeys) try { if (/NaN|undefined/.test(A.glyph(k))) bad('삽화', k); } catch (e) { bad('삽화', k + ' ' + e.message); }
   const look = (s, w) => { for (const m of s.matchAll(/<text[^>]*>([^<]*)</g)) if (RX.test(m[1])) bad(w, '이모지가 삽화로 안 바뀜 ' + m[1]); };
   const pic = (p, w) => p && ['ko', 'en'].forEach(L => look(MS.picFig(p, L), w));
+  /* 새로 그린 만화와 문제 그림: 주제마다 네 칸, 예제마다 한 장. 두 말 모두 깨지지 않아야 함 */
+  const scene = (svg, w, L) => { look(svg, w); if (/NaN|undefined/.test(svg)) bad(w, L + ' 깨진 장면'); if (L === 'en' && KO.test(svg)) bad(w, '영어 장면에 한글 ' + svg.match(/[^>]*[가-힣][^<]*/)[0].slice(0, 40)); };
+  for (const u of MS.units) u.topics.forEach((t, i) => { const id = u.id + '/' + i, n = u.examples.filter(e => e.topic === i).length, d = MS.comic.drawn[id], x = MS.comic.asked[id];
+    if (!d && !(t.comic || []).every(p => p.s[0] === '@')) bad(id, '그린 만화 없음'); if (d && d.length !== 4) bad(id, '만화 ' + d.length + '칸'); if (!x || x.length !== n) bad(id, '문제 그림 ' + (x ? x.length : 0) + '장, 예제 ' + n + '개');
+    for (const L of ['ko', 'en']) { const o = { id, av: i, en: L === 'en', bg: 'day' }; try { (d || []).forEach((_, j) => scene(MS.comic.panel('', { ...o, i: j }).svg, id + ' 만화 ' + (j + 1), L)); (x || []).forEach((_, j) => scene(MS.comic.exam(id, j, o), id + ' 문제 그림 ' + (j + 1), L)); } catch (e) { bad(id, '장면 오류 ' + e.message); } } });
+  for (const id of [...Object.keys(MS.comic.drawn), ...Object.keys(MS.comic.asked)]) { const [u, i] = id.split('/'); if (!MS.unit(u) || !MS.unit(u).topics[i]) bad(id, '없는 주제의 장면'); }
   for (const u of MS.units) { look(A.icon(u.id), u.id);
     u.topics.forEach((t, i) => { (t.comic || []).forEach((p, j) => { const c = MS.comic.panel(p.s, { bg: 'day', i: j, last: j === t.comic.length - 1, av: j, text: p.t.ko }), w = u.id + ' 만화 ' + i + '-' + (j + 1); look(c.svg, w); if (/NaN|undefined/.test(c.svg)) bad(w, '깨진 그림'); }); if (t.past) look(MS.scene.past(1900, t.past.n.en, t.past.s), u.id + ' 역사 ' + i); pic(t.pic, u.id + ' 개념 ' + i); });
     u.examples.forEach((e, i) => { if (e.scene) look(MS.scene.strip(e.scene), u.id + ' 예제 ' + i); pic(e.pic, u.id + ' 풀이 ' + i); });

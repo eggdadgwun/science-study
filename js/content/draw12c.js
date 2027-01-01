@@ -13,7 +13,7 @@ lab; card 106 40 56 92 B; x −OH 134 66 18 b; x 알코올//alcohol 134 106 11; 
 lab; at C 28 90 13; at C 52 76 13; at C 76 90 13; at C 100 76 13; at C 124 90 13; at C 148 76 13; at O 176 64 14; at O 172 98 13; at H 200 64 9; hl 178 80 36; i 🔍 212 110 46; w 여기만_보면_돼요//just_look_here 116 142 13 Y; t 286 196 86 cheer
 #2
 lab; gl tube 150 156 40 100 m .6; i 💧 150 42 24; a 180 110 204 110 o 5; gl tube 236 156 40 100 w .6; w 갈색//brown 150 176 12 M; w 무색//colourless 236 176 12 w; q ! 284 58 34; me 46 196 98 wow
-lab; at C 50 66 16; at C 92 66 16; bond 66 66 76 66 2; l n 3 M64 62H78M64 70H78; x + 120 66 20 o; at Br 148 66 15; at Br 176 66 15; a 112 92 112 108 o 4; at C 92 144 16; at C 132 144 16; bond 108 144 116 144 1; at Br 62 126 15; at Br 162 126 15; w 첨가//addition 200 126 13 G; t 286 196 86
+lab; at C 50 66 16; at C 92 66 16; bond 66 66 76 66 2; l n 3 M64 62H78M64 70H78; x + 120 66 20 o; at Br 148 66 15; at Br 176 66 15; a 112 92 112 108 o 4; at C 92 144 16; at C 132 144 16; bond 108 144 116 144 1; at Br 62 126 15; at Br 162 126 15; w 첨가//addition 184 100 13 G; t 286 196 86
 lab; at C 168 96 22; at C 226 96 22; bond 190 96 204 96 1; at H 138 74 12; at H 138 118 12; at H 168 62 12; at H 226 62 12; at H 168 130 12; at H 226 130 12; at H 256 96 12; w 빈팔_없음//no_free_arms 200 164 13 R; q ? 284 54 32; me 46 196 98 hmm
 lab; at C 76 96 24; at H 42 74 12; at H 42 118 12; at H 76 136 12; at H 118 62 13; at Br 166 112 17; ac 148 96 124 80 104 92 b 4; a 126 54 150 34 r 4; w 맞바꾸기//swap 160 62 12 Y; w 치환//substitution 116 166 14 O; t 286 196 86 cheer
 #3
