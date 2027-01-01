@@ -91,6 +91,8 @@
   const soft = s => s.replace(/<(path|rect|circle|ellipse)\b[^>]*>/g, m => m.replace(/ fill="(#[0-9a-f]{6}|#[0-9a-f]{3})"/i, (q, c) => {
     c = c.toLowerCase(); if (c.length === 4) c = '#' + [...c.slice(1)].map(x => x + x).join(''); if (c === '#ffffff') return q;
     const v = [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16)), hex = f => '#' + v.map(x => Math.round(f(x)).toString(16).padStart(2, '0')).join('');
+    const W = +(/ width="([\d.]+)"/.exec(m) || [])[1] || 0, H = +(/ height="([\d.]+)"/.exec(m) || [])[1] || 1;
+    if (W > 150 && W > H * 3) return ' fill="' + MS.comic.lin(hex(x => x + (255 - x) * 0.3), c) + '"'; // 글이 놓이는 긴 판은 그늘 없이
     return Math.min(...v) < 150 ? MS.comic.shade(m).match(/ fill="url[^"]*"/)[0] : ' fill="' + MS.comic.lin(hex(x => x + (255 - x) * 0.5), c, hex(x => x * (x === Math.max(...v) ? 0.97 : 0.93))) + '"';
   }));
   MS.picFig = (p, lang) => MS.keyRun(() => {

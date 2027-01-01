@@ -1,6 +1,6 @@
 /* 예제와 역사 장면. 4칸 만화는 js/comic.js. 토큰을 빈칸으로 나눔: 이모지, 짧은 글, / 는 다음 줄, [이름] 은 아래 SP 의 작은 그림 */
 (function (G) {
-  const MS = G.MS, A = MS.art, { C, mascot, avatar } = A, X = MS.keyLib, { st, l, o, k, a, el, I, sk, pk, yl, mn, lv, pc } = X;
+  const MS = G.MS, A = MS.art, { C } = A, X = MS.keyLib, { st, l, o, k, a, el, I, sk, pk, yl, mn, lv, pc } = X;
   const EMO = /^[\p{Extended_Pictographic}\u{1F1E6}-\u{1F1FF}]/u, xml = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
   const dots = (f, c = C.blue) => f.map(([x, y]) => o(x, y, 4, c, I, 1)).join(''), jar = f => k(-20, -16, 40, 38, '#fff', I, 8) + k(-14, -23, 28, 7, C.grey, I, 2) + f;
   /* 가운데 (0,0), 크기 약 44 */
