@@ -6,6 +6,8 @@ self.window = self;
 importScripts('js/version.js');
 /* 같은 주소(github.io)를 다른 과목 앱도 함께 쓰므로 이 앱 이름이 붙은 저장소만 다룸 */
 const PREFIX = 'science-study-', CACHE = PREFIX + self.APP_VERSION;
+/* 역사 이야기 그림은 많아서 미리 받지 않고, 한 번 본 것만 따로 모아 둠. 새 버전이 나와도 지우지 않음 */
+const PICS = PREFIX + 'pics', ispic = p => p.includes('/img/story/');
 
 async function fill() {
   const get = async f => { const r = await fetch(f, { cache: 'no-cache' }); if (!r.ok) throw new Error(f + ' ' + r.status); return r; };
@@ -21,7 +23,7 @@ async function fill() {
 
 self.addEventListener('install', e => e.waitUntil(fill()));
 self.addEventListener('activate', e => e.waitUntil((async () => {
-  for (const k of await caches.keys()) if (k.startsWith(PREFIX) && k !== CACHE) await caches.delete(k);
+  for (const k of await caches.keys()) if (k.startsWith(PREFIX) && k !== CACHE && k !== PICS) await caches.delete(k);
   await self.clients.claim();
 })()));
 /* 업데이트 단추를 누르면 기다리던 새 버전으로 바로 바꿈 */
@@ -34,5 +36,15 @@ self.addEventListener('fetch', e => {
   const root = new URL('./', location.href).pathname;
   const key = url.pathname === root + 'index.html' ? root : url.pathname;
   if (req.mode === 'navigate' && key !== root) return;
+  if (ispic(key)) {
+    e.respondWith((async () => {
+      const box = await caches.open(PICS), old = await box.match(key);
+      if (old) return old;
+      const r = await fetch(req);
+      if (r.status === 200) await box.put(key, r.clone()).catch(() => {});
+      return r;
+    })());
+    return;
+  }
   e.respondWith((async () => (await (await caches.open(CACHE)).match(key)) || fetch(req))());
 });
