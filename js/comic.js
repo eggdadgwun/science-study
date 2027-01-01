@@ -174,5 +174,5 @@
   };
   /* 문제 옆 장면의 배경: 가운데 띠만 잘라 씀 */
   const wideBack = (bg, seed, w, h) => '<svg x="0" y="0" width="' + w + '" height="' + h + '" viewBox="0 ' + f1(186 - 320 * h / w) + ' 320 ' + f1(320 * h / w) + '">' + back(bg, seed) + '</svg>';
-  MS.comic = { panel, shade, fine, lin, wideBack, SETS, BG, defs: () => [...defs.values()].join('') };
+  MS.comic = { panel, shade, fine, lin, wideBack, SETS, BG, SKY, INK, kit: { put, glow, lit, mix, f1, P, ln, C, E, R, g, at, op, edge, shadow, rand, cloud, tree, pine, house, tuft, bloom, books, flaskArt, pane, back, who, mark, sweat, twinkle, pic, math, sign, svg, dark, isPic }, defs: () => [...defs.values()].join('') };
 })(typeof window !== 'undefined' ? window : globalThis);
