@@ -75,14 +75,15 @@
   /* 모험 길: 다음 레벨까지 온 만큼 길을 걸어 올라감 */
   LG.trail = (av, part, lv) => {
     const at = t => [64 + 420 * t, 214 - 104 * t + 20 * Math.sin(t * 7)], line = (a, b) => 'M' + Array.from({ length: 41 }, (_, i) => at(a + (b - a) * i / 40).map(v => v.toFixed(1)).join(' ')).join('L'), t = Math.max(0, Math.min(1, part)), [x, y] = at(t * 0.93), [fx, fy] = at(1);
-    const Q = MS.comic, T = Q.kit, man = (n, m, cx, cy, h) => '<g transform="translate(' + (cx - 80 * h / 300).toFixed(1) + ' ' + (cy - h).toFixed(1) + ') scale(' + (h / 300).toFixed(3) + ')">' + MS.people.full(n, m) + '</g>';
+    const Q = MS.comic, T = Q.kit;
     const hill = 'M0 196L' + Array.from({ length: 41 }, (_, i) => at(i / 40)).map(([p, q]) => p.toFixed(1) + ' ' + (q - 20).toFixed(1)).join('L') + 'Q560 92 640 104V270H0Z';
     T.put('lgtrail', '<clipPath id="lgtrail"><rect width="640" height="270" rx="14"/></clipPath>');
     return svg(640, 270, '<g clip-path="url(#lgtrail)"><g transform="translate(0 -62) scale(2)">' + Q.BG.city(T.rand('trail')) + '</g>'
       + path(hill, K, Q.lin('#5a4fd0', '#2a2466'), 3) + '<path d="M0 240Q170 190 340 216T640 152V270H0Z" fill="#1c1a4c" opacity=".55"/>' + T.tone('#9d8cff', hill, 0.22)
       + path(line(0, 1), K, 'none', 25) + path(line(0, 1), '#b9a6ec', 'none', 20) + path(line(0, 1), C.white, 'none', 3, { 'stroke-dasharray': '10 12' }) + (t > 0.01 ? path(line(0, t * 0.93), K, 'none', 12) + path(line(0, t * 0.93), '#ffcf1f', 'none', 7.5) : '')
       + path('M' + fx + ' ' + fy.toFixed(1) + 'V' + (fy - 84).toFixed(1), K, 'none', 6) + path('M' + fx + ' ' + (fy - 82).toFixed(1) + 'h72l-14 18l14 18h-72Z', K, '#ff3d6e', 3) + MS.art.text(fx + 29, fy - 57, 'Lv.' + (lv + 1), 20, C.white, 'middle', 900)
-      + man('teacher', t >= 0.6 ? 'cheer' : 'point', 588, fy + 62, 122) + el(x.toFixed(1), (y + 2).toFixed(1), 24, 6, K, 'opacity=".4"') + man(av, 'glad', x, y + 4, 108) + '</g>', 'trail');
+      + put(MS.art.mascot(t >= 0.6 ? 'cheer' : 'happy', 'lgr'), 530, fy - 26, 100, 108)
+      + el(x.toFixed(1), (y + 2).toFixed(1), 27, 7, K, 'opacity=".4"') + put(MS.art.avatar(av, 'lga'), x - 41, y - 80, 82, 85) + '</g>', 'trail');
   };
   ['ico', 'chip', 'sign', 'medal', 'pot', 'stamp', 'cup'].forEach(k => { const f = LG[k]; LG[k] = (...a) => MS.art.calm(f(...a)); });
 })(typeof window !== 'undefined' ? window : globalThis);

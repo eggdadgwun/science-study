@@ -40,11 +40,13 @@
   const CAM = ['', 'translate(320 0) scale(-1 1)', 'translate(-36 -36) scale(1.18)', 'translate(340 -30) scale(-1.16 1.16)'];
   const back = (bg, seed, i = 0) => { if (!BG[bg]) throw new Error('no bg ' + bg); return g(CAM[i % 4] || 'scale(1)', BG[bg](rand(seed + bg))); };
 
-  /* ---------- 등장인물(js/people.js): 바닥에 붙으면 가슴 위, 장면 안쪽에 서면 전신 ---------- */
-  const helmet = (x, y, r) => C(x, y, r, '#bfe6ff', op(0.14)) + C(x, y, r, 'none', edge(INK, 4.4)) + C(x, y, r, 'none', edge('#ffffff', 2)) + ln('M' + f1(x - r * 0.72) + ' ' + f1(y - r * 0.3) + 'Q' + f1(x - r * 0.56) + ' ' + f1(y - r * 0.72) + ' ' + f1(x - r * 0.16) + ' ' + f1(y - r * 0.8), '#ffffff', 3.2, op(0.9));
-  const who = (kind, x, y, h, bg, mood, av) => { const n = kind === 'me' ? av : 'teacher', q = h / 186;
-    if (y < 184 || h < 64) { const k = h / 292; return shadow(x, y, h * 0.2, h * 0.035, 0.3) + at(x - 80 * k, y - 300 * k, k.toFixed(3), MS.people.full(n, mood)) + (bg === 'space' ? helmet(x + 0.5 * k, y - 232 * k, 52 * k) : ''); }
-    return at(x - 100.5 * q, 202 - 200 * q - (196 - Math.min(y, 196)) * 0.4, q.toFixed(3), MS.people.bust(n, mood)) + (bg === 'space' ? helmet(x, 202 - 112 * q, 66 * q) : ''); };
+  /* ---------- 등장인물 ---------- */
+  /* 학생 동물과 너구리 선생님은 처음 모습 그대로: 명암도 부드럽게 */
+  const warm = c => { const id = 'ca' + c.slice(1), w = c === '#ffffff'; put(id, '<linearGradient id="' + id + '" x1=".15" y1="0" x2=".75" y2="1"><stop offset="0" stop-color="' + mix(c, '#fff6dc', w ? 0 : 0.34) + '"/><stop offset=".5" stop-color="' + c + '"/><stop offset="1" stop-color="' + mix(c, w ? '#8fa2c8' : '#3a2f6b', w ? 0.34 : 0.2) + '"/></linearGradient>'); return 'url(#' + id + ') ' + c; };
+  const calmShade = s => s.replace(/<(path|rect|circle|ellipse)\b[^>]*>/g, m => m.replace(/ fill="(#[0-9a-f]{3,6})"/i, (q, c) => { c = c.toLowerCase(); if (c.length === 4) c = '#' + [...c.slice(1)].map(x => x + x).join(''); return ' fill="' + warm(c) + '"'; }));
+  const sit = (svg, x, y, h, w0, h0) => svg.replace(/<svg [^>]*?viewBox="([^"]+)"[^>]*>/, (_, v) => '<svg x="' + f1(x - h * w0 / h0 / 2) + '" y="' + f1(y - h) + '" width="' + f1(h * w0 / h0) + '" height="' + f1(h) + '" viewBox="' + v + '" overflow="visible" style="overflow:visible">');
+  const helmet = (x, y, h) => C(x, y - h * 0.57, h * 0.5, '#bfe6ff', op(0.1)) + C(x, y - h * 0.57, h * 0.5, 'none', edge('#e6f6ff', 2.4)) + ln('M' + f1(x - h * 0.38) + ' ' + f1(y - h * 0.7) + 'Q' + f1(x - h * 0.3) + ' ' + f1(y - h * 0.94) + ' ' + f1(x - h * 0.08) + ' ' + f1(y - h * 0.98), '#ffffff', 3.5, op(0.85));
+  const who = (kind, x, y, h, bg, mood, av) => shadow(x, y - h * 0.02, h * 0.36, h * 0.07, 0.26) + (kind === 'me' ? sit(calmShade(A.avatar(av, 'who', mood, mood !== 'sad')), x, y, h, 120, 124) : sit(calmShade(A.mascot(mood, 'who')), x, y, h, 120, 130)) + (bg === 'space' ? helmet(x, y, h) : '');
   /* 머리 위 느낌표 */
   const mark = (s, x, y, z = 30) => { const t = '<text x="' + f1(x) + '" y="' + f1(y) + '" font-size="' + f1(z * 1.1) + '" font-weight="900" font-style="italic" text-anchor="middle" transform="rotate(8 ' + f1(x) + ' ' + f1(y) + ')" stroke-linejoin="round"'; return t + ' fill="' + INK + '" stroke="' + INK + '" stroke-width="9">' + s + '</text>' + t + ' fill="#ff3d6e" stroke="#ffffff" stroke-width="5" paint-order="stroke">' + s + '</text>'; };
   const sweat = (x, y) => P('M' + f1(x) + ' ' + f1(y) + 'q7 9 3.500 13q-3.500 3.500 -7 0q-3.500 -4 3.500 -13Z', '#9fe6ff', edge(INK, 1.5)), twinkle = (x, y, k = 1) => at(x, y, k, P('M0 -9Q1.200 -1.200 9 0Q1.200 1.200 0 9Q-1.200 1.200 -9 0Q-1.200 -1.200 0 -9Z', '#ffe14a', edge(INK, 1.3)));
