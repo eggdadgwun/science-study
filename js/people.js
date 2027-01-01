@@ -139,5 +139,10 @@
     '🥶': () => F(0, 'sad', flake(17, -14) + flake(-17, -8, 3.200) + flake(18, 0, 3)), '🥵': () => F(3, 'sad', drop(14, -14) + drop(19, -4, 0.8) + drop(-15, -8, 0.8)), '🤧': () => F(5, 'sad', cloth('#ffffff')), '😷': () => F(9, '', cloth('#dff3ff')), '🤒': () => F(8, 'sad', g('rotate(-24 6 4)', I('M2 3H17V5.600H2Z', '#ffffff', 1.200) + P('M2 3.600H11V5H2Z', '#ff3d6e'))), '😴': () => F(6, 'glad', word('Z', 9, -6, 11, '#2f6bff') + word('z', 17, -13, 8, '#2f6bff'))
   };
   const emo = e => { const f = EMO[e] || EMO[e.replace(/[\ufe0f\u{1F3FB}-\u{1F3FF}]/gu, '')]; return f ? f() : ''; };
+  /* ---------- 화면에 쓰는 얼굴 그림: 둥근 바탕 위로 머리가 나온 인물 ---------- */
+  const pop = (n, m, c, w, cls, more = '') => { const A = MS.art; MS.comic.kit.put('ppop', '<clipPath id="ppop"><path d="M-60 -60H260V112H200A100 96 0 0 1 0 112H-60Z"/></clipPath>');
+    return A.svg(w, 206, '<g transform="translate(' + (w - 200) / 2 + ' 0)"><ellipse cx="100" cy="112" rx="96" ry="92" fill="' + c + '" stroke="' + K + '" stroke-width="5"/>' + P('M30 175A96 92 0 0 0 190 82Z', lt(c, 0.3)) + '<g clip-path="url(#ppop)">' + g('translate(0 6)', bust(n, m)) + '</g>' + L('M4 112A96 92 0 0 0 196 112', K, 5) + more + '</g>', cls); };
+  const BACK = ['#ffcf4a', '#7fd0ff', '#ff8fb8', '#ffb35a', '#9fe6c8', '#a6c4ff', '#ffb0a0', '#ffd45e', '#ffe07a', '#ffc2d8', '#7fc8ff', '#c8f06a'];
+  Object.assign(MS.art, { AVATARS: CAST.map(c => [c.en, c.ko, c.en]), avatar: (i, cls = 'ava', mood = '') => pop(i % CAST.length, mood, BACK[i % CAST.length], 210, cls), mascot: (mood = 'happy', cls = 'mascot') => pop('teacher', mood, '#8fdcf5', 210, cls, mood === 'think' ? '<text x="172" y="50" font-size="56" font-weight="900" font-style="italic" fill="#ff3d6e" stroke="#fff" stroke-width="9" paint-order="stroke">?</text>' : mood === 'cheer' ? P('M178 22Q181 38 196 40Q181 43 178 58Q175 43 160 40Q175 38 178 22Z', '#ffcf1f', ' stroke="' + K + '" stroke-width="3"') : '') });
   MS.people = { emo, run, baby, CAST, TEACHER, bust, full, face, who, limb, I, L, P, O, K, dk, lt, fist };
 })(typeof window !== 'undefined' ? window : globalThis);

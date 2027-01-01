@@ -47,7 +47,7 @@
 
   /* ---------- 명령 ---------- */
   const CMD = {
-    /* 인물: me 학생, t 너구리, fr 번호 친구 | x y 키 표정(hmm wow glad sad / point cheer think sad happy) */
+    /* 인물: me 학생, t 선생님, fr 번호 친구 | x y 키 표정(hmm wow glad sad / point cheer think sad happy) */
     me: (a, o) => Kt.who('me', N(a[0], 46), N(a[1], 196), N(a[2], 100), o.bg, a[3] && a[3] !== '-' ? a[3] : '', o.av), t: (a, o) => Kt.who('teacher', N(a[0], 272), N(a[1], 196), N(a[2], 100), o.bg, a[3] || 'point'),
     /* av 표정 x : 문제 그림의 학생(왼쪽 아래 작은 자리) */ av: (a, o) => Kt.who('me', N(a[1], 38), 194, 86, o.bg, a[0] && a[0] !== '-' ? a[0] : '', o.av),
     fr: (a, o) => Kt.who('me', N(a[1]), N(a[2], 196), N(a[3], 80), o.bg, a[4] && a[4] !== '-' ? a[4] : '', (o.av + N(a[0], 1)) % A.AVATARS.length),
@@ -132,8 +132,10 @@
     const sign = e && SIGN.test(bare(e)), bg = !e || sign ? '' : Object.keys(PLACE).find(k => has(PLACE[k], e)) || 'lab', up = sign || !e || has(FLOAT, e), id = 'vg' + [f1(w), f1(h), R0].join('_').replace(/\./g, 'p');
     put(id, '<clipPath id="' + id + '"><rect width="' + f1(w) + '" height="' + f1(h) + '" rx="' + R0 + '"/></clipPath>');
     const vh = Math.min(122, 320 * h / w), vw = vh * w / h, x0 = (320 - vw) * ((n * 0.37 + 0.3) % 1), y0 = up ? (bg === 'space' || bg === 'under' ? 30 : 4) : 198 - vh, q = h / vh, z = Math.min(h * (up ? 0.74 : 0.8), w * 0.72), c = tilt[n % 6];
+    /* 가슴 위 인물은 아래가 액자에 잘리게 */
+    const man = e && MS.people.emo(e), face = man && man.includes('translate(-25 -20)') ? man : '';
     return R(1, 2.5, w, h, '#1d2450', R0, op(0.13)) + '<g clip-path="url(#' + id + ')">' + (bg ? g('scale(' + q.toFixed(3) + ') translate(' + f1(-x0) + ' ' + f1(-y0) + ')', shade(M.BG[bg](rand('vig' + n + bg)))) : R(0, 0, w, h, lin(mix(c, '#ffffff', 0.45), c, mix(c, '#5a5f9a', 0.14))) + C(w * 0.82, h * 0.1, h * 0.5, '#ffffff', op(0.3)) + C(w * 0.1, h * 0.95, h * 0.34, '#ffffff', op(0.25))) + '</g>' +
-      (e ? (up ? '' : shadow(w / 2, h * 0.9, z * 0.4, z * 0.08, 0.28)) + (bg === 'space' ? C(w / 2, h / 2, z * 0.72, glow('#ffe9a8', 0.5)) : bg ? C(w / 2, h * 0.5, z * 0.66, glow('#ffffff', 0.75)) : '') + Kt.pic(bare(e).length ? e : '', w / 2, up ? h / 2 : h * 0.51, z) : '') + R(0, 0, w, h, 'none', R0, edge('#ffffff', 2.4)) + R(0, 0, w, h, 'none', R0, edge(INK, 1.1) + op(0.55));
+      (e ? (up ? '' : shadow(w / 2, h * 0.9, z * 0.4, z * 0.08, 0.28)) + (bg === 'space' ? C(w / 2, h / 2, z * 0.72, glow('#ffe9a8', 0.5)) : bg ? C(w / 2, h * 0.5, z * 0.66, glow('#ffffff', 0.75)) : '') + (face ? '<g clip-path="url(#' + id + ')">' + at(w / 2, h * 0.47, (h / 42).toFixed(3), face) + '</g>' : Kt.pic(bare(e).length ? e : '', w / 2, up ? h / 2 : h * 0.51, z)) : '') + R(0, 0, w, h, 'none', R0, edge('#ffffff', 2.4)) + R(0, 0, w, h, 'none', R0, edge(INK, 1.1) + op(0.55));
   };
   const old = M.panel;
   M.panel = (s, o) => { Kt.time(o.id ? [...o.id].reduce((a, c) => a + c.charCodeAt(0), 0) % 4 : -1); const L = o.id && drawn[o.id]; return L && L[o.i] ? draw(L[o.i], o) : old(s, o); };

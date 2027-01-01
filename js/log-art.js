@@ -1,6 +1,6 @@
 /* '내 기록' 화면의 그림: 모험 길, 꽃밭, 발자국 도장, 메달, 트로피. 글자는 화면(app.js)에서 붙임 */
 (function (G) {
-  const MS = G.MS, { C, svg, rect, circ, path, star, mascot, avatar } = MS.art, K = C.ink, LG = MS.logArt = {};
+  const MS = G.MS, { C, svg, rect, circ, path, star } = MS.art, mascot = (...a) => MS.art.mascot(...a), avatar = (...a) => MS.art.avatar(...a), K = C.ink, LG = MS.logArt = {};
   const S = (w = 3) => ({ stroke: K, 'stroke-width': w }), el = (x, y, rx, ry, f, more = '') => '<ellipse cx="' + x + '" cy="' + y + '" rx="' + rx + '" ry="' + ry + '" fill="' + f + '" ' + more + '/>';
   const put = (s, x, y, w, h) => s.replace('<svg ', '<svg x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" width="' + w + '" height="' + h + '" ');
   const g = (x, y, k, s) => '<g transform="translate(' + x + ' ' + y + ') scale(' + k + ')">' + s + '</g>';
