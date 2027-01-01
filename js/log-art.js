@@ -1,6 +1,6 @@
 /* '내 기록' 화면의 그림: 모험 길, 꽃밭, 발자국 도장, 메달, 트로피. 글자는 화면(app.js)에서 붙임 */
 (function (G) {
-  const MS = G.MS, { C, svg, rect, circ, path, star } = MS.art, mascot = (...a) => MS.art.mascot(...a), avatar = (...a) => MS.art.avatar(...a), K = C.ink, LG = MS.logArt = {};
+  const MS = G.MS, { C, svg, rect, circ, path, star } = MS.art, K = C.ink, LG = MS.logArt = {};
   const S = (w = 3) => ({ stroke: K, 'stroke-width': w }), el = (x, y, rx, ry, f, more = '') => '<ellipse cx="' + x + '" cy="' + y + '" rx="' + rx + '" ry="' + ry + '" fill="' + f + '" ' + more + '/>';
   const put = (s, x, y, w, h) => s.replace('<svg ', '<svg x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" width="' + w + '" height="' + h + '" ');
   const g = (x, y, k, s) => '<g transform="translate(' + x + ' ' + y + ') scale(' + k + ')">' + s + '</g>';
@@ -75,18 +75,14 @@
   /* 모험 길: 다음 레벨까지 온 만큼 길을 걸어 올라감 */
   LG.trail = (av, part, lv) => {
     const at = t => [64 + 420 * t, 214 - 104 * t + 20 * Math.sin(t * 7)], line = (a, b) => 'M' + Array.from({ length: 41 }, (_, i) => at(a + (b - a) * i / 40).map(v => v.toFixed(1)).join(' ')).join('L'), t = Math.max(0, Math.min(1, part)), [x, y] = at(t * 0.93), [fx, fy] = at(1);
-    const cloud = (cx, cy, k) => g(cx, cy, k, circ(-20, 4, 14, C.white) + circ(0, -5, 19, C.white) + circ(21, 4, 14, C.white) + rect(-32, 3, 66, 15, C.white, 8)), tree = (cx, cy, k, c) => g(cx, cy, k, rect(-5, 14, 10, 20, '#a8683a', 2, S(2.5)) + path('M0 -42L25 -6H-25ZM0 -22L30 18H-30Z', K, c, 2.5));
-    const bloom = (cx, cy, c) => [0, 1, 2, 3, 4].map(i => circ((cx + 6 * Math.cos(i * 1.257)).toFixed(1), (cy + 6 * Math.sin(i * 1.257)).toFixed(1), 4, c)).join('') + circ(cx, cy, 3.5, C.yellow);
-    return svg(640, 270, MS.art.calm('<defs><clipPath id="lgtrail"><rect width="640" height="270" rx="24"/></clipPath></defs><g clip-path="url(#lgtrail)">' + rect(0, 0, 640, 270, '#cdeaff', 0)
-      + circ(78, 58, 40, '#ffe9a8') + circ(78, 58, 28, C.yellow) + cloud(178, 48, 0.95) + cloud(360, 34, 0.7)
-      + path('M130 200L270 52L410 200Z', 'none', '#b6c8f5', 0) + path('M238 86L270 52L302 86L286 80L270 92L254 80Z', 'none', C.white, 0) + path('M320 190L452 30L600 190Z', 'none', '#9db3ee', 0) + path('M422 66L452 30L485 66L468 60L453 74L438 60Z', 'none', C.white, 0)
-      + path('M0 196L' + Array.from({ length: 41 }, (_, i) => at(i / 40)).map(([p, q]) => p.toFixed(1) + ' ' + (q - 24).toFixed(1)).join('L') + 'Q560 90 640 104V270H0Z', 'none', '#a5e3bd', 0) + path('M0 238Q170 188 340 214T640 150V270H0Z', 'none', '#7fd3a2', 0)
-      + tree(30, 168, 0.8, '#4fbf85') + tree(604, 104, 0.8, '#4fbf85') + tree(186, 152, 0.6, '#5fcb94') + tree(398, 200, 0.7, '#4fbf85')
-      + path(line(0, 1), '#fff6dd', 'none', 20) + path(line(0, 1), '#d9b98a', 'none', 3, { 'stroke-dasharray': '2 12' }) + (t > 0.01 ? path(line(0, t * 0.93), C.orange, 'none', 7) : '')
-      + bloom(120, 246, C.pink) + bloom(232, 236, C.white) + bloom(440, 246, '#ffd3e0') + bloom(604, 214, C.pink) + bloom(468, 226, C.white)
-      + path('M' + fx + ' ' + fy.toFixed(1) + 'V' + (fy - 84).toFixed(1), K, 'none', 5) + path('M' + fx + ' ' + (fy - 82).toFixed(1) + 'h66l-14 18l14 18h-66Z', K, C.red, 3) + MS.art.text(fx + 27, fy - 57, 'Lv.' + (lv + 1), 19, C.white, 'middle', 800))
-      + put(mascot(t >= 0.6 ? 'cheer' : 'happy', 'lgr'), 522, fy - 26, 100, 108)
-      + el(x.toFixed(1), (y + 2).toFixed(1), 27, 7, '#27304a', 'opacity=".18"') + put(avatar(av, 'lga'), x - 41, y - 80, 82, 85) + '</g>', 'trail');
+    const Q = MS.comic, T = Q.kit, man = (n, m, cx, cy, h) => '<g transform="translate(' + (cx - 80 * h / 300).toFixed(1) + ' ' + (cy - h).toFixed(1) + ') scale(' + (h / 300).toFixed(3) + ')">' + MS.people.full(n, m) + '</g>';
+    const hill = 'M0 196L' + Array.from({ length: 41 }, (_, i) => at(i / 40)).map(([p, q]) => p.toFixed(1) + ' ' + (q - 20).toFixed(1)).join('L') + 'Q560 92 640 104V270H0Z';
+    T.put('lgtrail', '<clipPath id="lgtrail"><rect width="640" height="270" rx="14"/></clipPath>');
+    return svg(640, 270, '<g clip-path="url(#lgtrail)"><g transform="translate(0 -62) scale(2)">' + Q.BG.city(T.rand('trail')) + '</g>'
+      + path(hill, K, Q.lin('#5a4fd0', '#2a2466'), 3) + '<path d="M0 240Q170 190 340 216T640 152V270H0Z" fill="#1c1a4c" opacity=".55"/>' + T.tone('#9d8cff', hill, 0.22)
+      + path(line(0, 1), K, 'none', 25) + path(line(0, 1), '#b9a6ec', 'none', 20) + path(line(0, 1), C.white, 'none', 3, { 'stroke-dasharray': '10 12' }) + (t > 0.01 ? path(line(0, t * 0.93), K, 'none', 12) + path(line(0, t * 0.93), '#ffcf1f', 'none', 7.5) : '')
+      + path('M' + fx + ' ' + fy.toFixed(1) + 'V' + (fy - 84).toFixed(1), K, 'none', 6) + path('M' + fx + ' ' + (fy - 82).toFixed(1) + 'h72l-14 18l14 18h-72Z', K, '#ff3d6e', 3) + MS.art.text(fx + 29, fy - 57, 'Lv.' + (lv + 1), 20, C.white, 'middle', 900)
+      + man('teacher', t >= 0.6 ? 'cheer' : 'point', 588, fy + 62, 122) + el(x.toFixed(1), (y + 2).toFixed(1), 24, 6, K, 'opacity=".4"') + man(av, 'glad', x, y + 4, 108) + '</g>', 'trail');
   };
   ['ico', 'chip', 'sign', 'medal', 'pot', 'stamp', 'cup'].forEach(k => { const f = LG[k]; LG[k] = (...a) => MS.art.calm(f(...a)); });
 })(typeof window !== 'undefined' ? window : globalThis);
