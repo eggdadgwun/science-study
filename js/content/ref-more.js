@@ -426,7 +426,7 @@
 - 크레아틴 인산 → 크레아틴~creatine phosphate → creatine | −43.1
 - 포도당 + 6O₂ → 6CO₂ + 6H₂O~glucose + 6O₂ → 6CO₂ + 6H₂O | −2870
 
-@dnadata | 🧫 | DNA의 염기 비율, 자르는 효소, 되풀이 // DNA base ratios and enzymes
+@dnadata | 🧫 | DNA의 염기 비율과 효소 // DNA base ratios and enzymes
 = sbi4u-d:1,4,5
 # 샤가프의 실제 자료 (%) // Chargaff's real data (%)
 | 생물~Organism | A | T | G | C
@@ -446,11 +446,11 @@
 - DNA 연결 효소~DNA ligase | 조각을 이음~joins fragments
 # 제한 효소가 자르는 자리 // Where restriction enzymes cut
 | 효소~Enzyme | 알아보는 순서 (5′→3′)~Recognition site (5′→3′) | 끝~Ends
-- EcoRI | G∣AATTC | 점착 말단~sticky
-- BamHI | G∣GATCC | 점착 말단~sticky
-- HindIII | A∣AGCTT | 점착 말단~sticky
-- PstI | CTGCA∣G | 점착 말단~sticky
-- SmaI | CCC∣GGG | 평활 말단~blunt
+- EcoRI | G↓AATTC | 점착 말단~sticky
+- BamHI | G↓GATCC | 점착 말단~sticky
+- HindIII | A↓AGCTT | 점착 말단~sticky
+- PstI | CTGCA↓G | 점착 말단~sticky
+- SmaI | CCC↓GGG | 평활 말단~blunt
 # 유전체의 크기 // Genome sizes
 | 생물~Organism | 염기쌍~Base pairs | 단백질 유전자 (약)~Protein genes (about)
 - 대장균~E. coli | 4.6 × 10⁶ | 4300
@@ -528,9 +528,9 @@
 > [NO]만 2배면 속도는 4배라 2차, [O₂]만 2배면 2배라 1차예요. 속도 = k[NO]²[O₂], k = 7.0 × 10³ L²/(mol²·s). // Doubling only [NO] gives 4 times the rate (order 2). Doubling only [O₂] gives 2 times (order 1). rate = k[NO]²[O₂], k = 7.0 × 10³ L²/(mol²·s).
 # 차수마다 다른 점 // What each order looks like
 | 차수~Order | 식~Rate law | 농도가 2배면~If concentration doubles | 곧은 그래프~Straight-line graph | 반감기~Half-life
-- 0 | k | 그대로~same | [A] − t | {[A]₀∣2k}
-- 1 | k[A] | 2배~2 times | ln[A] − t | {0.693∣k}
-- 2 | k[A]² | 4배~4 times | {1∣[A]} − t | {1∣k[A]₀}
+- 0 | k | 그대로~same | 가로 t, 세로 [A]~[A] against t | {[A]₀∣2k}
+- 1 | k[A] | 2배~2 times | 가로 t, 세로 ln[A]~ln[A] against t | {0.693∣k}
+- 2 | k[A]² | 4배~4 times | 가로 t, 세로 {1∣[A]}~{1∣[A]} against t | {1∣k[A]₀}
 
 @keq | ⚗️ | 평형 상수와 공장의 조건 // Equilibrium constants and industrial conditions
 = sch4u-e:1,2

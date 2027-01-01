@@ -5,11 +5,11 @@
      | 머리 | 머리~Head            표의 머리줄 (새 표가 시작됨)
      - 칸 | 한국어~English | …      표의 줄 (머리줄은 없어도 됨). 한글이 없는 칸은 두 말에 같이 쓰고, ~ 는 범위(1~5)
      * ptable · trends · shells · codon · trig · hr · plot …   모양이 따로 있는 자료
-   칸 앞의 %flame 같은 말은 WHMIS 그림 */
+   분수는 칸을 가르는 | 대신 ∣ 로 {위∣아래}. 칸 앞의 %flame 같은 말은 WHMIS 그림 */
 (function (G) {
   const MS = G.MS, L = MS.L, K = MS.picKinds.KIND, { S, t, V, o, st, I, GY } = MS.keyLib;
   const HAN = /[가-힣]/, two = s => { const i = s.lastIndexOf(' // '); return i < 0 ? L(s, s) : L(s.slice(0, i).trim(), s.slice(i + 4).trim()); };
-  const cell = s => { s = s.trim().replace(/(\d) (?=\d{3}(?!\d))| (?=[×–−] ?10)|(× )(?=10)/g, (m, a, b) => (a || (b ? '×' : '')) + '\u00a0'); const i = s.lastIndexOf('~'); return HAN.test(s) && i >= 0 ? L(s.slice(0, i).trim(), s.slice(i + 1).trim()) : L(s, s.replace(/~/g, '–')); };
+  const cell = s => { s = s.trim().replace(/\{([^{}∣]+)∣([^{}]+)\}/g, '{$1|$2}').replace(/(\d) (?=\d{3}(?!\d))| (?=[×–−] ?10)|(× )(?=10)/g, (m, a, b) => (a || (b ? '×' : '')) + '\u00a0'); const i = s.lastIndexOf('~'); return HAN.test(s) && i >= 0 ? L(s.slice(0, i).trim(), s.slice(i + 1).trim()) : L(s, s.replace(/~/g, '–')); };
   const cells = s => s.slice(1).split(/ \|(?: |$)/).map(cell);
 
   /* ---------- 원소 / elements ---------- */
