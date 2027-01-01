@@ -3,8 +3,8 @@
    c x y r 색 | e x y rx ry 색 [회전] | r x y w h 색 [모서리] | p 색 길 : 테두리 있음. 대문자 C E R P 는 테두리 없음
    l 색 굵기 길 : 선 | L 색 굵기 길 : 테두리 있는 굵은 선 | t x y 크기 색 글 | u 이모지 x y 배율 [회전] : 다른 그림 넣기 | @이모지 : 같은 그림 */
 (function (G) {
-  const MS = G.MS, A = MS.art, INK = '#2c3e55';
-  const COL = { n: INK, b: '#3f6fa8', s: '#b9d4e8', W: '#7fb2db', t: '#2f8c86', T: '#a9d6d0', g: '#4f8a5b', G: '#a9cf9a', y: '#e0a93b', Y: '#f5dfa3', o: '#d9793d', O: '#f0b98d', r: '#c24b43', k: '#e6aaa1', v: '#75619f', V: '#cdc3e0', w: '#ffffff', a: '#9aa7b5', A: '#dde3ea', d: '#55606e', m: '#8a5f3e', M: '#cfa77c', h: '#e5bb96', q: '#4a3a33', x: '#1d2733', 0: 'none' };
+  const MS = G.MS, A = MS.art, INK = '#1b1730';
+  const COL = { n: INK, b: '#2f6bff', s: '#b5e2ff', W: '#4fbdf5', t: '#12a08a', T: '#a0ecdc', g: '#2fa866', G: '#a3e680', y: '#ffc21f', Y: '#ffe9a0', o: '#ff8432', O: '#ffbd88', r: '#ee3f58', k: '#ffaaa8', v: '#7a5cf0', V: '#d3c6ff', w: '#ffffff', a: '#98a4c8', A: '#e0e6f8', d: '#4f5680', m: '#9c5f3c', M: '#e6b07a', h: '#ffd0aa', q: '#3f2a3a', x: '#14122a', 0: 'none' };
   const SRC = `
 💧=p W M0 -20C8 -8 14 0 14 8A14 14 0 0 1 -14 8C-14 0 -8 -8 0 -20Z;l w 2.5 M-8 8A8 8 0 0 0 -2 16
 💦=u 💧 -8 2 .6 -30;u 💧 9 -4 .5 20;u 💧 6 12 .4 60
@@ -622,15 +622,8 @@
   Object.keys(FACE).forEach((k, i) => { const [e, m, b, x, sk] = FACE[k]; D[k] = bust(i, e, m, b, x, sk); });
   Object.assign(D, PEOPLE);
 
-  /* 밝은 파스텔 색을 삽화와 같은 차분한 색으로 바꿈 / pastel to calm */
-  const CALM = { '#cdeaff': '#dbe8f0', '#ffe9a8': '#f3e3b5', '#b6c8f5': '#b3c3da', '#9db3ee': '#97aac8', '#a5e3bd': '#b5cfa8', '#7fd3a2': '#93b787', '#4fbf85': '#4f8a5b', '#5fcb94': '#66a06f', '#d9f7e4': '#dcebdd', '#dcecff': '#dce6f0', '#e3f6ff': '#e0ecf2', '#4fb8ee': '#5a9cc4', '#ffe5d3': '#f3dfcd', '#efe9ff': '#e8e4f0', '#ffe0ea': '#f1d9d3', '#e86fd0': '#a8648f', '#ffe08a': '#ecc877', '#e88b5a': '#c9764a', '#f3a273': '#dc9468', '#4f7cff': '#3f6fa8', '#bfe3ff': '#cfe0ee', '#ff7aa2': '#d98b86', '#ffd3e0': '#f1d9d3', '#ffc83d': '#e0a93b', '#fff1c2': '#f6ecd0', '#35c28f': '#4c9a74', '#c9f2e1': '#d3e6da', '#8b6cf6': '#75619f', '#e3dbff': '#e0dbea', '#ff914d': '#d9793d', '#ffe0cb': '#f3dfcd', '#ef5466': '#c24b43', '#7ddc9b': '#a9cf9a', '#b97a4b': '#8a5f3e', '#7fc4ff': '#7fb2db', '#5fcf8e': '#5d9a68', '#6db9ff': '#7fb2db', '#7fd4ff': '#a5cfe0', '#ffb27d': '#e8a878', '#ffc49a': '#f0c19a', '#3c4a80': '#2f3f5c', '#2f9e6b': '#3f7a55', '#ff8a80': '#cf6a5f', '#4f9dff': '#5a8fc0', '#a48bff': '#8d7bb5', '#ff9aa8': '#d98b86', '#8fa8ff': '#7f9fcf', '#ffd76a': '#e0b95a', '#d8f0ff': '#dfeaf2', '#bfe8b0': '#c3d6b4', '#2f3a66': '#2c3a55', '#46548c': '#43536f', '#eef2ff': '#eef1f4', '#d5dcf0': '#d3dae2', '#fff3dc': '#f6efe2', '#f0d3a8': '#dcc6a3', '#c9ecff': '#d7e7ef', '#6db9ec': '#8db7cf', '#1f2547': '#1f2a3f', '#ffeccb': '#f4e8d2', '#d9a868': '#cfae80', '#dff1ff': '#e3ecf3', '#ffe9ee': '#f6e8e5', '#ffd0da': '#e8cdc7', '#b8c8f5': '#a9bdd6', '#f5c0cf': '#d9b3ae' };
-  /* 표에 없는 밝고 진한 색은 채도를 낮춤. 글자색과 삽화 색은 그대로 */
-  Object.values(COL).concat(Object.values(CALM), '#1f5fe0', '#e03a4e', '#b34700', '#13845a', '#7a4be0').forEach(c => { CALM[c] = c; });
-  const soft = c => {
-    const v = [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16)), hi = Math.max(...v), lo = Math.min(...v), L = (hi + lo) / 2, sat = hi === lo ? 0 : (hi - lo) / (255 - Math.abs(2 * L - 255));
-    return L < 128 || sat < 0.45 ? c : '#' + v.map(n => Math.round((L + (n - L) * 0.62) * 0.96).toString(16).padStart(2, '0')).join('');
-  };
-  A.calm = s => s.replace(/#[0-9a-f]{6}/gi, c => { c = c.toLowerCase(); return CALM[c] || (CALM[c] = soft(c)); });
+  /* 선 색을 웹툰 먹색으로 맞춤 / one ink colour for every line */
+  A.calm = s => s.replace(/#(?:2c3e55|2c3452|26304d|1f2a44)/gi, INK);
 
   const N = 1.800, esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;'), saved = Object.create(null);
   const col = c => { if (!(c in COL)) throw new Error('glyph colour ' + c); return COL[c]; };
@@ -648,7 +641,8 @@
   }).join('');
   const body = (k, depth = 0) => { if (depth > 6) throw new Error('glyph loop ' + k); if (saved[k]) return saved[k]; const v = D[k]; if (!v) throw new Error('no glyph ' + k); return saved[k] = v[0] === '@' ? body(v.slice(1), depth + 1) : draw(v, depth); };
   const key = s => s.replace(/\ufe0f/g, '').replace(/[\u{1F3FB}-\u{1F3FF}]/gu, '');
-  A.glyph = s => { const k = key(s); if (/^\d\u20e3$/.test(k)) return draw('r -15 -16 30 32 b 5;t 0 8.500 23 w ' + k[0]); return D[k] ? body(k) : ''; };
+  /* 사람과 표정은 웹툰 인물(js/people.js) */
+  A.glyph = s => { const k = key(s), who = D[k] && G.MS.people && G.MS.comic && G.MS.people.emo(k); if (who) return who; if (/^\d\u20e3$/.test(k)) return draw('r -15 -16 30 32 b 5;t 0 8.500 23 w ' + k[0]); return D[k] ? body(k) : ''; };
   A.glyphKeys = Object.keys(D);
   /* 여러 개가 붙은 토큰: 그림과 글자를 나눔 */
   const seg = typeof Intl !== 'undefined' && Intl.Segmenter ? new Intl.Segmenter() : null;
