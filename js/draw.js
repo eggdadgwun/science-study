@@ -65,7 +65,7 @@
     s: a => { const z = Math.abs(N(a[3], 50)); return shadow(N(a[1]), N(a[2]), z * 0.42, z * 0.08, 0.24) + CMD.i([a[0], a[1], N(a[2]) - z * 0.43, a[3], a[4]]); },
     /* 글: w 알약 이름표, x 흰 테두리 글자, m 수식(분수 {a|b}, √(…)), ml 밝은 수식 */
     w: a => { const s = say(a[0]), z = N(a[3], 12), w = wid(s, z) + z * 1.2, x = N(a[1]), y = N(a[2]), c = a[4] ? col(a[4]) : '#ffffff'; return R(x - w / 2 + 1, y - z * 0.75 + 2, w, z * 1.5, '#1d2450', z * 0.7, op(0.16)) + R(x - w / 2, y - z * 0.78, w, z * 1.5, c, z * 0.7, ink(1.4)) + text(s, x, y, z, ['r', 'b', 'v', 't', 'n', 'd', 'g', 'm'].includes(a[4]) ? '#ffffff' : INK); },
-    x: a => text(say(a[0]), N(a[1]), N(a[2]), N(a[3], 14), col(a[4]), a[4] === 'w' ? ' stroke="' + INK + '" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round"' : halo),
+    x: a => text(say(a[0]), N(a[1]), N(a[2]), N(a[3], 14), col(a[4]), a[4] === 'w' || a[4] === 'y' ? ' stroke="' + INK + '" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round"' : halo),
     m: a => subs(Kt.math(say(a[0]), N(a[1]), N(a[2]) + N(a[3], 20) * 0.34, N(a[3], 20), col(a[4]))), ml: a => CMD.m([a[0], a[1], a[2], a[3], a[4] || 'w']),
     /* 도형: 소문자는 테두리 있음, 대문자는 없음 */
     c: a => shade(C(N(a[0]), N(a[1]), N(a[2]), col(a[3]), ink(1.6))), C: a => C(N(a[0]), N(a[1]), N(a[2]), col(a[3]), a[4] ? op(a[4]) : ''), e: a => shade(E(N(a[0]), N(a[1]), N(a[2]), N(a[3]), col(a[4]), ink(1.6))), E: a => E(N(a[0]), N(a[1]), N(a[2]), N(a[3]), col(a[4]), a[5] ? op(a[5]) : ''),
@@ -132,6 +132,18 @@
   const drawn = {}, asked = {}; const reader = into => src => { let u = '', k = ''; for (const raw of src.split('\n')) { const l = raw.trim(); if (!l || l.startsWith('//')) continue; if (l[0] === '@') { u = l.slice(1); continue; } if (l[0] === '#') { k = u + '/' + l.slice(1); if (into[k]) throw new Error('두 번 그림 ' + k); into[k] = []; continue; } into[k].push(l); } }; G.DRAW = { push: reader(drawn), ex: reader(asked) };
   /* 문제 그림: MS.comic.exam('g7-b/0', 첫째 문제면 0) 가로로 긴 장면(y 62~196 만 보임). 답은 그리지 않음 */
   M.exam = (id, i, o = {}) => { const l = asked[id] && asked[id][i]; return l ? draw(l, o).svg.replace('viewBox="0 0 320 200"', 'viewBox="0 62 320 134"').replace('class="panel"', 'class="strip"') : ''; };
+  /* ---------- 풀이·개념 그림의 작은 장면: 이모지에 어울리는 배경 위에 물건을 크게 올림 ---------- */
+  const PLACE = { space: '🌍🌎🌏☀🌞🌑🌕🌙🌓🌗🪐🌌🚀🛰☄⭐🌠📡🔭👾✨', sea: '🌊🏖🐚🚢🛶🏝🐋💧💦🏊🎣🐻‍❄🦭', under: '🐟🐠🐢🦐🫧', snow: '❄🧊🥶⛸⛷🏔🧥🧣🦣🗻', land: '🪨🌋🦖🦴🌵🐘🦒⛏💎🏞⛰🌪🐆', forest: '🌲🌳🍄🦊🐺🐻🦅🍂🍁🐿🐒🐅🪵🐸🦎🐍🌿🍃🐼🦇🪓⛺', day: '🌾🌱🐇🦗🐁🌸🌼🌷🌻🐄🐑🦋🐝🪲🐌🐦🏃🚲🌧☁🌬💨🌈🎈⚾🌤🌦🧍🏠🐔🐶🐕🐴🫏🪰🌫🌅🌇🎢🎠🎡🛝🧗🤸🪂🏟🌞👣🐾🦆🦚🏚⚡', soil: '🥕🥔🧅🌰🐛🍠', kitchen: '🍞🍚🍎🥚🧈🍬🧂🥄☕🥛🍳🍷🥗🥫🍊🍋🍯🥤🌽🥬🍺🥩🫒🔥♨🍲🍡🍱🥣🍪🍌🍍🥀🍮🫘🫗🍽🔪🍾🧴🧼🚰🪣', micro: '🦠🧬🧫💊💉☠', body: '🩸🫀🫁🧠💪🦵👁👄👃👂❤💓💔🫃🤰🦶', city: '🚗🚚🚌🏭🏗🌉🏢🏙🚧🛣⛽🏎🚙🚄🚉🚑🏥🗼🏛', room: '🚪🪟🛒📖🎹💡🔌🚽🚿🧦📻🪑👶👦👧😌😋😴😵📱🛍🧶🎱🎲📚💤👕👪👥👯🤧😫🎤🛁🧵🪞🗣😢' };
+  const FLOAT = '☀🌞☁🌧🌬💨🌈🎈🌤🌦🌫⚡🐦🦋🐝🌍🌎🌏🌑🌕🌙🌓🌗🪐🌌⭐🌠✨☄🛰👾🫧🐟🐠🐢🦅🦇🦠🧬💧💦❄🪂💡', SIGN = /^[⬆-⬇⬅➡↔↕↩↪↗↘⤴⤵➕➖➗✖✅❌⭕❓❗🔴⚪🔵🟡🟢🟠🟣🟤⚫⬛⬜🟫🔺🔻🔷〰🔄🔁🔀♻🛑🚫📈📉📊🔢🅰🅱🅿✂💥🎯➰🟰❤🔗0-9]/u;
+  const bare = s => s.replace(/[\ufe0f\u200d]/g, ''), has = (set, e) => [...bare(set)].includes([...bare(e)][0]), tilt = ['#dcecf8', '#fde3dc', '#fbeecb', '#dcf1e1', '#e6dff5', '#fde6d0'];
+  /* w×h 크기의 작은 장면. e 가 비면 배경만. n 은 색과 자리를 바꾸는 번호 */
+  M.vig = (e, w, h, n = 0, R0 = 12) => {
+    const sign = e && SIGN.test(bare(e)), bg = !e || sign ? '' : Object.keys(PLACE).find(k => has(PLACE[k], e)) || 'lab', up = sign || !e || has(FLOAT, e), id = 'vg' + [f1(w), f1(h), R0].join('_').replace(/\./g, 'p');
+    put(id, '<clipPath id="' + id + '"><rect width="' + f1(w) + '" height="' + f1(h) + '" rx="' + R0 + '"/></clipPath>');
+    const vh = Math.min(122, 320 * h / w), vw = vh * w / h, x0 = (320 - vw) * ((n * 0.37 + 0.3) % 1), y0 = up ? (bg === 'space' || bg === 'under' ? 30 : 4) : 198 - vh, q = h / vh, z = Math.min(h * (up ? 0.74 : 0.8), w * 0.72), c = tilt[n % 6];
+    return R(1, 2.5, w, h, '#1d2450', R0, op(0.13)) + '<g clip-path="url(#' + id + ')">' + (bg ? g('scale(' + q.toFixed(3) + ') translate(' + f1(-x0) + ' ' + f1(-y0) + ')', shade((BG2[bg] || M.BG[bg])(rand('vig' + n + bg)))) : R(0, 0, w, h, lin(mix(c, '#ffffff', 0.45), c, mix(c, '#5a5f9a', 0.14))) + C(w * 0.82, h * 0.1, h * 0.5, '#ffffff', op(0.3)) + C(w * 0.1, h * 0.95, h * 0.34, '#ffffff', op(0.25))) + '</g>' +
+      (e ? (up ? '' : shadow(w / 2, h * 0.9, z * 0.4, z * 0.08, 0.28)) + (bg === 'space' ? C(w / 2, h / 2, z * 0.72, glow('#ffe9a8', 0.5)) : bg ? C(w / 2, h * 0.5, z * 0.66, glow('#ffffff', 0.75)) : '') + Kt.pic(bare(e).length ? e : '', w / 2, up ? h / 2 : h * 0.51, z) : '') + R(0, 0, w, h, 'none', R0, edge('#ffffff', 2.4)) + R(0, 0, w, h, 'none', R0, edge(INK, 1.1) + op(0.55));
+  };
   const old = M.panel;
   M.panel = (s, o) => { const L = o.id && drawn[o.id]; return L && L[o.i] ? draw(L[o.i], o) : old(s, o); };
   Object.assign(M, { draw, drawn, asked, CMD });

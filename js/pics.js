@@ -13,33 +13,44 @@
 
   /* 빈칸 번호(①)나 X 같은 짧은 기호는 차례 번호와 헷갈리지 않게 동그라미 안에 바로 씀 */
   const mark = it => !it.e && /^([①-④]|[A-Z?])$/.test(it.s.trim());
+  /* 작은 장면(js/draw.js 의 vig)은 색 바꾸기를 거치지 않게 표시만 남기고 picFig 가 끝에 끼움 */
+  let stash = [];
+  const raw = svg => '\u0001' + (stash.push(svg) - 1) + '\u0002';
+  const vig = (x, y, w, h, e, n = 0, r = 12) => raw('<g transform="translate(' + (+x).toFixed(1) + ' ' + (+y).toFixed(1) + ')">' + MS.comic.vig(e, w, h, n, r) + '</g>');
+  /* 맑은 색 판 */
+  const pane = (x, y, w, h, c1, c2, r = 10, edge = 'none') => raw('<rect x="' + (+x).toFixed(1) + '" y="' + (+y).toFixed(1) + '" width="' + (+w).toFixed(1) + '" height="' + (+h).toFixed(1) + '" rx="' + r + '" fill="' + MS.comic.lin(c1, c2) + '" stroke="' + edge + '" stroke-width="1.5"/>');
+  const who = (kind, x, y, h, mood = 'glad') => raw(MS.comic.kit.who(kind, x, y, h, 'plain', mood, 0));
+  /* 동그란 화살표 단추. d 는 각도 */
+  const go = (x, y, d = 0, r = 10) => raw('<g transform="translate(' + x.toFixed(1) + ' ' + y.toFixed(1) + ') rotate(' + d + ')"><circle cx=".6" cy="1.6" r="' + r + '" fill="#1d2450" opacity=".18"/><circle r="' + r + '" fill="' + MS.comic.lin('#ffb45e', '#ef7f3a') + '" stroke="#fff" stroke-width="2"/><path d="M-4.500 0H4M.5 -4L4.500 0L.5 4" fill="none" stroke="#fff" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></g>');
   const grid = (items, arrows) => {
     const n = items.length, cols = n <= 4 ? n : n <= 6 ? 3 : 4, cw = 352 / cols, z = cols > 3 ? 13 : 14, w = cw - (cols > 3 ? 12 : 16);
-    const any = items.some(i => i.e), h = (any ? 56 : 40) + Math.max(...items.map(i => tall(i.s, z, w))) + 14 + (arrows && n > cols ? 14 : 0), rows = Math.ceil(n / cols); let s = '';
+    const any = items.some(i => i.e), pw = Math.min(150, cw - 12), ph = any ? (cols > 3 ? 62 : 72) : 30, h = ph + 10 + Math.max(...items.map(i => tall(i.s, z, w))) + 14 + (arrows && n > cols ? 16 : 0), rows = Math.ceil(n / cols); let s = '', top = '';
     items.forEach((it, i) => {
       const r = Math.floor(i / cols), back = arrows && r % 2, c = back ? cols - 1 - i % cols : i % cols, inRow = Math.min(cols, n - r * cols), off = arrows ? 0 : (cols - inRow) * cw / 2;
-      const x = 4 + off + cw * (c + 0.5), y = 8 + r * h, R0 = any ? 24 : 15;
-      s += o(x, y + R0 + 2, R0, FILL[i % 6], I, 2) + (it.e ? emo(x, y + R0 + 11, it.e, 26) : t(x, y + R0 + 8, mark(it) ? it.s : String(i + 1), 16)) + (mark(it) ? '' : para(x, y + R0 * 2 + 10 + tall(it.s, z, w) / 2, it.s, z, w));
+      const x = 4 + off + cw * (c + 0.5), y = 8 + r * h, my = y + ph / 2;
+      if (it.e) s += vig(x - pw / 2, y, pw, ph, it.e, i); else s += (any ? vig(x - pw / 2, y, pw, ph, '', i) : '') + o(x, my, 15, any ? '#ffffff' : FILL[i % 6], I, 2) + t(x, my + 6, mark(it) ? it.s : String(i + 1), 16);
+      s += mark(it) ? '' : para(x, y + ph + 8 + tall(it.s, z, w) / 2, it.s, z, w);
       if (arrows && i < n - 1) {
-        if (i % cols === cols - 1) s += a(x, y + h - 21, x, y + h - 1, C.orange, 3);
-        else { const d = back ? -1 : 1, m = x + d * cw / 2, q = Math.min(16, cw / 2 - R0 - 3); s += a(m - d * q, y + R0 + 2, m + d * q, y + R0 + 2, C.orange, 3); }
+        if (i % cols === cols - 1) top += go(x, y + h - 9, 90);
+        else top += any ? go(x + (back ? -1 : 1) * cw / 2, my, back ? 180 : 0) : a(x + (back ? -1 : 1) * 22, my, x + (back ? -1 : 1) * (cw - 22), my, C.orange, 3.5);
       }
     });
-    return S(Math.ceil(rows * h + 12), s);
+    return S(Math.ceil(rows * h + 8), s, top);
   };
   const cycle = items => {
-    const n = items.length, H = n > 4 ? 306 : 276, cy = H / 2, rx = 122, ry = H / 2 - 46, P = u => [180 + rx * Math.cos(u), cy + ry * Math.sin(u)], A = i => -Math.PI / 2 + 2 * Math.PI * i / n; let s = '';
-    s += el(180, cy, rx, ry, 'none', '#dfe5f5', 3, 1);
-    items.forEach((it, i) => { const m = P(A(i + 0.44)), q = P(A(i + 0.6)); s += a(m[0], m[1], q[0], q[1], C.orange, 3.5); });
-    items.forEach((it, i) => { const [x, y] = P(A(i)), th = tall(it.s, 13, 98), h = th + (it.e ? 34 : 8); s += k(x - 54, y - h / 2 - 3, 108, h + 6, FILL[i % 6], I, 14) + (it.e ? emo(x, y - h / 2 + 25, it.e, 24) : '') + para(x, y + h / 2 - th / 2 - 1, it.s, 13, 98); });
+    const n = items.length, any = items.some(i => i.e), vh = any ? 46 : 0, CH = Math.max(...items.map(it => tall(it.s, 13, 100))) + vh + 12, H = Math.ceil(n > 4 ? 3 * CH + 40 : n > 3 ? 2 * CH + 130 : 2 * CH + 70), cy = H / 2, rx = 120, ry = H / 2 - CH / 2 - 8, P = u => [180 + rx * Math.cos(u), cy + ry * Math.sin(u)], A = i => -Math.PI / 2 + 2 * Math.PI * i / n; let s = '';
+    s += el(180, cy, rx, ry, 'none', '#f6d9bd', 9) + el(180, cy, rx, ry, 'none', '#fff6ec', 3);
+    items.forEach((it, i) => { const [x, y] = P(A(i)), th = tall(it.s, 13, 100), h = th + vh + 12; s += k(x - 55, y - h / 2, 110, h, '#ffffff', I, 14) + (any ? vig(x - 52, y - h / 2 + 3, 104, vh, it.e, i, 11) : '') + para(x, y + h / 2 - th / 2 - 5, it.s, 13, 100); });
+    items.forEach((it, i) => { const u = A(i + 0.5), m = P(u); s += go(m[0], m[1], Math.round(Math.atan2(ry * Math.cos(u), -rx * Math.sin(u)) * 180 / Math.PI), 11); });
     return S(H, s);
   };
   const pair = s => { const i = s.indexOf(': '); return i < 0 ? [s, ''] : [s.slice(0, i).trim(), s.slice(i + 2).trim()]; };
-  const rows = ps => { let y = 5, s = ''; ps.forEach(([p, q], i) => { const it = item(p), h = Math.max(it.e ? 40 : 34, tall(it.s, 14, it.e ? 82 : 112) + 12, tall(q, 14, 206) + 12); s += k(4, y, 352, h - 4, i % 2 ? '#fff' : '#f3f6ff', '#e4e9f5') + (it.e ? emo(24, y + h / 2 + 6, it.e, 22) : '') + para(it.e ? 84 : 66, y + h / 2 - 2, it.s, 14, it.e ? 82 : 112, B) + l(132, y + 5, 132, y + h - 9, '#c9d3ea', 2) + para(142, y + h / 2 - 2, q, 14, 206, I, 's'); y += h; }); return S(Math.ceil(y + 3), s); };
-  const vs = ps => { const n = ps.length, cw = 352 / n, w = cw - 18, z = n > 2 ? 12.5 : 14; const cols = ps.map(([h, q]) => ({ h: item(h), q: list(q, ', ') })); const H = Math.max(...cols.map(c => c.q.reduce((m, v) => m + tall(v, z, w) + 9, 0))), top = Math.max(...cols.map(c => (c.h.e ? 38 : 6) + tall(c.h.s, 15, w))) + 8; return S(Math.ceil(H + top + 18), cols.map((c, i) => { const x = 4 + cw * (i + 0.5); let y = top + 14; return k(4 + cw * i + 2, 4, cw - 4, H + top + 8, FILL[i % 6], 'none', 16) + (c.h.e ? emo(x, 36, c.h.e, 28) : '') + para(x, (c.h.e ? 44 : 12) + tall(c.h.s, 15, w) / 2, c.h.s, 15, w, B) + c.q.map(v => { const h = tall(v, z, w), r = para(x, y + h / 2, v, z, w); y += h + 9; return r; }).join(''); }).join('')); };
-  const layers = ps => { let y = 6, s = ''; ps.forEach(([p, q], i) => { const it = item(p), v = it.s + (q ? ' · ' + q : ''), h = tall(v, 14, 290) + 16; s += k(4, y, 352, h, FILL[i % 6], I, 0) + (it.e ? emo(26, y + h / 2 + 8, it.e, 22) : '') + para(it.e ? 196 : 180, y + h / 2, v, 14, 290); y += h; }); return S(Math.ceil(y + 6), s); };
-  const pyr = items => { const n = items.length, h = 46; return S(n * h + 12, items.map((it, i) => { const y = 6 + (n - 1 - i) * h, w = u => 150 + 196 * (1 - u / n), w0 = w(i), w1 = w(i + 1); return st('M' + (180 - w0 / 2) + ' ' + (y + h) + 'L' + (180 + w0 / 2) + ' ' + (y + h) + 'L' + (180 + w1 / 2) + ' ' + y + 'L' + (180 - w1 / 2) + ' ' + y + 'Z', I, FILL[i % 6], 2) + (it.e ? emo(180 - w1 / 2 + 22, y + 31, it.e, 22) : '') + para(it.e ? 192 : 180, y + h / 2, it.s, 14, w1 - 58); })); };
-  const tri = v => S(176, st('M180 10L290 166H70Z', I, '#fff', 3), st('M125 88H235M180 88V166', I, 'none', 3), t(180, 70, v[0], 24, R), t(136, 138, v[1], 22, B), t(224, 138, v[2], 22, GR));
+  const rows = ps => { let y = 5, s = ''; ps.forEach(([p, q], i) => { const it = item(p), h = Math.max(it.e ? 50 : 36, tall(it.s, 14, it.e ? 72 : 112) + 14, tall(q, 14, 206) + 14); s += (i % 2 ? pane(4, y, 352, h - 4, '#fffdf6', '#fdf0d8', 12, '#ecd9b4') : pane(4, y, 352, h - 4, '#f6fbff', '#dfedfa', 12, '#bcd3ea')) + (it.e ? vig(8, y + 4, 46, h - 12, it.e, i, 9) : '') + para(it.e ? 93 : 66, y + h / 2 - 2, it.s, 14, it.e ? 72 : 112, B) + l(132, y + 5, 132, y + h - 9, '#c9d3ea', 2) + para(142, y + h / 2 - 2, q, 14, 206, I, 's'); y += h; }); return S(Math.ceil(y + 3), s); };
+  const vs = ps => { const n = ps.length, cw = 352 / n, w = cw - 20, z = n > 2 ? 12.5 : 14; const cols = ps.map(([h, q]) => ({ h: item(h), q: list(q, ', ') })), any = cols.some(c => c.h.e), vh = any ? (n > 2 ? 62 : 72) : 0; const H = Math.max(...cols.map(c => c.q.reduce((m, v) => m + tall(v, z, w) + 12, 0))), top = Math.max(...cols.map(c => tall(c.h.s, 15, w))) + vh + 12;
+    return S(Math.ceil(H + top + 20), cols.map((c, i) => { const x = 4 + cw * (i + 0.5), x0 = 4 + cw * i + 3; let y = top + 11; return k(x0, 4, cw - 6, H + top + 10, FILL[i % 6], I, 16) + (any ? vig(x0 + 3, 7, cw - 12, vh, c.h.e, i, 13) : '') + para(x, vh + 9 + (top - vh - 6) / 2, c.h.s, 15, w, B) + c.q.map(v => { const h = tall(v, z, w) + 8, r = k(x - cw / 2 + 9, y, cw - 18, h, '#ffffff', 'none', 8) + para(x, y + h / 2, v, z, w - 4); y += h + 4; return r; }).join(''); }).join('')); };
+  const layers = ps => { let y = 6, s = ''; ps.forEach(([p, q], i) => { const it = item(p), v = it.s + (q ? ' · ' + q : ''), h = Math.max(it.e ? 48 : 0, tall(v, 14, it.e ? 270 : 320) + 18); s += k(4, y, 352, h, FILL[i % 6], I, 3) + (it.e ? vig(9, y + 4, 54, h - 8, it.e, i, 8) : '') + para(it.e ? 208 : 180, y + h / 2, v, 14, it.e ? 270 : 320); y += h; }); return S(Math.ceil(y + 6), s); };
+  const pyr = items => { const n = items.length, h = 52; return S(n * h + 12, items.map((it, i) => { const y = 6 + (n - 1 - i) * h, w = u => 150 + 196 * (1 - u / n), w0 = w(i), w1 = w(i + 1); return st('M' + (180 - w0 / 2) + ' ' + (y + h) + 'L' + (180 + w0 / 2) + ' ' + (y + h) + 'L' + (180 + w1 / 2) + ' ' + y + 'L' + (180 - w1 / 2) + ' ' + y + 'Z', I, FILL[i % 6], 2) + (it.e ? emo(180 - w1 / 2 + 24, y + 37, it.e, 32) : '') + para(it.e ? 198 : 180, y + h / 2, it.s, 14, w1 - 68); })); };
+  const tri = v => S(176, st('M180 10L235 88H125Z', 'none', pk, 0), st('M125 88H180V166H70Z', 'none', sk, 0), st('M180 88H235L290 166H180Z', 'none', mn, 0), st('M180 10L290 166H70Z', I, 'none', 3), st('M125 88H235M180 88V166', I, 'none', 3), t(180, 70, v[0], 24, R), t(136, 138, v[1], 22, B), t(224, 138, v[2], 22, GR));
 
   /* 그래프 모양 이름 → 함수 (0~10, 0~10) */
   const PLOT = { up: x => 0.9 * x, down: x => 9 - 0.8 * x, inv: x => 9 / (x + 0.2), quad: x => 0.09 * x * x, exp: x => 0.35 * Math.exp(0.33 * x), decay: x => 9 * Math.exp(-0.35 * x), logistic: x => 8.4 / (1 + 40 * Math.exp(-0.85 * x)), bell: x => 8.5 * Math.exp(-((x - 5) ** 2) / 4), flat: () => 5, sat: x => 8.5 * x / (x + 1.8), fric: x => (x < 5 ? 1.7 * x : x < 5.5 ? 8.5 - 5 * (x - 5) : 6), thresh: x => (x < 3 ? 0.05 : 0.05 + 1.15 * (x - 3)), wave: x => 5 + 3.6 * Math.sin(x * 1.256),
@@ -74,7 +85,16 @@
     rows: s => rows(list(s, ' ; ').map(pair)), vs: s => vs(list(s, ' ; ').map(pair)), layers: s => layers(list(s, ' ; ').map(pair)), pyr: s => pyr(list(s, ' ; ').map(item)), tri: s => tri(list(s, ',')),
     draw: s => { const [n, ...r] = s.trim().split(' '); if (!D[n]) throw new Error('no drawing ' + n); return D[n](list(r.join(' '), ' ; ')); }
   };
-  MS.picItems = { list, item, pair }; MS.picKinds = { KIND, para, tall, emo };
+  MS.picItems = { list, item, pair }; MS.picKinds = { KIND, para, tall, emo, vig, who, go, raw, pane };
   /* pic = {kind, ko, en} */
-  MS.picFig = (p, lang) => MS.keyRun(() => { if (!KIND[p.kind]) throw new Error('no kind ' + p.kind); return KIND[p.kind](p[lang]); }, lang);
+  /* 밝은 판은 같은 색 안에서만 은은하게, 진한 물건은 만화와 같은 명암으로 */
+  const soft = s => s.replace(/<(path|rect|circle|ellipse)\b[^>]*>/g, m => m.replace(/ fill="(#[0-9a-f]{6}|#[0-9a-f]{3})"/i, (q, c) => {
+    c = c.toLowerCase(); if (c.length === 4) c = '#' + [...c.slice(1)].map(x => x + x).join(''); if (c === '#ffffff') return q;
+    const v = [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16)), hex = f => '#' + v.map(x => Math.round(f(x)).toString(16).padStart(2, '0')).join('');
+    return Math.min(...v) < 150 ? MS.comic.shade(m).match(/ fill="url[^"]*"/)[0] : ' fill="' + MS.comic.lin(hex(x => x + (255 - x) * 0.5), c, hex(x => x * (x === Math.max(...v) ? 0.97 : 0.93))) + '"';
+  }));
+  MS.picFig = (p, lang) => MS.keyRun(() => {
+    if (!KIND[p.kind]) throw new Error('no kind ' + p.kind); stash = [];
+    const s = soft(KIND[p.kind](p[lang])), fill = v => v.replace(/\u0001(\d+)\u0002/g, (q, i) => fill(stash[i])); return fill(s);
+  }, lang);
 })(typeof window !== 'undefined' ? window : globalThis);
