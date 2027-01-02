@@ -325,7 +325,18 @@
     stop(); s.state = 'mark';
     s.paper.mc.forEach((q, i) => record(q, s.mc[i] === q.answer));
     if (!s.pts.length) return closePaper();
-    paperView(); window.scrollTo(0, 0);
+    paperView(); window.scrollTo(0, 0); if (MS.ai.load()) aiRun(s);
+  }
+  /* 부모의 API 키가 있으면 제출한 뒤 답을 쓴 문제를 모두 채점하고 기준에 표시함. 학생이 고칠 수 있음 (js/aimark.js) */
+  const aiNow = new Set();
+  const aiCan = (s, k) => s.askOf(k).answer.trim();
+  async function aiRun(s, only) {
+    if (s.state !== 'mark') return;
+    const jobs = (only || s.pts.map((_, k) => k)).filter(k => !aiNow.has(k) && aiCan(s, k)), here = () => session === s && s.state === 'mark'; if (!jobs.length) return;
+    s.ai = s.ai || {}; jobs.forEach(k => { aiNow.add(k); delete s.ai[k]; }); hold(s); jobs.forEach(s.aiDraw);
+    const next = async () => { while (jobs.length && here()) { const k = jobs.shift(); let r; try { r = await MS.ai.mark(s.askOf(k)); } catch (e) { r = { err: e.code || 'net', detail: e.detail || '' }; if (/^(key|money|denied|model)$/.test(r.err)) jobs.splice(0).forEach(j => { aiNow.delete(j); s.ai[j] = r; if (here()) s.aiDraw(j); }); }
+      aiNow.delete(k); if (!here()) break; s.ai[k] = r; if (r.got) s.pts[k] = r.got.slice(); hold(s); s.aiDraw(k); } };
+    await Promise.all([next(), next(), next()]); jobs.splice(0).forEach(k => aiNow.delete(k));
   }
   function closePaper() {
     const s = session, [got, all] = sums(tally(s)), pct = Math.round(100 * got / all); s.state = 'done';
@@ -376,7 +387,19 @@
     const rubric = (k, list, model) => own(() => '<div class="ans"><b>' + T('채점 기준', 'Marking guide') + '</b> · ' + T('내 답에 들어 있으면 눌러서 1점씩 주세요.', 'Tick each point your answer includes (1 mark each).') + list.map((t, j) => '<label class="pt"><input type="checkbox" data-pt="' + k + '.' + j + '"' + (s.pts[k][j] ? ' checked' : '') + (s.state === 'done' ? ' disabled' : '') + '> ' + fmt(t) + '</label>').join('') + (model || '') + '</div>');
     /* AI에게 채점 받기: k 는 채점 기준 번호 (서술형 다음이 계산) */
     const askOf = k => { const i = k - p.short.length, q = p.short[k] || p.calc[i], c = i >= 0, to = own(lang), cs = course(unit(q.unit).course); return { course: MS.L(...['ko', 'en'].map(l => (/Grade/.test(cs.name[l]) ? '' : gname(cs.g) + ' ') + cs.name[l])), cats: c ? 'AC' : q.cat, q: q.q, fig: q.fig, lang: s.lang, to, pts: c ? CALC : q.pts, model: c ? own(() => P(q.choices[q.answer]) + '\n' + P(q.explain)) : q.model, answer: c ? GRASS.map((g, j) => [own(() => P(g)), (s.text['c' + i + j] || '').trim()]).filter(x => x[1]).map(x => x[0] + ': ' + x[1]).join('\n') : s.text['s' + k] || '' }; };
-    const ask = (k, fig) => own(() => '<div class="askai"><a class="btn" data-ask="' + k + '" href="' + MS.AI_URL + '" target="_blank" rel="noopener noreferrer">✨ ' + T('AI에게 채점 받기', 'Get AI marking') + '</a>' + (fig ? ' <button data-askfig="' + k + '">🖼️ ' + T('그림 복사', 'Copy figure') + '</button>' : '') + '<p class="askmsg" role="status">' + T('문제, 채점 기준, 내 답이 복사되고 Gemini가 열려요.', 'Copies the question, marking guide and your answer, then opens Gemini.') + '</p></div>');
+    /* hold 가 글로 바꿔 담을 때 함수는 저절로 빠짐 */
+    s.askOf = askOf;
+    /* 앱 안의 AI 채점 결과. 사람이 아니라 AI가 쓴 것임을 늘 밝힘 */
+    const aiHtml = k => own(() => {
+      const r = (s.ai || {})[k], key = MS.ai.load(), go = t => (key && s.state === 'mark' && aiCan(s, k) ? '<button data-aigo="' + k + '">✨ ' + t + '</button>' : '');
+      if (aiNow.has(k)) return '<p class="aiwait">⏳ ' + T('AI가 채점하고 있어요. 1분쯤 걸릴 수 있어요.', 'The AI is marking. This can take about a minute.') + '</p>';
+      if (r && r.err) return '<p class="aierr">⚠️ ' + esc(P(MS.ai.say[r.err] || MS.ai.say.net)) + (r.detail ? ' <small lang="en">(' + esc(r.detail) + ')</small>' : '') + '</p>' + go(T('다시 채점 받기', 'Try again'));
+      if (!r) return key && s.state === 'mark' ? go(T('AI 채점 받기', 'Mark with AI')) || '<p class="muted small">' + T('답을 쓰지 않아서 AI가 채점하지 않았어요. 종이에 썼다면 기준을 보고 스스로 표시해 주세요.', 'No typed answer, so the AI did not mark this. If you wrote on paper, tick the points yourself.') + '</p>' : '';
+      const n = r.got.filter(Boolean).length, row = (h, t) => (t ? '<p><b>' + h + '</b> ' + fmt(t) + '</p>' : '');
+      return '<div class="aires"><p class="aitop"><b>🤖 ' + T('AI 채점', 'AI marking') + ' ' + n + ' / ' + r.got.length + '</b> ' + r.levels.map(v => '<span class="ailv">' + v.cat + ' ' + esc(P(MS.CATS[v.cat])) + ' · ' + (v.level === 'R' ? 'R' : T('수준 ', 'Level ') + v.level) + '</span>').join(' ') + '</p><ul>' + r.got.map((v, j) => '<li>' + (v ? '⭕' : '❌') + ' ' + (j + 1) + '. ' + fmt(r.why[j]) + '</li>').join('') + '</ul>' + r.levels.map(v => row(v.cat + ' ' + (v.level === 'R' ? 'R' : T('수준 ', 'Level ') + v.level), v.why)).join('') + row('👍 ' + T('잘한 점', 'Well done'), r.good) + row('🔧 ' + T('고칠 점', 'To fix'), r.fix) + (r.better ? '<details><summary>' + T('고쳐 쓴 답 보기', 'See an improved answer') + '</summary><p>' + fmt(r.better) + '</p></details>' : '') + '<p class="muted small">' + T('사람이 아니라 AI(' + esc(r.by) + ')가 채점했어요. 틀릴 수 있으니 까닭을 읽고, 다르게 생각하면 위의 표시를 고치세요.', 'Marked by AI (' + esc(r.by) + '), not a person. It can be wrong: read the reasons and change the ticks above if you disagree.') + '</p>' + go(T('다시 채점 받기', 'Mark again')) + '</div>';
+    });
+    const aiBar = () => own(() => (s.state !== 'mark' ? '' : aiNow.size ? '⏳ ' + T('AI가 서술형을 채점하고 있어요. ' + aiNow.size + '문제 남았어요.', 'The AI is marking your written answers. ' + aiNow.size + ' to go.') : Object.values(s.ai || {}).some(r => r.got) ? '🤖 ' + T('AI가 채점 기준에 표시해 두었어요. 까닭을 읽고 확인한 뒤 “채점 끝내기”를 누르세요.', 'The AI has ticked the marking guide. Read its reasons, check them, then press “Finish marking”.') : ''));
+    const ask = (k, fig) => own(() => '<div class="askai"><div class="aibox" data-aibox="' + k + '" aria-live="polite">' + aiHtml(k) + '</div><a class="btn" data-ask="' + k + '" href="' + MS.AI_URL + '" target="_blank" rel="noopener noreferrer">✨ ' + (MS.ai.load() ? T('Gemini에 붙여넣어 채점 받기', 'Paste into Gemini instead') : T('AI에게 채점 받기', 'Get AI marking')) + '</a>' + (fig ? ' <button data-askfig="' + k + '">🖼️ ' + T('그림 복사', 'Copy figure') + '</button>' : '') + '<p class="askmsg" role="status">' + T('문제, 채점 기준, 내 답이 복사되고 Gemini가 열려요.', 'Copies the question, marking guide and your answer, then opens Gemini.') + '</p>' + (MS.ai.load() ? '' : '<p class="small"><a href="#/parent" data-parent>👪 ' + T('부모님 API 키로 앱에서 바로 채점하기', 'Mark inside the app with a parent’s API key') + '</a></p>') + '</div>');
     const shortHtml = () => p.short.map((q, i) => { no++; return '<div class="pq">' + (q.fig ? use(q.fig, no, no) : '') + '<p class="stem"><b>' + no + '.</b> ' + fmt(q.q) + ' ' + marks(q.pts.length) + ' <i class="cat">' + q.cat + '</i>' + tierTag(s, q) + '</p>' + area('s' + i, q.pts.length + 2) + (w ? '' : rubric(i, q.pts, q.model ? own(() => '<details class="model"><summary>' + T('수준 4 모범 답안 보기', 'See a Level 4 answer') + '</summary><p>' + fmt(q.model) + '</p></details>') : '') + ask(i, q.fig)) + '</div>'; }).join('');
     const calcHtml = () => p.calc.map((q, i) => { no++; return '<div class="pq">' + (q.fig ? use(q.fig, no, no) : '') + '<p class="stem"><b>' + no + '.</b> ' + fmt(q.q) + ' ' + marks(4) + ' <i class="cat">A</i> <i class="cat">C</i></p><div class="grass">' + GRASS.map((g, j) => '<label><span>' + fmt(g) + '</span>' + area('c' + i + j, j === 3 ? 3 : 1) + '</label>').join('') + '</div>' + (w ? '' : rubric(p.short.length + i, CALC, own(() => '<p>' + T('답', 'Answer') + ' <mark>' + fmt(q.choices[q.answer]) + '</mark><br>' + fmt(q.explain) + '</p>') + ask(p.short.length + i, q.fig))) + '</div>'; }).join('');
     const formulas = () => { const ids = [...new Set(p.mc.concat(p.short, p.calc).map(q => q.unit))], F = MS.formulas(ids); return F.length ? '<details class="sheetf"><summary>📐 ' + T('공식표 (시험 때 함께 주는 종이)', 'Formula sheet') + '</summary><ul>' + F.map(f => '<li>' + fmt(f) + '</li>').join('') + '</ul></details>' : ''; };
@@ -385,7 +408,7 @@
     /* 영역마다 성취 수준. 성적표처럼 어디가 약한지 보여 주고 무엇을 연습할지 알려 줌 */
     const HOW = { K: MS.L('개념과 용어를 다시 보기', 'Review ideas and vocabulary'), T: MS.L('실험 설계와 자료 해석 연습하기', 'Practise planning investigations and reading data'), C: MS.L('용어·단위·순서를 갖춰 문장으로 쓰기', 'Write clearly with correct terms, units and order'), A: MS.L('실생활 상황과 계산에 써 보기', 'Use ideas in real situations and problems') };
     const levels = () => { const R = 'KTCA'.split('').filter(c => all[c]).map(c => { const v = Math.round(100 * score[c][0] / all[c]); return [c, v, LEVEL(v)]; }), low = R.slice().sort((a, b) => a[1] - b[1])[0]; return '<table class="ktca lv"><tr>' + R.map(r => '<th><b>' + r[0] + '</b> <span>' + esc(P(MS.CATS[r[0]])) + '</span></th>').join('') + '</tr><tr>' + R.map(r => '<td>' + r[1] + '%<br><b>' + (r[2] ? T('수준 ', 'Level ') + r[2] : T('수준 1 아래', 'Below 1')) + '</b></td>').join('') + '</tr></table>' + (low[1] < 80 ? '<p class="muted">💡 ' + T('다음 목표: ', 'Next step: ') + '<b>' + esc(P(MS.CATS[low[0]])) + '</b> · ' + esc(P(HOW[low[0]])) + '</p>' : ''); };
-    const banner = w ? '' : s.state === 'mark' ? '<section class="card explain"><b>✍️ ' + T('이제 서술형을 스스로 채점해요', 'Now mark your written answers') + '</b><p>' + T('객관식과 짝짓기는 벌써 채점했어요. 아래 서술형 문제마다 채점 기준에 표시한 뒤 맨 아래 “채점 끝내기”를 누르세요.', 'Multiple choice and matching are already marked. Tick the marking guide under each written question, then press “Finish marking” at the bottom.') + '</p></section>' :
+    const banner = w ? '' : s.state === 'mark' ? '<section class="card explain"><b>✍️ ' + T('이제 서술형을 스스로 채점해요', 'Now mark your written answers') + '</b><p>' + T('객관식과 짝짓기는 벌써 채점했어요. 아래 서술형 문제마다 채점 기준에 표시한 뒤 맨 아래 “채점 끝내기”를 누르세요.', 'Multiple choice and matching are already marked. Tick the marking guide under each written question, then press “Finish marking” at the bottom.') + '</p><p class="aibar" role="status">' + aiBar() + '</p></section>' :
       '<section class="card center">' + A.trophy(pct >= 90 ? 3 : pct >= 70 ? 2 : pct >= 40 ? 1 : 0) + '<p class="score">' + pct + '%</p><p>' + (lv ? T('온타리오 성취 수준 ', 'Ontario achievement level ') + '<b>' + lv + '</b>' + (lv === 3 ? T(' (교육과정의 기준)', ' (the provincial standard)') : '') : T('아직 수준 1(50%)에 닿지 못했어요. 개념을 다시 보고 도전해 봐요.', 'Below Level 1 (50%) for now. Review the ideas and try again.')) + '</p>' + levels() + '<div class="actions mid"><button class="primary" id="pagain">' + (s.exam ? T('같은 시험 다시 풀기', 'Retake this exam') : s.same ? T('같은 문제 다시 쓰기', 'Write it again') : T('새 문제로 다시', 'New questions')) + '</button><a class="btn" href="' + s.back + '">' + T('돌아가기', 'Back') + '</a></div></section>';
     const sheet = PL(() => '<div class="ph"><div><h2>' + esc(P(s.title)) + '</h2><p>' + T('시간', 'Time') + ': ' + (s.minutes ? s.minutes + T('분', ' minutes') : T('제한 없음', 'no limit')) + ' · ' + T('전체 ', 'Total: ') + total + T('점', ' marks') + '</p>' + (s.scope ? '<p>' + T('범위', 'Units') + ': ' + s.scope.map(f => esc(P(f))).join(' · ') + '</p>' : '') + '</div><div class="nm"><p>' + T('이름', 'Name') + ': <u>' + esc(db.users[db.cur].name) + '</u></p><p>' + T('날짜', 'Date') + ': <u>' + today() + '</u></p></div></div>') + table + PL(() => formulas() +
       (p.mc.length ? head(T('객관식', 'Multiple Choice'), T('가장 알맞은 답을 하나 고르세요.', 'Choose the letter of the best answer.'), p.mc.length) + mcHtml() : '') +
@@ -398,7 +421,13 @@
     app.querySelectorAll('[data-mc]').forEach(b => b.onclick = () => { const [i, k] = b.dataset.mc.split('.').map(Number); s.mc[i] = s.mc[i] === k ? null : k; b.parentNode.querySelectorAll('button').forEach((x, j) => x.classList.toggle('sel', s.mc[i] === j)); });
     app.querySelectorAll('[data-pair]').forEach(b => b.onchange = () => { s.pair[+b.dataset.pair] = b.value; });
     app.querySelectorAll('[data-text]').forEach(b => { const fit = () => { if (b.scrollHeight > b.clientHeight + 4) b.style.height = Math.ceil(b.scrollHeight / 32) * 32 + 'px'; }; b.oninput = () => { s.text[b.dataset.text] = b.value; fit(); }; if (b.value) fit(); });
-    app.querySelectorAll('[data-pt]').forEach(b => b.onchange = () => { const [i, j] = b.dataset.pt.split('.').map(Number); s.pts[i][j] = b.checked; const o = tally(s); 'KTCA'.split('').forEach(c => { document.getElementById('k' + c).textContent = o[c][0]; }); document.getElementById('ksum').textContent = sums(o)[0]; hold(s); });
+    const recount = () => { const o = tally(s); 'KTCA'.split('').forEach(c => { document.getElementById('k' + c).textContent = o[c][0]; }); document.getElementById('ksum').textContent = sums(o)[0]; };
+    app.querySelectorAll('[data-pt]').forEach(b => b.onchange = () => { const [i, j] = b.dataset.pt.split('.').map(Number); s.pts[i][j] = b.checked; recount(); hold(s); });
+    /* AI 결과가 올 때마다 그 문제만 고쳐 그려서 읽던 자리와 펼친 답이 그대로 남음 */
+    const aiOn = box => box.querySelectorAll('[data-aigo]').forEach(b => b.onclick = () => aiRun(s, [+b.dataset.aigo]));
+    s.aiDraw = k => { const box = app.querySelector('[data-aibox="' + k + '"]'); if (!box) return; box.innerHTML = aiHtml(k); aiOn(box); s.pts[k].forEach((v, j) => { const c = app.querySelector('[data-pt="' + k + '.' + j + '"]'); if (c) { c.checked = v; c.disabled = s.state === 'done' || aiNow.has(k); } }); recount(); const bar = app.querySelector('.aibar'), end = document.getElementById('pdone'); if (bar) bar.textContent = aiBar(); if (end) end.disabled = !!aiNow.size; };
+    if (!w) { aiOn(app); aiNow.forEach(s.aiDraw); }
+    app.querySelectorAll('[data-parent]').forEach(a => { a.onclick = () => hold(s); });
     const tell = (b, t) => { const e = b.closest('.askai').querySelector('.askmsg'); e.classList.add('on'); e.textContent = t; return e; };
     app.querySelectorAll('[data-ask]').forEach(b => b.onclick = e => {
       const o = askOf(+b.dataset.ask), text = MS.askText(o); hold(s);
@@ -529,11 +558,46 @@
       '<section class="card"><h4>' + LG.ico('paw') + T((m + 1) + '월 발자국 달력', now.toLocaleString('en', { month: 'long' }) + ' stamps') + ' <small class="muted">' + T(month.filter(Boolean).length + '일 공부했어요', month.filter(Boolean).length + (month.filter(Boolean).length === 1 ? ' day studied' : ' days studied')) + '</small></h4><div class="cal">' + names.map(n => '<em>' + n + '</em>').join('') + '<span class="gap"></span>'.repeat(first) + month.map((n, i) => '<span class="' + (i + 1 === now.getDate() ? 'now' : '') + '" title="' + asked(n) + '"><small>' + (i + 1) + '</small>' + (n ? LG.stamp(n >= 20) : '') + '</span>').join('') + '</div></section>' +
       '<section class="card"><h4>' + LG.ico('medal') + T('메달', 'Medals') + ' <small class="muted">' + have + ' / ' + got.length + '</small></h4><div class="badges">' + got.map(([k, n, v, goal]) => { const ok = v >= goal; return '<div class="' + (ok ? 'on' : '') + '">' + LG.medal(k, ok) + '<b>' + n + '</b>' + (ok ? '<small>' + T('받았어요!', 'Earned!') + '</small>' : '<span class="bar"><i style="width:' + Math.round(100 * v / goal) + '%"></i></span><small>' + v + ' / ' + goal + '</small>') + '</div>'; }).join('') + '</div></section>' +
       '<section class="card"><h4>' + LG.ico('map') + T('단원별 기록', 'By unit') + '</h4>' + gradeTabs() + '<div class="ulog">' + tabUnits(gradeTab).map(u => '<div class="row">' + A.icon(u.id, 'small') + '<div class="grow"><b>' + esc(P(u.title)) + '</b> <span class="stars">' + stars(u.id) + '</span>' + [0, 1, 2].map(l => { const s = d.stats[u.id + ':' + l], v = s ? Math.round(100 * s.right / s.total) : 0; return '<div class="meter"><small>' + T(...LEVELS[l]) + '</small><span class="bar l' + l + '"><i style="width:' + v + '%"></i></span><small>' + (s ? v + '%' : '—') + '</small></div>'; }).join('') + '</div></div>').join('') + '</div></section>' +
-      '<section class="card"><h4>' + LG.ico('cup') + T('실전 시험 기록', 'Exam history') + '</h4>' + (d.tests.length ? '<div class="cups">' + d.tests.slice(0, 20).map(e => { const v = e.total ? Math.round(100 * e.right / e.total) : 0; return '<div>' + LG.cup(v) + '<div class="grow"><b>' + esc(P(e.name)) + '</b><span class="bar"><i style="width:' + v + '%"></i></span><small>' + e.date + ' · ' + e.right + '/' + e.total + '</small></div><strong>' + v + '%</strong></div>'; }).join('') + '</div>' : '<div class="say">' + A.mascot('think') + '<p class="bubble">' + T('아직 시험 기록이 없어요. 첫 트로피에 도전해 볼까요?', 'No exams yet. Ready to try for your first trophy?') + '</p></div>') + '</section><p><button id="reset">' + T('이 학생의 기록 지우기', 'Reset this student’s data') + '</button></p>';
+      '<section class="card"><h4>' + LG.ico('cup') + T('실전 시험 기록', 'Exam history') + '</h4>' + (d.tests.length ? '<div class="cups">' + d.tests.slice(0, 20).map(e => { const v = e.total ? Math.round(100 * e.right / e.total) : 0; return '<div>' + LG.cup(v) + '<div class="grow"><b>' + esc(P(e.name)) + '</b><span class="bar"><i style="width:' + v + '%"></i></span><small>' + e.date + ' · ' + e.right + '/' + e.total + '</small></div><strong>' + v + '%</strong></div>'; }).join('') + '</div>' : '<div class="say">' + A.mascot('think') + '<p class="bubble">' + T('아직 시험 기록이 없어요. 첫 트로피에 도전해 볼까요?', 'No exams yet. Ready to try for your first trophy?') + '</p></div>') + '</section><section class="card"><h4>👪 ' + T('부모님 설정', 'Parent settings') + '</h4><p>' + (MS.ai.load() ? '✅ ' + T('AI 자동 채점을 쓰고 있어요.', 'AI marking is on.') : T('부모님의 API 키를 넣으면 서술형을 제출하자마자 AI가 채점해요.', 'Add a parent’s API key and the AI marks written answers right after submitting.')) + '</p><a class="btn" href="#/parent">' + T('AI 자동 채점 설정', 'Set up AI marking') + '</a></section><p><button id="reset">' + T('이 학생의 기록 지우기', 'Reset this student’s data') + '</button></p>';
     onGrade(progress);
     app.querySelectorAll('[data-ava]').forEach(b => b.onclick = () => { db.users[db.cur].avatar = +b.dataset.ava; save(); route(); });
     document.getElementById('rename').onclick = () => { const v = document.getElementById('name').value.trim(); if (v) { db.users[db.cur].name = v; save(); route(); } };
     document.getElementById('reset').onclick = () => { if (confirm(T('정말 지울까요?', 'Delete all records?'))) { db.users[db.cur].data = fresh(); save(); route(); } };
+  }
+
+  /* 부모님 설정: AI 채점에 쓸 API 키. 키는 이 기기에만 저장 (js/aimark.js) */
+  let aiWho = '';
+  function parent() {
+    const c = MS.ai.load(), W = MS.ai.WHO, who = aiWho || (c ? c.who : 'claude'), w = W[who], back = held(), same = c && c.who === who;
+    app.innerHTML = '<p><a class="back" href="' + (back ? '#/play' : '#/progress') + '">← ' + (back ? T('풀던 시험지로', 'Back to the paper') : T('내 기록', 'My page')) + '</a></p><section class="card parent"><h3>👪 ' + T('부모님 설정: AI 자동 채점', 'Parent settings: AI marking') + '</h3>' +
+      '<p>' + T('부모님의 API 키를 넣으면, 학생이 시험이나 서술형을 제출한 뒤 AI가 OCDSB 기준으로 바로 채점해요. 복사해서 붙여넣지 않아도 돼요.', 'With a parent’s API key, the AI marks written answers to the OCDSB levels right after the student submits. No copying and pasting.') + '</p>' +
+      (c ? '<p class="aiset">✅ <b>' + T('사용 중', 'In use') + '</b>: ' + W[c.who].name + ' · ' + esc((W[c.who].models.find(m => m[0] === c.model) || W[c.who].models[0])[1]) + ' · ' + T('키', 'key') + ' …' + esc(c.key.slice(-4)) + ' <button id="aidel">' + T('키 지우기', 'Remove key') + '</button></p>' : '') +
+      '<div class="tabs">' + Object.keys(W).map(k => '<button data-who="' + k + '" class="' + (k === who ? 'on' : '') + '">' + W[k].name + '</button>').join('') + '</div>' +
+      '<form id="aiform"><label>' + T('API 키', 'API key') + ' <a href="' + w.url + '" target="_blank" rel="noopener noreferrer">' + T('키 만들기', 'Create a key') + ' ↗</a><input id="aikey" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="' + (same ? T('그대로 두면 지금 키를 계속 써요', 'Leave empty to keep the current key') : w.hint) + '"></label>' +
+      '<label>' + T('모델', 'Model') + '<select id="aimodel">' + w.models.map((m, i) => '<option value="' + m[0] + '"' + (same && c.model === m[0] ? ' selected' : '') + '>' + m[1] + ' · ' + (i ? T('더 저렴함', 'costs less') : T('가장 꼼꼼함 (추천)', 'most careful (recommended)')) + '</option>').join('') + '</select></label>' +
+      '<label class="pt"><input type="checkbox" id="aiok"> ' + T('저는 만 18세 이상인 부모나 보호자예요. 학생의 답안이 채점을 위해 ' + w.name + '에 보내지는 데 동의해요.', 'I am a parent or guardian aged 18 or over. I agree that the student’s answers are sent to ' + w.name + ' for marking.') + '</label>' +
+      (w.teen ? '<label class="pt"><input type="checkbox" id="aiteen"> ' + T('이 기기로 공부하는 학생은 모두 만 13세 이상이에요. (OpenAI는 만 13세 미만의 정보에 따로 조건을 두고 있어요.)', 'Every student using this device is 13 or older. (OpenAI sets extra conditions for data from children under 13.)') + '</label>' : '') +
+      '<p class="aimsg" role="status"></p><button class="primary" id="aisave">' + T('확인하고 저장', 'Check and save') + '</button></form>' +
+      '<h4>' + T('알아 두실 것', 'Good to know') + '</h4><ul><li>' + [
+        T('키는 <b>이 기기의 이 브라우저에만</b> 저장되고, 고른 회사로 채점을 부탁할 때만 쓰여요. 다른 기기에는 따로 넣어야 해요.', 'The key is kept <b>only in this browser on this device</b> and used only to ask the company you chose. Enter it again on other devices.'),
+        T('이 기기를 쓰는 사람은 마음먹으면 키를 찾아낼 수 있어요. <b>이 앱에만 쓰는 새 키</b>를 만들고, 그 회사 사이트에서 <b>월 사용 한도</b>를 낮게 정해 주세요. 함께 쓰는 컴퓨터에는 넣지 마세요.', 'Someone using this device could dig the key out. Make <b>a new key just for this app</b>, set a low <b>monthly spending limit</b> on the company’s site, and never enter it on a shared computer.'),
+        T('요금은 키 주인에게 나와요. 글을 쓴 문제마다 한 번씩 부르고, 다시 채점하면 또 나와요.', 'The key’s owner is charged: one call for each written answer, and again for each re-mark.'),
+        T('문제, 채점 기준, 답만 보내고 학생 이름은 보내지 않아요. 답에 이름이나 개인정보를 쓰지 않게 해 주세요.', 'Only the question, marking guide and answer are sent, never the student’s name. Ask students not to write personal details in answers.'),
+        T('AI 점수는 틀릴 수 있는 연습용이에요. 학교 성적이 아니에요.', 'AI marks are for practice and can be wrong. They are not school grades.'),
+        T('Gemini API는 18세 미만이 쓸 만한 앱을 약관으로 막고 있어서 넣을 수 없어요.', 'The Gemini API is not offered because its terms do not allow apps likely to be used by people under 18.')].join('</li><li>') + '</li></ul></section>';
+    const $ = id => document.getElementById(id), msg = (t, ok) => { const m = app.querySelector('.aimsg'); m.textContent = t; m.className = 'aimsg ' + (ok ? 'ok' : 'no'); };
+    app.querySelectorAll('[data-who]').forEach(b => b.onclick = () => { aiWho = b.dataset.who; parent(); });
+    if (c) $('aidel').onclick = () => { if (confirm(T('이 기기에서 키를 지울까요?', 'Remove the key from this device?'))) { MS.ai.clear(); parent(); } };
+    $('aiform').onsubmit = async e => {
+      e.preventDefault(); const key = $('aikey').value.trim() || (same ? c.key : ''), model = $('aimodel').value;
+      if (/^AIza|^AQ\./.test(key)) return msg(T('Gemini 키로 보여요. Gemini API는 약관 때문에 이 앱에 쓸 수 없어요.', 'This looks like a Gemini key. The Gemini API’s terms do not allow it in this app.'));
+      if (!MS.ai.looks(who, key)) return msg(T(w.name + ' 키는 ' + w.hint + ' 모양이에요. 고른 회사와 키를 확인해 주세요.', 'A ' + w.name + ' key looks like ' + w.hint + '. Check the company and the key.'));
+      if (!$('aiok').checked || (w.teen && !$('aiteen').checked)) return msg(T('위의 확인란에 표시해 주세요.', 'Please tick the boxes above.'));
+      $('aisave').disabled = true; msg('⏳ ' + T('키를 확인하고 있어요.', 'Checking the key.'), true); let sure = true;
+      try { await MS.ai.test(who, key); } catch (x) { if (!$('aisave')) return; if (/^(key|net|slow)$/.test(x.code)) { $('aisave').disabled = false; return msg(P(MS.ai.say[x.code])); } sure = false; }
+      if (!$('aisave')) return; if (!MS.ai.save({ who, key, model })) { $('aisave').disabled = false; return msg(T('이 브라우저는 저장을 막고 있어요. 비공개 창이 아닌지 확인해 주세요.', 'This browser blocks saving. Check that it is not a private window.')); }
+      aiWho = ''; parent(); msg(sure ? '✅ ' + T('키를 저장했어요. 이제 제출하면 AI가 바로 채점해요.', 'Saved. The AI now marks answers after submitting.') : '✅ ' + T('키를 저장했지만 미리 확인하지는 못했어요. 한 문제를 채점해 보세요.', 'Saved, but the key could not be checked first. Try marking one question.'), true);
+    };
   }
 
   /* 자료실: 실제 표와 상수를 과목별로 모아 둔 곳 */
@@ -560,8 +624,8 @@
     header();
     const [, page, arg] = (location.hash || '#/').split('/');
     spots = [];
-    if (page !== 'play') { stop(); session = null; }
-    ({ unit: () => unitView(arg), ref: () => refs(arg), mock, wrong, progress, play }[page] || home)();
+    if (page !== 'play') { stop(); session = null; } if (page !== 'parent') aiWho = '';
+    ({ unit: () => unitView(arg), ref: () => refs(arg), mock, wrong, progress, parent, play }[page] || home)();
     window.scrollTo(0, 0);
   }
   /* 그림을 누르면 화면 가득 크게 보기 */

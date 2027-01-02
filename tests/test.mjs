@@ -176,6 +176,16 @@ for (const u of MS.units) for (const q of [...u.tasks, ...(u.essays || []), ...(
   if (/undefined|\[object|NaN(?![A-Z₃])|\{[^{}]*\|/.test(s)) bad(w, '깨진 글'); if (l === 'en' && KO.test(s)) bad(w, '영어에 한글');
   if (!s.includes('MY-ANSWER') || !s.includes('\n' + q.pts.length + '. ')) bad(w, '빠진 칸'); if (!MS.AI_CATS[q.cat] || !s.includes('OCDSB') || !s.includes('95')) bad(w, '성취 평가표 빠짐'); if (q.fig && !MS.figText(q.fig, l).trim()) bad(w, '그림 글 없음');
 }
+/* 앱 안의 AI 채점: 모양이 틀린 답은 버리고, 보내는 글에 키가 섞이지 않고, 주소는 CSP 에 허락된 곳뿐이어야 함 */
+{
+  const A = MS.ai, good = { points: [{ n: 2, got: false, why: 'b' }, { n: 1, got: true, why: 'a' }], levels: [{ cat: 'K', level: '3+', why: 'c' }], good: 'g', fix: 'f', better: 'h' }, no = (f, w) => { try { f(); } catch (e) { if (e.code) return; } bad('AI 채점', w); };
+  if (A.check(JSON.stringify(good), 2, 'K').got.join() !== 'true,false') bad('AI 채점', '기준 차례');
+  no(() => A.check('{', 2, 'K'), '깨진 글'); no(() => A.check('null', 2, 'K'), '빈 답'); no(() => A.check(JSON.stringify(good), 3, 'K'), '기준 수'); no(() => A.check(JSON.stringify(good), 2, 'AC'), '영역'); no(() => A.check(JSON.stringify({ ...good, levels: [{ cat: 'K', level: '5', why: '' }] }), 2, 'K'), '수준');
+  for (const [k, w] of Object.entries(A.WHO)) { for (const u of [w.list, w.post]) if (!html.includes(new URL(u).origin)) bad('AI 채점', 'CSP 에 없는 주소 ' + u); const b = JSON.stringify(w.body(w.models[0][0], 'ASK', 'AC')); if (!b.includes('ASK') || /sk-/.test(b)) bad('AI 채점', k + ' 요청'); }
+  if (A.looks('claude', 'sk-ant-admin01-x') || !A.looks('claude', 'sk-ant-api03-x') || A.looks('openai', 'sk-ant-api03-x') || !A.looks('openai', 'sk-proj-x')) bad('AI 채점', '키 모양');
+  for (const l of ['ko', 'en']) { const s = MS.askText({ api: true, course: 'X', cats: 'K', q: 'Q', pts: ['a', 'b'], answer: 'MY', lang: l, to: l }); if (!s.includes('points:') || !s.includes('better:') || /undefined/.test(s) || (l === 'en' && KO.test(s))) bad('AI 채점', '부탁하는 글 ' + l); }
+  Object.entries(A.say).forEach(([k, x]) => both(x, 'AI 채점 말 ' + k));
+}
 const v = globalThis.APP_VERSION || (globalThis.window && window.APP_VERSION), top = (read('CHANGELOG.md').match(/v(\d+\.\d+\.\d+)/) || [])[1];
 if (v !== top) bad('버전', v + ' ≠ ' + top);
 /* 앱 설치: 하나라도 없으면 설치나 오프라인 저장이 통째로 실패함 */
