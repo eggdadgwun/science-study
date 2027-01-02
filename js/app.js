@@ -283,7 +283,7 @@
   }
 
   function start(items, opt) {
-    stop();
+    stop(); unhold();
     session = Object.assign({ items, i: 0, picks: items.map(() => null), done: false }, opt);
     go('#/play');
   }
@@ -291,8 +291,11 @@
   /* ---------- 시험지 / test paper ---------- */
   /* get: 새 시험지를 만드는 함수. minutes 가 있으면 시간을 재고, 없으면 연습(서술형) */
   const clock = s => { const left = Math.max(0, Math.round((s.end - Date.now()) / 1000)); return Math.floor(left / 60) + ':' + String(left % 60).padStart(2, '0'); };
+  /* 채점하다가 AI에게 물으러 나간 사이 휴대폰이 이 화면을 닫아도, 돌아오면 쓰던 시험지가 그대로 있게 */
+  const HOLD = KEY + '.paper', hold = s => { try { sessionStorage.setItem(HOLD, JSON.stringify({ user: db.cur, s })); } catch (e) { /* ignore */ } }, unhold = () => { try { sessionStorage.removeItem(HOLD); } catch (e) { /* ignore */ } };
+  const held = () => { try { const h = JSON.parse(sessionStorage.getItem(HOLD)); if (!h || h.user !== db.cur) return null; const p = JSON.stringify(h.s.paper); return Object.assign(h.s, { get: () => JSON.parse(p), same: true }); } catch (e) { return null; } };
   function startPaper(get, opt) {
-    stop();
+    stop(); unhold();
     const p = get();
     session = Object.assign({ paper: p, get, state: 'write', mc: p.mc.map(() => null), pair: p.match ? p.match.terms.map(() => '') : [], text: {}, pts: p.short.map(q => q.pts.map(() => false)).concat(p.calc.map(() => [false, false, false, false])), lang: db.paper || 'en' }, opt);
     if (opt.minutes) {
@@ -331,7 +334,7 @@
     if (s.name) me().tests.unshift({ date: today(), right: got, total: all, name: s.name });
     if (s.exam) me().exams[s.exam] = Math.max(pct, me().exams[s.exam] || 0);
     me().days[today()] = (me().days[today()] || 0) + s.pts.length;
-    save(); paperView(); window.scrollTo(0, 0); if (pct >= 80) confetti();
+    save(); hold(s); paperView(); window.scrollTo(0, 0); if (pct >= 80) confetti();
   }
 
   /* 시험지의 응용·심화 문제 표시 */
@@ -371,8 +374,11 @@
     }).join('');
     const matchHtml = () => { const m = p.match, n0 = no; no += m.terms.length; return '<div class="match"><ol class="tl">' + m.terms.map((t, i) => { const at = m.order.indexOf(i), ok = +s.pair[i] === at && s.pair[i] !== ''; return '<li class="' + (w ? '' : ok ? 'ok' : 'ng') + '"><select data-pair="' + i + '" aria-label="' + (n0 + i + 1) + '"' + (w ? '' : ' disabled') + '><option value="">__</option>' + m.order.map((_, k) => '<option value="' + k + '"' + (s.pair[i] !== '' && +s.pair[i] === k ? ' selected' : '') + '>' + ABCD[k] + '</option>').join('') + '</select> <b>' + (n0 + i + 1) + '.</b> ' + fmt(t.w) + (w || ok ? '' : ' <mark>' + ABCD[at] + '</mark>') + '</li>'; }).join('') + '</ol><ol class="dl">' + m.order.map((i, k) => '<li><b>' + ABCD[k] + '.</b> ' + fmt(m.terms[i].d) + '</li>').join('') + '</ol></div>'; };
     const rubric = (k, list, model) => own(() => '<div class="ans"><b>' + T('채점 기준', 'Marking guide') + '</b> · ' + T('내 답에 들어 있으면 눌러서 1점씩 주세요.', 'Tick each point your answer includes (1 mark each).') + list.map((t, j) => '<label class="pt"><input type="checkbox" data-pt="' + k + '.' + j + '"' + (s.pts[k][j] ? ' checked' : '') + (s.state === 'done' ? ' disabled' : '') + '> ' + fmt(t) + '</label>').join('') + (model || '') + '</div>');
-    const shortHtml = () => p.short.map((q, i) => { no++; return '<div class="pq">' + (q.fig ? use(q.fig, no, no) : '') + '<p class="stem"><b>' + no + '.</b> ' + fmt(q.q) + ' ' + marks(q.pts.length) + ' <i class="cat">' + q.cat + '</i>' + tierTag(s, q) + '</p>' + area('s' + i, q.pts.length + 2) + (w ? '' : rubric(i, q.pts, q.model ? own(() => '<details class="model"><summary>' + T('수준 4 모범 답안 보기', 'See a Level 4 answer') + '</summary><p>' + fmt(q.model) + '</p></details>') : '')) + '</div>'; }).join('');
-    const calcHtml = () => p.calc.map((q, i) => { no++; return '<div class="pq">' + (q.fig ? use(q.fig, no, no) : '') + '<p class="stem"><b>' + no + '.</b> ' + fmt(q.q) + ' ' + marks(4) + ' <i class="cat">A</i> <i class="cat">C</i></p><div class="grass">' + GRASS.map((g, j) => '<label><span>' + fmt(g) + '</span>' + area('c' + i + j, j === 3 ? 3 : 1) + '</label>').join('') + '</div>' + (w ? '' : rubric(p.short.length + i, CALC, own(() => '<p>' + T('답', 'Answer') + ' <mark>' + fmt(q.choices[q.answer]) + '</mark><br>' + fmt(q.explain) + '</p>'))) + '</div>'; }).join('');
+    /* AI에게 채점 받기: k 는 채점 기준 번호 (서술형 다음이 계산) */
+    const askOf = k => { const i = k - p.short.length, q = p.short[k] || p.calc[i], c = i >= 0, to = own(lang), cs = course(unit(q.unit).course); return { course: MS.L(...['ko', 'en'].map(l => (/Grade/.test(cs.name[l]) ? '' : gname(cs.g) + ' ') + cs.name[l])), cats: c ? 'AC' : q.cat, q: q.q, fig: q.fig, lang: s.lang, to, pts: c ? CALC : q.pts, model: c ? own(() => P(q.choices[q.answer]) + '\n' + P(q.explain)) : q.model, answer: c ? GRASS.map((g, j) => [own(() => P(g)), (s.text['c' + i + j] || '').trim()]).filter(x => x[1]).map(x => x[0] + ': ' + x[1]).join('\n') : s.text['s' + k] || '' }; };
+    const ask = (k, fig) => own(() => '<div class="askai"><a class="btn" data-ask="' + k + '" href="' + MS.AI_URL + '" target="_blank" rel="noopener noreferrer">✨ ' + T('AI에게 채점 받기', 'Get AI marking') + '</a>' + (fig ? ' <button data-askfig="' + k + '">🖼️ ' + T('그림 복사', 'Copy figure') + '</button>' : '') + '<p class="askmsg" role="status">' + T('문제, 채점 기준, 내 답이 복사되고 Gemini가 열려요.', 'Copies the question, marking guide and your answer, then opens Gemini.') + '</p></div>');
+    const shortHtml = () => p.short.map((q, i) => { no++; return '<div class="pq">' + (q.fig ? use(q.fig, no, no) : '') + '<p class="stem"><b>' + no + '.</b> ' + fmt(q.q) + ' ' + marks(q.pts.length) + ' <i class="cat">' + q.cat + '</i>' + tierTag(s, q) + '</p>' + area('s' + i, q.pts.length + 2) + (w ? '' : rubric(i, q.pts, q.model ? own(() => '<details class="model"><summary>' + T('수준 4 모범 답안 보기', 'See a Level 4 answer') + '</summary><p>' + fmt(q.model) + '</p></details>') : '') + ask(i, q.fig)) + '</div>'; }).join('');
+    const calcHtml = () => p.calc.map((q, i) => { no++; return '<div class="pq">' + (q.fig ? use(q.fig, no, no) : '') + '<p class="stem"><b>' + no + '.</b> ' + fmt(q.q) + ' ' + marks(4) + ' <i class="cat">A</i> <i class="cat">C</i></p><div class="grass">' + GRASS.map((g, j) => '<label><span>' + fmt(g) + '</span>' + area('c' + i + j, j === 3 ? 3 : 1) + '</label>').join('') + '</div>' + (w ? '' : rubric(p.short.length + i, CALC, own(() => '<p>' + T('답', 'Answer') + ' <mark>' + fmt(q.choices[q.answer]) + '</mark><br>' + fmt(q.explain) + '</p>') + ask(p.short.length + i, q.fig))) + '</div>'; }).join('');
     const formulas = () => { const ids = [...new Set(p.mc.concat(p.short, p.calc).map(q => q.unit))], F = MS.formulas(ids); return F.length ? '<details class="sheetf"><summary>📐 ' + T('공식표 (시험 때 함께 주는 종이)', 'Formula sheet') + '</summary><ul>' + F.map(f => '<li>' + fmt(f) + '</li>').join('') + '</ul></details>' : ''; };
     const table = '<table class="ktca"><tr>' + PL(() => 'KTCA'.split('').map(c => '<th><b>' + c + '</b> <span>' + esc(P(MS.CATS[c])) + '</span></th>').join('') + '<th>' + T('합계', 'Total') + '</th>') + '</tr><tr>' + 'KTCA'.split('').map(c => '<td>' + (!all[c] ? '–<b id="k' + c + '" hidden></b>' : (w ? '&nbsp;&nbsp;&nbsp;' : '<b id="k' + c + '">' + score[c][0] + '</b>') + ' / ' + all[c]) + '</td>').join('') + '<td>' + (w ? '&nbsp;&nbsp;&nbsp;' : '<b id="ksum">' + sums(score)[0] + '</b>') + ' / ' + total + '</td></tr></table>';
     const pct = Math.round(100 * sums(score)[0] / total), lv = LEVEL(pct);
@@ -392,7 +398,19 @@
     app.querySelectorAll('[data-mc]').forEach(b => b.onclick = () => { const [i, k] = b.dataset.mc.split('.').map(Number); s.mc[i] = s.mc[i] === k ? null : k; b.parentNode.querySelectorAll('button').forEach((x, j) => x.classList.toggle('sel', s.mc[i] === j)); });
     app.querySelectorAll('[data-pair]').forEach(b => b.onchange = () => { s.pair[+b.dataset.pair] = b.value; });
     app.querySelectorAll('[data-text]').forEach(b => { const fit = () => { if (b.scrollHeight > b.clientHeight + 4) b.style.height = Math.ceil(b.scrollHeight / 32) * 32 + 'px'; }; b.oninput = () => { s.text[b.dataset.text] = b.value; fit(); }; if (b.value) fit(); });
-    app.querySelectorAll('[data-pt]').forEach(b => b.onchange = () => { const [i, j] = b.dataset.pt.split('.').map(Number); s.pts[i][j] = b.checked; const o = tally(s); 'KTCA'.split('').forEach(c => { document.getElementById('k' + c).textContent = o[c][0]; }); document.getElementById('ksum').textContent = sums(o)[0]; });
+    app.querySelectorAll('[data-pt]').forEach(b => b.onchange = () => { const [i, j] = b.dataset.pt.split('.').map(Number); s.pts[i][j] = b.checked; const o = tally(s); 'KTCA'.split('').forEach(c => { document.getElementById('k' + c).textContent = o[c][0]; }); document.getElementById('ksum').textContent = sums(o)[0]; hold(s); });
+    const tell = (b, t) => { const e = b.closest('.askai').querySelector('.askmsg'); e.classList.add('on'); e.textContent = t; return e; };
+    app.querySelectorAll('[data-ask]').forEach(b => b.onclick = e => {
+      const o = askOf(+b.dataset.ask), text = MS.askText(o); hold(s);
+      if (MS.copyNow(text)) return tell(b, T('복사했어요! Gemini 입력 칸에 붙여넣고 보내세요. ', 'Copied! Paste it into Gemini and send. ') + (o.answer.trim() ? '' : T('종이에 쓴 답은 사진도 함께 올리세요. ', 'Add a photo of your answer if you wrote it on paper. ')) + (s.state === 'mark' ? T('결과를 보고 위 채점 기준에 체크하세요. ', 'Then tick the marking guide above. ') : '') + T('AI도 틀릴 수 있으니 까닭을 꼭 읽어 보세요. ChatGPT나 Claude에 붙여도 돼요.', 'AI can be wrong, so read its reasons. ChatGPT or Claude works too.'));
+      /* 자동 복사가 막힌 브라우저: 글을 보여 주고 손으로 복사하게 함 */
+      e.preventDefault(); const m = tell(b, T('자동 복사가 안 돼요. 아래 글을 모두 골라 복사한 뒤 ', 'Automatic copy is blocked. Select and copy the text below, then ')), a = document.createElement('a'), box = document.createElement('textarea');
+      a.href = MS.AI_URL; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = T('Gemini를 여세요.', 'open Gemini.'); box.readOnly = true; box.rows = 6; box.value = text; box.onfocus = () => box.select(); m.append(a, box);
+    });
+    app.querySelectorAll('[data-askfig]').forEach(b => b.onclick = async () => {
+      const svg = b.closest('.pq').querySelector('.figbox svg');
+      try { tell(b, await MS.copyFig(svg) === 'copy' ? T('그림을 복사했어요. Gemini에 글을 붙여넣은 다음, 돌아와 그림을 복사해 한 번 더 붙여넣으세요.', 'Figure copied. Paste the text into Gemini first, then come back, copy the figure and paste it too.') : T('그림을 파일로 저장했어요. Gemini에 올리세요.', 'Figure saved as a file. Upload it to Gemini.')); } catch (e) { tell(b, T('그림을 복사하지 못했어요. 화면을 캡처해 붙여 주세요.', 'Could not copy the figure. Please use a screenshot.')); }
+    });
     on('plang', () => { const y = window.scrollY; s.lang = s.lang === 'en' ? 'ko' : 'en'; db.paper = s.lang; save(); paperView(); window.scrollTo(0, y); });
     // 공식표와 모범 답안은 접혀 있어도 인쇄할 때는 펼치고, 끝나면 되돌린다 (Ctrl+P도 같다). 채점한 시험지에서는 안 쓴 답 줄을 빼고, 쓴 답은 길어도 다 나오게 한다
     let shut = [];
@@ -413,7 +431,7 @@
   }
 
   function play() {
-    const s = session; if (!s) return go('#/');
+    const s = session || (session = held()); if (!s) return go('#/');
     if (s.paper) return paperView();
     if (s.done) return result();
     const it = s.items[s.i], pickd = s.picks[s.i], shown = pickd !== null, last = s.i === s.items.length - 1;

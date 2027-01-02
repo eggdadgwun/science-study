@@ -170,6 +170,12 @@ for (const u of MS.units) u.topics.forEach((t, i) => {
 });
 if (fs.existsSync(path.join(root, 'img/story'))) for (const f of fs.readdirSync(path.join(root, 'img/story'))) if (!storyPics.has(f)) bad('역사 이야기', '안 쓰는 그림 ' + f);
 if (process.argv.includes('-v')) console.log('음성 설명 ' + talks + '개');
+/* AI에게 붙여넣을 글: 문제, 기준, 내 답이 빠짐없이 들어 있고 앱 안의 표시가 남지 않아야 함 */
+for (const u of MS.units) for (const q of [...u.tasks, ...(u.essays || []), ...(u.deepq || [])]) for (const l of ['ko', 'en']) {
+  const w = u.id + ' AI 채점 글 ' + q.id, s = MS.askText({ course: u.title, cats: q.cat, q: q.q, fig: q.fig, pts: q.pts, model: q.model, answer: 'MY-ANSWER', lang: l, to: l });
+  if (/undefined|\[object|NaN(?![A-Z₃])|\{[^{}]*\|/.test(s)) bad(w, '깨진 글'); if (l === 'en' && KO.test(s)) bad(w, '영어에 한글');
+  if (!s.includes('MY-ANSWER') || !s.includes('\n' + q.pts.length + '. ')) bad(w, '빠진 칸'); if (!MS.AI_CATS[q.cat] || !s.includes('OCDSB') || !s.includes('95')) bad(w, '성취 평가표 빠짐'); if (q.fig && !MS.figText(q.fig, l).trim()) bad(w, '그림 글 없음');
+}
 const v = globalThis.APP_VERSION || (globalThis.window && window.APP_VERSION), top = (read('CHANGELOG.md').match(/v(\d+\.\d+\.\d+)/) || [])[1];
 if (v !== top) bad('버전', v + ' ≠ ' + top);
 /* 앱 설치: 하나라도 없으면 설치나 오프라인 저장이 통째로 실패함 */
