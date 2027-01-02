@@ -238,3 +238,9 @@ sub{font-size:.7em}.key{border-style:solid;background:#fff}
 .ptgrid button .long{font-size:.49em;line-height:1.43}
 .askai{margin-top:10px;border-top:1px dashed #d33a4a;padding-top:10px}.askai .btn,.askai button{display:inline-block;font-weight:700;font-size:1em;padding:8px 12px;margin:0 4px 6px 0}.paper .askai .btn{background:#eef3ff;border-color:#9db8ff;color:#1c3f94;font-family:inherit}.askmsg{margin:2px 0 0;color:#4a5570;line-height:1.55}.askmsg.on{color:#22314f;font-weight:600}.paper .askai textarea{margin-top:8px;border:1px solid #9aa3b5;background:#fff;font:14px/1.5 system-ui,sans-serif}
 @media print{.askai{display:none}}
+/* 앱이 먼저 매긴 1차 채점 */
+.marked .ans .ptsum{margin:0;font-size:1.05em}.marked .ans .ptnote{margin:2px 0 8px;color:#5b6784}
+@media print{[data-onpaper],.ptnote{display:none}}
+.ptag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:.8em;font-weight:700;white-space:nowrap;background:#eceff6;color:#56617c}
+.ptag.yes{background:#dff5e6;color:#17693a}.ptag.maybe{background:#fff0c9;color:#7a5200}.ptag.me{background:#e3ecff;color:#234fb0}
+.marked .ans .pt input:disabled{opacity:.55}

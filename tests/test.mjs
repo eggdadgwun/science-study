@@ -117,6 +117,17 @@ try { const all = MS.talk.load();
       if (n < 9 || n > 15) bad(w, '줄 수 ' + n); if (p.lines.filter(x => x.ask).length !== 1) bad(w, '생각할 물음은 하나'); if (p.lines[0].f || p.lines[0].ask || p.lines[n - 1].f || p.lines[n - 1].ask) bad(w, '처음과 끝은 말로');
       p.lines.forEach(x => sayOk(x, w)); }); }
 } catch (e) { bad('음성 설명', e.message); }
+/* 1차 채점: 모범 답안은 점수를 받고, 빈 답·엉뚱한 답·문제를 베낀 답은 받지 않아야 함. 수는 모두 기준의 개수 */
+{ const Q = MS.units.flatMap(u => [...u.tasks, ...u.essays, ...u.deepq]).filter(q => q.model), n = { all: 0, good: 0, miss: 0, other: 0, copy: 0 }, yes = v => v.filter(x => x === 'yes').length, byId = id => MS.units.flatMap(u => [...u.tasks, ...u.essays, ...u.deepq]).find(q => q.id === id);
+  Q.forEach((q, i) => { if (MS.gradeShort(q, ' \n').some(v => v !== 'no') || MS.gradeShort(q, '모르겠어요. I do not know.').some(v => v !== 'no')) bad(q.id, '빈 답에 점수'); if (i % 6) return;
+    const o = Q.find((x, j) => j > i && x.unit !== q.unit) || Q[0]; for (const l of ['ko', 'en']) { const v = MS.gradeShort(q, q.model[l]); n.all += v.length; n.good += yes(v); n.miss += v.filter(x => x === 'no').length; n.other += yes(MS.gradeShort(q, o.model[l])); n.copy += yes(MS.gradeShort(q, q.q[l])); } });
+  if (n.good < n.all * 0.6 || n.miss > n.all * 0.02 || n.other > n.all * 0.02 || n.copy > n.all * 0.01) bad('1차 채점', JSON.stringify(n));
+  const is = (id, a, want) => { const q = byId(id), v = MS.gradeShort(q, a).map(x => x[0]).join(''); if (!new RegExp('^' + want + '$').test(v)) bad('1차 채점 ' + id, a.slice(0, 30) + ' → ' + v + ', 바람 ' + want); };
+  is('g8-c:o16', '얼음은 물보다 밀도가 작아서 물에 떠요. 위에 있는 얼음이 찬 공기를 막아서 아래 물은 안 얼어요. 그래서 물고기가 겨울에도 살 수 있어요.', 'yyy');
+  is('g8-c:o16', '물은 얼음보다 밀도가 크다.', 'ynn'); is('g8-c:o16', 'Water is denser than ice.', 'ynn');
+  for (const a of ['얼음은 물보다 밀도가 커서 떠요.', '물은 얼음보다 밀도가 작다.', '얼음은 물보다 밀도가 작지 않다.', 'Ice is denser than water.']) is('g8-c:o16', a, '[mn]nn');
+  is('sbi3u-b:d1', '세균이에요. 항생제를 먹으면 나아요.', 'nnnn'); is('sph3u-c:w3', '정지 마찰 계수는 0.3, 운동 마찰 계수는 0.24, 알짜힘은 26N', 'yyy'); is('snc2d-e:w3', 'di = 20 cm, M = -0.7', '[mn]{3}');
+  for (const u of MS.units) for (const [lv, f] of MS.gen[u.id] || []) if (lv === 2) for (let k = 0; k < 10; k++) { const q = f(); q.unit = u.id; const say = c => MS.gradeCalc(q, ['', '', '', '', '답은 ' + c.ko + '이다.']), v = say(q.choices[q.answer]), w = say(q.choices[(q.answer + 1) % 4]); if (v[2] !== 'yes' || v[3] !== 'yes') bad(u.id, '계산 1차 채점이 정답을 놓침 ' + q.choices[q.answer].ko + ' ' + v); if (w[2] === 'yes') bad(u.id, '계산 1차 채점이 오답을 맞다고 함 ' + q.choices[(q.answer + 1) % 4].ko); if (MS.gradeCalc(q, ['', '', '', '', '']).some(x => x !== 'no')) bad(u.id, '빈 계산에 점수'); } }
 /* 응용 카드와 새 서술형: 넣은 단원은 카드 3장과 서술형 10문제를 모두 갖춤 */
 for (const u of MS.units) {
   if (u.apply.length && u.apply.length !== 3) bad(u.id, '응용 카드 ' + u.apply.length + '장');
