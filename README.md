@@ -32,6 +32,19 @@
 
 기록은 이 기기의 브라우저에만 저장됩니다.
 
+## 부모님 API 키로 AI 자동 채점 (선택)
+
+'내 기록' → '채점 방법 설정'에서 키를 넣으면, 제출한 뒤 답을 쓴 서술형과 계산 문제를 AI가 채점합니다. 요금은 키 주인에게 나옵니다. 키는 그 브라우저의 localStorage(`sciencestudy.ai`)에만 저장되며, 저장소나 코드에 넣지 않습니다. 기기를 쓰는 사람은 키를 찾아낼 수 있으므로, 이 앱만의 키를 만들고 월 한도를 정하는 것이 좋습니다.
+
+18세 미만이 쓰는 앱이라 회사마다 조건을 확인했습니다 (2027-01-02).
+
+| 회사 | 결과 | 근거 |
+|---|---|---|
+| Anthropic (Claude) | 조건부 허용 | [이용 정책](https://www.anthropic.com/legal/aup), [미성년자 대상 지침](https://support.claude.com/en/articles/9307344-responsible-use-of-anthropic-s-models-guidelines-for-organizations-serving-minors): 안전장치, AI임을 밝히기, 법 지키기. [상업용 약관](https://www.anthropic.com/legal/commercial-terms)에는 "소비자용이 아니다"라는 말이 있음 |
+| OpenAI (ChatGPT) | 조건부 허용, 만 13세 이상만 | [18세 미만 API 지침](https://developers.openai.com/api/docs/guides/safety-checks/under-18-api-guidance): 만 13세 미만의 개인정보는 데이터 무보관 설정이 먼저 있어야 함 |
+| Google (Gemini API) | 넣지 않음 | [추가 약관](https://ai.info/policies/google/gemini-api-additional-terms/2026-12-19): 18세 미만이 쓸 만한 앱에 쓰지 못함 |
+| Mistral | 넣지 않음 | 부모 동의가 있으면 되지만, 브라우저에서 바로 부를 수 없다고 [알려져 있음](https://apistatuscheck.com/blog/mistral-api-cors-error) |
+
 ## 앱으로 설치
 
 - 안드로이드 Chrome, 컴퓨터 Chrome·Edge: 홈 화면의 "📲 앱으로 설치하기" 단추, 또는 브라우저 메뉴의 설치
@@ -64,6 +77,7 @@
 - `js/pics3.js` 시험 그림(그래프, 표, 번호 붙은 그림), `js/pics.js` 개념 그림, `js/pics2.js` 풀이 그림, `js/people.js` 장면 속 사람(이모지 자리), 학생 동물과 너구리 선생님은 `js/art.js`, `js/places.js` 웹툰 배경, `js/comic.js` 4칸 만화의 인물·소품 배치와 명암(따로 그린 장면은 `SETS`), `js/draw.js` 장면을 글로 적어 그리는 도구와 풀이 그림의 작은 장면, `js/content/draw*.js` 주제마다 4칸 만화 장면, `js/content/ask*.js` 예제마다 문제 그림, `js/scene.js` 예제와 역사 장면
 - `js/grade.js` 서술형·계산 답안의 1차 채점. 기준마다 낱말, 숫자, 단위, 방향을 찾아 찾음·확인 필요·못 찾음으로 판정. 비슷한말은 이 파일 앞쪽 표에 보탬
 - `js/askai.js` 서술형·계산 문제를 AI(Gemini)에게 물을 때 복사하는 글과 그림. 앱이 직접 보내지 않고 학생이 붙여넣음
+- `js/aimark.js` 부모의 API 키로 앱 안에서 채점 받기 (Claude, OpenAI). 회사를 더하면 `index.html`의 `connect-src`도 고칩니다
 - `js/app.js` 화면
 - `manifest.webmanifest` 앱 이름과 아이콘, `sw.js` 오프라인 저장, `js/install.js` 설치 단추, `js/update.js` 새 버전으로 바꾸기
 - `tests/test.mjs` 검사: `node tests/test.mjs`
