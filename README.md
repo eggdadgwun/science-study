@@ -62,6 +62,7 @@
 - `js/content/write2-*.js` 중간고사 단원에 더 쓴 서술형 (채점 기준과 모범 답안을 함께 적음)
 - `js/content/formula.js` 시험지 공식표 (계산 문제를 넣으면 필요한 공식도 여기에)
 - `js/pics3.js` 시험 그림(그래프, 표, 번호 붙은 그림), `js/pics.js` 개념 그림, `js/pics2.js` 풀이 그림, `js/people.js` 장면 속 사람(이모지 자리), 학생 동물과 너구리 선생님은 `js/art.js`, `js/places.js` 웹툰 배경, `js/comic.js` 4칸 만화의 인물·소품 배치와 명암(따로 그린 장면은 `SETS`), `js/draw.js` 장면을 글로 적어 그리는 도구와 풀이 그림의 작은 장면, `js/content/draw*.js` 주제마다 4칸 만화 장면, `js/content/ask*.js` 예제마다 문제 그림, `js/scene.js` 예제와 역사 장면
+- `js/askai.js` 서술형·계산 문제를 AI(Gemini)에게 물을 때 복사하는 글과 그림. 앱이 직접 보내지 않고 학생이 붙여넣음
 - `js/app.js` 화면
 - `manifest.webmanifest` 앱 이름과 아이콘, `sw.js` 오프라인 저장, `js/install.js` 설치 단추, `js/update.js` 새 버전으로 바꾸기
 - `tests/test.mjs` 검사: `node tests/test.mjs`
@@ -75,3 +76,9 @@
 - Grade 7·8, SNC1W: https://www.dcp.edu.gov.on.ca
 - Grade 10: https://www.edu.gov.on.ca/eng/curriculum/secondary/science910_2008.pdf
 - Grade 11·12: https://www.edu.gov.on.ca/eng/curriculum/secondary/2009science11_12.pdf
+
+AI에게 채점을 부탁하는 글(`js/askai.js`)의 영역과 수준은 아래 자료를 따랐습니다.
+
+- 온타리오 과학 성취 평가표: 위의 Grade 11·12 문서
+- OCDSB 수준별 점수 구간 (9~12학년 학부모 안내서, 2014): https://lisgarci.ocdsb.ca/download/461268
+- OCDSB 평가 절차 PR.584.CUR (2016): https://southcarletonhs.ocdsb.ca/download/461988
