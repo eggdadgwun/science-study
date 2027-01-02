@@ -63,7 +63,7 @@
       model: L('이 키로는 고른 모델을 쓸 수 없어요. 부모님 설정에서 다른 모델을 골라 주세요.', 'This key cannot use the chosen model. Pick another in parent settings.'),
       busy: L('지금 요청이 너무 많아요. 잠시 뒤 다시 눌러 주세요.', 'Too many requests right now. Try again shortly.'),
       down: L('AI 회사의 서버에 문제가 있어요. 잠시 뒤 다시 눌러 주세요.', 'The AI service has a problem. Try again shortly.'),
-      bad: L('AI가 요청을 받지 않았어요. 아래 Gemini 방법을 써 주세요.', 'The AI did not accept the request. Use the Gemini option below.'),
+      bad: L('AI가 요청을 받지 않았어요. 채점 기준을 보고 스스로 채점해 주세요.', 'The AI did not accept the request. Please use the marking guide yourself.'),
       slow: L('너무 오래 걸려서 멈췄어요. 다시 눌러 주세요.', 'It took too long, so it was stopped. Try again.'),
       net: L('AI에 연결하지 못했어요. 인터넷을 확인하고 다시 눌러 주세요.', 'Could not reach the AI. Check your connection and try again.'),
       refusal: L('AI가 이 답의 채점을 하지 않겠다고 했어요. 채점 기준을 보고 스스로 채점해 주세요.', 'The AI declined to mark this answer. Please use the marking guide yourself.'),
